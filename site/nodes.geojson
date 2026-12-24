@@ -701,16 +701,16 @@
     ],
     "url": "",
     "phone": "",
-    "last_verified": "2026-08-22",
+    "last_verified": "2016-05-22",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "satellite",
      "heritage"
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2016-05-22",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2016-05-22: antocave 'a Sassari conosco Enrico Alberghi, ha un'officina moto con specializzazione Guzzi, lui stesso possiede un V11, è in un vicolo chiuso di Corso Francesco Vico a Sassari praticamente di fronte alla stazione' (n.31); Gonares notes he 'si é trasferito giusto pochi passi più avanti' — https://forum.animaguzzista.com/viewtopic.php?t=55852; endorsement from 2016, treat as faded until reconfirmed"
      }
@@ -1885,15 +1885,15 @@
     ],
     "url": "",
     "phone": "",
-    "last_verified": "2026-08-22",
+    "last_verified": "2017-07-10",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "heritage"
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2017-07-10",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2017-07-10: fabiolemans1 'zona catania da saverio mandrà (officina aquila d'oro)'; Akela 2017-07-11 'A Catania c'è Saverio Mandrà' (contacts via Facebook group link in thread) — https://forum.animaguzzista.com/viewtopic.php?t=57120; lat/lon are Catania comune centroid (approx); 2017 endorsement, treat as faded until reconfirmed"
      }
@@ -6753,20 +6753,20 @@
     ],
     "url": "",
     "phone": "",
-    "last_verified": "2026-08-22",
+    "last_verified": "2024-03-27",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "satellite"
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2024-03-27",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2024-03-27: Pask73 \"ad Agnano c'è Dotoli, concessionaria storica Guzzi (ma anche Aprilia, Morini e Royal Enfield), ed è anche la sede del Moto Guzzi Club Napoli... di sicuro è un punto di riferimento in città\" — https://forum.animaguzzista.com/viewtopic.php?t=60376"
      },
      {
-      "date": "2026-08-22",
+      "date": "2013-01-01",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2013: Pask73 \"l'unica concessionaria ufficiale a Napoli e provincia è Dotoli, con due sedi una a Napoli centro (Largo Sermoneta, a Mergellina) ed una ad Agnano\" — https://forum.animaguzzista.com/viewtopic.php?t=50737; lat/lon are Pozzuoli comune centroid (approx)"
      }
@@ -6904,23 +6904,27 @@
      "moto-guzzi"
     ],
     "functions": [
-     "sales",
-     "service"
+     "sales"
     ],
-    "url": null,
-    "phone": null,
-    "last_verified": "2026-08-22",
+    "url": "https://dr-moto.tech",
+    "phone": "030/720 555",
+    "last_verified": "2026-12-24",
     "verified_by": "gsn-scandi-balkans-lane",
     "status": "active",
     "capability": [
-     "full-service"
+     "satellite"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2022-05-17",
       "method": "official-locator",
       "fact": "Listed on the official Moto Guzzi dealer locator for Slovenia. The live page returned HTTP 503 on 2026-08-22; verified via a stale Wayback snapshot from 2022-05-17: https://web.archive.org/web/20220517213026/https://www.motoguzzi.com/si_SL/dealer-locator/ljubljana/dr-moto/ — this snapshot is over 4 years old and needs re-confirmation"
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active as DEALER-SI-8 on official Piaggio/Moto Guzzi SI dealer locator API (2026-12-24), phone 030/720 555, url https://dr-moto.tech, listed as dealers only (no service; graded satellite)."
      }
     ]
    }
@@ -12478,9 +12482,9 @@
     ],
     "url": "",
     "phone": "07977 504215",
-    "last_verified": "2026-08-22",
+    "last_verified": "2020-07-01",
     "verified_by": "claude-eu-social",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "satellite"
     ],
@@ -17156,20 +17160,25 @@
      "sales",
      "service"
     ],
-    "url": "https://www.motospazio.pt",
+    "url": "",
     "phone": "225072580",
-    "last_verified": "2026-08-22",
+    "last_verified": "2026-12-24",
     "verified_by": "claude-es-pt-nl-uk-locator",
     "status": "active",
     "capability": [
      "full-service"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
       "date": "2026-08-22",
       "method": "official-locator",
       "fact": "Listed on the official Moto Guzzi dealer locator (PT feed) as \"MOTO SPAZIO PORTO\" (Porto), type dealers/services, dealer code DEALER-PT-39, address Rua de Camões 700, 4000-142 Porto. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/porto/moto-spazio-porto/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores). Verified 2026-08-22."
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active as DEALER-PT-39 (phone 225072580) on official Piaggio/Moto Guzzi PT dealer locator API (2026-12-24); removed 404 website link motospazio.pt."
      }
     ]
    }
@@ -18425,15 +18434,15 @@
     ],
     "url": "",
     "phone": "049-5386282",
-    "last_verified": "2026-08-22",
+    "last_verified": "2017-02-15",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "heritage"
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2017-02-15",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2017-02-15: TrediciNera 'Ettore Pierone a Bovolenta (PD). Competenza e professionalità. Ne sono rimasto soddisfatto' with contact block 'Via Padova 26, 35024 Bovolenta (PD), tel 049-5386282, motofficinapierone@gmail.com'; cicli adds 'il sig. Pierone è bravo, ma non mette mano a moto con elettronica (carburatori ok)' — https://forum.animaguzzista.com/viewtopic.php?t=56701"
      }
@@ -20232,7 +20241,7 @@
     "functions": [
      "sales"
     ],
-    "url": "https://motoguzzimx.com/distribuidores/",
+    "url": "",
     "phone": null,
     "last_verified": "2026-08-22",
     "verified_by": "claude-zai-mx-lane",
@@ -20240,7 +20249,7 @@
     "capability": [
      "satellite"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
       "date": "2026-08-22",
@@ -20251,6 +20260,11 @@
       "date": "2026-08-22",
       "method": "website",
       "fact": "Google Maps search for this location (2026-08-22) surfaces only the sister store \"Motoplex Puebla\" at Cto. Juan Pablo II 2102 (Atlixcáyotl) — no separate Maps listing with its own phone was found for the 7 Sur address. No phone published; lat/lon geocoded from the stated address (Nominatim)."
+     },
+     {
+      "date": "2026-12-24",
+      "method": "website",
+      "fact": "Removed motoguzzimx.com/distribuidores/ link on 2026-12-24 because the domain now redirects through unrelated sites to a gambling page."
      }
     ]
    }
@@ -20884,18 +20898,33 @@
     ],
     "url": "https://www.motoguzzi.com/it_it/store-locator/senago/motor-bike-di-maffezzini-ercole/",
     "phone": "02 99056094",
-    "last_verified": "2026-08-22",
+    "last_verified": "2026-12-24",
     "verified_by": "claude-it-locator",
     "status": "active",
     "capability": [
      "full-service"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
+     {
+      "date": "2017-04-11",
+      "method": "community-endorsement",
+      "fact": "Anima Guzzista thread 2017-04-11 (merged from duplicate motorbike-senago): AlcideX 'sicuramente Farinazzo a Rho o Motorbike a Senago dovrebbero essere abbastanza vicini a te e sicuramente sono entrambi ottimi' — https://forum.animaguzzista.com/viewtopic.php?t=56878"
+     },
+     {
+      "date": "2024-04-11",
+      "method": "community-endorsement",
+      "fact": "Anima Guzzista thread 2024-04-11 (merged from duplicate motorbike-senago): gis 'adesso che anche Rho non è più la stessa cosa la scelta più comoda è Senago' — https://forum.animaguzzista.com/viewtopic.php?t=60387"
+     },
      {
       "date": "2026-08-22",
       "method": "official-locator",
       "fact": "Listed on official Moto Guzzi (Piaggio) IT dealer locator as \"Motor Bike di Maffezzini Ercole\"; address: Via Volta 249, 20030 Senago (MI); type=services; dealerCd=IT225D; verified via official Piaggio Group dealerlocator API 2026-08-22"
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active on official Piaggio/Moto Guzzi IT dealer locator (Via Volta 249, Senago, phone 02 99056094); merged duplicate motorbike-senago entry into this record."
      }
     ]
    }
@@ -21307,50 +21336,6 @@
       "date": "2026-08-22",
       "method": "official-locator",
       "fact": "Listed on official Moto Guzzi (Piaggio) IT dealer locator as \"Motorbike di Franco Re\"; address: Via Carlo Tenca, 4, 46019 Viadana (MN); type=services; dealerCd=IT201M; verified via official Piaggio Group dealerlocator API 2026-08-22"
-     }
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     9.122,
-     45.5779
-    ]
-   },
-   "properties": {
-    "id": "motorbike-senago",
-    "name": "Motorbike",
-    "city": "Senago",
-    "state": "",
-    "country": "IT",
-    "layer": "independent",
-    "brands": [
-     "moto-guzzi"
-    ],
-    "functions": [
-     "service"
-    ],
-    "url": "",
-    "phone": "",
-    "last_verified": "2026-08-22",
-    "verified_by": "italy-community-lane",
-    "status": "active",
-    "capability": [
-     "full-service"
-    ],
-    "observations": [
-     {
-      "date": "2026-08-22",
-      "method": "community-endorsement",
-      "fact": "Anima Guzzista thread 2017-04-11: AlcideX 'sicuramente Farinazzo a Rho o Motorbike a Senago dovrebbero essere abbastanza vicini a te e sicuramente sono entrambi ottimi' — https://forum.animaguzzista.com/viewtopic.php?t=56878"
-     },
-     {
-      "date": "2026-08-22",
-      "method": "community-endorsement",
-      "fact": "Anima Guzzista thread 2024-04-11: gis 'adesso che anche Rho non è più la stessa cosa la scelta più comoda è Senago' — https://forum.animaguzzista.com/viewtopic.php?t=60387; lat/lon are Senago comune centroid (approx); no website found 2026-08-22"
      }
     ]
    }
@@ -22127,18 +22112,18 @@
     ],
     "url": null,
     "phone": null,
-    "last_verified": "2026-08-22",
+    "last_verified": "2022-06-30",
     "verified_by": "gsn-scandi-balkans-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "full-service"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2022-06-30",
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2022-06-30",
       "method": "official-locator",
-      "fact": "listed as 'MOVE MOTO | Moto Guzzi Split' on official Moto Guzzi dealer locator for Croatia; live page returned HTTP 503 on 2026-08-22, verified via Wayback snapshot 2022-06-30: https://web.archive.org/web/20220630232142/https://www.motoguzzi.com/hr_HR/dealer-locator/split/move-moto/ — note: stale snapshot, needs re-confirmation"
+      "fact": "listed as 'MOVE MOTO | Moto Guzzi Split' on official Moto Guzzi dealer locator for Croatia; live page returned HTTP 503 on 2026-08-22, verified via Wayback snapshot 2022-06-30: https://web.archive.org/web/20220630232142/https://www.motoguzzi.com/hr_HR/dealer-locator/split/move-moto/ — note: stale snapshot, absent from official Piaggio HR dealer list on 2026-12-24"
      }
     ]
    }
@@ -22350,15 +22335,15 @@
      "service",
      "parts"
     ],
-    "url": "https://www.virginia-motorsports.com/",
+    "url": "https://motorsportsunlimitedabingdon.shop/",
     "phone": "(304) 952-7096",
-    "last_verified": "2026-09-10",
+    "last_verified": "2026-12-24",
     "verified_by": "claude-mimo",
     "status": "active",
     "capability": [
      "satellite"
     ],
-    "last_scraped": "2026-09-10",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
       "date": "2026-07-26",
@@ -22374,6 +22359,11 @@
       "date": "2026-09-10",
       "method": "website",
       "fact": "Re-verification pass: virginia-motorsports.com redirects to motorsportsunlimitedwytheville.shop (Wytheville location). Abingdon location confirmed at motorsportsunlimitedabingdon.shop (HTTP 200); title 'Motorsports Unlimited - New & Pre-Owned Powersports...in Abingdon, VA'; keywords include moto guzzi, vespa, aprilia, cfmoto, kayo. Both sites operational."
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed on official Moto Guzzi US dealer locator at 18630 Lee Hwy, Abingdon, VA, phone (304) 952-7096; updated link from Wytheville site to motorsportsunlimitedabingdon.shop (HTTP 200, Abingdon location)."
      }
     ]
    }
@@ -23524,24 +23514,29 @@
      "service"
     ],
     "url": null,
-    "phone": null,
-    "last_verified": "2026-08-22",
+    "phone": "020 694 603",
+    "last_verified": "2026-12-24",
     "verified_by": "gsn-scandi-balkans-lane",
     "status": "active",
     "capability": [
      "full-service"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2021-06-24",
       "method": "official-locator",
       "fact": "listed on official Moto Guzzi dealer locator for Croatia; live page returned HTTP 503 on 2026-08-22, verified via Wayback snapshot 2021-06-24: https://web.archive.org/web/20210624000848/https://www.motoguzzi.com/hr_HR/dealer-locator/dubrovnik/omega-moto/"
      },
      {
-      "date": "2026-08-22",
+      "date": "2024-04-24",
       "method": "official-locator",
       "fact": "Omega Moto also present (Makarska and Seget Donji branches) on official Piaggio dealer locator for Croatia, Wayback snapshot 2024-04-24: https://web.archive.org/web/20240424092640/https://www.piaggio.com/hr_HR/dealer-locator/makarska/omega-moto/"
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active dealer and service as DEALER-HR-46, phone 020 694 603, on official Piaggio/Moto Guzzi HR dealer locator API (2026-12-24)."
      }
     ]
    }
@@ -23634,9 +23629,9 @@
     ],
     "url": "",
     "phone": "",
-    "last_verified": "2026-08-22",
+    "last_verified": "2015-04-12",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "heritage"
     ],
@@ -23645,7 +23640,7 @@
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2015-04-12",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2015-04-12: mikethebike 'ti consiglio l'officina Only Racing di Ponte Florio... ho portato il mio 850T per alcune regolazioni e sostituzioni di pezzi, e ne sono rimasto soddisfatto' — https://forum.animaguzzista.com/viewtopic.php?t=54135; STALE (2015) endorsement, no current verification, lat/lon are frazione centroid (approx, no street given)"
      }
@@ -25885,11 +25880,11 @@
     "functions": [
      "sales"
     ],
-    "url": "https://motoguzzi-colombia.com/store/rider-room-medellin/",
+    "url": "",
     "phone": null,
     "last_verified": "2026-08-22",
     "verified_by": "claude-zai-latam-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "satellite"
     ],
@@ -25898,7 +25893,7 @@
      {
       "date": "2026-08-22",
       "method": "website",
-      "fact": "Official distributor site store page \"Rider Room – Medellín distribuidor en Medellín\" lists address Calle 37 # 46-13 San Diego, Medellín, Antioquia. Coordinates geocoded from that address (San Diego barrio, Medellín)."
+      "fact": "Official distributor site store page \"Rider Room – Medellín distribuidor en Medellín\" lists address Calle 37 # 46-13 San Diego, Medellín, Antioquia. Coordinates geocoded from that address (San Diego barrio, Medellín). That store page returned HTTP 404 on 2026-12-24; link removed and marked unverified."
      }
     ]
    }
@@ -25980,9 +25975,9 @@
     ],
     "url": "",
     "phone": "0208 983 4896",
-    "last_verified": "2026-08-22",
+    "last_verified": "2020-07-08",
     "verified_by": "claude-eu-social",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "satellite"
     ],
@@ -26581,15 +26576,15 @@
      "parts",
      "warranty"
     ],
-    "url": "https://www.motoplexjatim.com/",
+    "url": "",
     "phone": "(031) 8433878",
-    "last_verified": "2026-09-10",
+    "last_verified": "2026-12-24",
     "verified_by": "claude-qoder",
     "status": "active",
     "capability": [
      "full-service"
     ],
-    "last_scraped": "2026-09-10",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
       "date": "2026-09-10",
@@ -26600,6 +26595,11 @@
       "date": "2026-09-10",
       "method": "website",
       "fact": "Retail site https://www.motoplexjatim.com/ (fetched 2026-09-10) shows Moto Guzzi V85 TT Travel and V7 Stone in its model line-up and a Service Center page (https://www.motoplexjatim.com/service-center/) stating the service center is \"certified by the Piaggio Prime Service Standard\" offering maintenance, repair, vehicle inspection and tire replacement at Jl. Raya Jemursari 270, Surabaya."
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active as DEALER-ID-31 on official Piaggio/Moto Guzzi ID dealer locator API (2026-12-24); removed motoplexjatim.com link (domain is for sale)."
      }
     ]
    }
@@ -28786,15 +28786,15 @@
     "functions": [
      "service"
     ],
-    "url": "https://www.treblesmcservice.se/",
+    "url": "",
     "phone": "+46 410 460 09",
-    "last_verified": "2026-08-22",
+    "last_verified": "2026-12-24",
     "verified_by": "gsn-scandi-balkans-lane",
     "status": "active",
     "capability": [
      "satellite"
     ],
-    "last_scraped": "2026-08-22",
+    "last_scraped": "2026-12-24",
     "observations": [
      {
       "date": "2026-08-22",
@@ -28805,6 +28805,11 @@
       "date": "2026-08-22",
       "method": "website",
       "fact": "Own site https://www.treblesmcservice.se/ has been taken over and now shows a generic WordPress branding-agency template with placeholder lorem ipsum content and a fake phone number (+1 123-456-7890). The domain no longer represents the motorcycle workshop. Needs phone verification; verified 2026-08-22"
+     },
+     {
+      "date": "2026-12-24",
+      "method": "official-locator",
+      "fact": "Confirmed active dealer and service \"Treble's MC AB\", Godsvägen 10, phone 0410-46009, on official Piaggio/Moto Guzzi SE dealer locator API (2026-12-24); removed taken-over website link."
      }
     ]
    }
@@ -29226,20 +29231,20 @@
     ],
     "url": "",
     "phone": "",
-    "last_verified": "2026-08-22",
+    "last_verified": "2024-04-11",
     "verified_by": "italy-community-lane",
-    "status": "active",
+    "status": "unverified",
     "capability": [
      "full-service"
     ],
     "observations": [
      {
-      "date": "2026-08-22",
+      "date": "2021-09-16",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2021-09-16: greybike 'mi sono appoggiato a Vailati di Treviglio, ora non più concessionario ufficiale ma officina autorizzata, mi hanno fatto un intervento in garanzia... mi sono trovato molto bene... l'anno scorso è venuto a mancare il titolare Carlo Vailati, ora è rimasta la moglie Paola' — https://forum.animaguzzista.com/viewtopic.php?t=59635"
      },
      {
-      "date": "2026-08-22",
+      "date": "2024-04-11",
       "method": "community-endorsement",
       "fact": "Anima Guzzista thread 2024-04-11: greybike 'A Treviglio c'è Vailati, il Carlo non c'è più però per me lavorano bene, abbastanza vicino si trova la stazione ferroviaria' — https://forum.animaguzzista.com/viewtopic.php?t=60387; lat/lon are Treviglio comune centroid (approx)"
      }
@@ -30971,7 +30976,7 @@
  ],
  "properties": {
   "generated_by": "gsn build.py",
-  "count": 654,
+  "count": 653,
   "schema_version": "1.1",
   "schema": "https://github.com/nathanolla/gsn/blob/main/docs/schema.md",
   "license": "ODbL-1.0",

@@ -6,20 +6,26 @@ lat: 46.05
 lon: 14.5069
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
 - sales
-- service
+url: https://dr-moto.tech
+phone: '030/720 555'
 observations:
-- date: 2026-08-22
+- date: 2022-05-17
   method: official-locator
   fact: 'Listed on the official Moto Guzzi dealer locator for Slovenia. The live page
     returned HTTP 503 on 2026-08-22; verified via a stale Wayback snapshot from 2022-05-17:
     https://web.archive.org/web/20220517213026/https://www.motoguzzi.com/si_SL/dealer-locator/ljubljana/dr-moto/
     — this snapshot is over 4 years old and needs re-confirmation'
-last_verified: 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed active as DEALER-SI-8 on official Piaggio/Moto Guzzi SI dealer
+    locator API (2026-12-24), phone 030/720 555, url https://dr-moto.tech, listed
+    as dealers only (no service; graded satellite).
+last_verified: 2026-12-24
 verified_by: gsn-scandi-balkans-lane
 status: active
 geocode: city-centroid

@@ -65,11 +65,6 @@
     <desc>satellite | Antalya, None | 0242 514 31 19 | https://www.motoguzzi.com.tr/tr/yetkili-servisler.html | verified 2026-09-10</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
-  <wpt lat="40.7282" lon="8.5556">
-    <name>Officina Enrico Alberghi</name>
-    <desc>satellite+heritage | Sassari,  | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
   <wpt lat="53.5462" lon="-113.4912">
     <name>Alberta Cycle Motorsports</name>
     <desc>full-service | Edmonton,  | 780-477-3525 | https://albertacycle.com/ | verified 2026-09-10</desc>
@@ -173,11 +168,6 @@
   <wpt lat="14.5907529" lon="121.0877042">
     <name>Aprilia Moto Guzzi Rosario (Rosario Bikes)</name>
     <desc>full-service | Pasig, None | 639922153844 | https://www.motoguzzi.com/ph_EN/dealer-locator/pasig/rosario-bikes/ | verified 2026-09-10</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="37.5024" lon="15.0874">
-    <name>Officina Aquila d&#x27;Oro (Saverio Mandrà)</name>
-    <desc>heritage | Catania,  | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="35.6694" lon="139.4774">
@@ -630,11 +620,6 @@
     <desc>full-service | Badajoz,  | 924 24 10 00 | https://2ruedas.es/ | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
-  <wpt lat="40.8226" lon="14.1219">
-    <name>Dotoli</name>
-    <desc>satellite | Pozzuoli (Agnano),  | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
   <wpt lat="45.2788" lon="-66.0585">
     <name>Down East Powersports</name>
     <desc>full-service | Saint John,  | 506-635-1223 | https://www.downeastpowersports.ca/ | verified 2026-09-10</desc>
@@ -647,7 +632,7 @@
   </wpt>
   <wpt lat="46.05" lon="14.5069">
     <name>DR Moto</name>
-    <desc>full-service | Ljubljana, None | verified 2026-08-22</desc>
+    <desc>satellite | Ljubljana, None | 030/720 555 | https://dr-moto.tech | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="41.46032" lon="2.25624">
@@ -1175,11 +1160,6 @@
     <desc>full-service | Kapellen,  | 0032-(0)3-535127 | https://www.jarno-motors.be/ | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
-  <wpt lat="53.8748" lon="-1.7075">
-    <name>Jason Sutcliffe (ex-Moto Strada)</name>
-    <desc>satellite | Guiseley, Leeds,  | 07977 504215 | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
   <wpt lat="14.5824" lon="-90.4986">
     <name>JCN Motors</name>
     <desc>satellite | Guatemala City, None | https://www.jcn.com.gt/moto_guzzi/ | verified 2026-08-22</desc>
@@ -1622,7 +1602,7 @@
   </wpt>
   <wpt lat="41.158253" lon="-8.609826">
     <name>Moto Spazio Porto</name>
-    <desc>full-service | Porto,  | 225072580 | https://www.motospazio.pt | verified 2026-08-22</desc>
+    <desc>full-service | Porto,  | 225072580 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="50.6006" lon="5.4812">
@@ -1748,11 +1728,6 @@
   <wpt lat="45.6652091" lon="12.2587397">
     <name>MOTOFFICINA GABBIN S.A.S. di Gabbin</name>
     <desc>full-service | TREVISO,  | 0422 540873 | https://www.motoguzzi.com/it_it/store-locator/treviso/motofficina-gabbin-s-a-s-di-gabbin/ | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="45.2732" lon="11.9328">
-    <name>Motofficina Pierone (Ettore Pierone)</name>
-    <desc>heritage | Bovolenta,  | 049-5386282 | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="45.9174" lon="9.3213">
@@ -1922,7 +1897,7 @@
   </wpt>
   <wpt lat="19.0455" lon="-98.3081">
     <name>Motoplex Puebla (7 Sur)</name>
-    <desc>satellite | Puebla (Prados Agua Azul), Puebla | https://motoguzzimx.com/distribuidores/ | verified 2026-08-22</desc>
+    <desc>satellite | Puebla (Prados Agua Azul), Puebla | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="19.0358" lon="-98.2248">
@@ -1992,7 +1967,7 @@
   </wpt>
   <wpt lat="45.57986314" lon="9.14132365">
     <name>MOTOR BIKE DI MAFFEZZINI ERCOLE</name>
-    <desc>full-service | SENAGO,  | 02 99056094 | https://www.motoguzzi.com/it_it/store-locator/senago/motor-bike-di-maffezzini-ercole/ | verified 2026-08-22</desc>
+    <desc>full-service | SENAGO,  | 02 99056094 | https://www.motoguzzi.com/it_it/store-locator/senago/motor-bike-di-maffezzini-ercole/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="44.11140499" lon="9.83487788">
@@ -2033,11 +2008,6 @@
   <wpt lat="44.93723" lon="10.49194">
     <name>MOTORBIKE DI FRANCO RE</name>
     <desc>full-service | Viadana,  | 3387402934 | https://www.motoguzzi.com/it_it/store-locator/viadana/motorbike-di-franco-re/ | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="45.5779" lon="9.122">
-    <name>Motorbike</name>
-    <desc>full-service | Senago,  | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="44.5020181" lon="11.3236673">
@@ -2115,11 +2085,6 @@
     <desc>full-service | Bogotá, None | +57 317 588 882 | https://motusmotos.co/moto-guzzi | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
-  <wpt lat="43.5116" lon="16.44">
-    <name>Move Moto</name>
-    <desc>full-service | Split, None | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
   <wpt lat="8.9714" lon="-79.5342">
     <name>MOVINSA (Movilidad Internacional S.A.)</name>
     <desc>satellite | Panama City, None | +507 375-7742 | https://movinsa.com.pa/ | verified 2026-08-22</desc>
@@ -2137,7 +2102,7 @@
   </wpt>
   <wpt lat="36.71064" lon="-81.97496">
     <name>Motorsports Unlimited</name>
-    <desc>satellite | Abingdon, VA | (304) 952-7096 | https://www.virginia-motorsports.com/ | verified 2026-09-10</desc>
+    <desc>satellite | Abingdon, VA | (304) 952-7096 | https://motorsportsunlimitedabingdon.shop/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="38.302" lon="-80.832">
@@ -2247,17 +2212,12 @@
   </wpt>
   <wpt lat="42.6491" lon="18.094">
     <name>Omega Moto</name>
-    <desc>full-service | Dubrovnik, None | verified 2026-08-22</desc>
+    <desc>full-service | Dubrovnik, None | 020 694 603 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="32.2529" lon="-111.007">
     <name>On Any Moto</name>
     <desc>full-service | Tucson, AZ | (520) 269-6606 | https://www.onanymoto.com/ | verified 2026-09-10</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="45.4528" lon="11.0494">
-    <name>Only Racing</name>
-    <desc>heritage | Ponte Florio,  | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.6644" lon="-122.1044">
@@ -2455,19 +2415,9 @@
     <desc>full-service | Perth,  | 01738 44 4004 | https://www.revolutions.uk.com/ | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
-  <wpt lat="6.2358" lon="-75.5684">
-    <name>Rider Room</name>
-    <desc>satellite | Medellín, None | https://motoguzzi-colombia.com/store/rider-room-medellin/ | verified 2026-08-22</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
   <wpt lat="29.28558" lon="-81.05555">
     <name>RiderMarket Daytona</name>
     <desc>satellite | Ormond Beach, FL | (386) 257-2269 | https://ridermarketdaytona.com/ | verified 2026-09-10</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="51.5074" lon="-0.1278">
-    <name>Riverbank Motorcycles (Neil Freeman)</name>
-    <desc>satellite | London,  | 0208 983 4896 | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="48.5101" lon="9.2287">
@@ -2532,7 +2482,7 @@
   </wpt>
   <wpt lat="-7.3116794" lon="112.7576992">
     <name>Satya Mandiri Motors (Motoplex Jatim, Jemursari)</name>
-    <desc>full-service | Surabaya, None | (031) 8433878 | https://www.motoplexjatim.com/ | verified 2026-09-10</desc>
+    <desc>full-service | Surabaya, None | (031) 8433878 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="45.64961284" lon="13.77946853">
@@ -2747,7 +2697,7 @@
   </wpt>
   <wpt lat="55.38388" lon="13.1134261">
     <name>Treble&#x27;s MC-service</name>
-    <desc>satellite | Trelleborg, None | +46 410 460 09 | https://www.treblesmcservice.se/ | verified 2026-08-22</desc>
+    <desc>satellite | Trelleborg, None | +46 410 460 09 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="45.8854548" lon="11.0372767">
@@ -2788,11 +2738,6 @@
   <wpt lat="-8.674243" lon="115.1843074">
     <name>Udayana Satya Laksana (Teuku Umar, Denpasar)</name>
     <desc>satellite | Denpasar, None | (0361) 8446722 / 8446727 / 8466015 | https://motoguzzi.co.id/dealer | verified 2026-09-10</desc>
-    <sym>Motorcycle Shop</sym>
-  </wpt>
-  <wpt lat="45.534" lon="9.5973">
-    <name>Vailati</name>
-    <desc>full-service | Treviglio,  | verified 2026-08-22</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="60.8794" lon="21.6976">

@@ -13,7 +13,7 @@ brands:
 - piaggio
 functions:
 - sales
-url: https://motoguzzimx.com/distribuidores/
+url: ''
 observations:
 - date: 2026-08-22
   method: official-locator
@@ -26,6 +26,10 @@ observations:
     store "Motoplex Puebla" at Cto. Juan Pablo II 2102 (Atlixcáyotl) — no separate
     Maps listing with its own phone was found for the 7 Sur address. No phone published;
     lat/lon geocoded from the stated address (Nominatim).
+- date: 2026-12-24
+  method: website
+  fact: Removed motoguzzimx.com/distribuidores/ link on 2026-12-24 because the domain
+    now redirects through unrelated sites to a gambling page.
 last_verified: 2026-08-22
 verified_by: claude-zai-mx-lane
 status: active

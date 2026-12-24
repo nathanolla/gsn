@@ -17,7 +17,7 @@ functions:
 - service
 - parts
 - warranty
-url: https://www.motoplexjatim.com/
+url: ''
 phone: (031) 8433878
 observations:
 - date: 2026-09-10
@@ -33,6 +33,10 @@ observations:
     stating the service center is "certified by the Piaggio Prime Service Standard" offering
     maintenance, repair, vehicle inspection and tire replacement at Jl. Raya Jemursari 270,
     Surabaya.
-last_verified: 2026-09-10
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed active as DEALER-ID-31 on official Piaggio/Moto Guzzi ID dealer
+    locator API (2026-12-24); removed motoplexjatim.com link (domain is for sale).
+last_verified: 2026-12-24
 verified_by: claude-qoder
 status: active

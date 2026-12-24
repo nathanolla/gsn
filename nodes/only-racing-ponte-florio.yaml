@@ -17,14 +17,14 @@ functions:
 url: ''
 phone: ''
 observations:
-- date: 2026-08-22
+- date: 2015-04-12
   method: community-endorsement
   fact: 'Anima Guzzista thread 2015-04-12: mikethebike ''ti consiglio l''officina
     Only Racing di Ponte Florio... ho portato il mio 850T per alcune regolazioni e
     sostituzioni di pezzi, e ne sono rimasto soddisfatto'' — https://forum.animaguzzista.com/viewtopic.php?t=54135;
     STALE (2015) endorsement, no current verification, lat/lon are frazione centroid
     (approx, no street given)'
-last_verified: 2026-08-22
+last_verified: 2015-04-12
 verified_by: italy-community-lane
-status: active
+status: unverified
 geocode: city-centroid

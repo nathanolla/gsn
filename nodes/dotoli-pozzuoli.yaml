@@ -18,17 +18,17 @@ functions:
 url: ''
 phone: ''
 observations:
-- date: 2026-08-22
+- date: 2024-03-27
   method: community-endorsement
   fact: 'Anima Guzzista thread 2024-03-27: Pask73 "ad Agnano c''è Dotoli, concessionaria
     storica Guzzi (ma anche Aprilia, Morini e Royal Enfield), ed è anche la sede del
     Moto Guzzi Club Napoli... di sicuro è un punto di riferimento in città" — https://forum.animaguzzista.com/viewtopic.php?t=60376'
-- date: 2026-08-22
+- date: 2013-01-01
   method: community-endorsement
   fact: 'Anima Guzzista thread 2013: Pask73 "l''unica concessionaria ufficiale a Napoli
     e provincia è Dotoli, con due sedi una a Napoli centro (Largo Sermoneta, a Mergellina)
     ed una ad Agnano" — https://forum.animaguzzista.com/viewtopic.php?t=50737; lat/lon
     are Pozzuoli comune centroid (approx)'
-last_verified: 2026-08-22
+last_verified: 2024-03-27
 verified_by: italy-community-lane
-status: active
+status: unverified

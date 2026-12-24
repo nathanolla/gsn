@@ -13,7 +13,7 @@ brands:
 functions:
 - sales
 - service
-url: https://www.motospazio.pt
+url: ''
 phone: '225072580'
 observations:
 - date: 2026-08-22
@@ -23,7 +23,11 @@ observations:
     Camões 700, 4000-142 Porto. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/porto/moto-spazio-porto/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed active as DEALER-PT-39 (phone 225072580) on official Piaggio/Moto
+    Guzzi PT dealer locator API (2026-12-24); removed 404 website link motospazio.pt.
+last_verified: 2026-12-24
 verified_by: claude-es-pt-nl-uk-locator
 status: active
 state: ''

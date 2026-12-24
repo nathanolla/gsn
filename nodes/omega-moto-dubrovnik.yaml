@@ -13,16 +13,21 @@ brands:
 functions:
 - sales
 - service
+phone: '020 694 603'
 observations:
-- date: 2026-08-22
+- date: 2021-06-24
   method: official-locator
   fact: 'listed on official Moto Guzzi dealer locator for Croatia; live page returned
     HTTP 503 on 2026-08-22, verified via Wayback snapshot 2021-06-24: https://web.archive.org/web/20210624000848/https://www.motoguzzi.com/hr_HR/dealer-locator/dubrovnik/omega-moto/'
-- date: 2026-08-22
+- date: 2024-04-24
   method: official-locator
   fact: 'Omega Moto also present (Makarska and Seget Donji branches) on official Piaggio
     dealer locator for Croatia, Wayback snapshot 2024-04-24: https://web.archive.org/web/20240424092640/https://www.piaggio.com/hr_HR/dealer-locator/makarska/omega-moto/'
-last_verified: 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed active dealer and service as DEALER-HR-46, phone 020 694 603, on
+    official Piaggio/Moto Guzzi HR dealer locator API (2026-12-24).
+last_verified: 2026-12-24
 verified_by: gsn-scandi-balkans-lane
 status: active
 geocode: city-centroid

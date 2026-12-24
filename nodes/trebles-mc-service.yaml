@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.treblesmcservice.se/
+url: ''
 phone: +46 410 460 09
 observations:
 - date: 2026-08-22
@@ -26,6 +26,11 @@ observations:
     a generic WordPress branding-agency template with placeholder lorem ipsum content
     and a fake phone number (+1 123-456-7890). The domain no longer represents the
     motorcycle workshop. Needs phone verification; verified 2026-08-22
-last_verified: 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed active dealer and service "Treble's MC AB", Godsvägen 10, phone
+    0410-46009, on official Piaggio/Moto Guzzi SE dealer locator API (2026-12-24);
+    removed taken-over website link.
+last_verified: 2026-12-24
 verified_by: gsn-scandi-balkans-lane
 status: active

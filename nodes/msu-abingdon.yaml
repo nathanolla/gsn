@@ -21,8 +21,9 @@ functions:
 - sales
 - service
 - parts
-url: https://www.virginia-motorsports.com/
+url: https://motorsportsunlimitedabingdon.shop/
 phone: (304) 952-7096
+address: 18630 Lee Hwy, Abingdon, VA
 observations:
 - date: 2026-07-26
   method: official-locator
@@ -39,6 +40,11 @@ observations:
     (Wytheville location). Abingdon location confirmed at motorsportsunlimitedabingdon.shop
     (HTTP 200); title ''Motorsports Unlimited - New & Pre-Owned Powersports...in Abingdon,
     VA''; keywords include moto guzzi, vespa, aprilia, cfmoto, kayo. Both sites operational.'
-last_verified: 2026-09-10
+- date: 2026-12-24
+  method: official-locator
+  fact: Confirmed on official Moto Guzzi US dealer locator at 18630 Lee Hwy, Abingdon,
+    VA, phone (304) 952-7096; updated link from Wytheville site to motorsportsunlimitedabingdon.shop
+    (HTTP 200, Abingdon location).
+last_verified: 2026-12-24
 verified_by: claude-mimo
 status: active

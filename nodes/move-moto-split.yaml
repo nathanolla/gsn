@@ -13,13 +13,13 @@ functions:
 - sales
 - service
 observations:
-- date: 2026-08-22
+- date: 2022-06-30
   method: official-locator
   fact: 'listed as ''MOVE MOTO | Moto Guzzi Split'' on official Moto Guzzi dealer
     locator for Croatia; live page returned HTTP 503 on 2026-08-22, verified via Wayback
     snapshot 2022-06-30: https://web.archive.org/web/20220630232142/https://www.motoguzzi.com/hr_HR/dealer-locator/split/move-moto/
-    — note: stale snapshot, needs re-confirmation'
-last_verified: 2026-08-22
+    — note: stale snapshot, absent from official Piaggio HR dealer list on 2026-12-24'
+last_verified: 2022-06-30
 verified_by: gsn-scandi-balkans-lane
-status: active
+status: unverified
 geocode: city-centroid

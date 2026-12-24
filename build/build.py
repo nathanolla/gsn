@@ -358,8 +358,9 @@ def static_render(features):
         if not p.get("event_start") and p.get("last_rider"):
             g = RIDER_GLYPHS.get(p.get("rider_method"), "👤")
             fresh += f'<br>{g} {e(p["last_rider"])}'
+        rowcls = {"defunct": ' class="closed"', "unverified": ' class="stale-2"'}.get(p["status"], "")
         rows.append(
-            f'<tr><td>{namecell}<br><span class="cap">{caps}</span>{era_html} · {loc}</td>'
+            f'<tr{rowcls}><td>{namecell}<br><span class="cap">{caps}</span>{era_html} · {loc}</td>'
             f'<td class="fnline">{fns}<br>{link}{tel}</td>'
             f'<td><span class="pill" title="{FRESH_LEGEND}">{fresh}</span></td></tr>')
 
