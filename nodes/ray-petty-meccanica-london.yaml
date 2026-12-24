@@ -1,0 +1,43 @@
+id: ray-petty-meccanica-london
+name: Ray Petty Meccanica
+city: London
+state: ''
+country: GB
+lat: 51.492157
+lon: 0.007024
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- mv-agusta
+- laverda
+- benelli
+functions:
+- service
+- restoration
+- repair
+eras:
+- tonti
+url: https://raypettymeccanica.com/moto-guzzi-specialist-london/
+phone: 020 8853 8002
+address: Unit 1 Peterboat Close, Greenwich, London SE10 0PX
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own Moto Guzzi page. It services, repairs and restores the classic
+    big twins: V7 Sport, 750S, 850T, T3, Le Mans, California and SP. It names carburettor
+    balancing, valves, timing and linked brakes: https://raypettymeccanica.com/moto-guzzi-specialist-london/'
+- date: 2026-12-24
+  method: website
+  fact: 'A second page covers service, recommissioning and restoration of every Le Mans from
+    Mk I to Mk V: https://raypettymeccanica.com/moto-guzzi-lemans-servicing-london/'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts seller Gutsibits lists the workshop in its directory of Guzzi mechanics,
+    for Tonti frames including T3 and Le Mans, with the same address and telephone: https://www.gutsibits.co.uk/pr/TheShed/mechanics.php'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

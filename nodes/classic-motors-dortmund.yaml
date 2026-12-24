@@ -1,0 +1,50 @@
+id: classic-motors-dortmund
+name: Classic Motors
+city: Dortmund
+state: ''
+country: DE
+lat: 51.5253
+lon: 7.462052
+layer: independent
+capability:
+- satellite
+- heritage
+brands:
+- moto-guzzi
+functions:
+- service
+- gearbox-revision
+eras:
+- tonti
+url: ''
+phone: +49 231 819209
+address: Kleine Burgholzstr. 7, 44145 Dortmund
+observations:
+- date: 2022-03-15
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by the owner of a 750 S3: he had engine, clutch and gearbox seen
+    to and his worn gearbox needed a large overhaul. He names the Dortmund mechanic by a nickname
+    only, which fits this shop (https://www.guzzisti.de/forum/topic/6749-kupplung-trennt-nicht/).'
+- date: 2024-11-05
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: he names the shop to an owner who looks for
+    a Guzzi workshop near Oberhausen (https://www.guzzisti.de/forum/topic/12065-guzzi-werkstatt-im-raum-oberhausen/).'
+- date: 2025-01-02
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: the shop still exists (https://www.guzzisti.de/forum/topic/12554-moto-guzzi-werkstatt-in-der-n%C3%A4he-von-dortmund-gesucht/).'
+- date: 2025-04-14
+  method: community-endorsement
+  fact: 'Sale notice on guzzisti.de: the gearbox of a sidecar outfit built from a Convert
+    was overhauled here (https://www.guzzisti.de/forum/topic/16413-gespann-1000ccm-mit-clipper-bw-zu-verkaufen/).
+    This is the evidence for the era.'
+- date: 2026-08-19
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: a rider recommends the shop for wiring; it rewired his converted
+    motorcycle more than 20 years ago (https://www.guzzisti.de/forum/topic/10186-besuch-bei-axel-budde/page/2).'
+- date: 2026-12-24
+  method: website
+  fact: The Yellow Pages list the business with address, telephone and opening hours, Tuesday
+    to Friday (https://www.gelbeseiten.de/gsbiz/a9bee2a6-fd10-4297-890b-94fa45381f6e).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

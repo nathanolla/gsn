@@ -1,0 +1,50 @@
+id: dalmuehle-gimbte
+name: Dalmühle Motorradteile
+city: Gimbte (Greven)
+state: ''
+country: DE
+lat: 52.057478
+lon: 7.642542
+layer: independent
+capability:
+- full-service
+- heritage
+- depot
+brands:
+- moto-guzzi
+- ducati
+- bmw
+functions:
+- engine-rebuild
+- gearbox-rebuild
+- carburettor-overhaul
+- ignition
+- brakes
+- wheel-building
+- suspension-service
+- parts
+eras:
+- tonti
+url: https://www.dalmuehle.net/
+phone: +49 2571 9578010
+address: Dorfstraße 8, 48268 Gimbte
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page lists engine overhaul and tuning, gearbox repair and exchange,
+    Dell''Orto carburettor overhaul with most parts in stock, exchange Bosch rotors, and ignition
+    work: https://www.dalmuehle.net/guzzi.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page has brake discs for Le Mans 1 to 3, 850 T to California 2 and Mille
+    GT, fork service, and spoked-wheel building: https://www.dalmuehle.net/guzzi.html'
+- date: 2026-12-24
+  method: website
+  fact: 'Address and telephone: https://www.dalmuehle.net/impressum.html'
+- date: 2026-12-24
+  method: website
+  fact: 'Also in the parts list of the fan portal guzzifan.ch (undated page, copyright 2015-2026):
+    https://www.guzzifan.ch/guzzi-oldtimer-klassiker-ersatzteile-restauration-und-service-f%C3%BCr-modelle-bis-1993'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

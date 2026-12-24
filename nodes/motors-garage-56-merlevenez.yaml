@@ -1,0 +1,34 @@
+id: motors-garage-56-merlevenez
+name: Motor's Garage 56
+city: Merlevenez
+state: ''
+country: FR
+lat: 47.727649
+lon: -3.265271
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+url: ''
+phone: 02 22 21 47 62
+address: ZA Le Petit Resto, 5 route de Lesteno, 56700 Merlevenez
+observations:
+- date: 2025-07-06
+  method: community-endorsement
+  fact: 'A forumGUZZI.fr member had a California tuned here; its fuel use fell from 7 to 5
+    litres. The member says the shop is glad to take older motorcycles: https://www.forumguzzi.fr/viewtopic.php?p=207619'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, version of 16 October
+    2026, names it under Morbihan (56): https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French trade register shows the shop open at this address, for motorcycle trade
+    and repair: https://recherche-entreprises.api.gouv.fr/search?q=913184966'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

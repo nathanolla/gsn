@@ -1,0 +1,35 @@
+id: schwendner-schnagl-winklarn
+name: Schwendner & Schnagl Motorräder GbR
+city: Winklarn (Schneeberg)
+state: ''
+country: DE
+lat: 49.451008
+lon: 12.48706
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- beta
+functions:
+- service
+- repair
+url: https://www.schwendner-schnagl.de/
+phone: +49 9676 1698
+address: Brunnenweg 6, 92559 Winklarn-Schneeberg
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The shop's page describes a workshop for all makes since 1995 and says that it is
+    at present a service partner for Aprilia and Moto Guzzi and a dealer for Beta (https://www.schwendner-schnagl.de/).
+- date: 2026-12-24
+  method: website
+  fact: The legal page gives the address and the telephone (https://www.schwendner-schnagl.de/impressum.php).
+- date: 2023-08-31
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-08-31: recommended for service; riders whom the writer knows
+    bought new Guzzis there and are content (https://www.guzzisti.de/forum/topic/11877-hallo-aus-niederbayern/)'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,36 @@
+id: mass-moto-misilmeri
+name: Mass Moto
+city: Misilmeri
+state: PA
+country: IT
+lat: 38.035221
+lon: 13.451404
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+functions:
+- exhausts
+- mail-order
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.massmoto.it/categoria-prodotto/moto-guzzi
+phone: +39 091 8883066
+address: S.S. 121 km 245,400, 90036 Misilmeri (PA)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Exhaust maker with 122 Guzzi items: Tonti big twins (T5, SP, Le Mans), V11, Breva,
+    Griso, Norge, Nevada, V7 and V85 TT: https://www.massmoto.it/categoria-prodotto/moto-guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'Address and telephone: https://www.massmoto.it/contattaci'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

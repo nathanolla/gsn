@@ -9,6 +9,7 @@ layer: independent
 capability:
 - heritage
 - full-service
+- performance
 brands:
 - moto-guzzi
 functions:
@@ -36,11 +37,30 @@ observations:
   method: official-locator
   fact: Not on the maker's Spanish list; it is an independent workshop, so this says nothing
     against it. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: 'The restoration page shows finished Guzzi work: Le Mans 1000 (post of 2022-05-02),
+    V7 Sport (2021-09-14 and 2017-05-31), 850 T3 California (2017-05-12): https://www.guzzimotobox.com/category/restauraciones/'
+- date: 2026-12-24
+  method: website
+  fact: 'The special-builds page shows a Bellagio cafe racer with the engine enlarged to 1500
+    cc and 45 mm Mikuni carburettors (post of 2021-09-14), and a newer Guzzi tribute build
+    (2024-02-29): https://www.guzzimotobox.com/category/preparaciones/'
+- date: 2020-09-24
+  method: community-endorsement
+  fact: 'Guzzistas forum: the owner of a V50 C that had stood for years reports that this
+    shop had it running well again within a week: https://guzzistas.mforos.com/656247/13121051-taller-confianza-zona-cadiz/'
+- date: 2024-03-25
+  method: community-endorsement
+  fact: 'Guzzistas forum: a rider recommends the shop for classic Guzzis and says that it
+    works less on modern ones: https://guzzistas.mforos.com/656247/13208130-taller-en-valencia/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 state: ''
 geocode: city-centroid
 address: Pol. Ind. la Ravaleta 12, 43520 Roquetes
 eras:
 - tonti
+- small-block
+- carc

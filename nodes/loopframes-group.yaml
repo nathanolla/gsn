@@ -1,0 +1,24 @@
+id: loopframes-group
+name: LoopFrames (Moto Guzzi Loopframe Group)
+country: US
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- mailing-list
+- technical-help
+eras:
+- loop-frame
+url: https://motoguzzi.groups.io/g/LoopFrames
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Mailing list for loop-frame owners with 461 members and more than 16,700 topics.
+    The list of recent topics has starters, fuses and running faults of V700 and Eldorado.
+    The archive is open to all; membership needs approval: https://motoguzzi.groups.io/g/LoopFrames'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,45 @@
+id: johannas-mc-mek-hoganas
+name: JohAnnas Mc-mek
+city: Höganäs
+state: ''
+country: SE
+lat: 56.202083
+lon: 12.57786
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- derbi
+functions:
+- service
+- repair
+- diagnostics
+- tyres
+url: https://johannasmc-mek.se/
+phone: 0431-75515
+address: Brännerigatan 6, 263 37 Höganäs
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The page about the company says that it is an authorised workshop for the Piaggio
+    Group makes, and names Moto Guzzi among them: https://johannasmc-mek.se/om'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page shows the Moto Guzzi logo under the makes it is a brand workshop
+    for. It offers motorcycle service, fault finding on electrics, diagnostics, carburettor
+    cleaning, tyres, and collection and delivery: https://johannasmc-mek.se/verkstad'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Brännerigatan 6, 263 37 Höganäs, telephone 0431-75515, and
+    opening hours Monday to Friday: https://johannasmc-mek.se/kontakt'
+- date: 2025-01-08
+  method: community-endorsement
+  fact: 'Forum of the Moto Guzzi Club of Sweden: a post announces the shop as a new brand
+    workshop for Moto Guzzi in Skåne, then in Ängelholm and about to move to Höganäs: http://www.guzziclubforum.nu/Forum/viewtopic.php?t=6350'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

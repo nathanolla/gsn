@@ -1,0 +1,43 @@
+id: moto-republic-la
+name: Moto Republic
+city: Los Angeles
+state: CA
+country: US
+lat: 34.137922
+lon: -118.214245
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- triumph
+- bmw
+- royal-enfield
+functions:
+- service
+- repair
+- modification
+eras:
+- small-block
+- v85
+- v100-pads
+url: https://motorepublic.com/
+phone: (323) 999-7828
+address: 5037 Eagle Rock Blvd, Los Angeles, CA 90041
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Has a page only for Moto Guzzi: service, repair and modification of Guzzis from 2008
+    on. It names the V7 family, V9, V85 TT, V100 and the new Stelvio: https://motorepublic.com/moto-guzzi-motorcycle-mechanic-repair-service-los-angeles'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page names Moto Guzzi as 1 of 4 brands it specializes in. Work is by appointment,
+    text message preferred: https://motorepublic.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The site gives 2 addresses: 5037 Eagle Rock Blvd (90041) as the location and 3208
+    Eagle Rock Blvd (90065) in the contact block. Work is by appointment only, so ask for
+    the address when you book: https://motorepublic.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

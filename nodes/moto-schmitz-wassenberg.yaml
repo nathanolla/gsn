@@ -1,0 +1,55 @@
+id: moto-schmitz-wassenberg
+name: Moto Schmitz
+city: Wassenberg
+state: ''
+country: DE
+lat: 51.121412
+lon: 6.102324
+layer: independent
+capability:
+- full-service
+- heritage
+- performance
+- depot
+brands:
+- moto-guzzi
+- bmw
+functions:
+- service
+- engine-rebuild
+- gearbox-revision
+- restoration
+- tuning
+- fabrication
+- parts
+- mail-order
+eras:
+- tonti
+- small-block
+url: https://www.motoschmitz.de/
+phone: +49 2432 20179
+address: Steinkirchener Str. 19a, 41849 Wassenberg
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The start page names Moto Guzzi as the special field: development, restoration, tuning,
+    repair, inspection and own parts, with address and telephone (https://www.motoschmitz.de/start.htm).'
+- date: 2026-12-24
+  method: website
+  fact: The restoration page shows finished work on a V7 Sport, a T3, a California II and
+    a cafe racer made from a Convert, and a Daytona engine in a Tonti frame (https://www.motoschmitz.de/restauration.htm).
+- date: 2026-12-24
+  method: website
+  fact: The engine branch at the same address, Motoschmitz Motoren Technik, lists complete
+    overhaul of engines and gearboxes, cylinder heads, crankshaft repair and balancing, and
+    carburettors (http://motoschmitz-motorentechnik.de/leistungen/).
+- date: 2026-01-27
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: an owner had his cylinder heads converted for unleaded petrol
+    there and recommends it (https://www.guzzisti.de/forum/topic/19275-bleifrei-cali-ii/).'
+- date: 2026-02-04
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: he bought his Le Mans exhaust there (https://www.guzzisti.de/forum/topic/19313-lafranconi-competione-in-edelstahl-lm12-bezugsquelle/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

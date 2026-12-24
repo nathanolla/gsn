@@ -16,6 +16,10 @@ functions:
 - sales
 - service
 - parts
+- engine-rebuild
+- gearbox-rebuild
+- final-drive-rebuild
+- restoration
 url: https://www.thunderbikes.com.au/
 phone: 08 9379 1991
 observations:
@@ -42,7 +46,26 @@ observations:
   method: website
   fact: The online shop sells Guzzi parts and ships to Australia and New Zealand; address
     and telephone 08 9379 1991 agree with the maker's list (https://www.thunderbikes.com.au/shop/).
+- date: 2026-12-24
+  method: website
+  fact: 'The restorations page offers full rebuilds of older Guzzis. The file names of its
+    example pictures name 3 rebuilt Tonti-frame models: 750S, 750S3 and 1000S: https://www.thunderbikes.com.au/shop/content/7-restorations'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page offers engine, gearbox and final-drive rebuilds, repair of carburettor
+    and injection faults, and timing faults on older points ignitions: https://www.thunderbikes.com.au/shop/content/6-servicing-and-repairs'
+- date: 2026-05-03
+  method: community-endorsement
+  fact: 'Sale advertisement on The Bike Shed Times: a 1997 Sport 1100, with 1 owner from new,
+    was serviced regularly at this shop after it came back to Western Australia in 2000: https://bikeshedtimes.com/1997-moto-guzzi-sport-1100-14500/'
+- date: 2026-02-25
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: the owner of a 2001 Nevada got a low-cost replacement relay
+    from this shop, and that ended an indicator fault: https://forum.motoguzziclub.co.uk/t/23154/4'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 1/15 Dyer Road, Bassendean WA 6054
+eras:
+- tonti
+- spine-frame

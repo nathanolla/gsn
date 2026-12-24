@@ -1,0 +1,33 @@
+id: euro-moto-electrics-denver
+name: Euro MotoElectrics
+city: Denver
+state: CO
+country: US
+lat: 39.739236
+lon: -104.984862
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- bmw
+- moto-guzzi
+- ducati
+functions:
+- starters
+- charging
+- ignition
+- batteries
+- mail-order
+url: https://www.euromotoelectrics.com/category-s/1606.htm
+phone: +1 303-526-0901
+address: '2505 W 2nd Ave #15, Denver, CO 80219'
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Mail order for electrical parts with a Ducati and Moto Guzzi section: Bosch, Valeo
+    and EnDuraLast starters for Guzzi, solenoids, rotors, stators, regulators and the Dyna
+    III ignition: https://www.euromotoelectrics.com/category-s/1606.htm'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

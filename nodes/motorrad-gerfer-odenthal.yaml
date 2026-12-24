@@ -1,0 +1,47 @@
+id: motorrad-gerfer-odenthal
+name: Motorrad Gerfer
+city: Odenthal
+state: ''
+country: DE
+lat: 51.025252
+lon: 7.108328
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+functions:
+- service
+- gearbox-revision
+- restoration
+- parts
+eras:
+- carc
+url: https://www.motorrad-gerfer.de/
+phone: +49 2202 97204
+address: Küchenberger Straße 97b, 51519 Odenthal
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Independent workshop since January 2025, after its contract with the Piaggio group
+    ended. It asks owners of Moto Guzzi, Aprilia and Vespa to call about the work it can do
+    (https://www.motorrad-gerfer.de/).
+- date: 2026-12-24
+  method: website
+  fact: The services page lists gearbox repair, diagnosis, ECU maps, carburettor cleaning
+    and wheel building; open Wednesday to Friday (https://www.motorrad-gerfer.de/service).
+    The page on classics offers repair and restoration (https://www.motorrad-gerfer.de/oldtimer).
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Sale notice on guzzisti.de: the service list of a 2005 Griso 1100 shows 2 inspections
+    here, at 53,780 km and 62,210 km (https://www.guzzisti.de/forum/topic/20121-griso-1100-bj-2005/).'
+- date: 2026-05-18
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: he notes that it is no longer an official dealer
+    (https://www.guzzisti.de/forum/topic/19711-hallo-aus-d%C3%BCsseldorf/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

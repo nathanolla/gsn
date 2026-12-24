@@ -1,0 +1,47 @@
+id: zen-house-point-arena
+name: The Zen House
+city: Point Arena
+state: CA
+country: US
+lat: 38.908417
+lon: -123.692658
+layer: independent
+capability:
+- satellite
+- heritage
+brands:
+- moto-guzzi
+- multi-brand
+functions:
+- service
+- repair
+- restoration
+- engine work
+- dyno tuning
+- phone consultation
+eras:
+- v85
+url: https://www.thezenhouse.net/
+phone: (707) 882-2281
+address: 170 Main Street, Point Arena, CA 95468
+observations:
+- date: 2025-11-26
+  method: community-endorsement
+  fact: 'The Church of the Open Road blog: after the local dealer closed, a V85 TT owner had
+    this shop fit new fuel tank valves. The shop also found the cause of a fuel smell, a line
+    not securely attached to the canister: https://thechurchoftheopenroad.blogspot.com/2025/11/motorcycle-dealership-mojo.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page names Moto Guzzi among the brands that riders bring in for routine
+    maintenance, and gives vintage to modern European motorcycles as the specialty: https://www.thezenhouse.net/about.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes a full workshop: restoration, diagnosis, engine work and
+    a dynamometer, plus paid consultation by telephone. It does not name Moto Guzzi: https://www.thezenhouse.net/service.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page announces a holiday closure from 18 December 2026 and reopening on
+    5 January 2027: https://www.thezenhouse.net/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

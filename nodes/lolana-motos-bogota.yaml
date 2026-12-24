@@ -1,0 +1,41 @@
+id: lolana-motos-bogota
+name: Lolana Motos
+city: Bogotá
+state: ''
+country: CO
+lat: 4.685594
+lon: -74.105618
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+functions:
+- sales
+- service
+- parts
+- restoration
+url: https://www.lolanamotos.com/moto-guzzi
+phone: +57 317 667 4554
+address: 'Calle 66 # 19-77, Bogotá'
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own Moto Guzzi page offers new Guzzi motorcycles, original parts, maintenance,
+    repair, paint and body work, restorations and modifications. It gives the workshop address
+    Calle 66 # 19-77, Bogotá. https://www.lolanamotos.com/moto-guzzi'
+- date: 2026-12-24
+  method: website
+  fact: Its workshop page calls it an authorised workshop for Vespa, Aprilia and Moto Guzzi.
+    The workshop opened in August 2012 with rebuilds of older motorcycles and still does restorations.
+    The older motorcycles named there are of other brands, none is a Guzzi. https://www.lolanamotos.com/nuestro-taller
+- date: 2026-12-24
+  method: website
+  fact: The Colombian Moto Guzzi importer has the shop in the dealer menu of its quote form,
+    and gives the same street address on its aftersales page. https://motoguzzi-colombia.com/concesionarios/
+    and https://motoguzzi-colombia.com/postventa/
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

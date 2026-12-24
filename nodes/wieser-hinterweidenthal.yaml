@@ -17,6 +17,7 @@ functions:
 - service
 - restoration
 - parts
+- rental
 url: https://www.motorrad-wieser.de/
 phone: +49 6396 232
 observations:
@@ -48,8 +49,16 @@ observations:
   fact: The about page (https://www.motorrad-wieser.de/index.php?view=content&ID_NODE_AKTIV=2&ID_NODE_TOP=2)
     names restoration of old motorcycles, over 40 years with Moto Guzzi, and a specialty in
     classics such as the Nuovo Falcone and V7.
+- date: 2026-12-24
+  method: website
+  fact: The services page lists inspections and repairs, ultrasonic carburettor cleaning,
+    wheel building and a large parts store (https://www.motorrad-wieser.de/index.php?view=content&ID_NODE_AKTIV=19&ID_NODE_TOP=19).
+- date: 2026-01-19
+  method: community-endorsement
+  fact: '2 posts by different riders on guzzisti.de: the workshop takes no new customers,
+    only owners who bought there and old customers (https://www.guzzisti.de/forum/topic/19249-werkstattempfehlung-werkstatterfahrung-im-raum-mannheim-heidelberg/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Wartbachstraße 32, 66999 Hinterweidenthal
 eras:

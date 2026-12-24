@@ -1,0 +1,21 @@
+id: nuovo-falcone-voc
+name: The Moto Guzzi Nuovo Falcone VOC
+country: GB
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- forum
+- technical-help
+url: https://nuovofalcone.createaforum.com/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'English-language forum only for the Nuovo Falcone; the newest post that I saw on
+    its index is of 23 January 2026: https://nuovofalcone.createaforum.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

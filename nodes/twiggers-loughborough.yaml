@@ -1,0 +1,53 @@
+id: twiggers-loughborough
+name: Twiggers Motorcycles
+city: Loughborough
+state: ''
+country: GB
+lat: 52.772386
+lon: -1.207798
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- honda
+functions:
+- service
+- repair
+- roller-conversion
+eras:
+- carc
+url: https://www.twiggersmotorcycles.co.uk/
+phone: 01509 263967
+address: Rear Workshop, Cotes Yard, Nottingham Road, Loughborough LE11 1EU
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The page is live, with Moto Guzzi in its title, workshop address, telephone and opening
+    hours (Tuesday to Saturday). It still shows a summer-break notice for a Tuesday 29 July,
+    which fits 2025: https://www.twiggersmotorcycles.co.uk/'
+- date: 2024-11-18
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member has used the workshop for years for jobs beyond
+    home repair. It gave up its Guzzi dealership and now only services and repairs: https://forum.motoguzziclub.co.uk/t/19523/33'
+- date: 2024-11-07
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: another member had the roller-cam conversion of a Stelvio
+    done there: https://forum.motoguzziclub.co.uk/t/19523/7'
+- date: 2024-09-07
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a third member had the roller conversion of a Griso 1200
+    done there. 2 others in the thread speak well of the workshop; 1 of them is the member
+    of the 2024-11-18 post: https://forum.motoguzziclub.co.uk/t/19105'
+- date: 2022-03-21
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member reports that the business is back, as a workshop
+    only: https://forum.motoguzziclub.co.uk/t/3528/29'
+- date: 2026-12-24
+  method: website
+  fact: 'The UK trade register shows Twiggers Motorcycles Ltd as active, with last accounts
+    made up to 31 March 2026: https://find-and-update.company-information.service.gov.uk/company/04642036'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

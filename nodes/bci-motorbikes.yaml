@@ -39,11 +39,23 @@ observations:
   method: website
   fact: 'The shop says that it gave up its dealership in 1998 and is now an independent Guzzi
     restorer: https://bci.nl/over-ons/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page names the V7 Sport, the California, the V11 Sport and the Falcone
+    as Guzzis in the showroom, says that service of later Guzzis is no problem and that it
+    covers the whole range. It overhauls cylinder heads (also for unleaded fuel), crankshafts
+    and camshafts and fits oil filters to engines without one; part of this goes to outside
+    firms: https://bci.nl/en/workshop-2/'
+- date: 2021-10-24
+  method: community-endorsement
+  fact: 'Auto Motor Klassiek describes a one-off California 1100 injection that BCI built:
+    https://amklassiek.nl/moto-guzzi-cali-aqua-een-one-off-made-in-nl/2021/10/24/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 state: ''
 geocode: city-centroid
 address: Grote Kerk 10, 5251 AA Vlijmen
 eras:
 - tonti
+- spine-frame

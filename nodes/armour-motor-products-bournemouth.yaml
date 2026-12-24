@@ -1,0 +1,37 @@
+id: armour-motor-products-bournemouth
+name: Armour Motor Products
+city: Bournemouth
+state: ''
+country: GB
+lat: 50.790635
+lon: -2.005271
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- bmw
+- ducati
+- triumph
+- norton
+functions:
+- exhausts
+- mail-order
+eras:
+- tonti
+- small-block
+url: https://armourmotorproducts.co.uk/manufacturers/moto-guzzi
+phone: +44 1202 519409
+address: 784 Wimborne Road, Bournemouth, Dorset BH9 2HS
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Maker of exhausts for classic motorcycles, with 20 Guzzi items: stainless silencers
+    for SP 1000, Le Mans Mk IV, California, V50 Monza, V65 SP and V7: https://armourmotorproducts.co.uk/manufacturers/moto-guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'Address, telephone and hours from Tuesday to Friday; visits by appointment only:
+    https://armourmotorproducts.co.uk/index.php?route=information/contact'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

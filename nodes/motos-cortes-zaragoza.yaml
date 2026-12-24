@@ -1,0 +1,50 @@
+id: motos-cortes-zaragoza
+name: Motos Cortés
+city: Zaragoza
+state: ''
+country: ES
+lat: 41.662297
+lon: -0.898868
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- sales
+eras:
+- tonti
+url: https://www.motoscortes.es/
+phone: +34 976 06 96 29
+address: Calle de la Batalla de Bailén 5, 50003 Zaragoza
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s history page says that Moto Guzzi and Italian motorcycles are its speciality,
+    and that it also takes motorcycles of any make, model or age. Family workshop, more than
+    30 years old: https://www.motoscortes.es/el-taller/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the address and the telephone. The site offers repair, valve
+    adjustment, fork service and engine work: https://www.motoscortes.es/contacto/'
+- date: 2024-03-25
+  method: community-endorsement
+  fact: 'Guzzistas forum, thread about workshops in Valencia: a rider names this shop as 1
+    of the 2 best places in Spain for Guzzi mechanics: https://guzzistas.mforos.com/656247/13208130-taller-en-valencia/'
+- date: 2023-05-03
+  method: community-endorsement
+  fact: 'Guzzistas forum, thread about a workshop in Gipuzkoa for an 850 Eldorado of 1972:
+    a second rider, from Azkoitia, says that they go to this shop in Zaragoza: https://guzzistas.mforos.com/656247/13123102-taller-en-guipuzcoa-para-v7-del-72/'
+- date: 2023-04-11
+  method: community-endorsement
+  fact: 'Guzzistas forum, thread about Barcelona: a third rider lists the shop among the Guzzi
+    workshops worth the transport from Catalonia: https://guzzistas.mforos.com/652460/13123066-donde-hacer-el-mantenimiento-de-mi-v85tt-en-barcelona/'
+- date: 2009-07-15
+  method: community-endorsement
+  fact: 'Guzzistas forum: the previous owner of a rider''s T3 had it looked after here. The
+    post also says that the shop no longer had the official franchise: https://guzzistas.mforos.com/656247/8794126-necesito-taller-de-confianza-zona-norte/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

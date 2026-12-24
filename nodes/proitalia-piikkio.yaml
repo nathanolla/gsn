@@ -46,7 +46,17 @@ observations:
   method: website
   fact: 'The contact page confirms Tammisillantie 224, 21500 Piikkiö, telephone 044 308 3451,
     and asks visitors to call first: https://proitalia.fi/411192487/411336762'
+- date: 2026-07-25
+  method: community-endorsement
+  fact: 'Forum of Gruppo Moto Guzzi Finlandia: an owner of a 2002 California EV writes that
+    the shop adjusted the throttle position sensor of the motorcycle: https://foorumi.guzziclub.fi/index.php?topic=9422.0'
+- date: 2026-12-24
+  method: website
+  fact: 'The service list of the Finnish Guzzi club, which has no date, names the shop among
+    the places that service Moto Guzzi in Finland: https://www.guzziclub.fi/hscms/moto-guzzi.html'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Tammisillantie 224, 21500 Piikkiö
+eras:
+- tonti

@@ -1,0 +1,50 @@
+id: languedoc-motos-renov-lacaune
+name: Languedoc Motos Rénov
+city: Lacaune
+state: Tarn
+country: FR
+lat: 43.706997
+lon: 2.690882
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+- heritage
+- depot
+brands:
+- moto-guzzi
+functions:
+- service
+- restoration
+- engine-rebuild
+- wheel-building
+- wiring
+- machining
+- parts
+- mail-order
+eras:
+- loop-frame
+- tonti
+- small-block
+url: https://languedocmotosrenov.com/
+phone: +33 5 63 37 08 36
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Workshop since 1991 for the restoration, tuning and upkeep of all Guzzis from before
+    1996. It has more than 3,000 Guzzi parts in stock and 12,000 to order, and takes orders
+    by telephone: https://languedocmotosrenov.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page lists restoration of any Guzzi of any year, wheel lacing, electrics,
+    turning, milling and grinding: https://languedocmotosrenov.com/atelier/'
+- date: 2026-12-24
+  method: website
+  fact: 'Telephone hours from Monday to Friday: https://languedocmotosrenov.com/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'Also in the parts list of the fan portal guzzifan.ch (undated page, copyright 2015-2026):
+    https://www.guzzifan.ch/guzzi-oldtimer-klassiker-ersatzteile-restauration-und-service-f%C3%BCr-modelle-bis-1993'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

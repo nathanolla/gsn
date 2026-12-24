@@ -1,0 +1,43 @@
+id: nashville-motorcycle-repair
+name: Nashville Motorcycle Repair
+city: Nashville
+state: TN
+country: US
+lat: 36.140199
+lon: -86.742076
+layer: independent
+capability:
+- heritage
+- satellite
+brands:
+- moto-guzzi
+- ural
+- bmw
+- triumph
+functions:
+- repair of vintage motorcycles and modern classics
+- carburetor cleaning and tuning on a dynamometer
+- valve jobs with hand tools
+- maintenance
+url: https://www.nashvillemotorcyclerepair.com/
+phone: 615-601-2453
+address: 30 Cleveland Avenue, Nashville, TN 37210
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop takes most European and Japanese motorcycles up to model year 1999, and
+    names many Moto Guzzis among the newer classics that it also takes. It has a dynamometer
+    for carburetor work. The page has a 2026 edit date and a 2026 copyright: https://www.nashvillemotorcyclerepair.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'Address confirmed. The telephone number takes text messages only; the shop does not
+    answer calls. Repairs go through a waiting list. The page has an edit date of 2026-08-24:
+    https://www.nashvillemotorcyclerepair.com/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop takes Guzzis up to model year 1999. Its home page also takes many newer
+    ones, but the contact page does not list them, so ask first for a newer Guzzi. Contact
+    by e-mail or text message only, no calls and no visits without arrangement: https://www.nashvillemotorcyclerepair.com/contact/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

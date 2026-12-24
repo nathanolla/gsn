@@ -9,6 +9,7 @@ layer: franchise
 capability:
 - full-service
 - performance
+- heritage
 brands:
 - moto-guzzi
 - aprilia
@@ -16,6 +17,8 @@ functions:
 - sales
 - service
 - tuning
+- parts
+- restoration
 url: https://www.guareschimoto.it/
 phone: 0521-774149
 observations:
@@ -42,7 +45,20 @@ observations:
 - date: 2026-12-24
   method: website
   fact: Address (Via Fantelli 15/A, 43122 Parma) and telephone are unchanged. https://www.guareschimoto.it/contatti/
+- date: 2025-12-02
+  method: website
+  fact: 'Magazine article, not the shop''s own page. InSella describes the workshop: it prepared
+    and raced a Le Mans I and a Le Mans III (enlarged to 1160 cc) in classic endurance, built
+    a 992 cc engine from an 850 in 2021, and developed the race kit for the V7 III: https://www.insella.it/da-sapere/vivere-moto/meccanici-da-mito-guareschi-moto-dove-guzzi-tornano-volare-64577'
+- date: 2026-12-24
+  method: website
+  fact: 'A page on the shop''s own site, written by a long-time customer, says that the workshop
+    kept its old tools and has the equipment to restore old Guzzis, for engines from 1927
+    on. It also mentions stock parts for very old models: https://www.guareschimoto.it/dice-di-noi-giuseppe-pumelli/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Via Fantelli, 15/A - 43122 Parma
+eras:
+- tonti
+- small-block

@@ -1,0 +1,45 @@
+id: silent-hektik-unna
+name: Silent Hektik
+city: Unna
+state: ''
+country: DE
+lat: 51.540735
+lon: 7.675379
+layer: independent
+capability:
+- depot
+- performance
+brands:
+- moto-guzzi
+- ducati
+- bmw
+functions:
+- ignition
+- alternators
+- ignition-coils
+- mail-order
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+url: https://www.silent-hektik.de/
+phone: +49 2303 5582046
+address: Hansastraße 72b, 59425 Unna
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Maker of digital ignitions since 1985, with its own Moto Guzzi section: ignitions
+    for Bosch, Saprisa and Ducati alternators and for the V7 GT, a 410 W alternator, and regulators:
+    https://silent-hektik.de/'
+- date: 2026-12-24
+  method: website
+  fact: 'The page of the ignition for Bosch alternators says that it fits small and large
+    Guzzis, also with 2 plugs per cylinder; it names V75 race machines with its kit: https://www.silent-hektik.de/MG_Bosch.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'Address, telephone and office hours: https://www.silent-hektik.de/SH_Recht.htm. Company
+    holiday from 2026-12-17 to 2027-01-07: https://silent-hektik.de/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

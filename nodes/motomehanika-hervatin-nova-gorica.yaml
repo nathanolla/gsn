@@ -34,9 +34,22 @@ observations:
   method: website
   fact: https://www.motomehanika.si/servis_motornih_koles.php names Moto Guzzi among the marques
     it services and supplies original parts.
+- date: 2020-10-28
+  method: community-endorsement
+  fact: 'Slovenian Guzzi forum: the owner of a 2001 Nevada 750 reports that this workshop
+    did the oils, the valves and the carburetors: https://guzzi.slovenianforum.com/t658-nevada-750-servis'
+- date: 2020-07-26
+  method: community-endorsement
+  fact: 'Forum Motosvet, thread on Guzzi service shops: 2 members name the workshop in Nova
+    Gorica, 1 from work on a Nevada: https://motosvet.com/forum/topic/41078-moto-guzzi-servisi/'
+- date: 2022-05-23
+  method: community-endorsement
+  fact: 'Slovenian Guzzi forum: a member sends the owner of a California III with carburetor
+    trouble to this workshop for advice: https://guzzi.slovenianforum.com/t731-cali-3-problem-z-vplinjaci-phf-30'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Industrijska c. 9, Kromberk, 5000 Nova Gorica
 eras:
+- small-block
 - v85

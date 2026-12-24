@@ -8,10 +8,13 @@ lon: 9.2287
 layer: independent
 capability:
 - performance
+- heritage
 brands:
 - moto-guzzi
 functions:
 - engine-rebuild
+- cylinder-head-work
+- machining
 url: https://www.rn-motor-technik.de/
 phone: +49 7121 161825
 observations:
@@ -36,7 +39,11 @@ observations:
   method: official-locator
   fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
     for this shop.
+- date: 2026-12-24
+  method: website
+  fact: The page lists work on valve seats and valves, boring and honing, liners and thread
+    repair, and the making of prototype pistons for classic Ducati and Moto Guzzi (https://www.rn-motor-technik.de/WIR-MACHEN).
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Hundsschleestr. 31, 72766 Reutlingen

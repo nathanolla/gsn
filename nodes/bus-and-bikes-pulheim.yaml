@@ -1,0 +1,43 @@
+id: bus-and-bikes-pulheim
+name: Bus & Bikes
+city: Pulheim
+state: ''
+country: DE
+lat: 50.996433
+lon: 6.821742
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- engine-rebuild
+- gearbox-revision
+- parts
+url: https://www.bus-and-bikes.de/
+phone: +49 2238 4617620
+address: Industriestraße 15, 50259 Pulheim
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Workshop for VW buses and motorcycles near Cologne. The home page says that it likes
+    Ducati and Moto Guzzi best, from classics to new models. No scooters, no Harley-Davidson
+    (https://www.bus-and-bikes.de/).
+- date: 2026-12-09
+  method: website
+  fact: Its own notice of 2026-12-09 offers repair of engines and gearboxes, names classic
+    Moto Guzzi as a strong point of its master mechanic, and offers used Guzzi parts (https://www.kleinanzeigen.de/s-anzeige/gute-motorrad-werkstatt-meisterbetrieb-pulheim-koeln-alle-marken/1458775528-280-1889).
+- date: 2024-04-16
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: a rider recommends the shop to a Le Mans II owner as experienced
+    with Guzzi (https://www.guzzisti.de/forum/topic/13562-%C3%BCberholung-motor-und-kupplung/).'
+- date: 2026-03-17
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: he got an appointment here to set the contact-breaker
+    ignition of a 1000S, after dealers near Cologne had refused (https://www.guzzisti.de/forum/topic/19461-guzzi-1000s-werkstatt-8o-km-umgebung-von-k%C3%B6ln-die-kontaktz%C3%BCndung-noch-einstellen-kann/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

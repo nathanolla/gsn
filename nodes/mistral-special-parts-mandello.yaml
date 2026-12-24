@@ -1,0 +1,42 @@
+id: mistral-special-parts-mandello
+name: Mistral Special Parts
+city: Mandello del Lario
+state: LC
+country: IT
+lat: 45.925403
+lon: 9.317754
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- royal-enfield
+functions:
+- exhausts
+- ecu-mapping
+- installation
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+- v100-pads
+url: https://www.mistralspecialparts.it/en/
+phone: +39 0341 504482
+address: Via Rogola 64, Mandello del Lario (LC)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Exhaust maker with silencers and manifolds for V7 850, V85 TT and V100 Mandello;
+    it also offers fitting and ECU mapping: https://www.mistralspecialparts.it/en/'
+- date: 2026-12-24
+  method: website
+  fact: 'Address, telephone and opening hours; Saturday by appointment: https://www.mistralspecialparts.it/en/contacts/'
+- date: 2026-12-24
+  method: website
+  fact: 'In Mandello since 1993, grown out of Guzzi exhausts: https://www.mistralspecialparts.it/en/about-us/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

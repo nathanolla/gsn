@@ -1,0 +1,41 @@
+id: christophe-service-marseille
+name: Christophe Service
+city: Marseille
+state: ''
+country: FR
+lat: 43.293049
+lon: 5.392171
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- repair
+- restoration
+eras:
+- tonti
+url: https://www.christophe-service.fr/
+phone: 06 09 52 24 50
+address: 118 Rue Ferrari, 13005 Marseille
+observations:
+- date: 2025-06-05
+  method: community-endorsement
+  fact: 'The owner of a 2000 California 1100 says this is the only workshop in the area that
+    could look after it: https://www.forumguzzi.fr/viewtopic.php?p=207310'
+- date: 2026-11-09
+  method: community-endorsement
+  fact: 'Another rider recommends it: mainly Ducati, but with good knowledge of Guzzis: https://www.forumguzzi.fr/viewtopic.php?p=217542'
+- date: 2026-12-24
+  method: website
+  fact: 'Its page is live: service, engine and chassis repair and restoration of road, race
+    and collection motorcycles, with this address and telephone. The pages read do not name
+    Moto Guzzi: https://www.christophe-service.fr/accueil'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows it as active at 118 Rue Ferrari: https://recherche-entreprises.api.gouv.fr/search?q=christophe+service&code_postal=13005'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

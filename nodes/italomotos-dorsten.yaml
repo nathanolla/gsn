@@ -9,6 +9,7 @@ layer: franchise
 capability:
 - full-service
 - performance
+- heritage
 brands:
 - moto-guzzi
 - aprilia
@@ -20,6 +21,7 @@ functions:
 - service
 - parts
 - tuning
+- restoration
 url: https://www.italomotos.de/
 phone: +49 2369 21842
 observations:
@@ -46,7 +48,15 @@ observations:
 - date: 2026-12-24
   method: website
   fact: 'The shop has its own Dynojet dyno and offers mapping for nearly all makes: https://www.italomotos.de/performance/pruefstand/'
+- date: 2026-12-24
+  method: website
+  fact: The home page offers restoration and maintenance of classics of the 1970s and 1980s
+    and of older motorcycles (https://www.italomotos.de/).
+- date: 2023-11-18
+  method: community-endorsement
+  fact: 'Post on guzzisti.de, in a thread about a workshop for old Guzzis: the writer saw
+    some fine old motorcycles in work there (https://www.guzzisti.de/forum/topic/12079-guzzischrauber-im-raum-oberhausen/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Hervester Straße 39, 46286 Dorsten

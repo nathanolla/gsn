@@ -1,0 +1,37 @@
+id: aste-e-bilancieri-milano
+name: Aste e Bilancieri
+city: Milano
+state: ''
+country: IT
+lat: 45.464194
+lon: 9.189635
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+eras:
+- carc
+url: ''
+phone: ''
+address: Via dei Martiri Oscuri, Milano
+observations:
+- date: 2026-01-14
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider visited the workshop in Via Martiri Oscuri and saw
+    a Griso being worked on, and Guzzi tools taken over from the closed dealer Tecnomoto,
+    also for newer models: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=80'
+- date: 2026-11-18
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: the same rider recommends the workshop, in the NoLo area, to
+    the owner of a V35 Imola of 1982: https://forum.animaguzzista.com/viewtopic.php?t=61342'
+- date: 2024-04-16
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: another rider reports that this shop took over the Guzzi parts
+    stock of Tecnomoto. He gives another address, on the Naviglio Grande: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=40'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

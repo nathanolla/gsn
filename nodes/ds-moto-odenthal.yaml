@@ -1,0 +1,31 @@
+id: ds-moto-odenthal
+name: D.S.MOTO
+city: Odenthal
+state: ''
+country: DE
+lat: 51.014875
+lon: 7.173256
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- gilera
+functions:
+- service
+- restoration
+- parts
+url: https://www.schmeink.net/
+phone: +49 172 6769206
+address: Alte Wipperfürther Straße 167, 51519 Odenthal
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Independent workshop that says it specialises in service and restoration of Moto Guzzi,
+    Ducati and Gilera. It started in 1981 as a Moto Guzzi dealer. Visits only after a telephone
+    call (https://www.schmeink.net/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,60 @@
+id: officine-rossopuro-pescara
+name: Officine Rossopuro
+city: Pescara
+state: ''
+country: IT
+lat: 42.4611598
+lon: 14.219218
+layer: independent
+capability:
+- performance
+brands:
+- moto-guzzi
+functions:
+- custom-builds
+- parts
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.officinerossopuro.it/
+phone: +39 085 295146
+address: Viale Amerigo Vespucci 41, 65126 Pescara
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page shows 3 of its own Guzzi builds for sale: one on a V7 Special of 1969,
+    one on an SP1000 with rebuilt engine, transmission and mechanics, and one on an NTX 750
+    with the injected engine of a Breva 750: https://www.officinerossopuro.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'The special-parts page has sections for California, Griso, Bellagio, Breva, Stelvio,
+    V11 and round-head Guzzis, with a web shop. Several of the items shown were out of stock:
+    https://www.officinerossopuro.it/partispeciali/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the address in Pescara and the telephone. The page itself
+    was last changed on 2024-11-17: https://www.officinerossopuro.it/contatti/'
+- date: 2025-02-28
+  method: website
+  fact: 'Bike EXIF (magazine article, not the shop''s page) presents a custom Moto Guzzi California
+    by this workshop: https://www.bikeexif.com/moto-guzzi-california-officine-rossopuro'
+- date: 2022-07-28
+  method: website
+  fact: 'Bike EXIF (magazine article, not the shop''s page) presents a V85 TT that this workshop
+    converted: https://www.bikeexif.com/moto-guzzi-v85-tt-scrambler'
+- date: 2019-09-26
+  method: website
+  fact: 'Bike EXIF (magazine article, not the shop''s page) presents a Griso that this workshop
+    rebuilt as a special: https://www.bikeexif.com/moto-guzzi-griso-custom'
+- date: 2026-12-24
+  method: website
+  fact: 'The FAQ page says that the workshop builds one-off specials to order, also on a motorcycle
+    that the customer brings, and names engine, suspension, brake and electrical overhaul
+    as part of a build. It does not mention routine service: https://www.officinerossopuro.it/contatti/faq/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

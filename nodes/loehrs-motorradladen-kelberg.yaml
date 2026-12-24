@@ -1,0 +1,48 @@
+id: loehrs-motorradladen-kelberg
+name: Löhr's Motorradladen
+city: Kelberg
+state: ''
+country: DE
+lat: 50.282271
+lon: 6.9275
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- cf-moto
+- sym
+- qj-motor
+- tgb
+functions:
+- service
+- sales
+url: https://www.loehrs-motorradladen.de/
+phone: +49 2692 930443
+address: Auf der Steinrausch 3, 53539 Kelberg
+observations:
+- date: 2025-10-05
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: a rider had an inspection and warranty work done here at short
+    notice and was content (https://www.guzzisti.de/forum/topic/18858-inspektion-v85-tt/).'
+- date: 2025-05-08
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: the shop was ready to look at the idle speed
+    of his 1100 i.e. when a dealer was not (https://www.guzzisti.de/forum/topic/16562-was-ist-denn-mit-den-guzzi-h%C3%A4ndler-los/).'
+- date: 2025-10-06
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: the shop''s home page no longer shows Moto Guzzi among its makes
+    (https://www.guzzisti.de/forum/topic/18858-inspektion-v85-tt/).'
+- date: 2026-05-02
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: named as the right contact for Moto Guzzi when a rider had a
+    breakdown before a journey (https://www.guzzisti.de/forum/topic/19662-notfall-kurz-vorm-sardinien-urlaub/).'
+- date: 2026-12-24
+  method: website
+  fact: Its business page on a marketplace gives the same address and telephone, shows notices
+    of today, names contracts for CFMoto, TGB, SYM and QJ Motor (not Moto Guzzi), and offers
+    service on many other makes by arrangement (https://www.kleinanzeigen.de/pro/loehrs-motorradladen).
+    Its own site answered 403 with a check against robots.
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

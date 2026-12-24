@@ -1,0 +1,44 @@
+id: ital-jap-wien
+name: ITAL-JAP Die Motorradwerkstätte
+city: Wien
+state: Wien
+country: AT
+lat: 48.17962
+lon: 16.33244
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- restoration
+- parts
+url: https://www.ital-jap.com/
+phone: +43 1 545 43 95
+address: Hilschergasse 5, 1120 Wien
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Own page: motorcycle workshop for almost every make, with repairs, inspections, parts
+    and conversions; closed from 7 December 2026 to 10 January 2027 (https://www.ital-jap.com/).'
+- date: 2026-12-24
+  method: website
+  fact: Its list of marques includes Moto Guzzi, among many others (https://www.ital-jap.com/marken/).
+- date: 2026-12-24
+  method: website
+  fact: The Austrian rider site Guzzi4You recommends it as a workshop that knows Moto Guzzi,
+    old and new models, and has a large stock of parts; the page has no date (https://www.guzzi4you.at/werkstaetten/).
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi club in Kirchberg lists it among the Moto Guzzi workshops in Austria
+    (http://www.guzzi.at/Pages/Links/links.htm).
+- date: 2026-12-24
+  method: website
+  fact: The structured data of its home page gives the address Hilschergasse 5, 1120 Wien
+    (https://www.ital-jap.com/). The services page names engine repairs, carburettor tuning,
+    conversions and restorations, for almost every make (https://www.ital-jap.com/leistungen/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

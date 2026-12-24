@@ -1,0 +1,42 @@
+id: fuchs-workshop-ravenna
+name: Fuchs Workshop
+city: Ravenna
+state: ''
+country: IT
+lat: 44.36391
+lon: 12.058916
+geocode: city-centroid
+layer: independent
+capability:
+- performance
+brands:
+- moto-guzzi
+- honda
+functions:
+- modification
+- tuning
+eras:
+- tonti
+url: https://www.facebook.com/fuchsworkshop
+phone: ''
+observations:
+- date: 2025-01-17
+  method: website
+  fact: 'Magazine article, not the shop''s own page. Bike EXIF shows a 1999 California that
+    the workshop rebuilt for a customer: engine overhaul with lighter crankshaft and flywheel
+    and another camshaft, new wiring, new engine mapping, changes to the frame: https://www.bikeexif.com/custom-moto-guzzi-california'
+- date: 2022-08-11
+  method: website
+  fact: 'Magazine article, not the shop''s own page. Bike EXIF shows a 1979 1000 SP that came
+    in 4 boxes. The workshop did work on engine, heads, clutch and frame, and made a swingarm
+    and wheels that fit Tonti frames: https://www.bikeexif.com/moto-guzzi-1000-sp-cafe-racer'
+- date: 2022-08-12
+  method: website
+  fact: 'Moto.it reports the same 1000 SP and names the workshop in Ravenna: https://www.moto.it/news/moto-guzzi-1000-sp-enzo-la-cafe-racer-che-ha-la-passione-nel-nome.html'
+- date: 2022-10-28
+  method: website
+  fact: 'The magazine of the Piaggio Group shows the same motorcycle and says that it stood
+    at the Guzzi world meeting in Mandello in 2022: https://wide.piaggiogroup.com/en/articles/garage/moto-guzzi-1000-sp-enzo/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

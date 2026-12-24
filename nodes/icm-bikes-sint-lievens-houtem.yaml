@@ -1,0 +1,36 @@
+id: icm-bikes-sint-lievens-houtem
+name: ICM Bikes
+city: Sint-Lievens-Houtem
+state: ''
+country: BE
+lat: 50.92051
+lon: 3.853374
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- laverda
+functions:
+- sales
+- parts
+url: https://www.icmbikes.be/
+phone: +32 53 63 29 43
+address: Marktplein 75, 9520 Sint-Lievens-Houtem
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The page''s own description (in the page source) says that it deals in classic motorcycles,
+    above all Moto Guzzi and Laverda; its keywords name spare parts. The visible page gives
+    a new address, telephone and opening hours: https://www.icmbikes.be/index.php'
+- date: 2026-12-24
+  method: website
+  fact: 'GuzziClassic, the Belgian club for owners of old Guzzis, lists the shop as a sponsor
+    at the same address: https://webg.guzziclassic.be/sponsors/'
+- date: 2026-12-24
+  method: website
+  fact: 'No workshop service is named on the page that was read, and the page has no year.
+    Call before you travel: https://www.icmbikes.be/index.php'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

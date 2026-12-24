@@ -1,0 +1,53 @@
+id: biscaya-motor-alingsas
+name: Biscaya Motor Racing AB
+city: Alingsås
+state: ''
+country: SE
+lat: 57.9789
+lon: 12.64906
+layer: independent
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+functions:
+- service
+- repair
+- engine rebuild
+- gearbox rebuild
+- tuning
+- dyno
+- crash repair
+- parts
+- winter-storage
+url: https://biscayamotor.se/
+phone: +46 322 630 124
+address: Hol, Grönäng 3, 441 93 Alingsås
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page says that the shop takes all kinds of work on Ducati, Aprilia,
+    Moto Guzzi and other Italian makes. It names engine and gearbox renovation, injection
+    mapping and a dyno, and says that the workshop started in 1981: https://biscayamotor.se/verkstad/'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts page says that the shop has more than 100,000 items in stock, mostly Ducati,
+    and also parts for older models that are hard to find: https://biscayamotor.se/delar/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Hol, Grönäng 3, 441 93 Alingsås and telephone 0322-630 124:
+    https://biscayamotor.se/kontakt/'
+- date: 2025-05-27
+  method: community-endorsement
+  fact: 'Forum of the Moto Guzzi Club of Sweden: a member names the shop in answer to an owner
+    of a 1970s 850 GT who asks where to buy Guzzi parts in Sweden: http://www.guzziclubforum.nu/Forum/viewtopic.php?f=27&t=6366'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page of the Moto Guzzi Club of Sweden links the shop under the heading for
+    professionals who know Guzzi: https://www.wp.guzziclub.nu/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

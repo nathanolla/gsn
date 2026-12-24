@@ -1,0 +1,49 @@
+id: moto-europa-gorla-maggiore
+name: Moto Europa
+city: Gorla Maggiore
+state: ''
+country: IT
+lat: 45.675256
+lon: 8.894772
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+functions:
+- service
+- parts
+- restoration
+url: http://www.motoeuropa.it/
+phone: 0331 611241
+address: Viale Europa 31, 21050 Gorla Maggiore (VA)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page names a Moto Guzzi workshop, service for Guzzi of any age and restoration
+    of old Guzzi, plus original parts. The page is old: its model list is of 2006-2007: http://www.motoeuropa.it/'
+- date: 2024-04-20
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider with a V11 and a T5 visited the shop and thinks highly
+    of its skill: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=50'
+- date: 2024-04-21
+  method: community-endorsement
+  fact: 'Same thread: a second rider visited, and the shop agreed to take on a difficult repair:
+    https://forum.animaguzzista.com/viewtopic.php?t=60387&start=50'
+- date: 2024-07-19
+  method: community-endorsement
+  fact: 'Same thread: the shop is recommended for old Guzzi engines, to an owner of a V7 and
+    a G5: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=75'
+- date: 2026-01-14
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider writes that he was told the shop has closed, and asks
+    whether it is true. Nobody in the thread confirms it: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=80'
+- date: 2026-12-24
+  method: website
+  fact: 'The firm''s page for its parts store names original Moto Guzzi parts by mail and
+    restoration, with the same address and telephone as our entry. The server dates the page
+    to 2021-04-25, and the site that its contact and shipping links lead to did not answer:
+    http://www.motoguzzistore.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

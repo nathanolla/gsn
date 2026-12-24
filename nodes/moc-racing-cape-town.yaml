@@ -1,0 +1,33 @@
+id: moc-racing-cape-town
+name: MOC Racing
+city: Cape Town
+state: Western Cape
+country: ZA
+lat: -34.134221
+lon: 18.396545
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+- mv-agusta
+functions:
+- service
+- repair
+url: https://www.mocracing.co.za/
+phone: +27 79 952 6234
+address: 22 Cabernet Street, Brackenfell South, Cape Town, 7560
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The workshop names Moto Guzzi among the brands it works on. It offers routine service,
+    transmission rebuilds, engine builds, barrel skimming and head porting. Address and telephone
+    are on the same page. https://www.mocracing.co.za/
+- date: 2026-12-24
+  method: website
+  fact: Balance Auto Importers, which sells Moto Guzzi in South Africa, names MOC Racing as
+    its Cape Town service centre in the booking form. https://www.balanceimporters.co.za/
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

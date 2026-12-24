@@ -1,0 +1,54 @@
+id: robers-motoren-boekelo
+name: J.R.E. Robers Motoren
+city: Boekelo
+state: ''
+country: NL
+lat: 52.208089
+lon: 6.802496
+layer: independent
+capability:
+- full-service
+- heritage
+- depot
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- restoration
+- parts
+- mail-order
+eras:
+- tonti
+- small-block
+- v85
+url: http://motoguzzispecialist.com/
+phone: +31 53 428 1671
+address: De Plooij 30-32, 7548 CV Boekelo
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself a Moto Guzzi specialist and offers service, small and large
+    repairs, overhaul and restoration of old models, and names Guzzi electrics as a strength:
+    http://motoguzzispecialist.com/reparatie/'
+- date: 2026-12-24
+  method: website
+  fact: 'The news page names parts in stock for the Nuovo Falcone and the hydraulic Convert,
+    parts that it makes itself for older models, bulbs for Le Mans 3 to 5, California, T5,
+    Nevada and V65, and intake parts for the V85 TT. It also reads out injected models by
+    computer: http://motoguzzispecialist.com/nieuws/'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts page says that it represents Stein-Dinse in the Netherlands and sends parts
+    by post: http://motoguzzispecialist.com/onderdelen/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the address, the telephone, opening hours and closing days
+    for 2026, so the page is kept up: http://motoguzzispecialist.com/halenbrengen/'
+- date: 2017-03-08
+  method: community-endorsement
+  fact: 'The magazine Auto Motor Klassiek reports that the shop quickly helped with a fuel
+    tap part for a California III: https://amklassiek.nl/met-de-groeten-uit-boekelo-benzinekraan/2017/03/08/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

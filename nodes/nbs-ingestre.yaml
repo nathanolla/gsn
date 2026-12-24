@@ -8,10 +8,16 @@ lon: -2.0286
 layer: independent
 capability:
 - satellite
+- full-service
+- heritage
 brands:
 - moto-guzzi
 functions:
 - service
+- repair
+- restoration
+- gearbox-rebuild
+- final-drive
 url: http://www.motorcycleservicing.co.uk/
 phone: 01889 271818
 observations:
@@ -39,8 +45,21 @@ observations:
   method: official-locator
   fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
     workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts seller Gutsibits lists the workshop as a specialist for gearbox repair
+    that works on all Guzzi models: https://www.gutsibits.co.uk/pr/TheShed/mechanics.php'
+- date: 2023-06-02
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: the owner of a 1981 Le Mans III with a worn rear drive
+    decides to send it there, after another member names the workshop for transmission work:
+    https://forum.motoguzziclub.co.uk/t/15432'
+- date: 2026-11-30
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member names the workshop when asked who knows Guzzis
+    best: https://forum.motoguzziclub.co.uk/t/25094'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 geocode: city-centroid
 address: Ingestre Garage, Trent Drive, Ingestre near Stafford, Staffordshire ST18 0RE

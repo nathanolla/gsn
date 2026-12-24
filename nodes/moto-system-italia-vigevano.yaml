@@ -1,0 +1,46 @@
+id: moto-system-italia-vigevano
+name: Moto System Italia
+city: Vigevano
+state: ''
+country: IT
+lat: 45.31909
+lon: 8.85015
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- gilera
+- bmw
+- ducati
+- benelli
+functions:
+- parts
+- used-parts
+eras:
+- tonti
+- small-block
+- carc
+url: https://www.motosystemitalia.com/
+phone: +39 338 313 7618
+address: Via Roggia Vecchia 9, 27029 Vigevano (PV)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The web shop has a Moto Guzzi section of 177 pages: new old stock for GT 20, Alce,
+    Superalce, Airone, Nuovo Falcone and Stornello, and parts for V35, V65, Nevada, California
+    of 2002-2005, Breva and Norge: https://www.motosystemitalia.com/categoria-prodotto/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the address in Vigevano and the telephone: https://www.motosystemitalia.com/contatti'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page shows a discount valid until 2026-12-31, so the shop is trading. It
+    sells used and new parts of many makes: https://www.motosystemitalia.com/'
+- date: 2026-07-02
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a buyer says that the seller''s eBay shop now has a lot of
+    Moto Guzzi stock, and that it refunded him at once when a part was gone: https://forum.animaguzzista.com/viewtopic.php?t=61212'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

@@ -1,0 +1,32 @@
+id: fusion-motorcycles-alberton
+name: Fusion Motorcycles
+city: Alberton
+state: Gauteng
+country: ZA
+lat: -26.266989
+lon: 28.122055
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+url: https://fusionmotorcycles.co.za/
+phone: +27 81 611 6279
+address: Bracken Villa Shopping Centre, corner Vermooten Street and Atmore Street, Brackenhurst,
+  Alberton, 1448
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Balance Auto Importers, which sells Moto Guzzi in South Africa, names Fusion Motorcycles
+    as its Johannesburg service centre and gives this address and telephone. https://www.balanceimporters.co.za/
+- date: 2026-12-24
+  method: website
+  fact: The workshop offers diagnostics, major services, clutch, brake and suspension work
+    for all makes. https://fusionmotorcycles.co.za/our-services
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

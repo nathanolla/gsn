@@ -34,8 +34,12 @@ observations:
   method: official-locator
   fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
     workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2024-09-07
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member rides from Cheltenham to have a Breva serviced
+    there, and recommends it to a Griso owner: https://forum.motoguzziclub.co.uk/t/19105/2'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 geocode: city-centroid
 address: Unit N4, Didcot Enterprise Centre, Southmead Industrial Est, Hawksworth, Didcot,

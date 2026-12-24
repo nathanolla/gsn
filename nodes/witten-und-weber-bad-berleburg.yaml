@@ -18,7 +18,13 @@ observations:
 - date: 2026-12-24
   method: official-locator
   fact: On the maker's dealer list for Germany, for service.
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Sale notice on guzzisti.de: the service list of a 2005 Griso 1100 shows 2 inspections
+    at Witten und Weber, at 30,057 km and 42,880 km (https://www.guzzisti.de/forum/topic/20121-griso-1100-bj-2005/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Herrenwiese 10, 57319 Bad Berleburg
+eras:
+- carc

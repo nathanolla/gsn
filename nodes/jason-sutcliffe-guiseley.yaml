@@ -12,6 +12,8 @@ brands:
 - moto-guzzi
 functions:
 - service
+- repair
+- engine-rebuild
 url: https://www.facebook.com/people/1921-Moto/100063725252898/
 phone: 07977 504215
 observations:
@@ -37,9 +39,20 @@ observations:
   method: official-locator
   fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
     workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
-last_verified: 2020-07-01
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: website
+  fact: 'The parts seller Gutsibits lists 1921 Moto as a factory-trained specialist for Moto
+    Guzzi, Ducati, Aprilia and MV Agusta, by appointment only, with our telephone number.
+    It places it in Bradford and says the workshop address is not confirmed: https://www.gutsibits.co.uk/pr/TheShed/mechanics.php'
+- date: 2023-08-21
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: the owner of a 1981 T3 California got it back after a full
+    engine rebuild by this workshop (camshaft, heads, connecting rods, clutch) and has ridden
+    215 miles since: https://forum.motoguzziclub.co.uk/t/12752/9'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
 status: unverified
 geocode: city-centroid
 eras:
+- tonti
 - carc

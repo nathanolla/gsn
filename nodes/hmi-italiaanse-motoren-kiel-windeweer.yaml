@@ -22,6 +22,7 @@ functions:
 - parts
 - repair
 - restoration
+- engine-rebuild
 url: https://hmimoto.nl/
 phone: 0598-623316
 observations:
@@ -35,7 +36,16 @@ observations:
     Italian motorcycles, its own workshop, repair and restoration of Moto Guzzi, and a large
     stock of new and used Moto Guzzi parts from the V7 to today. Address and telephone match
     the maker's entry.
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page offers overhaul of engines, gearboxes and final drives, and of
+    starter motors and dynamos, and supplies tuning parts such as light flywheels and electronic
+    ignitions: https://hmimoto.nl/reparaties/'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts page says that it has a very large stock of new and used Guzzi parts from
+    the V7 until today: https://hmimoto.nl/onderdelen/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Dorpsstraat 280, 9605 PH Kiel-Windeweer

@@ -1,0 +1,42 @@
+id: mc-service-center-skogas
+name: Stockholms Mc Service Center
+city: Skogås
+state: ''
+country: SE
+lat: 59.198799
+lon: 18.120815
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- kawasaki
+- aprilia
+- piaggio
+- vespa
+- ducati
+- bmw
+- yamaha
+- honda
+- suzuki
+- triumph
+- ktm
+functions:
+- service
+- repair
+- diagnostics
+- parts
+- tyres
+- winter-storage
+url: https://mcservicecenter.se/
+phone: +46 8 515 105 20
+address: Fräsarvägen 30, 142 50 Skogås
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page names Moto Guzzi among the makes that the workshop regularly services
+    and repairs. It says openly that it is not authorised for them; it is authorised for Kawasaki.
+    Address, telephone and a notice of closing over Christmas are on the same page: https://mcservicecenter.se/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

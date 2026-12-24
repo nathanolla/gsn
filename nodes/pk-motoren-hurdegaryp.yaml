@@ -1,0 +1,41 @@
+id: pk-motoren-hurdegaryp
+name: PK Motoren
+city: Hurdegaryp
+state: ''
+country: NL
+lat: 53.219103
+lon: 5.939799
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- repair
+- restoration
+url: https://www.pkmotoren.nl/
+phone: +31 6 39179184
+address: Stationsweg 11, 9254 HA Hurdegaryp
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page names Ducati and Moto Guzzi and old motorcycles as its special field,
+    with special tools and a diagnosis unit: https://www.pkmotoren.nl/'
+- date: 2026-12-24
+  method: website
+  fact: 'The work page offers overhaul and restoration of old motorcycles and names Moto Guzzi;
+    it has a lathe and a milling machine: https://www.pkmotoren.nl/werkzaamheden.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page says by appointment only and lists 2 addresses in Hurdegaryp, Stationsweg
+    11 and Slachtedyk 5: https://www.pkmotoren.nl/contact.html'
+- date: 2026-12-24
+  method: website
+  fact: 'By appointment only. The shop publishes 2 addresses, Stationsweg 11 and Slachtedyk
+    5, and does not say which is the workshop. Ask for the address when you book: https://www.pkmotoren.nl/contact.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,59 @@
+id: doc-jensen-schwarzenbek
+name: Doc Jensen Motorrad
+city: Schwarzenbek
+state: ''
+country: DE
+lat: 53.510368
+lon: 10.501395
+layer: independent
+capability:
+- full-service
+- performance
+- heritage
+brands:
+- moto-guzzi
+- suzuki
+- aprilia
+functions:
+- service
+- engine-rebuild
+- restoration
+- tuning
+- dyno
+- parts
+- gearbox-revision
+eras:
+- tonti
+- small-block
+- spine-frame
+url: https://doc-jensen.de/
+phone: +49 4151 8979677
+address: Industriestraße 15, 21493 Schwarzenbek
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Master workshop that says it has specialised in Moto Guzzi since 1999. It was a Moto
+    Guzzi dealer from 2022 to the end of 2024; now it is a Suzuki dealer and a workshop open
+    to all makes (https://doc-jensen.de/ueberuns/).
+- date: 2026-12-24
+  method: website
+  fact: The workshop page lists service and repair of classics, engine overhaul, carburettor
+    overhaul, wiring looms and dynamometer work, with Moto Guzzi among the makes; it gives
+    the address, telephone and opening hours (https://doc-jensen.de/werkstatt/).
+- date: 2026-12-24
+  method: website
+  fact: The engine page offers overhaul of Guzzi engines, cylinder-head work, and its own
+    timing gears and intake manifolds for Guzzi (https://doc-jensen.de/tuning/motortuning/).
+- date: 2026-12-24
+  method: website
+  fact: 'Customer projects on its page, posted between 2018 and 2021: an overhauled Le Mans
+    3, a Daytona 1000 engine, a California EV, and a flat tracker made from a V65 and a V7
+    (https://doc-jensen.de/kategorie/guzzi-custom/kundenprojekte/). This is the evidence for
+    the eras.'
+- date: 2026-12-21
+  method: community-endorsement
+  fact: 'Post of Monday 2026-12-21 on guzzisti.de: an owner has a 1989 Le Mans V rebuilt there
+    now (https://www.guzzisti.de/forum/topic/20533-guzzi-umbau-bei-doc-jensen/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

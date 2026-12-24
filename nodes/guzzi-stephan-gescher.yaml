@@ -1,0 +1,45 @@
+id: guzzi-stephan-gescher
+name: Guzzi Stephan
+city: Gescher
+state: ''
+country: DE
+lat: 51.947592
+lon: 7.006013
+layer: independent
+capability:
+- full-service
+- heritage
+- depot
+brands:
+- moto-guzzi
+functions:
+- service
+- engine-rebuild
+- gearbox-revision
+- restoration
+- parts
+- mail-order
+eras:
+- tonti
+url: https://guzzi-stephan.de/
+phone: +49 2542 953299
+address: Zur Alten Vogelstange 31, 48712 Gescher
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Workshop for Italian motorcycles that trades in used Moto Guzzi parts from 1920 to
+    today and restores special models. No shop counter: visits only by appointment (https://guzzi-stephan.de/).'
+- date: 2026-12-24
+  method: website
+  fact: The services page lists engine overhaul, gearbox overhaul and clutch, ultrasonic carburettor
+    cleaning, restoration and turning work (https://guzzi-stephan.de/Leistungen/).
+- date: 2026-12-24
+  method: website
+  fact: The page about the business names a Le Mans I that it built (https://guzzi-stephan.de/Ueber-uns/).
+    This is the evidence for the era.
+- date: 2020-07-15
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: after a long search a rider got a used brake hose here (https://www.guzzisti.de/forum/topic/5238-bremschlauch-geplatzt/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -34,7 +34,12 @@ observations:
     shop as Moto Guzzi sales and service partner, with repair of all makes and sale of older
     motorcycles. The site also has a restoration section. The contact page gives Triesterstrasse
     85.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page describes the full restoration of a 1973 Nuovo Falcone that was
+    finished in December 2020: complete strip-down, new electrics, wheels and cylinder head
+    overhaul, with an outside engine shop also thanked (https://www.deusmoto.at/Bike?selected=restauration-guzzi-nuovo-falcone-civile&dynamic=True).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Triesterstrasse 85, 2353 Guntramsdorf

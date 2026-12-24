@@ -1,0 +1,41 @@
+id: motofficina-challuy
+name: Motofficina
+city: Challuy
+state: ''
+country: FR
+lat: 46.948391
+lon: 3.138348
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- repair
+eras:
+- v85
+url: ''
+phone: 06 60 60 13 98
+address: 23 rue des Argougneaux, 58000 Challuy
+observations:
+- date: 2024-10-22
+  method: community-endorsement
+  fact: 'A forumGUZZI.fr member had a V85 TT serviced here and praises the work and the price.
+    First of all a Ducati specialist: https://www.forumguzzi.fr/viewtopic.php?p=205027'
+- date: 2020-11-15
+  method: community-endorsement
+  fact: 'Another member reports a check of the top end, camshafts and roller tappets, valve
+    adjustment and a new alternator-pulley seal. The model is not named: https://www.forumguzzi.fr/viewtopic.php?p=176095'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, version of 16 October
+    2026, names it under Nièvre (58): https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French trade register shows an open motorcycle trade and repair business at this
+    address since 2010; it does not give the name Motofficina: https://recherche-entreprises.api.gouv.fr/search?q=518633433'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

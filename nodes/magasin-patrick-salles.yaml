@@ -38,7 +38,13 @@ observations:
   method: website
   fact: 'The shop''s page presents it as dealer for Moto Guzzi, Piaggio, Vespa and Aprilia,
     with the same address and telephone as our entry and a workshop appointment link: https://www.moto-guzzi-32.fr/'
+- date: 2023-09-24
+  method: community-endorsement
+  fact: 'The owner of a 1200 with the 8-valve engine reports that the shop solved an injection
+    fault that another workshop could not: https://forum.guzzi-passion.com/viewtopic.php?p=388627'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Zone Industrielle La Couture rue De L'artisanat, 32700 Lectoure
+eras:
+- carc

@@ -15,6 +15,9 @@ functions:
 - sales
 - service
 - parts
+- carburetor repair
+- rebuilds of stored bikes
+- suspension work
 url: http://hamlincycles.com/
 phone: (203) 942-2232
 observations:
@@ -47,8 +50,21 @@ observations:
   method: website
   fact: 'The https address shows a self-signed certificate, so browsers warn; the http address
     works: http://hamlincycles.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that it is an authorized Moto Guzzi service center, repairs
+    street motorcycles of all makes, repairs carburetors, has a mechanic whose specialty is
+    older carbureted bikes, and rebuilds barn finds: http://hamlincycles.com/services/'
+- date: 2026-12-24
+  method: website
+  fact: 'The custom work page offers a suspension conversion for the V7 and says that a local
+    machine shop does its machining: http://hamlincycles.com/project-spotlight/'
+- date: 2020-12-29
+  method: community-endorsement
+  fact: 'wildguzzi.com: recommended to the owner of a 1974 Eldorado who looked for crankshaft
+    balancing, as a shop that works on vintage machines and uses a machinist nearby: https://wildguzzi.com/forum/index.php?topic=108684.0'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 44 Grassy Plain Street, Bethel, CT 06801
 eras:

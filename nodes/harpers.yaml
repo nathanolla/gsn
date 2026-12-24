@@ -17,6 +17,12 @@ functions:
 - restoration
 - NOS parts
 - parts for 1967-current models
+- gearbox and rear-drive rebuild
+- cylinder-head and complete engine rebuild
+- carburetor rebuild
+- brake master-cylinder and caliper rebuild
+- starter and generator rebuild
+- Nikasil plating of cylinders
 url: https://harpermoto.com
 phone: (816) 697-3411
 observations:
@@ -50,8 +56,22 @@ observations:
   method: official-locator
   fact: 'On the maker''s US dealer list fetched today, code US0268: Harper''s Moto Guzzi,
     same address and telephone, type services only.'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page gives usual labour times for vintage Guzzi rebuilds: rear drive
+    2 to 2.5 hours, 4- and 5-speed gearbox 4 to 4.5 hours, 1 hour for each head and each carburetor,
+    at 120 dollars an hour. It also offers Bosch and Marelli starter and generator repair,
+    and Nikasil plating in place of worn chrome bores. https://harpermoto.com/pages/moto-guzzi-service'
+- date: 2024-02-08
+  method: community-endorsement
+  fact: A message from the shop, posted on the Wildgoose Chase forum, says that it goes on
+    as a much smaller shop than before, with 2 people. https://wildguzzi.com/forum/index.php?topic=120383.0
+- date: 2026-05-22
+  method: community-endorsement
+  fact: A forum member reports a trip to the shop to buy an original-paint 1970 Ambassador.
+    https://wildguzzi.com/forum/index.php?topic=125273.0
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 32401 Stringtown Rd, Greenwood, MO 64034
 eras:

@@ -1,0 +1,40 @@
+id: moto-x-flamatt
+name: Moto X GmbH
+city: Flamatt
+state: Fribourg
+country: CH
+lat: 46.89004
+lon: 7.32328
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- suzuki
+- swm
+- sym
+- voge
+- zontes
+- zxmoto
+functions:
+- service
+- repair
+- sales
+url: https://motoxgmbh.ch/
+phone: +41 31 742 00 42
+address: Bernstrasse 50, 3175 Flamatt
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Own page: calls itself the Suzuki and Moto Guzzi specialist between Bern and Fribourg
+    since 2021, with its own workshop and mechanics for conversions (https://motoxgmbh.ch/ueber/).'
+- date: 2026-12-24
+  method: website
+  fact: The home page links Moto Guzzi among its marques and has a collection offer for winter
+    2026/27 (https://motoxgmbh.ch/).
+- date: 2026-12-24
+  method: website
+  fact: The service page names tyres, service and complete conversions (https://motoxgmbh.ch/service-reparatur-wartung/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -35,8 +35,21 @@ observations:
   method: official-locator
   fact: 'Not on the maker''s dealer list for Italy, fetched 2026-12-24. That is no sign of
     closing: the entry never claimed to be a dealer.'
+- date: 2020-06-12
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, 2020-06-12 to 2020-06-15: 5 members name or confirm this workshop
+    for a rider near Rome who asks for a Guzzi mechanic and engine work. 1 of them had a Centauro
+    put back on the road there about 3 years before: https://forum.animaguzzista.com/viewtopic.php?t=59033'
+- date: 2010-05-09
+  method: community-endorsement
+  fact: 'The Anima Guzzista site has an interview with the workshop. The page is dated 2010-05-09,
+    but the text is probably from about 2002, because it treats the V11 Scura as new. The
+    workshop prepares race motorcycles, at that time most of them Ducati, and shortens the
+    frames of the Moto Guzzi Daytona and 1100 Sport. It also fitted a single rear shock to
+    Tonti-frame motorcycles, a Le Mans II and a California Jackal: https://www.animaguzzista.com/2010/05/09/c-p-racing/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 eras:
+- tonti
 - spine-frame

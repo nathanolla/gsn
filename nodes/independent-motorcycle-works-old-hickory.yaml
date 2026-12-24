@@ -1,0 +1,29 @@
+id: independent-motorcycle-works-old-hickory
+name: Independent Motorcycle Works
+city: Old Hickory
+state: TN
+country: US
+lat: 36.266805
+lon: -86.656829
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- bmw
+- triumph
+- norton
+functions:
+- repair, restoration and customizing of new and vintage European and American motorcycles
+url: https://independentmotorcycleworks.com/
+phone: 615-973-2974
+address: 3418 Old Hickory Blvd, Unit H58, Old Hickory, TN 37138
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop names Moto Guzzi in the list of makes that it repairs and restores, new
+    and vintage, and calls European motorcycles its specialty. Address and telephone are on
+    the page: https://independentmotorcycleworks.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

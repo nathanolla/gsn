@@ -17,6 +17,7 @@ brands:
 functions:
 - restorations
 - curated vintage sales
+- service
 url: https://motoborgotaro.com/
 phone: (917) 589-4754
 observations:
@@ -44,8 +45,16 @@ observations:
   method: website
   fact: The Guzzi page has a V7 Sport listing whose web address carries 2026; all Guzzis on
     the page that show a state are marked sold. https://motoborgotaro.com/moto-guzzi-motorcycles-for-sale
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says that the shop dates from 2008 and that its founder, a professional
+    mechanic for over 20 years, trained with a Moto Guzzi specialist in New Orleans: https://motoborgotaro.com/about'
+- date: 2026-12-24
+  method: website
+  fact: 'The national owners'' club names it on its links page as a European motorcycle repair
+    and restoration shop: https://www.mgnoc.com/links.html'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 eras:
 - loop-frame

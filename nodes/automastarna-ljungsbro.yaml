@@ -1,0 +1,48 @@
+id: automastarna-ljungsbro
+name: Automästarna i Östergötland AB
+city: Ljungsbro
+state: ''
+country: SE
+lat: 58.49099
+lon: 15.494629
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- suzuki
+- mv-agusta
+- aprilia
+- bmw
+- ducati
+- honda
+- kawasaki
+- ktm
+- triumph
+- yamaha
+functions:
+- service
+- repair
+- parts
+url: https://automastarna.se/
+phone: 013-105040
+address: Kokillgatan 2A, 585 74 Ljungsbro
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The motorcycle service page has its own section for Moto Guzzi service, last changed
+    on 2026-12-14 according to the page data, and names Moto Guzzi among the makes that the
+    workshop services and repairs: https://automastarna.se/service/mc-service-linkoping.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The page about the company calls it an authorised workshop for Aprilia and Moto Guzzi,
+    but the page data give 2020-01-15 as the last change of that text, and the maker''s dealer
+    list of 2026-12-24 does not have the shop. The page gives Kokillgatan 2A, 585 74 Ljungsbro
+    and telephone 013-105040: https://automastarna.se/kontakt/om-oss.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page has a holiday greeting that names 2026, and the menu has the sign-up
+    for the shop''s 2026 group ride: https://automastarna.se/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

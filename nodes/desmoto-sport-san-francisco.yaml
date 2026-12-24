@@ -1,0 +1,44 @@
+id: desmoto-sport-san-francisco
+name: Desmoto Sport
+city: San Francisco
+state: CA
+country: US
+lat: 37.765199
+lon: -122.397001
+layer: independent
+capability:
+- satellite
+brands:
+- ducati
+- triumph
+- bmw
+- aprilia
+- ktm
+- husqvarna
+- moto-guzzi
+functions:
+- maintenance
+- diagnostics
+- suspension
+- engine overhaul
+- carburetor overhaul
+url: https://www.desmotosport.com/
+phone: (415) 552-7729
+address: 1310 17th Street, San Francisco, CA 94107
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The about page names Moto Guzzi among the makes the workshop now covers. It is an
+    independent service shop, open since 2000, that says it also takes older bikes that dealers
+    turn away: https://www.desmotosport.com/about'
+- date: 2026-12-24
+  method: website
+  fact: 'A page for vintage Ducatis and classic European motorcycles offers engine overhaul,
+    carburetor overhaul, points ignition and drum brakes. It does not name Moto Guzzi: https://www.desmotosport.com/service/vintage'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page gives opening hours and a holiday closure from 24 December to 4 January:
+    https://www.desmotosport.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

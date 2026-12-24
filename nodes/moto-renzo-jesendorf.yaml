@@ -1,0 +1,43 @@
+id: moto-renzo-jesendorf
+name: Moto Renzo (BUMA Motorsport UG)
+city: Jesendorf
+state: ''
+country: DE
+lat: 53.803516
+lon: 11.603799
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+functions:
+- parts
+- carburettor-parts
+- mail-order
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.moto-renzo.biz/
+phone: +49 177 4866685
+address: Lindenallee 2, 19417 Jesendorf
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Online shop with more than 2,900 Guzzi parts: engine, clutch, gearbox, final drive,
+    cables, electrics, seats, manuals, and a deep range of Dell''Orto jets and spares. It
+    ships in Europe and to some other countries: https://www.moto-renzo.biz/'
+- date: 2026-12-24
+  method: website
+  fact: 'Items on the home page name V7 Sport and 750 S, Convert, T3, V65, Nevada and V85
+    TT: https://www.moto-renzo.biz/'
+- date: 2026-12-24
+  method: website
+  fact: 'Company, address and telephone: https://www.moto-renzo.biz/info/impressum.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

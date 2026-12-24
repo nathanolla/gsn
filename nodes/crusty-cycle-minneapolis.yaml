@@ -1,0 +1,41 @@
+id: crusty-cycle-minneapolis
+name: Crusty Cycle
+city: Minneapolis
+state: MN
+country: US
+lat: 44.9773
+lon: -93.265469
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- ducati
+functions:
+- mail-order parts for loop-frame and Tonti Guzzis
+- engine, clutch, gearbox and rear-drive parts
+- carburetor parts
+- parts diagrams online
+eras:
+- loop-frame
+- tonti
+url: https://www.crustycycle.com/
+phone: (763) 250-8610
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The web shop is live and sells parts for the Ambassador, Eldorado, 850-T, 850-T3,
+    1000 SP and G5, with stock shown as available. It says that it ships from Minneapolis.
+    https://www.crustycycle.com/
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives (763) 250-8610 and asks for a text message or e-mail rather
+    than a call. It gives no street address. https://www.crustycycle.com/pages/contact
+- date: 2026-12-24
+  method: website
+  fact: The national owners' club lists it under dealers, parts and restoration specialists,
+    Minneapolis. The list entry has no date. https://mgnoc.com/links.html
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

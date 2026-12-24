@@ -8,6 +8,7 @@ lon: 15.0874
 layer: independent
 capability:
 - heritage
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -29,6 +30,17 @@ observations:
   method: community-endorsement
   fact: 'Anima Guzzista forum, posts of 2017-07-10 and 2017-07-11, read again today: 2 riders
     recommend this Catania workshop for Guzzi. No address or telephone is given. https://forum.animaguzzista.com/viewtopic.php?t=57120'
-last_verified: 2017-07-10
-verified_by: italy-community-lane
+- date: 2024-11-18
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider recommends this workshop for the east of Sicily: https://forum.animaguzzista.com/viewtopic.php?t=60535'
+- date: 2024-11-23
+  method: community-endorsement
+  fact: 'Same thread: another rider believes that the workshop has closed. The first rider
+    doubts it, because its posts on Facebook go on: https://forum.animaguzzista.com/viewtopic.php?t=60535'
+- date: 2024-12-02
+  method: community-endorsement
+  fact: 'Same thread, last post: the workshop was seen closed for some days in a row; the
+    writer does not know more: https://forum.animaguzzista.com/viewtopic.php?t=60535'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
 status: unverified

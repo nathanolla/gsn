@@ -1,0 +1,46 @@
+id: vintage-motorcycles-erie
+name: Vintage Motorcycles
+city: Erie
+state: CO
+country: US
+lat: 40.050262
+lon: -105.049981
+geocode: city-centroid
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- benelli
+- bmw
+- norton
+- parilla
+functions:
+- service
+- parts
+- sales
+eras:
+- loop-frame
+url: https://vinmoto.com/
+phone: 720-890-7594
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The project gallery shows 2 Moto Guzzis: a customized 1973 Eldorado 850, and a 1961
+    Stornello Sport that came in pieces and needed a major engine rebuild. https://vinmoto.com/projects/'
+- date: 2026-12-24
+  method: website
+  fact: The services page offers full restoration of vintage motorcycles of all makes, engine
+    machining and building, paint, parts supply and appraisals; partner craftsmen do part
+    of the work. https://vinmoto.com/our-services/
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives the telephone and Erie, Colorado, by appointment only. It gives
+    no street address. https://vinmoto.com/find-me/
+- date: 2026-12-24
+  method: website
+  fact: The site answers and shows no closing notice on the 4 pages read. Its page data give
+    February 2023 as the last change, so it does not prove that the shop trades today. https://vinmoto.com/our-services/
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

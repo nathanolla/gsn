@@ -1,0 +1,38 @@
+id: motoforza-brno
+name: Motoforza
+city: Brno
+state: ''
+country: CZ
+lat: 49.192244
+lon: 16.611338
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- ducati
+- laverda
+- bmw
+functions:
+- fairings
+- body-parts
+- mail-order
+eras:
+- tonti
+- spine-frame
+url: https://www.motoforza.de/moto-guzzi/
+phone: +420 603 156 777
+address: Filipínského 1534/53a, 615 00 Brno-Židenice
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Maker of glass-fibre bodywork, with a Guzzi page: half and full fairings for Le Mans
+    1 to 3, parts for the V11 Le Mans and for the MGS-01; worldwide delivery: https://www.motoforza.de/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'Showroom and pick-up address, telephone and hours; the shop asks visitors to announce
+    themselves: https://www.motoforza.de/kontakte/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

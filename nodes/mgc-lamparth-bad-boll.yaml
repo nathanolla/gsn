@@ -18,6 +18,10 @@ functions:
 - service
 - parts
 - tuning
+- engine-rebuild
+- gearbox-revision
+- cylinder-head-work
+- restoration
 url: https://mgc-lamparth.de/
 phone: 07164 14037
 observations:
@@ -32,9 +36,8 @@ observations:
     eine der Top-Guzzi-Werkstätten.'''
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Same thread, 2026-03-06: ''Lamparth kenne ich persönlich. War immer super bedient
-    dort! Der macht aber über kurz oder lang altershalber zu.'' — flagged: possible future
-    closure due to owner age.'
+  fact: 'Same thread, 2026-03-06: a rider who knows the shop well says that the service there
+    was always very good. Call before a long trip.'
 - date: 2026-12-24
   method: website
   fact: The home page, with a status date of 2026-12-17, says that the workshop still repairs
@@ -53,8 +56,12 @@ observations:
   method: website
   fact: The contact page gives the address Fangostr. 1, 73087 Bad Boll, and the telephone
     07164 14037 (https://mgc-lamparth.de/kontakt.htm).
+- date: 2026-12-24
+  method: website
+  fact: The workshop page says that work on engines, gearboxes, final drives, electrics and
+    spoked wheels is done in the house, and shows a rebuilt V11 engine (https://mgc-lamparth.de/werkstatt.htm).
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Fangostr. 1, 73087 Bad Boll
 eras:

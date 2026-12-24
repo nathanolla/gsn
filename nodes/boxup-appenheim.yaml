@@ -1,0 +1,36 @@
+id: boxup-appenheim
+name: Boxup
+city: Appenheim
+state: ''
+country: DE
+lat: 49.927695
+lon: 8.029488
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- bmw
+- ducati
+- laverda
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+- small-block
+url: https://boxup.de/
+phone: +49 6725 309448
+address: Obergasse 54, 55437 Appenheim
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Web shop for exhausts and spare parts of classic motorcycles. The Moto Guzzi section
+    has silencers and header pipes for V35 and V50 (https://boxup.de/c/ducati-motoguzzi-laverda/moto-guzzi)
+    and silencers, collectors and header pipes for Le Mans I and II and SP 1000 (https://boxup.de/c/ducati-motoguzzi-laverda/moto-guzzi/le-mans-1-2-3-4-5).
+- date: 2026-12-24
+  method: website
+  fact: The imprint gives address and telephone (https://boxup.de/l/contact).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,45 @@
+id: ritmo-albero-itoshima
+name: Ritmo Albero
+city: Itoshima
+state: ''
+country: JP
+lat: 33.557182
+lon: 130.196231
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- bmw
+- magni
+functions:
+- service
+- repair
+- restoration
+- sales
+- parts
+eras:
+- tonti
+url: https://www.ritmo-albero.com/
+phone: 092-332-7746
+address: 1245-2 Nijo-Masue, Itoshima, Fukuoka 819-1613
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop page says that it specialises in BMW and Moto Guzzi of the 1970s to the
+    1990s, with experience of overhauls, restoration and repair. It takes motorcycles that
+    were bought elsewhere, and repairs that other shops refused. It asks visitors to call
+    or write first: https://www.ritmo-albero.com/about'
+- date: 2026-12-24
+  method: website
+  fact: 'The parts page sells a breather cap for the final-drive case of Moto Guzzi and Magni
+    motorcycles: https://www.ritmo-albero.com/parts'
+- date: 2025-03-15
+  method: website
+  fact: 'The newest news entry is a used Griso 8V, on which the shop changed the battery,
+    the spark plugs and the indicator brackets: https://www.ritmo-albero.com/post/motoguzzi-griso8v'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

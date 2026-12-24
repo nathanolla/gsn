@@ -1,0 +1,48 @@
+id: sport-auto-moto-sassenage
+name: Sport Auto Moto
+city: Sassenage
+state: ''
+country: FR
+lat: 45.205536
+lon: 5.682718
+layer: independent
+capability:
+- heritage
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+eras:
+- tonti
+url: ''
+phone: 04 76 53 15 54
+address: 20 bis Rue de la Sure, 38360 Sassenage
+observations:
+- date: 2024-02-16
+  method: community-endorsement
+  fact: 'During the rebuild of a 1979 1000 Le Mans, the workshop loosened the crankshaft nut:
+    https://forum.guzzi-passion.com/viewtopic.php?p=397446'
+- date: 2024-03-03
+  method: community-endorsement
+  fact: 'For the same motorcycle it opened the gearbox and took out shafts and bearings: https://forum.guzzi-passion.com/viewtopic.php?p=398708'
+- date: 2022-03-10
+  method: community-endorsement
+  fact: 'The owner of an 850 Le Mans I took its advice on rear shock absorbers and calls the
+    shop a Guzzi specialist: https://forum.guzzi-passion.com/viewtopic.php?p=349829'
+- date: 2025-08-13
+  method: community-endorsement
+  fact: 'A rider points a newcomer from the Grenoble area to this shop for its work on Guzzis,
+    and names it Sport Auto Moto: https://forum.guzzi-passion.com/viewtopic.php?p=434779'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of workshops outside the network, version of 2026-10-16, has
+    it under Isere; the list gives 20 Rue de la Sure and this telephone: https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows active car and motorcycle repair establishments
+    at 20 and 20 B Rue de la Sure: https://recherche-entreprises.api.gouv.fr/search?q=20+rue+de+la+sure+sassenage'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

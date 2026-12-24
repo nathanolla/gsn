@@ -1,0 +1,35 @@
+id: muzzi-moto-stafford
+name: Muzzi Moto
+city: Stafford
+state: ''
+country: GB
+lat: 52.806316
+lon: -2.116382
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+functions:
+- parts
+- ignition
+- camshafts
+- mail-order
+eras:
+- tonti
+- small-block
+url: http://www.motoguzzisales.co.uk/
+phone: +44 1785 224444
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Online seller of Guzzi parts only, mainly for models of the 1970s to 2000s, with
+    worldwide shipping; it works with the workshop NBS: http://www.motoguzzisales.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page names V50, V75, Le Mans and California, and sells Silent Hektik
+    ignitions and Raceco camshafts. Last change 2023-11-18: http://www.motoguzzisales.co.uk/contact.htm'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

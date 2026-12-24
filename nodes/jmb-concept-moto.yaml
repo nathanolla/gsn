@@ -1,0 +1,52 @@
+id: jmb-concept-moto
+name: JMB Concept Moto
+city: Rives-d'Autise (Oulmes)
+state: ''
+country: FR
+lat: 46.400334
+lon: -0.666458
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- sales
+eras:
+- small-block
+- carc
+url: ''
+phone: 02 51 50 49 49
+address: 21 Route de Fontenay, 85240 Rives-d'Autise
+observations:
+- date: 2025-05-22
+  method: community-endorsement
+  fact: 'A customer who bought a V7 III prepared by the shop says it is a former dealer that
+    now builds modified Guzzis and services all models of the make: https://forum.guzzi-passion.com/viewtopic.php?p=429375'
+- date: 2025-08-22
+  method: community-endorsement
+  fact: 'Another rider reports that the shop no longer sells new motorcycles: https://forum.guzzi-passion.com/viewtopic.php?p=435407'
+- date: 2021-06-23
+  method: community-endorsement
+  fact: 'A traveller with a Norge 8V got an ignition part replaced and a diagnostic session:
+    https://www.forumguzzi.fr/viewtopic.php?p=184975'
+- date: 2024-12-13
+  method: community-endorsement
+  fact: 'The keeper of the forumGUZZI.fr list moved it from the dealers to the workshops outside
+    the network: https://www.forumguzzi.fr/viewtopic.php?p=205475'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of workshops outside the maker''s network, version of 2026-10-16,
+    names it with this address: https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows J.M.B. Concept Moto as active at 21 Route
+    de Fontenay, 85240 Rives-d''Autise: https://recherche-entreprises.api.gouv.fr/search?q=JMB+concept+moto'
+- date: 2026-12-24
+  method: website
+  fact: 'Its directory page answers with 403, so nothing could be read there: https://jmbconceptmoto.site-solocal.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

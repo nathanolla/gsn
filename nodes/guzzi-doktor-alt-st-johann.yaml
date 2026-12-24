@@ -1,0 +1,47 @@
+id: guzzi-doktor-alt-st-johann
+name: Guzzi-Doktor (Zweirad-Sport Bollhalder)
+city: Alt St. Johann
+state: St. Gallen
+country: CH
+lat: 47.19176
+lon: 9.27895
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- beta
+- malaguti
+- motron
+- kymco
+functions:
+- service
+- repair
+- restoration
+- sales
+eras:
+- loop-frame
+- tonti
+- small-block
+url: https://www.motoguzzi-doktor.com/
+phone: +41 71 999 35 54
+address: Hauptstrasse 13, 9656 Alt St. Johann
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Own page: small workshop since 1991 that names Moto Guzzi as its main competence,
+    with service, repairs, conversions and work on old motorcycles. Holiday notice for 24
+    December 2026 to 9 January 2027 (https://www.motoguzzi-doktor.com/home/).'
+- date: 2026-12-24
+  method: website
+  fact: The service page names repair of engine and gearbox problems, and collection of motorcycles
+    that do not run (https://www.motoguzzi-doktor.com/service-reparaturen/).
+- date: 2026-12-24
+  method: website
+  fact: The conversions page shows a complete overhaul and rebuild of a V7 700, a rebuilt
+    California T3, conversions of a Le Mans III and IV, a full restoration on a Le Mans II
+    base, a rebuilt 1956 Airone 250, a V7 II and a V9 (https://www.motoguzzi-doktor.com/umbauten/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

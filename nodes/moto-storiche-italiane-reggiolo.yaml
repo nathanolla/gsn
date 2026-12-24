@@ -1,0 +1,54 @@
+id: moto-storiche-italiane-reggiolo
+name: Moto Storiche Italiane
+city: Reggiolo
+state: ''
+country: IT
+lat: 44.918534
+lon: 10.804211
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+- aermacchi
+- benelli
+- bianchi
+- bmw
+- ducati
+- gilera
+- honda
+- laverda
+- moto-morini
+- mv-agusta
+functions:
+- parts
+eras:
+- loop-frame
+- small-block
+url: https://www.motostoricheitaliane.com/
+phone: +39 328 2169179
+address: Via Novella 17, 42046 Reggiolo (RE)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The online shop has a Guzzi section with 16 exhaust manifolds for old models. It
+    names the V7 700, V7 750, 850 GT and California 750, and also Falcone, Nuovo Falcone,
+    Astore, Airone, Lodola and Stornello: https://www.motostoricheitaliane.com/guzzi-collettori-di-scarico-moto-epoca/'
+- date: 2026-12-24
+  method: website
+  fact: 'A second Guzzi section sells exhaust flanges for Lodola, Airone, Falcone, Nuovo Falcone
+    and Astore: https://www.motostoricheitaliane.com/guzzi-accessori-moto/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the address in Via Novella 17, Reggiolo, and the telephone:
+    https://www.motostoricheitaliane.com/contatti-ricambi-moto-epoca/'
+- date: 2007-08-01
+  method: community-endorsement
+  fact: 'The parts list of the Anima Guzzista forum names it among the suppliers for vintage
+    motorcycles, for silencers. The post is of 2007-08-01, too old to count as proof by itself;
+    read on 2026-12-24. It has an older street address: https://forum.animaguzzista.com/viewtopic.php?t=23528'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

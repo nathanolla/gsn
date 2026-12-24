@@ -1,0 +1,37 @@
+id: zweirad-service-remseck
+name: Zweirad Service Remseck
+city: Remseck
+state: ''
+country: DE
+lat: 48.865523
+lon: 9.253732
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- repair
+- parts
+url: https://www.zweiradserviceremseck.de/
+phone: +49 7146 7425
+address: Neckarstraße 20, 71686 Remseck
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The news page offers a Moto Guzzi V100 Mandello for test rides (https://www.zweiradserviceremseck.de/02_aktuelles/02_aktuelles.html).
+- date: 2026-12-24
+  method: website
+  fact: The service page lists sales, repairs, spare parts and the technical inspection; address
+    and telephone are on every page (https://www.zweiradserviceremseck.de/03_service/03_service.html).
+- date: 2022-08-08
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2022-08-08: a rider takes his own machine there, in answer to
+    the owner of a T3 California who looked for a workshop near Stuttgart (https://www.guzzisti.de/forum/topic/9413-suche-werkstatt-f%C3%BCr-moto-guzzi-t3-california-im-raum-stuttgart/)'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

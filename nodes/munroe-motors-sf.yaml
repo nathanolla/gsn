@@ -1,0 +1,40 @@
+id: munroe-motors-sf
+name: Munroe Motors
+city: San Francisco
+state: CA
+country: US
+lat: 37.766264
+lon: -122.422423
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+- triumph
+- husqvarna
+functions:
+- service
+- repair
+- engine rebuilds
+- parts
+url: https://www.munroemotors.com/
+phone: (415) 626-3496
+address: 412 Valencia Street, San Francisco, CA 94103
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the 4 brands its workshop specializes in,
+    and offers maintenance, suspension tuning and engine rebuilds: https://www.munroemotors.com/we-repair-your-motorcycle-scooter--xservice'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page still calls the shop a Moto Guzzi dealer and shows a Guzzi finance
+    offer, next to an offer for 2026 Triumphs: https://www.munroemotors.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The welcome text names only Ducati, Triumph and Husqvarna as authorized brands, and
+    the link to new Moto Guzzis leads to a not-found page. The shop is not on the maker''s
+    list of this date. Ask first if it still takes in Guzzis: https://www.munroemotors.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

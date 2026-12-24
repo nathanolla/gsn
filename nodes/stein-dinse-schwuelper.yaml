@@ -43,7 +43,18 @@ observations:
   method: official-locator
   fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
     for this shop.
+- date: 2026-12-24
+  method: website
+  fact: 'The home page sells parts that name their models: a tank for Le Mans 1, a switch
+    for T3 and T4, brake kits for V35 to V65 and Nevada, and exhaust gaskets for Le Mans,
+    V11, Breva, Griso and Norge: https://www.stein-dinse.com/de/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Waller See 11, 38179 Schwülper
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc

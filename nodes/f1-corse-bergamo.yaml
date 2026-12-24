@@ -1,0 +1,45 @@
+id: f1-corse-bergamo
+name: F1 Corse
+city: Bergamo
+state: BG
+country: IT
+lat: 45.694495
+lon: 9.669873
+geocode: city-centroid
+layer: independent
+capability:
+- performance
+- depot
+brands:
+- moto-guzzi
+- ducati
+- bmw
+functions:
+- camshafts
+- connecting-rods
+- engine-parts
+- ecu-mapping
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.f1corse.it/
+phone: +39 0363 326424
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Maker of camshafts, rods, tappets and valve gear, with a large Moto Guzzi range;
+    page updated in November 2026: https://www.f1corse.it/index.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'The product list names 2-valve engines of Le Mans, T5, California, V11 and Griso,
+    the V7, V9 and V85 TT, and the 8-valve engines of Griso, Stelvio and California 1400:
+    https://www.f1corse.it/contatti.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'Engine kits for the 850 to 1151 cc 2-valve engines, from road to race: https://www.f1corse.it/guzzi%202%20valvole%20850%201000%201100%201200%20alberi%20a%20camme.htm'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,48 @@
+id: ritmo-sereno-nishitokyo
+name: Ritmo Sereno
+city: Nishitokyo
+state: ''
+country: JP
+lat: 35.726137
+lon: 139.538035
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- bmw
+- magni
+functions:
+- service
+- repair
+- restoration
+- sales
+- parts
+eras:
+- loop-frame
+- tonti
+url: https://www.ritmo-sereno.com/
+phone: 042-451-9951
+address: 2-1-13 Nishihara-cho, Nishitokyo, Tokyo 188-0004
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page names Moto Guzzi engines up to 1000 cc, which it overhauls and
+    tunes, and Guzzi gearbox and clutch work. It also does full restorations. It is a certified
+    workshop and does nearly all the work in its own house: https://www.ritmo-sereno.com/factory'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop page says that it specialises in European motorcycles of the 1970s to the
+    1990s, mainly BMW and Moto Guzzi. It gives the address and the telephone: https://www.ritmo-sereno.com/aboutus'
+- date: 2026-12-24
+  method: website
+  fact: 'The gallery of finished Guzzi work has a full restoration of a V7 Ambassador, a restored
+    Le Mans II, several Le Mans III and 1000, a 1000 S, and Magni Arturo restorations: https://www.ritmo-sereno.com/customfile/category/motoguzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page has a notice of 2026-12-20 for the year-end holiday: https://www.ritmo-sereno.com/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

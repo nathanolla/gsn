@@ -1,0 +1,47 @@
+id: motocycle-shop-watertown
+name: The MotoCycle Shop
+city: Watertown
+state: SD
+country: US
+lat: 44.888419
+lon: -97.108889
+layer: independent
+capability:
+- satellite
+- heritage
+brands:
+- moto-guzzi
+- suzuki
+- vespa
+- piaggio
+functions:
+- service
+- repair
+- parts
+- used and vintage motorcycle sales
+url: https://themotocycleshop.com/
+phone: (605) 882-2930
+address: 1022 5th St SE, Watertown, SD 57201
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The service page describes a workshop open since 1994 that does diagnosis, routine
+    maintenance and work on vintage motorcycles. The parts department stocks Moto Guzzi parts
+    and helps to find parts for older machines (https://themotocycleshop.com/services-parts.php).
+- date: 2026-12-24
+  method: website
+  fact: The about page says the shop opened in 1994 as a seller of new Moto Guzzis. It stopped
+    new-motorcycle sales in 2018 and now concentrates on used and vintage machines, with many
+    Guzzis in the shop (https://themotocycleshop.com/about.php).
+- date: 2026-12-24
+  method: website
+  fact: The used stock shown includes a 1998 V10 Centauro with a price, and several other
+    Guzzis marked sold, such as a 1975 850 T and a 1999 V11 Bassa. This is evidence of sales,
+    not of workshop jobs (https://themotocycleshop.com/services-parts.php).
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives opening hours from Tuesday to Saturday, says the shop also
+    closes for some Moto Guzzi rallies, and advises travellers to call ahead (https://themotocycleshop.com/contact.php).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,44 @@
+id: fassoli-leno
+name: MotoRicambi Fassoli
+city: Leno
+state: BS
+country: IT
+lat: 45.398873
+lon: 10.198302
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+functions:
+- parts
+- reproduction-parts
+- seats
+- exhausts
+- mail-order
+eras:
+- loop-frame
+url: http://motoguzzi.fassoli.com/
+phone: +39 335 6146877
+address: Via Adamello 10, 25024 Leno (BS)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Makes and sells parts for old Moto Guzzis: saddles, tanks, silencers, oil pumps,
+    a complete gearbox and speedometers for Falcone, Astore, Airone, Galletto, Alce, Superalce
+    and GTV: http://motoguzzi.fassoli.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page sells saddles for V7, 750 Special and 850 GT, and for Nuovo Falcone
+    and V7 700: http://motoguzzi.fassoli.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'Address and telephone: http://motoguzzi.fassoli.com/index.php?route=information/contact'
+- date: 2026-12-24
+  method: website
+  fact: 'Also in the parts list of the fan portal guzzifan.ch (undated page, copyright 2015-2026):
+    https://www.guzzifan.ch/guzzi-oldtimer-klassiker-ersatzteile-restauration-und-service-f%C3%BCr-modelle-bis-1993'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

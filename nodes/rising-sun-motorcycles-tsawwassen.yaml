@@ -1,0 +1,36 @@
+id: rising-sun-motorcycles-tsawwassen
+name: Rising Sun Motorcycles
+city: Tsawwassen
+state: BC
+country: CA
+lat: 49.024284
+lon: -123.076224
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- maintenance
+- valve adjustment
+- carburetor cleaning
+- electrical diagnosis
+- pickup and transport
+- mobile emergency repair
+url: https://risingsunmotorcycles.ca/
+phone: (604) 340-7055
+address: Unit 40, 1835 56th Street, Tsawwassen, BC
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'A general workshop, not a Guzzi specialist. The services page names Moto Guzzi among
+    23 makes. It offers valve adjustment, carburetor cleaning, electrical diagnosis, transport,
+    and emergency mobile repair: https://risingsunmotorcycles.ca/services'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the Tsawwassen workshop, its hours (Tuesday to Saturday) and
+    its telephone, with a 2026 copyright: https://risingsunmotorcycles.ca/contact-us'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,44 @@
+id: retro-moto-guzzi-abbadia-lariana
+name: Retrò Moto Guzzi
+city: Abbadia Lariana
+state: ''
+country: IT
+lat: 45.900045
+lon: 9.334056
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+functions:
+- parts
+- restoration
+eras:
+- carc
+url: https://guzziretro.com/
+phone: +39 0341 735394
+address: Piazza Stazione 13, 23821 Abbadia Lariana (LC)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page: parts for Moto Guzzi models from 1921 to 2015, new old stock, used,
+    rebuilt and remade, over 6,500 different items, sent abroad too. It names the old singles,
+    the Ercole and the later Breva, Griso and Norge: https://guzziretro.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page offers complete restorations of Guzzi in its own premises, with engine
+    overhaul and rebuilt magnetos, dynamos and carburetors; plating and paint go to specialist
+    firms. It says that the maker has bought parts there for its museum since 2019: https://guzziretro.com/'
+- date: 2026-06-25
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider who lives near Mandello lists the shop among his usual
+    parts sources: https://forum.animaguzzista.com/viewtopic.php?t=61212'
+- date: 2023-04-09
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a member sends owners of Guzzi older than the first Le Mans
+    to Abbadia Lariana (the shop is not named, only the town): https://forum.animaguzzista.com/viewtopic.php?t=60098'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

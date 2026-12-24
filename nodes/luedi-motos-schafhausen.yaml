@@ -1,0 +1,42 @@
+id: luedi-motos-schafhausen
+name: Lüdi Motos AG
+city: Schafhausen im Emmental
+state: Bern
+country: CH
+lat: 46.99535
+lon: 7.65799
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- suzuki
+- sym
+- yamaha
+functions:
+- service
+- repair
+- restoration
+- sales
+url: https://www.luedimotos.ch/
+phone: +41 34 461 14 10
+address: Goldbachstrasse 8, 3415 Schafhausen i.E.
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Own page: former Moto Guzzi agent that now calls itself an independent specialist
+    for Moto Guzzi and Yamaha; repairs all makes. Holiday notice for the turn of the year
+    2026/2027 (https://www.luedimotos.ch/).'
+- date: 2026-12-24
+  method: website
+  fact: Its history says that it was an official Moto Guzzi partner from 2015 until 2024 and
+    still looks after the marque (https://www.luedimotos.ch/portrait.html).
+- date: 2026-12-24
+  method: website
+  fact: The workshop page offers service, repair and recommissioning of classic motorcycles
+    and names Moto Guzzi in its experience; it also collects motorcycles within 40 km in winter
+    (https://www.luedimotos.ch/werkstatt.html).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

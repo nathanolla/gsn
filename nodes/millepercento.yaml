@@ -45,7 +45,14 @@ observations:
   fact: 'The workshop page describes over 300 square metres, 5 technicians, service and warranty
     work on Moto Guzzi and Aprilia, a brake dyno with engine mapping, and parts made in house:
     https://millepercento.com/it/officina/officina'
+- date: 2019-02-26
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a customer writes that the workshop looks after both his California
+    and his V35 C, with carburetors and with injection, but not the old singles: https://forum.animaguzzista.com/viewtopic.php?t=58286'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Strada Statale Briantea 342 N° 104, Alzate Brianza, 22040 - Como
+eras:
+- tonti
+- small-block

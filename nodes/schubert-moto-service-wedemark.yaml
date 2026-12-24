@@ -1,0 +1,39 @@
+id: schubert-moto-service-wedemark
+name: Schubert-Moto-Service
+city: Wedemark
+state: ''
+country: DE
+lat: 52.583091
+lon: 9.694723
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+url: https://smotos.de/
+phone: +49 5130 582584
+address: Ackerweg 7, 30900 Wedemark (Oegenbostel)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Mail order for Moto Guzzi parts since 2000, with the weight on models of 1921 to 1998.
+    Restoration work for the old singles (engine overhaul, case welding, magneto and dynamo)
+    is arranged in Italy (https://smotos.de/ueber-uns/).
+- date: 2026-12-24
+  method: website
+  fact: The parts list has its own sections for the Nuovo Falcone and the old singles, and
+    for carburettor and engine parts (https://smotos.de/). The news page names parts for V7
+    Sport, 750 S, 850 T and Le Mans (https://smotos.de/news/).
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page says: no walk-in shop, visits only by arrangement, reduced hours
+    since 2022-01-01 (https://smotos.de/kontakt/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

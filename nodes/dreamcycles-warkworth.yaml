@@ -1,0 +1,44 @@
+id: dreamcycles-warkworth
+name: Dreamcycles
+city: Warkworth
+state: Auckland
+country: NZ
+lat: -36.397669
+lon: 174.665849
+geocode: city-centroid
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- bimota
+- moto-morini
+- mv-agusta
+- aprilia
+functions:
+- sales
+- restoration
+eras:
+- tonti
+url: https://www.dreamcycles.co.nz/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The shop imports, restores and sells classic Italian motorcycles of the 1970s to 1990s
+    and has a full-time mechanic. The site says it was updated on 12 September 2026. https://www.dreamcycles.co.nz/
+- date: 2026-12-24
+  method: website
+  fact: Its Moto Guzzi page shows a refurbished 1983 850 Le Mans III. This is the evidence
+    for the Tonti era. https://www.dreamcycles.co.nz/motoguzzi
+- date: 2026-12-24
+  method: website
+  fact: It gives each motorcycle a full service during refurbishment and offers later service
+    at cost to its buyers. https://www.dreamcycles.co.nz/why-buy-from-us
+- date: 2026-12-24
+  method: website
+  fact: The contact page puts the workshop near Warkworth, north of Auckland. https://www.dreamcycles.co.nz/contact-me
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

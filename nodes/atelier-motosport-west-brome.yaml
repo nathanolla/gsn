@@ -33,7 +33,12 @@ observations:
   method: website
   fact: 'The contact page shows 1150 ch. Knowlton, West Brome, the same telephone, and opening
     hours Tuesday to Saturday: https://ateliermotosport.com/pages/contact-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The services page lists engine work, transmission rebuild and repair, carburetor
+    cleaning and rebuilding, and work up to complete restorations. Moto Guzzi is among the
+    makes it names. The workshop dates from 1980: https://ateliermotosport.com/pages/services'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: unverified
 address: 1150 ch. Knowlton, West Brome

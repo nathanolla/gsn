@@ -1,0 +1,36 @@
+id: motorrad-service-altona-hamburg
+name: Motorrad Service Altona
+city: Hamburg
+state: ''
+country: DE
+lat: 53.558944
+lon: 9.916059
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- bmw
+- ktm
+- triumph
+- vespa
+functions:
+- service
+- engine-rebuild
+url: https://www.msaltona.de/
+phone: +49 40 8508927
+address: Leonore-Mau-Weg 2, 22763 Hamburg
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Independent master workshop since 1996. Its page names Moto Guzzi among the makes
+    it works on, and says that it has long experience with motorcycles of the 1970s and 1980s
+    (https://www.msaltona.de/).
+- date: 2026-12-24
+  method: website
+  fact: The workshop page lists engine overhaul, electrics, fault-memory service and inspections,
+    with an hourly rate and opening hours (https://www.msaltona.de/motorrad-service-altona/werkstatt/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

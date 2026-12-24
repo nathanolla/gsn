@@ -1,0 +1,48 @@
+id: mgb-moto-oostnieuwkerke
+name: MGB Moto
+city: Oostnieuwkerke
+state: ''
+country: BE
+lat: 50.942861
+lon: 3.078349
+layer: independent
+capability:
+- full-service
+- heritage
+- performance
+brands:
+- moto-guzzi
+- ducati
+- cfmoto
+- mash
+functions:
+- service
+- repair
+- restoration
+- tuning
+- parts
+- sales
+eras:
+- tonti
+url: https://mgbmoto.be/
+phone: +32 51 22 99 46
+address: Roeselarestraat 188, 8840 Oostnieuwkerke
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the shop specialises in Moto Guzzi and Ducati since its
+    first years. It offers service, restoration, its own tuning package for older Guzzi road
+    bikes, and a test bench for carburetor and injection models: https://mgbmoto.be/service/'
+- date: 2026-12-24
+  method: website
+  fact: 'Finished projects include a rebuilt Moto Guzzi 1000 SP: https://mgbmoto.be/project/bert/'
+- date: 2026-12-24
+  method: website
+  fact: 'Another project is a stripped and rewired Moto Guzzi California: https://mgbmoto.be/project/jean/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page gives the address, telephone and opening hours, and has a racing page
+    for 2025: https://mgbmoto.be/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

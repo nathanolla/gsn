@@ -13,6 +13,7 @@ brands:
 functions:
 - sales
 - service
+- parts
 url: http://www.motoguzzi-hohenfellner.at/
 phone: ''
 observations:
@@ -33,7 +34,12 @@ observations:
   method: website
   fact: The shop's address answers with a bot check (403, 2 tries), so nothing on it could
     be confirmed (http://www.motoguzzi-hohenfellner.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The Austrian rider site Guzzi4You describes it as a Moto Guzzi workshop, founded in
+    1987, with a large parts stock, parts orders by telephone and know-how in carburettor
+    and air filter conversions; the page has no date (https://www.guzzi4you.at/ersatzteile/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
 status: unverified
 address: Silvrettastraße 201, 6780 Schruns

@@ -1,0 +1,25 @@
+id: guzzitek
+name: Guzzitek (La Guzzithèque)
+country: FR
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- workshop-manuals
+- parts-lists
+- documents
+url: https://www.guzzitek.org/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Free library with more than 1,500 Guzzi files: workshop manuals, parts lists and
+    owner''s manuals, mostly in French, with an English entry page: https://www.guzzitek.org/gb/accueil_gb.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'This Old Tractor lists it as a source of Guzzi documents in several languages: https://www.thisoldtractor.com/links.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

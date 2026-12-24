@@ -1,0 +1,55 @@
+id: stacheter-meccanica-grosshoehenrain
+name: Stacheter Meccanica
+city: Großhöhenrain (Feldkirchen-Westerham)
+state: ''
+country: DE
+lat: 47.934347
+lon: 11.883878
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- parts
+- custom
+eras:
+- tonti
+- small-block
+- carc
+url: https://www.stacheter-meccanica.de/
+phone: +49 8063 7880
+address: Reisachöd 1, 83620 Großhöhenrain
+observations:
+- date: 2026-12-24
+  method: website
+  fact: The home page presents an independent Moto Guzzi workshop near Munich for service,
+    repair, conversions and parts, with winter and summer hours. It says that it has no link
+    with the maker (https://www.stacheter-meccanica.de/).
+- date: 2026-12-24
+  method: website
+  fact: The home page links to picture pages named after the 850 T5, Le Mans, Le Mans 1000,
+    Mille GT, California, V7 Classic and Griso (https://www.stacheter-meccanica.de/). The
+    picture pages themselves were not opened.
+- date: 2026-12-24
+  method: website
+  fact: The legal page gives the address, the contact page the telephone (https://www.stacheter-meccanica.de/Impressum/,
+    https://www.stacheter-meccanica.de/Kontakt/).
+- date: 2023-03-15
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-03-15: named as the best workshop for old Guzzis, in answer
+    to the owner of a Le Mans III (https://www.guzzisti.de/forum/topic/10663-bitte-um-werkstatttipp-im-raum-dachauf%C3%BCrstenfeldbruckaugsburgpasing/)'
+- date: 2023-03-29
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-03-29: named again when a rider asked who still knows old
+    Guzzis in southern Germany; the writer adds that it is often fully booked (https://www.guzzisti.de/forum/topic/10714-imt-m%C3%BCnchen-gibt-es-infos-dazu/)'
+- date: 2026-08-17
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2026-08-17: recommended to a V7 850 owner from the east of Munich
+    (https://www.guzzisti.de/forum/topic/20102-m%C3%BCnchene-osten-suche-werkstatt-um-ventileinstellung-machen-zu-lassen/)'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

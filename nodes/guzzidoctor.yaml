@@ -18,6 +18,11 @@ functions:
 - service
 - restoration
 - engine-building
+- service (by appointment, call first)
+- gearbox and bevel-drive rebuild
+- carburetor rebuild
+- wheel rebuilding
+- diagnosis of electronic engine management
 url: https://theguzzidoctor.com/
 phone: 708-715-0360
 observations:
@@ -45,7 +50,15 @@ observations:
   fact: https://theguzzidoctor.com/services/ describes full restorations with engine, gearbox
     and bevel drive work. https://theguzzidoctor.com/about-us/ names loop-frame and Tonti-frame
     Guzzis as its main work.
+- date: 2026-12-24
+  method: website
+  fact: The services page says that engine, gearbox, bevel-drive and wheel work is also done
+    as single jobs, not only as part of a full restoration. https://theguzzidoctor.com/services/
+- date: 2026-12-24
+  method: website
+  fact: The about page says that the shop also diagnoses and repairs all Moto Guzzi models
+    and has years of work with electronic engine management. https://theguzzidoctor.com/about-us/
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 13110 Rockland Rd Suite 5, Lake Bluff, IL 60044

@@ -42,7 +42,17 @@ observations:
   method: official-locator
   fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
     for this shop.
+- date: 2026-12-24
+  method: website
+  fact: 'The model menu of the web shop has Guzzi sections for Le Mans, V50, V65, California,
+    Quota, Griso, Stelvio, V85 TT and V100 Mandello: https://collmann.eu/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Mißgunster Weg 77, 26632 Ihlow
+eras:
+- tonti
+- small-block
+- carc
+- v85
+- v100-pads

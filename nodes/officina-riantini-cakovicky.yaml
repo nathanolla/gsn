@@ -1,0 +1,49 @@
+id: officina-riantini-cakovicky
+name: Officina Riantini
+city: Čakovičky
+state: ''
+country: CZ
+lat: 50.229529
+lon: 14.530138
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- ducati
+- bimota
+- mv-agusta
+functions:
+- service
+- repair
+- parts
+- mail-order
+- pickup
+eras:
+- small-block
+url: https://officinariantini.cz/
+phone: +420 776 384 606
+address: Polní 40, 250 63 Čakovičky
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself a service workshop for Italian motorcycles. It offers full
+    service, engine repair and collection of the motorcycle, and its price list has an hourly
+    rate for Moto Guzzi: https://officinariantini.cz/'
+- date: 2026-12-24
+  method: website
+  fact: 'The history page tells of long work with Moto Guzzi, earlier work as a mechanic at
+    a Moto Guzzi dealer, and conversions for other owners: https://officinariantini.cz/o-nas/'
+- date: 2026-12-24
+  method: website
+  fact: 'The page with customer statements names a Nevada 750 i.e. and a Breva that the shop
+    looks after: https://officinariantini.cz/duveruji-nam/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi Club Bohemia links the shop on its partner page: https://mgcb.cz/klub/partneri/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

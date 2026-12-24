@@ -12,6 +12,8 @@ brands:
 - moto-guzzi
 functions:
 - service
+- repair
+- parts
 url: https://www.prvnikozi.cz/
 phone: +420 602 545 921
 observations:
@@ -23,7 +25,21 @@ observations:
   fact: The site https://www.prvnikozi.cz/ is a Moto Guzzi site with the same telephone number.
     Its front page names Moto Guzzi repairs, warranty service and parts in a block of keywords.
     The next page gives 18 December 2026 as its last update.
+- date: 2026-12-24
+  method: website
+  fact: 'The entry page lists new and used Moto Guzzi, new and used parts, warranty service
+    and repairs: https://www.prvnikozi.cz/prvnikozi.cz/index.html . The next page gives 2026-12-18
+    as its last update.'
+- date: 2018-10-31
+  method: community-endorsement
+  fact: 'Forum of the Moto Guzzi Club Bohemia: the owner of a 1976 V1000 Convert is told that
+    the mechanic in Sušice is probably the only one in the club''s circle with experience
+    of the Convert: https://forum.mgcb.cz/topic584-mg-1000-i-convert-z-roku-76.html'
+- date: 2016-06-21
+  method: community-endorsement
+  fact: 'Same forum: riders from other regions send Guzzi owners to this shop for any fault:
+    https://forum.mgcb.cz/topic410-servis-v-praze.html'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Volšovská 1224, 342 01 Sušice

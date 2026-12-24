@@ -1,0 +1,50 @@
+id: hmb-moto-roettenbach
+name: HMB-Moto (formerly HMB-Guzzi)
+city: Röttenbach
+state: ''
+country: DE
+lat: 49.668327
+lon: 10.912603
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+url: https://hmb-moto.de/
+phone: +49 9172 669918
+address: 91187 Röttenbach
+observations:
+- date: 2013-02-21
+  method: website
+  fact: MOTORRAD magazine lists HMB-Guzzi, 91187 Röttenbach, with this telephone among the
+    Moto Guzzi specialists (https://www.motorradonline.de/ratgeber/moto-guzzi-v2-kaufberatung-hubraumstarke-twins-aus-den-70er-und-80er-jahren/).
+- date: 2023-02-06
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-02-06: the shop had to change its name to hmb-moto, and its
+    web address with it (https://www.guzzisti.de/forum/topic/10523-piaggio-mahnt-ab-hmb-guzzi-wird-hmb-moto/)'
+- date: 2022-05-19
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2022-05-19: a rider who restored a Le Mans II received a head
+    gasket from there and found that it matched better than another one when he laid them
+    together; he had not fitted it yet (https://www.guzzisti.de/forum/topic/7949-zylinderkopf-dichtung-nicht-genau-passend/)'
+- date: 2024-07-11
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2024-07-11: parts for the PHF 36 carburetor came 2 days after
+    the order, with advice by telephone (https://www.guzzisti.de/forum/topic/14416-vergaser-phf-36-dd-und-phf-36-ds-verschiedene-gemischeinstellschrauben/)'
+- date: 2026-08-01
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2026-08-01: a rider ordered springs for the ignition advance of
+    an 850 T3 there (https://www.guzzisti.de/forum/topic/20044-850-t3-fliehkraftregler/)'
+- date: 2026-12-24
+  method: website
+  fact: hmb-moto.de answers, but with a security check that a plain request does not pass.
+    The content was not read (https://hmb-moto.de/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

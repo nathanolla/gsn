@@ -30,7 +30,11 @@ observations:
   method: website
   fact: The shop's page https://www.zimmermann-bornheim.de/de answered 403 with a check against
     robots (1 try). Nothing on it could be read. This is no sign of closing.
+- date: 2026-03-15
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: the shop told the owner of a 1000S that it no longer sets the
+    ignition of old Guzzis (https://www.guzzisti.de/forum/topic/19461-guzzi-1000s-werkstatt-8o-km-umgebung-von-k%C3%B6ln-die-kontaktz%C3%BCndung-noch-einstellen-kann/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Bonn-Brühler-Straße 12, 53332 Bornheim

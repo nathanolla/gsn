@@ -1,0 +1,54 @@
+id: aubry-motos-vittel
+name: Aubry Motos (AMR)
+city: Vittel
+state: ''
+country: FR
+lat: 48.194835
+lon: 5.969083
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- triumph
+functions:
+- service
+- repair
+- engine rebuilding
+- dyno
+- sidecar work
+- sales
+eras:
+- tonti
+- small-block
+url: https://aubrymotos.fr/
+phone: 03 29 08 45 32
+address: 1585 rue Division Leclerc, 88800 Vittel
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page offers maintenance, repair, engine rebuilding and fork work, with
+    a dynamometer, a lathe and a laser frame gauge: https://aubrymotos.fr/atelier/'
+- date: 2026-12-24
+  method: website
+  fact: 'The history page says the shop sold Moto Guzzi among other European makes in the
+    1980s. It does not state Guzzi service today: https://aubrymotos.fr/historique/'
+- date: 2025-01-28
+  method: community-endorsement
+  fact: 'A forumGUZZI.fr member reports that the workshop takes in Moto Guzzis and collector
+    motorcycles, and points to a restoration: https://www.forumguzzi.fr/viewtopic.php?p=205800'
+- date: 2025-01-28
+  method: community-endorsement
+  fact: 'A second member confirms that it repairs and maintains Guzzis. A friend of theirs
+    was satisfied with work on a 1100 California and a Nevada: https://www.forumguzzi.fr/viewtopic.php?p=205802'
+- date: 2019-08-08
+  method: community-endorsement
+  fact: 'A post says the shop left the Piaggio group and no longer does Guzzi warranty work:
+    https://www.forumguzzi.fr/viewtopic.php?t=6770'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, version of 16 October
+    2026, names it under Vosges (88), as a former Guzzi dealer: https://www.forumguzzi.fr/viewtopic.php?t=508'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

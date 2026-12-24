@@ -17,6 +17,7 @@ functions:
 - service
 - restoration
 - parts
+- cylinder head rebuilding
 url: https://antietamclassiccycle.com/
 phone: 301-432-2275
 observations:
@@ -56,6 +57,36 @@ observations:
   method: official-locator
   fact: Not on the maker's US list fetched today. The shop is an independent, so this says
     nothing about closing.
-last_verified: 2026-07-26
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'The national owners'' club still lists the shop under restoration specialists and
+    links its Facebook page, not the dead domain: https://www.mgnoc.com/links.html'
+- date: 2026-12-24
+  method: website
+  fact: 'A technical site for loop-frame Guzzis (footer year 2026) lists it among the services
+    its author supports, for work from tune-ups to restorations, and links the same Facebook
+    page: https://www.thisoldtractor.com/links.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page itself could not be read (HTTP 400, 1 try), so it proves nothing
+    about the shop today: https://www.facebook.com/AntietamClassicCycle/'
+- date: 2026-11-14
+  method: community-endorsement
+  fact: 'wildguzzi.com: an owner who restores a 1970 Ambassador reports that this shop rebuilt
+    the cylinder heads. An earlier post in the thread says that a small part came from the
+    shop too: https://wildguzzi.com/forum/index.php?topic=125751.15'
+- date: 2026-09-12
+  method: community-endorsement
+  fact: 'wildguzzi.com: when an owner asked who can check and rebuild 1974 Eldorado heads,
+    the shop offered to do the work and gave its Facebook page as its address: https://wildguzzi.com/forum/index.php?topic=125896.0'
+- date: 2026-12-12
+  method: community-endorsement
+  fact: 'wildguzzi.com: the shop''s own account, with its business name and Rohrersville,
+    still answers technical questions, here on a V50/V65 engine swap: https://wildguzzi.com/forum/index.php?topic=91001.msg1933158'
+- date: 2021-12-15
+  method: community-endorsement
+  fact: 'wildguzzi.com: the shop''s account says that a customer''s Eldorado comes to it each
+    spring for its annual service: https://wildguzzi.com/forum/index.php?topic=113222.0'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
 status: unverified

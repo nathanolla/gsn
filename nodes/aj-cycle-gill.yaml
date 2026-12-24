@@ -1,0 +1,41 @@
+id: aj-cycle-gill
+name: AJ Cycle
+city: Gill
+state: MA
+country: US
+lat: 42.641197
+lon: -72.499342
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- bmw
+functions:
+- service
+- diagnostics
+- parts
+- 'machine shop: boring, valve guides and seats, valve jobs'
+url: https://www.ajcycle.com/
+phone: 413-863-9543
+address: 274 Route 2, Gill, MA 01354
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page names Moto Guzzi and BMW parts, service and diagnostics, with address,
+    telephone and opening days: https://www.ajcycle.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The services page offers full service for BMW and Moto Guzzi, and machine work: boring,
+    valve guides, valve seats and valve jobs. The footer year is 2026: https://www.ajcycle.com/p/3/AJ-Cycles-Services'
+- date: 2026-12-24
+  method: website
+  fact: 'The history page says that the shop took on the Moto Guzzi franchise in 1993 and
+    has been there for 50 years: https://www.ajcycle.com/p/1/About-AJ-Cycle-a-little-History'
+- date: 2026-12-24
+  method: website
+  fact: 'It lists Moto Guzzi accessories for sale, V100 parts among them: https://www.ajcycle.com/gallery/27/0/MOTO-GUZZI-ACCESSORIES'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

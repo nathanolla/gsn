@@ -1,0 +1,36 @@
+id: officina-pa-ga-palermo
+name: Officina Pa-Ga
+city: Palermo
+state: ''
+country: IT
+lat: 38.111227
+lon: 13.352443
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: https://www.instagram.com/officinapagamotoguzzi/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'The home page of the Guzzi Club Palermo, with news of December 2026, names Officina
+    Pa-Ga as its partner, calls it a Moto Guzzi specialist and links to its Instagram page:
+    https://www.guzziclubpalermo.it/'
+- date: 2024-11-18
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a Sicilian rider recommends this Palermo workshop, without
+    reservation, to the owner of a Griso 1200 who needs a service: https://forum.animaguzzista.com/viewtopic.php?t=60535'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop''s own Instagram account exists, with 350 posts. Its title adds ''aut.
+    Moto Guzzi'' to the name, which probably means an authorised workshop. The maker''s list
+    for Italy does not confirm that. The dates of the posts are not visible without a login:
+    https://www.instagram.com/officinapagamotoguzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

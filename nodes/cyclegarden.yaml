@@ -17,6 +17,13 @@ functions:
 - restoration
 - service
 - parts
+- engine rebuild
+- gearbox rebuild
+- big-bore kits
+- carburetors
+- clutch
+- electrics
+- speedometer rebuild
 url: https://www.cyclegarden.com/
 phone: (760) 972-4800
 observations:
@@ -51,7 +58,20 @@ observations:
   method: website
   fact: 'The shipping page gives a different telephone for callers from Europe, +1 949 848-5955,
     and speaks only of Southern California, not Indio: https://www.cyclegarden.com/shipping.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The menu has separate service pages for engine rebuild, transmission, carburetors,
+    clutch, electrics, rear drive and big-bore kits, and for speedometer rebuilds: https://www.cyclegarden.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'Engine and gearbox rebuilds get a quote only after the shop has inspected the motorcycle:
+    https://www.cyclegarden.com/fullresto.php'
+- date: 2026-03-31
+  method: website
+  fact: 'An eBay Motors article places the shop in Indio and describes its restoration of
+    a 1974 Eldorado police bike with a big-bore kit, new crank bearings and gearbox work:
+    https://www.ebay.com/motors/blog/a-timeless-74-moto-guzzi-police-bike-gets-more-power'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 83525 Date Ave, Indio, CA

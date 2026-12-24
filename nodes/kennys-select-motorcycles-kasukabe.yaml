@@ -1,0 +1,45 @@
+id: kennys-select-motorcycles-kasukabe
+name: Kenny's Select Motorcycles
+city: Kasukabe
+state: ''
+country: JP
+lat: 35.975796
+lon: 139.752019
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+- heritage
+brands:
+- moto-guzzi
+- kawasaki
+- bmw
+- ducati
+- vespa
+functions:
+- service
+- repair
+- sales
+eras:
+- tonti
+url: https://kennys-smc.com/
+phone: 048-796-7236
+address: 190-27 Masutomi, Kasukabe, Saitama 344-0041
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The company page names sales, repair and custom work. It names Moto Guzzi among the
+    makes that the shop likes to deal in, and says that it also repairs motorcycles that were
+    bought elsewhere: https://kennys-smc.com/company-2/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own entry on a used-motorcycle portal says that it has dealt with Moto
+    Guzzi for a long time, that its workshop takes any make of the 1970s and 1980s, and that
+    owners of old motorcycles can ask for advice: https://www.bds-bikesensor.net/shop/client/3000579'
+- date: 2026-10-21
+  method: website
+  fact: 'The shop offers a 1982 Le Mans III 850 that passed the vehicle inspection in September
+    2025 and was serviced: https://www.bds-bikesensor.net/bike/detail/325028'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

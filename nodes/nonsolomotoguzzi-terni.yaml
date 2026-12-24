@@ -1,0 +1,36 @@
+id: nonsolomotoguzzi-terni
+name: Nonsolomotoguzzi
+city: Terni
+state: ''
+country: IT
+lat: 42.653949
+lon: 12.439653
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+functions:
+- parts
+eras:
+- loop-frame
+url: https://www.nonsolomotoguzzi.com/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The site says that it specialises in parts for vintage Moto Guzzi, and that it also
+    sells at swap meets: https://www.nonsolomotoguzzi.com/paginachisiamo/corpochisiamonuovo.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'The Guzzi catalogue has sections for engine parts, clutch plates, gaskets, Dell''Orto
+    carburetor parts, electrics, exhausts, saddles and workshop tools: https://www.nonsolomotoguzzi.com/catguzzi/contenutoguzzi.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'The news page names an intake manifold for V7 Special and 850 GT and parts for Nuovo
+    Falcone, Galletto, Lodola and Zigolo. It was last updated on 2019-03-26: https://www.nonsolomotoguzzi.com/homepage/contenuto1.htm'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

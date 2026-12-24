@@ -1,0 +1,54 @@
+id: atelier-patrick-zammit-brignoles
+name: L'Atelier Patrick Zammit
+city: Brignoles
+state: ''
+country: FR
+lat: 43.419092
+lon: 6.074364
+layer: independent
+capability:
+- heritage
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- repair
+- restoration
+eras:
+- tonti
+- carc
+url: ''
+phone: ''
+address: 212 Cibelle, 569 Chemin de la Fenouillette, 83170 Brignoles
+observations:
+- date: 2024-01-05
+  method: community-endorsement
+  fact: 'The new owner of a 1995 1000 Strada reports that this workshop looked after it for
+    years: full gearbox rebuild, clutch, engine seal, final drive and driveshaft: https://forum.guzzi-passion.com/viewtopic.php?p=394635'
+- date: 2024-02-10
+  method: community-endorsement
+  fact: 'The owner of an 850 T3 with a distributor drive fault plans to take it here for the
+    repair and a full check: https://forum.guzzi-passion.com/viewtopic.php?p=397063'
+- date: 2024-05-03
+  method: community-endorsement
+  fact: 'A California III owner says the workshop changed the gearbox of that motorcycle:
+    https://forum.guzzi-passion.com/viewtopic.php?p=403426'
+- date: 2025-07-06
+  method: community-endorsement
+  fact: 'A Griso 1100 owner says the workshop does the servicing: https://forum.guzzi-passion.com/viewtopic.php?p=432154'
+- date: 2025-05-11
+  method: community-endorsement
+  fact: 'A customer confirms this address and corrects the older one (47 Chemin de la Cibelle)
+    in the forum list: https://www.forumguzzi.fr/viewtopic.php?p=206960'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of workshops outside the network, version of 2026-10-16, calls
+    it a Guzzi specialist: https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows an active establishment with the trade name
+    L''Atelier at 212 Cibelle, 569 Chemin de la Fenouillette: https://recherche-entreprises.api.gouv.fr/search?q=zammit&code_postal=83170'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

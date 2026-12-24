@@ -44,7 +44,11 @@ observations:
   method: website
   fact: 'The booking form names 2 service centres: MOC Racing for Cape Town and Fusion Motorcycles
     for Johannesburg. https://www.balanceimporters.co.za/'
+- date: 2026-12-24
+  method: website
+  fact: The contact section also lists a KwaZulu-Natal branch for sales and service, without
+    a street address. https://www.balanceimporters.co.za/
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Aroma Park Village, 40 Welgelee Street, Vredekloof, Cape Town

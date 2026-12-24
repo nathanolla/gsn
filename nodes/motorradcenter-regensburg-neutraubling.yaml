@@ -1,0 +1,40 @@
+id: motorradcenter-regensburg-neutraubling
+name: MCR Motorrad Center Regensburg
+city: Neutraubling
+state: ''
+country: DE
+lat: 48.974904
+lon: 12.190812
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+eras:
+- small-block
+url: https://www.motorradcenter-regensburg.de/
+phone: +49 9401 9131980
+address: Geretsrieder Straße 7, 93073 Neutraubling
+observations:
+- date: 2026-03-04
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2026-03-04: a customer says that the shop gave up its Moto Guzzi
+    contract about 2 years ago, still has its Guzzi mechanic, and did the 50,000 km service
+    of a V7 III (https://www.guzzisti.de/forum/topic/19405-motorrad-test-moto-guzzi-motorradwerkst%C3%A4tten/)'
+- date: 2023-08-31
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-08-31: the same customer gives the address, calls the shop
+    a Moto Guzzi dealer and is content with its work; a second rider adds only that it no
+    longer has registered loan motorcycles (https://www.guzzisti.de/forum/topic/11877-hallo-aus-niederbayern/)'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answers with a bot check (403). Its content was not read (https://www.motorradcenter-regensburg.de/).
+- date: 2026-12-24
+  method: website
+  fact: The dealer's page on mobile.de shows current stock, the address Geretsrieder Strasse
+    7, 93073 Neutraubling, and the telephone +49 9401 9131980 (https://home.mobile.de/MCRMOTORRADCENTERREGENBURGGMBH).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

@@ -33,7 +33,16 @@ observations:
   method: official-locator
   fact: Not on the maker's public dealer list for CH, fetched 2026-12-24, and no other entry
     within 6 km.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: Moto Guzzi only, with maintenance, workshop orders by appointment
+    and opening hours (http://www.laguzzi.ch/).'
+- date: 2026-12-24
+  method: website
+  fact: The Swiss rider portal guzzifan.ch names it as an independent Guzzi specialist (https://www.guzzifan.ch/guzzi-ersatzteile-zubeh%C3%B6r-tuners-customizers-f%C3%BCr-modelle-ab-1993)
+    and as its only Swiss address for parts, restoration and service of Guzzi models up to
+    1993 (https://www.guzzifan.ch/guzzi-oldtimer-klassiker-ersatzteile-restauration-und-service-f%C3%BCr-modelle-bis-1993).
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: unverified
 address: Blegistrasse 15, 6340 Sihlbrugg

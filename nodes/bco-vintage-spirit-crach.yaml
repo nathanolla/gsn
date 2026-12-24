@@ -1,0 +1,48 @@
+id: bco-vintage-spirit-crach
+name: BCO Vintage Spirit
+city: Crac'h
+state: ''
+country: FR
+lat: 47.616694
+lon: -3.001133
+geocode: city-centroid
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- norton
+- triumph
+- bsa
+- indian
+- ducati
+- terrot
+- vincent
+functions:
+- service
+- repair
+- restoration
+- machining
+url: https://bcovintagespirit.wixsite.com/home
+phone: 06 63 74 16 53
+address: 14 Zone de Mané Lenn, 56950 Crac'h
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says the workshop services, repairs and restores classic motorcycles
+    and names Guzzi among the makes that it takes. It has its own lathe, mill and grinder
+    to make or fit parts: https://bcovintagespirit.wixsite.com/home/%C3%A0-propos'
+- date: 2026-12-24
+  method: website
+  fact: 'The services page offers maintenance, repair and restoration, and gives the address
+    and telephone: https://bcovintagespirit.wixsite.com/home/services'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, version of 16 October
+    2026, names it under Morbihan (56): https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French trade register shows the company open at this address: https://recherche-entreprises.api.gouv.fr/search?q=818145351'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,32 @@
+id: fba-motoitaliane-firenze
+name: FBA MotoItaliane (Bicilindrica)
+city: Firenze
+state: FI
+country: IT
+lat: 43.769271
+lon: 11.240429
+layer: independent
+capability:
+- knowledge
+brands:
+- moto-guzzi
+- ducati
+functions:
+- books
+- magazine
+- mail-order
+url: https://www.motoitaliane.it/categoria-prodotto/libri-e-riviste-moto-guzzi/
+phone: ''
+address: Via San Giovanni 42, 50124 Firenze
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Publisher of the quarterly Guzzi magazine Bicilindrica and seller of Guzzi books,
+    one of them on the V-twins of 1967 to 1992; it ships worldwide: https://www.motoitaliane.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'Guzzi books and magazines have their own section: https://www.motoitaliane.it/categoria-prodotto/libri-e-riviste-moto-guzzi/.
+    Address: https://www.motoitaliane.it/contatti/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

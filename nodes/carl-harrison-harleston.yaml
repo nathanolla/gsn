@@ -1,0 +1,52 @@
+id: carl-harrison-harleston
+name: Carl Harrison Motorcycle Services
+city: Harleston
+state: ''
+country: GB
+lat: 52.202421
+lon: 0.946545
+geocode: city-centroid
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- mv-agusta
+- laverda
+- benelli
+- bimota
+- moto-morini
+functions:
+- service
+- repair
+- restoration
+- engine-rebuild
+- tuning
+- fabrication
+url: http://www.carlharrisonmotorcycles.co.uk/
+phone: 01379 852020
+address: 52 London Road, Harleston, Norfolk IP20 9BZ
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page offers service, repair, restoration and engine rebuilds for Italian
+    makes and names Moto Guzzi, classic and modern. It names no Guzzi model for its workshop:
+    http://www.carlharrisonmotorcycles.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page dates the workshop to 2001 and names Moto Guzzi among the makes it
+    knows well: http://www.carlharrisonmotorcycles.co.uk/aboutus.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The repairs page offers engine strip-downs and the reconditioning or remaking of
+    parts that can no longer be bought: http://www.carlharrisonmotorcycles.co.uk/repairs.html'
+- date: 2021-10-28
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member passes on a recommendation for this workshop from
+    Facebook: https://forum.motoguzziclub.co.uk/t/3528/28'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

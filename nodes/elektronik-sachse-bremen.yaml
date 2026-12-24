@@ -14,6 +14,7 @@ brands:
 functions:
 - mail-order
 - parts
+- ignition
 url: https://www.elektronik-sachse.de/
 phone: +49 5409 9069826
 observations:
@@ -34,8 +35,13 @@ observations:
   method: website
   fact: A notice says that the business is on holiday from 2026-12-23 to 2027-01-06; orders
     are possible but ship later (https://www.elektronik-sachse.de/shopsystem-3/en/).
+- date: 2026-12-24
+  method: website
+  fact: 'The Guzzi section has ignitions for Falcone and Lodola singles, for the V7 with Marelli
+    distributor, for V35 to V65 and Nevada, for machines with Bosch or Saprisa alternators,
+    and one that replaces the contacts in the distributor: https://www.elektronik-sachse.de/shopsystem-3/de/Digitale-Zuendsysteme/Moto-Guzzi/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Busestraße 26a, 28213 Bremen
 eras:

@@ -1,0 +1,37 @@
+id: sun-coast-cycle-sports-odessa
+name: Sun Coast Cycle Sports
+city: Odessa
+state: FL
+country: US
+lat: 28.186137
+lon: -82.59182
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- aprilia
+- bmw
+- ducati
+functions:
+- used original parts from dismantled motorcycles, by mail
+eras:
+- small-block
+- carc
+- v85
+url: https://suncoastcyclesports.com/moto-guzzi/
+phone: 813-774-8844
+address: 1900 Gunn Highway, Odessa, FL 33556
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'It dismantles salvage Moto Guzzis in Odessa and sells the parts one by one. Parts
+    listed today come from a Breva 750, a V7 Classic, a Breva 1100, a Griso 1200, a Stelvio
+    1200 and a V85 TT: https://suncoastcyclesports.com/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'Used-parts seller since 2008 that ships daily in the USA and abroad; address and
+    telephone from its own pages, copyright 2026: https://suncoastcyclesports.com/about-us/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

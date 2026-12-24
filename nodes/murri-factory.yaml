@@ -9,6 +9,7 @@ layer: independent
 capability:
 - full-service
 - heritage
+- performance
 brands:
 - moto-guzzi
 - ducati
@@ -16,6 +17,8 @@ brands:
 functions:
 - service
 - restoration
+- repair
+- tuning
 url: https://www.murrifactory.com/
 phone: +39 340 7079819
 observations:
@@ -48,7 +51,20 @@ observations:
   method: website
   fact: 'The contact page gives opening hours Mon-Fri 8:30-12:30 and 14:30-19:00, Saturday
     morning by appointment: https://www.murrifactory.com/contatti.htm'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page names tuning and special builds next to repair, service, rebuilding
+    of crashed motorcycles and restoration, with Moto Guzzi as the first of 3 specialities:
+    https://www.murrifactory.com/chisiamo.htm'
+- date: 2025-07-07
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider from Romagna looked for a mechanic for a T3, and the
+    answer was this workshop: https://forum.animaguzzista.com/viewtopic.php?t=60763'
+- date: 2025-06-22
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: another member pointed to this workshop in a thread about the
+    gearbox of a V85 TT: https://forum.animaguzzista.com/viewtopic.php?t=60824'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Via dell'Artigianato, 1/E, 44039 Tresignana loc. Formignana (FE)

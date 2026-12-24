@@ -1,0 +1,39 @@
+id: italienische-motorraeder-huber-st-marien
+name: Italienische Motorräder Wolfgang Huber
+city: St. Marien
+state: Oberösterreich
+country: AT
+lat: 48.15512
+lon: 14.2449
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- laverda
+functions:
+- service
+- repair
+- parts
+- sales
+url: https://italmotohuber.sta.io/
+phone: +43 7227 5807
+address: Neuhofner Straße 14, 4502 St. Marien
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The business profile that its own page links to: repair, service, fault finding,
+    trade and new and used parts for Italian motorcycles since 1992, by appointment. Its pictures
+    of motorcycles for sale show a Moto Guzzi California III (1991), a V65 Florida (1986)
+    and a V50 C (1982) (https://geminfo.app/a/italmotohuber.md).'
+- date: 2026-12-24
+  method: website
+  fact: The Austrian chamber of commerce register lists the business at this address and telephone,
+    with a trade licence for service and repair of motorcycles (https://firmen.wko.at/wolfgang-huber/ober%C3%B6sterreich/ec121ec0-903c-4374-9500-5e66e75a6ff5).
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi club in Kirchberg lists it among the Moto Guzzi dealers, workshops
+    and parts sources in Austria (http://www.guzzi.at/Pages/Links/links.htm).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

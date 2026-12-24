@@ -1,0 +1,31 @@
+id: stainless-cycle
+name: Stainless Cycle
+country: US
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- fasteners
+- mail-order
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+url: https://stainlesscycle.com/wordpress/product-category/motoguzzi/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Sells sorted and labelled stainless bolt kits for Guzzis: Eldorado and Ambassador;
+    850 T, T3, Convert, G5, 1000 SP and Le Mans; V35, V50, V65 and Breva 750; Daytona and
+    Centauro engines: https://stainlesscycle.com/wordpress/product-category/motoguzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'This Old Tractor names it among the suppliers that it supports (page copyright 2000-2026):
+    https://www.thisoldtractor.com/links.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

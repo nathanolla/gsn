@@ -1,0 +1,54 @@
+id: flying-tiger-motorcycles-st-louis
+name: Flying Tiger Motorcycles
+city: St. Louis
+state: MO
+country: US
+lat: 38.607982
+lon: -90.303069
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- honda
+- kawasaki
+- triumph
+- bsa
+- norton
+functions:
+- service and repair of late-model motorcycles, by appointment
+- vintage motorcycle service
+- carburetor tuning
+url: https://flyingtigermotorcycles.com/
+phone: 314-645-7425
+address: 3112 Ivanhoe Ave, St. Louis, MO 63139
+observations:
+- date: 2026-01-16
+  method: community-endorsement
+  fact: A rider on the Wildgoose Chase forum says that this shop is no Guzzi dealer but works
+    on vintage motorcycles, Moto Guzzi included, and calls the mechanics competent. https://wildguzzi.com/forum/index.php?topic=124565.0
+- date: 2026-12-24
+  method: website
+  fact: The home page is live with address, telephone and opening hours. It offers repair
+    of late-model motorcycles and in-house vintage work with carburetor tuning. For vintage
+    work it names Honda, Kawasaki, Triumph, BSA and Norton, not Moto Guzzi. https://flyingtigermotorcycles.com/
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s news section has 2 items on Moto Guzzis for a bourbon brand, a V7 and
+    a V9. The V7 item was opened: it has a title and a picture but no text on the work done.
+    https://flyingtigermotorcycles.com/blogs/news/rebel-yell-bourbon-moto-guzzi-v7'
+- date: 2026-01-17
+  method: community-endorsement
+  fact: The same Wildgoose Chase member reports that the shop did the second service on their
+    Moto Guzzi V7 850, at its former address in Maplewood. https://wildguzzi.com/forum/index.php?topic=124565.0
+- date: 2026-12-24
+  method: website
+  fact: The service page asks riders to book an appointment before they drop off a motorcycle.
+    https://flyingtigermotorcycles.com/pages/service-appointment-dropoff
+- date: 2026-12-24
+  method: website
+  fact: A news item of 2024-02-26 on the home page says that the shop moved from Maplewood
+    to 3112 Ivanhoe Ave. https://flyingtigermotorcycles.com/
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

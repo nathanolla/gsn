@@ -38,7 +38,19 @@ observations:
   method: website
   fact: 'The about page describes service, full restorations and custom builds, and a stock
     of new, used and NOS Guzzi parts. The site carries a 2026 copyright: https://www.motoguzziclassics.com/about.html'
+- date: 2015-10-08
+  method: community-endorsement
+  fact: 'A reporter of the German magazine Motorrad visited the workshop. A 1977 Le Mans was
+    under repair, a V7 Ambassador had been restored there with a new frame, wiring and big-bore
+    kit, and an Eldorado stood for sale: https://www.motorradonline.de/szene-motorsport/moto-guzzi-classics-in-kalifornien-der-guzzi-fluesterer/'
+- date: 2025-07-30
+  method: community-endorsement
+  fact: 'Wildguzzi forum: a rider who plans a long tour puts the shop on a list of the most
+    knowledgeable Guzzi workshops in the country: https://wildguzzi.com/forum/index.php?topic=123685.0'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 1831 Redondo Ave, Signal Hill, CA 90755
+eras:
+- loop-frame
+- tonti

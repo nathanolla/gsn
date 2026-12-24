@@ -1,0 +1,42 @@
+id: moto-differenza-hamburg
+name: Moto Differenza
+city: Hamburg
+state: ''
+country: DE
+lat: 53.565869
+lon: 9.910941
+layer: independent
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- mv-agusta
+functions:
+- service
+- restoration
+- tuning
+- dyno
+eras:
+- carc
+url: https://www.moto-differenza.de/
+phone: +49 40 6521036
+address: Bahrenfelder Chaussee 140, 22761 Hamburg
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Workshop specialised in Italian motorcycles, Moto Guzzi named in the headline, from
+    tyre change to complete restoration (https://www.moto-differenza.de/).
+- date: 2026-12-24
+  method: website
+  fact: The workshop page lists cylinder-head work, lathe and milling work, welding, vehicle
+    electronics and mapping on its own dynamometer (https://www.moto-differenza.de/werkstatt).
+- date: 2026-10-01
+  method: community-endorsement
+  fact: 'Post on guzzisti.de, in answer to a question about a workshop in Hamburg for the
+    big twins of the 1980s and 1990s: a rider has a Breva 1100 serviced there (https://www.guzzisti.de/forum/topic/20290-guzzi-werkstatt-in-hamburg/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

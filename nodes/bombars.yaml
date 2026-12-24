@@ -19,6 +19,8 @@ functions:
 - restoration
 - Guzzi engine, gearbox and rear drive rebuilds
 - cylinder and head machine work
+- Nikasil plating of Guzzi cylinders
+- starter and generator rebuilds
 url: https://www.bombarsbeemers.com/
 phone: (919) 491-4875
 observations:
@@ -47,8 +49,17 @@ observations:
   method: website
   fact: 'Its Moto Guzzi machine shop page offers engine, cylinder, gearbox and rear drive
     rebuilds, including 4- and 5-speed gearboxes: https://www.bombarsbeemers.com/copy-of-bmw'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi machine shop page gives a separate shop telephone, 910-660-8225, next
+    to 919-491-4875. It offers Nikasil plating for cylinders whose chrome peels, starter and
+    generator rebuilds, and gearbox rebuilds for 4 and 5 speeds, also for gearboxes sent by
+    mail. It names the Eldorado and the CX-100 Le Mans: https://www.bombarsbeemers.com/copy-of-bmw'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page takes all Moto Guzzi models from 1970 to the present: https://www.bombarsbeemers.com/service'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: 6427 Windmill Way UNIT C, Wilmington, NC 28405
 eras:

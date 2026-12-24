@@ -1,0 +1,49 @@
+id: altzschner-neukirchen-vluyn
+name: Altzschner GmbH
+city: Neukirchen-Vluyn
+state: ''
+country: DE
+lat: 51.431238
+lon: 6.545243
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- suzuki
+- zontes
+- fantic
+- kymco
+functions:
+- service
+- sales
+eras:
+- small-block
+- v85
+url: https://www.altzschner.de/
+phone: +49 2845 794016
+address: Pascalstr. 15, 47506 Neukirchen-Vluyn
+observations:
+- date: 2025-08-28
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: the shop gave up the Moto Guzzi contract but still takes Guzzis
+    for work outside warranty; the writer had a good inspection of his V7 there (https://www.guzzisti.de/forum/topic/16378-viele-h%C3%A4ndler-schmei%C3%9Fen-hin/).'
+- date: 2025-10-22
+  method: community-endorsement
+  fact: 'Post on guzzisti.de by another rider: the shop checked play in his rear wheel and
+    he plans more work there (https://www.guzzisti.de/forum/topic/18921-hinterrad-hat-leichtes-spiel-radlager-oder-kardan/).'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: the shop cured the weak rear brake of a V85 TT (https://www.guzzisti.de/forum/topic/20344-moin-moin-aus-osnabr%C3%BCck/).'
+- date: 2026-12-24
+  method: website
+  fact: Its business page on a marketplace gives address, telephone and opening hours, names
+    its dealer contracts (Suzuki, Zontes, Fantic, Kymco, not Moto Guzzi) and shows 75 notices
+    (https://www.kleinanzeigen.de/pro/altzschner-gmbh).
+- date: 2026-12-24
+  method: website
+  fact: https://www.altzschner.de/ answered 403 with a check against robots. This is no sign
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

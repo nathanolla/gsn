@@ -1,0 +1,52 @@
+id: niks-euro-bits-tangmere
+name: Nik's Euro Bits
+city: Tangmere, Chichester
+state: ''
+country: GB
+lat: 50.845204
+lon: -0.710691
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+- satellite
+brands:
+- moto-guzzi
+functions:
+- parts
+- used-parts
+- repair
+eras:
+- tonti
+url: https://www.ebay.com/str/nikseurobits
+phone: 07980 639289
+address: Unit 1B, Littlemead Business Centre, Tangmere Road, Tangmere, Chichester PO20 2EU
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The parts seller Gutsibits lists this workshop in its directory of Guzzi mechanics,
+    under its owner''s name: Italian motorcycles only, mainly Moto Guzzi, all kinds of mechanical
+    work. Address and telephone are from that entry: https://www.gutsibits.co.uk/pr/TheShed/mechanics.php'
+- date: 2026-09-02
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member repaired the alternator of a big twin with a brush
+    holder and brushes from this seller: https://forum.motoguzziclub.co.uk/t/24485/9'
+- date: 2026-08-15
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: another member names the eBay shop as one of the main sources
+    for classic Guzzi parts: https://forum.motoguzziclub.co.uk/t/24523/3'
+- date: 2026-03-16
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: the business itself says that its workshop is in Tangmere
+    near Chichester: https://forum.motoguzziclub.co.uk/t/23377/8'
+- date: 2024-10-29
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a third member rebuilt a Tonti gearbox with a used output
+    shaft, selector forks and speedometer drive from this seller: https://forum.motoguzziclub.co.uk/t/19237/26'
+- date: 2024-03-27
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a fourth member fitted rocker shafts from this seller to
+    an SP 1000: https://forum.motoguzziclub.co.uk/t/17764/1'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

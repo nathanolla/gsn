@@ -9,12 +9,14 @@ layer: independent
 capability:
 - performance
 - depot
+- heritage
 brands:
 - moto-guzzi
 functions:
 - parts
 - service
 - mail-order
+- restoration
 url: https://gpiu.de/
 phone: +49 7255 397449
 observations:
@@ -36,8 +38,16 @@ observations:
   fact: The page footer gives Wittumstr. 18, access via Brühler Str. 49-1, 76707 Hambrücken,
     and telephone 07255 397449. Not on the maker's list; the site says it is not an official
     Piaggio site.
+- date: 2021-09-25
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2021-09-25: named as the specialist for the small models, in a
+    thread about a V50 Monza (https://www.guzzisti.de/forum/topic/7133-kaufberatung-v50-monza/)'
+- date: 2023-05-23
+  method: community-endorsement
+  fact: 'guzzisti.de forum, 2023-05-23: named as specialised in the small Guzzis, in a thread
+    about a V65 (https://www.guzzisti.de/forum/topic/11034-v65-l%C3%A4uft-nur-auf-einem-zylinder/)'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Wittumstr. 18 (access via Brühler Str. 49-1), 76707 Hambrücken
 eras:

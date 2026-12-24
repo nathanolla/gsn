@@ -1,0 +1,43 @@
+id: kradmeile-rodenberg
+name: Kradmeile Motorradtechnik
+city: Rodenberg
+state: ''
+country: DE
+lat: 52.310583
+lon: 9.366631
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- benelli
+- aprilia
+- moto-morini
+- mv-agusta
+- gilera
+functions:
+- service
+- restoration
+- parts
+url: https://www.kradmeile.de/
+phone: +49 5723 9083618
+address: Hans-Sachs-Straße 7b, 31552 Rodenberg
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Master workshop for Italian motorcycles that names itself a service point for Moto
+    Guzzi, among other makes; copyright 2026 and a Christmas notice (https://www.kradmeile.de/).
+- date: 2026-12-24
+  method: website
+  fact: The classics page offers service, repair and parts for old Italian motorcycles, Moto
+    Guzzi named, and shows the restoration of a Moto Guzzi Cardellino 73 (https://www.kradmeile.de/oldtimerservice).
+- date: 2023-11-02
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: a rider from Hanover had a motorcycle in the workshop at that
+    time and reported a good first impression. The post names no model; the rider''s forum
+    profile lists a V7 III (https://www.guzzisti.de/forum/topic/12199-empfehlungen-f%C3%BCr-guzzi-werkstatt-s%C3%BCdliches-niedersachsen-hildesheim/).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

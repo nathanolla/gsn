@@ -1,0 +1,44 @@
+id: galvanone-moto-somma-lombardo
+name: Galvanone Moto
+city: Somma Lombardo
+state: ''
+country: IT
+lat: 45.694601
+lon: 8.70113
+layer: independent
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+functions:
+- service
+- restoration
+- parts
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.motogalvanone.it/
+phone: 0331 256167
+address: Via Giuseppe Mazzini 83, 21019 Somma Lombardo (VA)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page is about Moto Guzzi only: repair, service and restoration of
+    Guzzi from the 1970s to today, with collection and return of the motorcycle. It gives
+    the address, telephone and opening hours: https://www.motogalvanone.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page invites work on V35, V50, V65, Le Mans, California, Daytona, Griso,
+    Breva, Norge and V85 TT. It says the family began in 1959 as a Moto Guzzi dealer and now
+    runs only the workshop: https://www.motogalvanone.it/'
+- date: 2024-04-21
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider from the area names the shop in Somma Lombardo as one
+    that also knows old Guzzi: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=50'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

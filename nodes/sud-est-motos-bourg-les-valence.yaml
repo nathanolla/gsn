@@ -29,7 +29,13 @@ observations:
     Piaggio, Vespa and Gilera. Its workshop page (https://piaggio-valence.fr/atelier) names
     Moto Guzzi and offers servicing and all types of repair. Address and telephone match the
     maker's entry.
+- date: 2025-10-29
+  method: community-endorsement
+  fact: 'A Bellagio owner reports 2 services and a warranty repair of a leaking final drive,
+    all done well: https://forum.guzzi-passion.com/viewtopic.php?p=439258'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Rue Antoine de Lavoisier, 26500 Bourg-lès-Valence
+eras:
+- carc

@@ -9,6 +9,7 @@ layer: independent
 capability:
 - full-service
 - depot
+- heritage
 brands:
 - moto-guzzi
 - triumph
@@ -17,6 +18,8 @@ functions:
 - service
 - parts
 - sales
+- repair
+- restoration
 url: https://tlm.nl/
 phone: +31 24 371 1111
 observations:
@@ -49,7 +52,20 @@ observations:
   method: official-locator
   fact: Not on the maker's dealer list for the Netherlands; this fits its own description
     as independent (https://www.motoguzzi.com/nl_NL/dealer-locator/).
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the workshop is fully equipped for Moto Guzzi models from
+    the 1970s until now: https://tlm.nl/service-onderhoud/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Guzzi service page runs from small services to repair, tuning, overhaul and restoration:
+    https://tlm.nl/moto-guzzi-onderhoud/'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Lagelandseweg 66, 6545 CG Nijmegen
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc

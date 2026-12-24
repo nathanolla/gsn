@@ -1,0 +1,44 @@
+id: primo-moretti-macerata
+name: Officina Primo Moretti
+city: Macerata
+state: ''
+country: IT
+lat: 43.152978
+lon: 13.150882
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+eras:
+- small-block
+url: ''
+phone: ''
+observations:
+- date: 2025-01-09
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: the owner of a GTS 500 of 1936 was sent to this workshop in
+    Macerata. On 2025-02-07 he reports its answer: it now works on motorcycles from after
+    the 1970s, not on ones as old as his: https://forum.animaguzzista.com/viewtopic.php?t=60596'
+- date: 2022-11-18
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a regular customer thanks the workshop in public for its work
+    on his Guzzi and says that it has worked with Guzzi since 1922: https://forum.animaguzzista.com/viewtopic.php?t=59999'
+- date: 2022-11-24
+  method: community-endorsement
+  fact: 'Same thread: a second customer, from the province of Ancona, reports a Nevada that
+    was repaired there after a small accident, many years before the post: https://forum.animaguzzista.com/viewtopic.php?t=59999&start=20'
+- date: 2022-11-18
+  method: community-endorsement
+  fact: 'Same thread: the official Moto Guzzi dealership ended in 2013; the workshop went
+    on: https://forum.animaguzzista.com/viewtopic.php?t=59999'
+- date: 2014-05-13
+  method: community-endorsement
+  fact: 'Magazine-style article on the Anima Guzzista site about the shop and its racing history,
+    from the time when it was still a dealer: https://www.animaguzzista.com/2014/05/13/primo-moretti/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

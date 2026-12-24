@@ -1,0 +1,36 @@
+id: ducatispares-nz
+name: Ducatispares.co.nz
+country: NZ
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- ktm
+functions:
+- parts
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+url: https://www.ducatispares.co.nz/
+phone: +64 21 642 130
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The web shop''s own search for Guzzi reports 157 results, but not all are Guzzi parts.
+    Listed: a sump gasket for V7 700, V7 Sport, 850 GT and 850 T, a gearbox spring, a fuel
+    pressure regulator for V11, Centauro and 1100 Sport, and filters for Nevada, Breva, Griso
+    and V85 TT. https://www.ducatispares.co.nz/search?q=guzzi'
+- date: 2026-12-24
+  method: website
+  fact: The shop sells European motorcycle parts online and ships in New Zealand; the telephone
+    is in the page footer. https://www.ducatispares.co.nz/
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

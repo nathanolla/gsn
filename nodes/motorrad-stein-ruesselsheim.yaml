@@ -28,7 +28,13 @@ observations:
   fact: The home page calls the shop a contract dealer for Suzuki, Aprilia, Moto Guzzi and
     Kymco, with posts of December 2026 (https://motorradstein.com/). The services page names
     maintenance, accident repair and spare parts (https://motorradstein.com/leistungen/).
+- date: 2022-09-29
+  method: community-endorsement
+  fact: 'Post on guzzisti.de: an owner had his Mille GT in this workshop and was content with
+    work and price (https://www.guzzisti.de/forum/topic/8885-werkstatt-rheinmain/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Kupferstraße 4, 65428 Rüsselsheim am Main
+eras:
+- tonti

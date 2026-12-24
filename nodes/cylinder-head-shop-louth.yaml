@@ -1,0 +1,36 @@
+id: cylinder-head-shop-louth
+name: The Cylinder Head Shop
+city: North Somercotes (Louth)
+state: ''
+country: GB
+lat: 53.442693
+lon: 0.14817
+geocode: city-centroid
+layer: independent
+capability:
+- performance
+brands:
+- moto-guzzi
+functions:
+- cylinder-heads
+- valve-seats
+eras:
+- tonti
+url: https://cylinderheadshop.com/
+phone: +44 1507 357194
+address: The Old Mill House, Willerton Road, North Somercotes, Louth LN11 7NH
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Its page publishes a customer letter about heads for a Le Mans 3. Call before you
+    send parts: https://cylinderheadshop.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'Address and telephone: https://cylinderheadshop.com/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'Also in the parts list of the fan portal guzzifan.ch (undated page, copyright 2015-2026):
+    https://www.guzzifan.ch/guzzi-oldtimer-klassiker-ersatzteile-restauration-und-service-f%C3%BCr-modelle-bis-1993'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

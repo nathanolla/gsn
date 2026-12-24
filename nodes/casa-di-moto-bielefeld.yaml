@@ -15,6 +15,10 @@ brands:
 functions:
 - service
 - parts
+- restoration
+- engine-rebuild
+- instrument-repair
+- suspension-service
 url: https://www.casadimoto.com/
 phone: 0521-402030
 observations:
@@ -39,7 +43,15 @@ observations:
 - date: 2026-12-24
   method: official-locator
   fact: Not on the maker's list for Germany of 2026-12-24. Our entry does not call it a dealer.
+- date: 2026-12-24
+  method: website
+  fact: The engine page says that the shop overhauls engines sent in alone or in the motorcycle,
+    and keeps an archive of documents and special tools for older engines (https://www.casadimoto.com/leistungen/motorrevisionen-instandsetzungen).
+- date: 2026-12-24
+  method: website
+  fact: The home page also lists cylinder-head work, repair of speedometers and rev counters,
+    fork and damper service, and its own manufacture of parts that are no longer sold (https://www.casadimoto.com/).
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Gütersloher Str. 339, 33649 Bielefeld

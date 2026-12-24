@@ -1,0 +1,54 @@
+id: v2-parts-ringsted
+name: V2 Parts
+city: Ringsted
+state: ''
+country: DK
+lat: 55.397762
+lon: 11.88839
+layer: independent
+capability:
+- depot
+- satellite
+- performance
+brands:
+- moto-guzzi
+functions:
+- mail-order parts
+- parts
+- repair
+- tuning
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+url: https://www.v2parts.dk/
+phone: +45 50 53 39 75
+address: Farendløsevej 53B, 4100 Ringsted
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page says that the shop sells spare parts for Moto Guzzi and also does repairs
+    and tuning on Moto Guzzi motorcycles. The catalogue has groups for carburettors, gearbox
+    and clutch, and joint and final drive: https://www.v2parts.dk/en/'
+- date: 2026-12-24
+  method: website
+  fact: 'The engine parts page names parts for V7 700, V7 Special and V7 850 GT, for V7 Sport,
+    850 T3 and Le Mans, for V35, V50, V65 and Nevada, and for Daytona, Centauro and V11. It
+    also has big bore cylinder kits: https://www.v2parts.dk/en/engine-parts'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the shop address Farendløsevej 53B, 4100 Ringsted, the telephone
+    and opening hours Monday to Friday 09:00 to 18:00: https://www.v2parts.dk/en/contact-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The link page of the club Moto Guzzi Mjøsa (Norway) lists the shop among the web
+    shops for parts and says that it was called Guzziparts before: https://guzzimjosa.com/lenker/'
+- date: 2026-12-24
+  method: website
+  fact: 'The engine parts page also names parts for Griso, Norge, Breva 1100 and 1200 Sport:
+    https://www.v2parts.dk/en/engine-parts'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

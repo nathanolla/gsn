@@ -1,0 +1,39 @@
+id: reboot-guzzi-spares
+name: Reboot Guzzi Spares
+city: La Forêt-sur-Sèvre
+state: ''
+country: FR
+lat: 46.703939
+lon: -0.655233
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+- small-block
+- spine-frame
+url: https://rebootspares.com/
+phone: 05 49 74 19 80
+address: La Boucherie, La Ronde, 79380 La Forêt-sur-Sèvre
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Its page is live: a breaker that deals only in Moto Guzzi and ships used parts worldwide;
+    visitors should telephone first: https://rebootspares.com/ and https://rebootspares.com/contact.html'
+- date: 2025-10-07
+  method: community-endorsement
+  fact: 'A forum member still points a California Vintage owner here for parts: https://www.forumguzzi.fr/viewtopic.php?p=209292'
+- date: 2025-10-25
+  method: community-endorsement
+  fact: 'Call before you order: a forum post doubts that the shop still sends parts. https://www.forumguzzi.fr/viewtopic.php?p=209825'
+- date: 2026-10-15
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of parts addresses, version of 2026-10-15, still has it: https://www.forumguzzi.fr/viewtopic.php?t=73'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

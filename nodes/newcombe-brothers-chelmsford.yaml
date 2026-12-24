@@ -1,0 +1,45 @@
+id: newcombe-brothers-chelmsford
+name: Newcombe Brothers Motorcycles
+city: Chelmsford
+state: ''
+country: GB
+lat: 51.738832
+lon: 0.473963
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- royal-enfield
+- benelli
+- peugeot
+- lambretta
+functions:
+- service
+- repair
+- sales
+eras:
+- carc
+url: https://www.newcombes.co.uk/
+phone: 01245 352635
+address: New Street, Chelmsford, Essex CM1 1PP
+observations:
+- date: 2024-11-13
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: a member had a Stelvio serviced there in 2024, with new
+    fork seals and brake discs: https://forum.motoguzziclub.co.uk/t/19523/18'
+- date: 2025-10-03
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: another member asked at the shop, and it was glad to take
+    on the service of a V7 III. The thread also says it was a Guzzi dealer before: https://forum.motoguzziclub.co.uk/t/22195'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live. Its workshop does service, MOT and repair for most makes.
+    It does not name Moto Guzzi for the workshop: https://www.newcombes.co.uk/about-us.aspx'
+- date: 2026-12-24
+  method: website
+  fact: 'The UK trade register shows Newcombe Bros. Motorcycles Ltd as active at New Street,
+    with last accounts made up to 31 January 2026: https://find-and-update.company-information.service.gov.uk/company/02881568'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

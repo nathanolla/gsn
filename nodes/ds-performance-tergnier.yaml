@@ -1,0 +1,42 @@
+id: ds-performance-tergnier
+name: DS Performance
+city: Tergnier
+state: ''
+country: FR
+lat: 49.655673
+lon: 3.298926
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- repair
+- diagnostics
+eras:
+- carc
+url: ''
+phone: 09 54 92 41 20
+address: 54 Bd Gustave Grégoire, 02700 Tergnier
+observations:
+- date: 2023-11-17
+  method: community-endorsement
+  fact: 'A forumGUZZI.fr member left a Norge 8V here and recommends the shop. They say it
+    knows Guzzis well, has the diagnostic software and specialises in Ducati: https://www.forumguzzi.fr/viewtopic.php?p=200288'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, version of 16 October
+    2026, names it under Aisne (02): https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The web address on the forum list (a Google business page) answers 404. This is not
+    proof of closing: https://ds-performance-motorcycle-repair-shop.business.site/'
+- date: 2026-12-24
+  method: website
+  fact: 'The French trade register shows an open motorcycle trade and repair business at this
+    address since 2010; it does not give the name DS Performance: https://recherche-entreprises.api.gouv.fr/search?q=518726567'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

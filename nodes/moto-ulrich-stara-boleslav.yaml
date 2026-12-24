@@ -1,0 +1,44 @@
+id: moto-ulrich-stara-boleslav
+name: Moto Ulrich
+city: Brandýs nad Labem-Stará Boleslav
+state: ''
+country: CZ
+lat: 50.201682
+lon: 14.683095
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- voge
+- bmw
+- honda
+- kawasaki
+- suzuki
+- yamaha
+functions:
+- service
+- repair
+- parts
+- diagnostics
+- tyres
+url: https://www.moto-ulrich.cz/
+phone: +420 326 911 703
+address: Erbenova 969, 250 02 Brandýs nad Labem-Stará Boleslav
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the marques for service outside warranty.
+    The work goes from tyres and diagnosis with a Texa tool to general engine overhaul: https://www.moto-ulrich.cz/servis-moto-ulrich'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page repeats Moto Guzzi service, gives address and telephone, says that
+    the firm exists since 1993, and has a current notice: closed from 2026-12-24 to 2027-01-10:
+    https://www.moto-ulrich.cz/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

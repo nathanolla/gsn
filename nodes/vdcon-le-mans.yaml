@@ -1,0 +1,23 @@
+id: vdcon-le-mans
+name: Moto Guzzi 850 Le Mans (vdcon.nl)
+country: NL
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- magazine-articles
+- manuals
+eras:
+- tonti
+url: https://www.vdcon.nl/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Non-commercial site on the 850 Le Mans and its successors, with about 250 magazine
+    articles in English, German and Dutch, and manuals: https://www.vdcon.nl/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

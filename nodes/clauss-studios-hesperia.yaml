@@ -1,0 +1,40 @@
+id: clauss-studios-hesperia
+name: Clauss Studios
+city: Hesperia
+state: CA
+country: US
+lat: 34.421666
+lon: -117.303597
+geocode: city-centroid
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- ducati
+- bmw
+- honda
+functions:
+- reproduction-parts
+- rubber-parts
+- mail-order
+eras:
+- loop-frame
+- tonti
+- small-block
+- carc
+url: https://www.claussstudios.com/store/c29/Moto_Guzzi.html
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Moulds rubber parts for old motorcycles. The Guzzi page has peg and shift rubbers,
+    tank mounts and air-box boots for V700, Ambassador and Eldorado, and parts for 850 T,
+    T3, 750 S and V7 Sport: https://www.claussstudios.com/store/c29/Moto_Guzzi.html'
+- date: 2026-12-24
+  method: website
+  fact: 'In business since 1991, with its own shop in California: https://www.claussstudios.com/about.html.
+    Postal address and hours: https://www.claussstudios.com/contact-us.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

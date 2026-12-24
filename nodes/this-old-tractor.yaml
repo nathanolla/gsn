@@ -1,0 +1,35 @@
+id: this-old-tractor
+name: This Old Tractor
+country: US
+layer: knowledge
+capability:
+- knowledge
+brands:
+- moto-guzzi
+functions:
+- wiring-harnesses
+- technical-information
+- wiring-diagrams
+- manuals
+- mail-order
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- v85
+- v100-pads
+url: https://www.thisoldtractor.com/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Makes wiring harnesses for Guzzi singles, for V700 to 850 California Police, V7 Sport
+    to California III and 1000 S, V35 to Nevada, Sport 1100, V85 TT and V100: https://www.thisoldtractor.com/for_sale_wiring_harness.html'
+- date: 2026-12-24
+  method: website
+  fact: 'Hosts a large free library on old Guzzis, with colour wiring diagrams and the archives
+    of older Guzzi sites; copyright 2000-2026: https://www.thisoldtractor.com/links.html'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,35 @@
+id: works-engineering-brooklyn
+name: Works Engineering
+city: Brooklyn
+state: NY
+country: US
+lat: 40.726499
+lon: -73.955235
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- bmw
+- norton
+- triumph
+- bsa
+- ducati
+functions:
+- service
+- vintage racing
+url: https://www.worksengineering.com/
+phone: (718) 599-1936
+address: 32 Clifford Place, Brooklyn, NY 11222
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page lists Moto Guzzi first among the makes that it works on. It specializes
+    in older motorcycles, services new ones too, and knows vintage and sidecar racing. In
+    business since 1999, footer year 2026: https://www.worksengineering.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the telephone and the same address: https://www.worksengineering.com/contact-us'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

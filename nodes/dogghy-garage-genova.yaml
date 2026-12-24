@@ -17,6 +17,7 @@ brands:
 functions:
 - service
 - parts
+- restoration
 url: https://www.dogghygarage.it/
 phone: 010 6457393
 observations:
@@ -29,7 +30,21 @@ observations:
     an authorised service point for the Piaggio group marques. It offers servicing, restoration,
     control unit mapping and parts for older Guzzi, and is the seat of the Moto Guzzi Club
     Genova. Address and telephone match the maker's list.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has a page of its own for the restoration of old Moto Guzzi: engine, bodywork,
+    electrics, brakes and suspension: https://www.dogghygarage.it/it/15-restauri'
+- date: 2026-12-24
+  method: website
+  fact: 'Its web shop has a section of parts for older Guzzi, with cylinders, clutches, valves
+    and guides and carburetor parts: https://www.dogghygarage.it/it/'
+- date: 2019-01-29
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider whose Norge broke down in Genova had it recovered and
+    repaired here: https://forum.animaguzzista.com/viewtopic.php?t=58243'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Via Bobbio 214R, 16137 Genova (GE)
+eras:
+- carc

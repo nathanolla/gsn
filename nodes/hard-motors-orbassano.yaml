@@ -1,0 +1,37 @@
+id: hard-motors-orbassano
+name: Hard-Motors
+city: Orbassano
+state: ''
+country: IT
+lat: 45.011167
+lon: 7.530409
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+functions:
+- service
+- restoration
+eras:
+- tonti
+- small-block
+url: https://www.hard-motors.it/
+phone: ''
+address: Strada Rivalta 36, 10043 Orbassano (TO)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop shows motorcycles that went through its workshop, among them a Moto Guzzi
+    Le Mans, a V65, an SP III and other Guzzi: https://www.hard-motors.it/motociclette/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its services page lists overhauls and restoration and carries Guzzi in its title;
+    the address is on https://www.hard-motors.it/dove/ : https://www.hard-motors.it/servizi/'
+- date: 2025-05-16
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider passes on good reports of this workshop, which also
+    prepares racing motorcycles, to somebody who looks for a Guzzi mechanic in Piemonte: https://forum.animaguzzista.com/viewtopic.php?t=60763'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

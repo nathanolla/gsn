@@ -1,0 +1,36 @@
+id: tt-motorraeder-hankensbuettel
+name: TT-Motorräder
+city: Hankensbüttel
+state: ''
+country: DE
+lat: 52.711002
+lon: 10.625388
+layer: independent
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kymco
+- qj-motor
+functions:
+- service
+- engine-rebuild
+- gearbox-revision
+- parts
+url: https://tt-motorraeder.de/
+phone: +49 5832 99055
+address: Emmer Dorfstraße 62, 29386 Hankensbüttel
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Its Moto Guzzi workshop page names inspection, repair, engine and gearbox overhaul,
+    original parts, and fitting of parts from Stein-Dinse. It says that it was an official
+    Moto Guzzi dealer from 2014 to 2024 (https://tt-motorraeder.de/werkstatt/moto-guzzi/index.html).
+- date: 2026-12-24
+  method: website
+  fact: Address and telephone stand on every page. Another page of the site speaks of a sale
+    that started on 2026-01-20, so the site is kept up (https://tt-motorraeder.de/unser-geschaeft/classic--antik/index.html).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

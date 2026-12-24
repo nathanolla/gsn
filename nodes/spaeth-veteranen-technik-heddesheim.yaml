@@ -1,0 +1,35 @@
+id: spaeth-veteranen-technik-heddesheim
+name: Späth Veteranen Technik
+city: Heddesheim
+state: ''
+country: DE
+lat: 49.511186
+lon: 8.63427
+layer: independent
+capability:
+- depot
+- heritage
+brands:
+- moto-guzzi
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+url: https://www.kleinanzeigen.de/pro/spaeth-veteranen-technik
+phone: +49 6203 43810
+address: Lanzstraße 3, 68542 Heddesheim
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Its own business page on a marketplace says that it has traded in Moto Guzzi parts
+    for over 30 years and sells original used parts. It gives address, telephone and opening
+    hours, Monday to Friday (https://www.kleinanzeigen.de/pro/spaeth-veteranen-technik).
+- date: 2026-12-24
+  method: website
+  fact: '49 notices were online, the newest of 2026-12-22: a T5 gearbox, Le Mans III cylinders,
+    T3 California and SP parts, footboards for the Tonti frame, a V7 swinging arm for a drum
+    brake. Many can be posted (same page).'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

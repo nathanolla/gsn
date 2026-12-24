@@ -1,0 +1,44 @@
+id: iron-horse-werks-dade-city
+name: Iron Horse Werks
+city: Dade City
+state: FL
+country: US
+lat: 28.364725
+lon: -82.195918
+geocode: city-centroid
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- triumph
+- bsa
+- norton
+- bmw
+functions:
+- repair and restoration of vintage European motorcycles
+- parts for vintage motorcycles
+url: http://ironhorse.net/
+phone: (352) 567-6000
+address: 17639 Spring Valley Rd, Dade City, FL 33523
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it repairs and restores European motorcycles and gives parts and
+    service for vintage makes, Moto Guzzi among them; Dade City, FL 33523: http://ironhorse.net/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'The Moto Guzzi National Owners Club lists it under dealers, parts and restoration,
+    for Guzzi parts and service. The list has no date of its own; read today: https://www.mgnoc.com/links.html'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'A technical site for loop-frame Guzzis lists it for Guzzi parts and service among
+    the suppliers that its author supports. Undated entry, read today: https://thisoldtractor.com/links.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own pages that were read give only the town. Street and telephone come
+    from a directory listing, which shows opening hours Tuesday to Saturday. Call before you
+    ride there: https://startpage.mapquest.com/us/florida/ironhorse-werks-44081040'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: unverified

@@ -1,0 +1,42 @@
+id: streffords-worcester
+name: Streffords Motorcycles
+city: Worcester
+state: ''
+country: GB
+lat: 52.20865
+lon: -2.224255
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- zontes
+- gpx
+- peugeot
+functions:
+- service
+- repair
+eras:
+- tonti
+url: https://www.streffords.net/
+phone: 01905 25333
+address: Units 10-12 Bromsgrove Street, Worcester WR3 8AR
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The page is live and gives address, telephone and workshop hours (Monday to Saturday,
+    no Saturday in winter). It sells Zontes, GPX and Peugeot and does not name Moto Guzzi.
+    Its garage page describes work on cars and light commercial vehicles: https://www.streffords.net/contact-us.html
+    and https://www.streffords.net/garage-services.html'
+- date: 2026-03-06
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: asked for a vintage Guzzi expert for a 1977 Le Mans, a
+    member names this shop for its Guzzi knowledge: https://forum.motoguzziclub.co.uk/t/23307/3'
+- date: 2025-07-31
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum: another member had the fuel injection hoses and pressure
+    regulator of a California 1100i replaced there, by a Guzzi-trained technician from its
+    time as a Guzzi dealer: https://forum.motoguzziclub.co.uk/t/19596/42'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -30,7 +30,14 @@ observations:
   method: website
   fact: Own workshop for service, repair, conversions, tyres and inspection preparation, with
     replacement vehicles for customers (https://www.mueller-2rad.ch/motorrader/werkstatt/).
+- date: 2026-12-24
+  method: website
+  fact: 'The conversions page shows 2 Moto Guzzi built in the shop''s style: a V9 Bobber with
+    a shortened tail and other exhaust, and a V7 Stone with other wheels, instruments and
+    handlebar (https://www.mueller-2rad.ch/motorrader/umbauten/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Grünmattstrasse 6, 6032 Emmen
+eras:
+- small-block

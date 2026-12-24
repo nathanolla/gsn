@@ -1,0 +1,38 @@
+id: 344cc-haasdonk
+name: 344cc
+city: Haasdonk
+state: ''
+country: BE
+lat: 51.180809
+lon: 4.238773
+layer: independent
+capability:
+- heritage
+brands:
+- moto-guzzi
+- ducati
+- moto-morini
+- honda
+- bmw
+functions:
+- repair
+- restoration
+url: https://www.344cc.be/
+phone: +32 469 13 95 39
+address: Perstraat 5, 9120 Haasdonk
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The services page names the Moto Guzzi V7 family among the motorcycles that it restores.
+    It also overhauls engines, gearboxes and forks of classics, cleans carburetors by ultrasound
+    and welds aluminium. Open by appointment only: https://www.344cc.be/services'
+- date: 2026-12-24
+  method: website
+  fact: 'The VAT number on the shop''s page is valid in the EU register VIES, at the same
+    street address: https://ec.europa.eu/taxation_customs/vies/'
+- date: 2026-12-24
+  method: website
+  fact: 'Visits are by appointment only, so call first: https://www.344cc.be/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

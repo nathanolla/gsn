@@ -38,7 +38,29 @@ observations:
   fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: MOTOR BIKE DI MAFFEZZINI
     ERCOLE, VIA VOLTA 249, 20030 SENAGO, code IT225D, listed for service only, same telephone
     as ours (https://www.motoguzzi.com/ dealer locator).'
+- date: 2024-05-15
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a long-time customer describes a family workshop with decades
+    of Guzzi work: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=75'
+- date: 2024-05-16
+  method: community-endorsement
+  fact: 'Same thread: a second customer confirms it and travels 100 km to get there: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=75'
+- date: 2025-06-06
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a rider who had asked for throttle and idle set-up on a California
+    1100 with injection reports that the shop solved the problem on the spot: https://forum.animaguzzista.com/viewtopic.php?t=60763'
+- date: 2026-11-17
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a member recommends the workshop in Senago to the owner of
+    a V35 Imola of 1982 who starts a restoration: https://forum.animaguzzista.com/viewtopic.php?t=61342'
+- date: 2024-05-17
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a former customer from the area had his V35 C looked after
+    there and was content: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=80'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Via Volta 249, 20030 Senago (MI)
+eras:
+- tonti
+- small-block

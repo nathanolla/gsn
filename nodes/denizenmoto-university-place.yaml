@@ -1,0 +1,55 @@
+id: denizenmoto-university-place
+name: DenizenMoto
+city: University Place
+state: WA
+country: US
+lat: 47.225817
+lon: -122.537132
+geocode: city-centroid
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- laverda
+- bmw
+- bimota
+- suzuki
+functions:
+- maintenance
+- valve service
+- clutch
+- drive shaft
+- forks and suspension
+- carburetor rebuild and tuning
+url: https://www.denizenmoto.com/
+phone: ''
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The about page names Moto Guzzi among the makes it services. It says the mechanic
+    is Guzzi-trained and worked 17 years at Moto International, the closed Seattle dealer:
+    https://www.denizenmoto.com/about.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The site offers valve, clutch, drive shaft, fork and tire work, and carburetor rebuilds:
+    https://www.denizenmoto.com/specialized.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The site gives a mailing address in University Place, but no workshop address and
+    no telephone. The pin marks the town only. Arrange a place and a time before you travel:
+    https://www.denizenmoto.com/'
+- date: 2026-03-23
+  method: community-endorsement
+  fact: 'Wildguzzi forum: a Stelvio owner in western Washington looks for a Guzzi mechanic.
+    Several members recommend this one, and 1 gives the link to the shop''s site. On 2026-03-27
+    the owner adds that the booking links on the site did not work: https://wildguzzi.com/forum/index.php?topic=124923.0'
+- date: 2026-04-07
+  method: community-endorsement
+  fact: 'Wildguzzi forum: the same owner of a 2009 Stelvio reports that the mechanic replied
+    and advised removal of an add-on fuel module. That cured the jerky throttle: https://wildguzzi.com/forum/index.php?topic=124997.0'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

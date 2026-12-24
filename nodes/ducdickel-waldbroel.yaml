@@ -33,7 +33,13 @@ observations:
   fact: https://www.ducdickel.de/werkstatt names Moto Guzzi among the marques for maintenance,
     repair, conversions and tuning, with dyno work and original parts. The home page shows
     Moto Guzzi service. Same address and telephone as the maker's list.
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Sale notice on guzzisti.de: the service list of a 2005 Griso 1100 shows an inspection
+    at DucDickel at 73,663 km (https://www.guzzisti.de/forum/topic/20121-griso-1100-bj-2005/).'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Brölbahnstraße 26-30, 51545 Waldbröl
+eras:
+- carc

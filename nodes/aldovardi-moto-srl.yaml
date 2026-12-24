@@ -8,12 +8,15 @@ lon: 10.143637
 layer: independent
 capability:
 - full-service
+- heritage
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
 - parts
+- restoration
+- used-parts
 url: https://www.aldovardimoto.com/
 phone: 0585 488544
 observations:
@@ -37,7 +40,24 @@ observations:
     Kymco and Voge: https://www.aldovardimoto.com/chi-siamo . Its home page advertises new
     Moto Guzzi models, an online shop with Guzzi parts, servicing, and restoration of vintage
     motorcycles: https://www.aldovardimoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'A page of its own describes full restoration of vintage motorcycles: complete strip-down,
+    period or remade parts, and preparation for the historic register of the Italian federation
+    FMI. The page names no make: https://www.aldovardimoto.com/restauro-e-riparazioni-moto-d-epoca'
+- date: 2026-12-24
+  method: website
+  fact: 'The online shop has separate sections for new and for used Moto Guzzi parts: https://www.aldovardimoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The online shop also sells vintage parts, with filters for carburettors, forks, hubs,
+    exhausts and tanks. The first items shown are of other makes (Gilera, Mondial, Ducati):
+    https://www.aldovardimoto.com/ricambi-d-epoca'
+- date: 2025-08-20
+  method: community-endorsement
+  fact: 'Anima Guzzista forum: a member recommends the shop to a V100 owner who looks for
+    a Guzzi workshop in Tuscany, as reliable but not the cheapest: https://forum.animaguzzista.com/viewtopic.php?t=60892'
 last_verified: 2026-12-24
-verified_by: gsn-refresh-2026-12
+verified_by: gsn-specialists-2026-12
 status: active
 address: Via Venturini 5, 54100 Massa (MS)

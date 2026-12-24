@@ -1,0 +1,52 @@
+id: descartes-bike
+name: Descartes Bike
+city: Descartes
+state: ''
+country: FR
+lat: 46.983732
+lon: 0.681178
+layer: independent
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+functions:
+- service
+- repair
+eras:
+- carc
+- v85
+url: ''
+phone: 02 47 92 14 50
+address: 62 bis Avenue François Mitterrand, 37160 Descartes
+observations:
+- date: 2026-10-18
+  method: community-endorsement
+  fact: 'A V85 TT owner says the workshop found an electrical fault (clutch switch) in minutes
+    after a dealer had not: https://forum.guzzi-passion.com/viewtopic.php?p=453575'
+- date: 2026-01-20
+  method: community-endorsement
+  fact: 'A rider recommends the workshop to a buyer of a Breva 1100 that had its 60,000 km
+    service there: https://forum.guzzi-passion.com/viewtopic.php?p=442820'
+- date: 2024-04-17
+  method: community-endorsement
+  fact: 'A Bellagio owner describes the oils the workshop uses at its services: https://forum.guzzi-passion.com/viewtopic.php?p=401783'
+- date: 2021-05-22
+  method: community-endorsement
+  fact: 'A Stelvio owner reports that the workshop replaced the valve train under warranty:
+    https://www.forumguzzi.fr/viewtopic.php?p=184039'
+- date: 2021-01-23
+  method: community-endorsement
+  fact: 'A California owner left the motorcycle there for a week for several age-related repairs:
+    https://www.forumguzzi.fr/viewtopic.php?p=179586'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list, version of 2026-10-16, has it as a former Guzzi dealer: https://www.forumguzzi.fr/viewtopic.php?t=508'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows Descartes Bike as active at 62 B Avenue François
+    Mitterrand: https://recherche-entreprises.api.gouv.fr/search?q=descartes+bike&code_postal=37160'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

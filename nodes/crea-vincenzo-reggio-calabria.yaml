@@ -1,0 +1,44 @@
+id: crea-vincenzo-reggio-calabria
+name: Crea Vincenzo (Guzzimoto)
+city: Reggio Calabria
+state: ''
+country: IT
+lat: 38.103539
+lon: 15.639756
+geocode: city-centroid
+layer: independent
+capability:
+- heritage
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+- parts
+- vintage parts
+- sales
+url: https://www.guzzimoto.it/
+phone: +39 0965 892822
+address: Via T. Gulli 8, 89127 Reggio Calabria (RC)
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The parts page offers Moto Guzzi parts for old and current models, from the 1930s
+    on, on request. It shows groups for carburettors, gearbox and transmission, shock absorbers,
+    exhausts, wheels, lights and electrics: https://www.guzzimoto.it/ricambi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers scheduled service and repair work and takes bookings. It
+    does not say which models the workshop knows: https://www.guzzimoto.it/assistenza'
+- date: 2026-12-24
+  method: website
+  fact: 'Every page gives Via T. Gulli 8, 89127 Reggio Calabria and telephone 0965/892822.
+    The site calls itself a Moto Guzzi dealer. Its site map gives 2026-03-27 as the last change:
+    https://www.guzzimoto.it/pages-sitemap.xml'
+- date: 2015-11-05
+  method: community-endorsement
+  fact: 'The parts seller list of the association Anima Guzzista has the shop with the same
+    address and telephone, and says that it is strong on motorcycles of the 1970s: https://www.animaguzzista.com/2015/11/05/ricambiricambisti/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

@@ -1,0 +1,48 @@
+id: retzmoto-corsept
+name: Retzmoto
+city: Corsept
+state: ''
+country: FR
+lat: 47.258523
+lon: -2.126456
+layer: independent
+capability:
+- depot
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- parts
+- mail-order
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+- v100-pads
+url: https://www.retzmoto.com/
+phone: 07 67 82 86 40
+address: La Pitardais, 44560 Corsept
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi section sells original and other parts for new and old models, among
+    them parts for the 850 Le Mans I, T3, California 1974-87, V35/V50/V65, V7, Daytona, Norge
+    and V85 TT: https://www.retzmoto.com/pieces-groupe-piaggio/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The page footer gives this address and telephone and a 2026 date: https://www.retzmoto.com/contact.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The French state company register shows the mail-order company LBRM as active at
+    La Pitardais, Corsept: https://recherche-entreprises.api.gouv.fr/search?q=LBRM&code_postal=44560'
+- date: 2026-10-15
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of parts addresses, version of 2026-10-15, calls it a good
+    address: https://www.forumguzzi.fr/viewtopic.php?t=73'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

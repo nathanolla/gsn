@@ -1,0 +1,37 @@
+id: mw-motoren-borne
+name: MW-Motoren
+city: Borne
+state: ''
+country: NL
+lat: 52.310078
+lon: 6.734563
+layer: independent
+capability:
+- heritage
+- depot
+brands:
+- moto-guzzi
+functions:
+- parts
+- service
+- repair
+- engine-rebuild
+- mail-order
+eras:
+- small-block
+url: https://www.motoguzziv50nato.nl/
+phone: +31 74 785 8725
+address: Ambachtstraat 8d, 7622 AP Borne
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers service, repair and overhaul of engine, gearbox and final
+    drive and carburetor work for the Moto Guzzi V50 NATO, only by appointment: https://www.motoguzziv50nato.nl/onderhoud-nato/'
+- date: 2026-12-24
+  method: website
+  fact: 'The news page, marked as updated on 9 March 2026, says that the firm goes back to
+    a hobby business for the V50 NATO only: parts webshop, maintenance courses and limited
+    workshop work. It works on no other Guzzi model, so ask first: https://www.motoguzziv50nato.nl/nieuws/'
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active

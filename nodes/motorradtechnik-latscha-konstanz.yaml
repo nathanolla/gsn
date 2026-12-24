@@ -1,0 +1,52 @@
+id: motorradtechnik-latscha-konstanz
+name: Motorradtechnik Latscha
+city: Konstanz
+state: ''
+country: DE
+lat: 47.684524
+lon: 9.136984
+layer: independent
+capability:
+- full-service
+- heritage
+- performance
+brands:
+- moto-guzzi
+- bmw
+- aprilia
+functions:
+- service
+- engine-rebuild
+- cylinder-head-work
+- restoration
+- tuning
+- dyno
+eras:
+- tonti
+- small-block
+- spine-frame
+url: https://www.motorradtechnik-latscha.de/
+phone: +49 7531 27661
+address: Byk-Gulden-Str. 24a, 78467 Konstanz
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'The home page calls the shop a specialist for Moto Guzzi, BMW and Aprilia. It is
+    current: it announces a closure from 2026-12-21 to 2027-01-08 (https://www.motorradtechnik-latscha.de/).'
+- date: 2026-12-24
+  method: website
+  fact: The restoration page shows complete rebuilds of several 850 Le Mans of 1976 to 1978,
+    an 850 T3 California and a V50 Monza with a V65 engine (https://www.motorradtechnik-latscha.de/restaurierungen/).
+- date: 2026-12-24
+  method: website
+  fact: The custom page shows a V11 Le Mans, Le Mans II machines and a V65 (https://www.motorradtechnik-latscha.de/custom-bikes-veredelung/).
+- date: 2026-12-24
+  method: website
+  fact: The service page lists engine overhaul, cylinder head work, boring and honing, valve
+    seats, carburetor tuning and a Dynojet test bench (https://www.motorradtechnik-latscha.de/service/).
+- date: 2026-12-24
+  method: website
+  fact: The legal page gives the address and the telephone (https://www.motorradtechnik-latscha.de/impressum/).
+last_verified: 2026-12-24
+verified_by: gsn-specialists-2026-12
+status: active
