@@ -69,6 +69,17 @@ observations:
     lists ''Megabikes Ltd'' twice (city DUBLIN and DUBLINO — both locator generations), active:true,
     type=dealers,services — the lane''s archive-based ''sole IE dealer'' claim is confirmed
     against the live list (32 GB records, no other Irish city).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 2 Dublin sites with telephone 01-4784200: Salcombe House,
+    Robinhood Industrial Estate (D22 WP11), with sales, parts and workshop, and 3-4 Wexford
+    Street (D02 TY03). The shop has a notice of a Christmas closing until 2 January 2027:
+    https://megabikes.ie/contact-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop sells new Moto Guzzi motorcycles today, among them V7, V85, Stelvio and
+    V100 Mandello: https://megabikes.ie/motorcycles-for-sale-ireland/new-motorcycles/moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Salcombe House, Robinhood Industrial Estate, Dublin 22, D22 WP11

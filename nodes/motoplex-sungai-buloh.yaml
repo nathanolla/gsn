@@ -3,8 +3,8 @@ name: Motoplex Sungai Buloh
 city: Sungai Buloh
 state: Selangor
 country: MY
-lat: 3.207
-lon: 101.58
+lat: 3.21
+lon: 101.5624
 layer: franchise
 capability:
 - full-service
@@ -16,19 +16,27 @@ brands:
 functions:
 - sales
 - service
-url: https://www.bigwheels.my/motoplex-sungai-buloh-showroom-is-now-open-for-business/
-phone: ''
+url: https://www.wellyworldcycle.com/pages/wellyservicecentre
+phone: +60 12-686 1768
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'BigWheels.my (Feb 2024) confirms MotoPlex Sungai Buloh grand opening as the
-    fourth MotoPlex in Malaysia. Managed by Welly Sungai Buloh Sdn Bhd, official dealer
-    appointed by Didi Group (official distributor of Piaggio, Vespa, Aprilia and Moto
-    Guzzi in Malaysia). 3,400 sqft total (2,200 sqft showroom + 1,200 sqft service
-    centre). Director: Mr. Ngo Yoke Kwang. Welly World Cycle website (wellyworldcycle.com)
-    confirms Moto Guzzi among carried brands alongside Ducati, Yamaha, Vespa, Aprilia,
-    Husqvarna. Coordinates approximate, derived from Sungai Buloh, Selangor area.
-    Exact street address not publicly listed.'
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+  fact: 'BigWheels.my (Feb 2024) confirms MotoPlex Sungai Buloh grand opening as the fourth
+    MotoPlex in Malaysia. Managed by Welly Sungai Buloh Sdn Bhd, official dealer appointed
+    by Didi Group (official distributor of Piaggio, Vespa, Aprilia and Moto Guzzi in Malaysia).
+    3,400 sqft total (2,200 sqft showroom + 1,200 sqft service centre). Director: Mr. Ngo
+    Yoke Kwang. Welly World Cycle website (wellyworldcycle.com) confirms Moto Guzzi among
+    carried brands alongside Ducati, Yamaha, Vespa, Aprilia, Husqvarna. Coordinates approximate,
+    derived from Sungai Buloh, Selangor area. Exact street address not publicly listed.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Malaysia as Motoplex Sungai Buloh, sales and service,
+    code DEALER-MY-3, 4, Jalan BRP 1/6, Bukit Rahman Putra, 47000 Sungai Buloh (https://www.motoguzzi.com/).
+- date: 2026-12-24
+  method: website
+  fact: 'The operator''s service page gives the same address and names Moto Guzzi among the
+    brands that its workshop services as an authorized centre: https://www.wellyworldcycle.com/pages/wellyservicecentre'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 4, Jalan BRP 1/6, Bukit Rahman Putra, 47000 Sungai Buloh

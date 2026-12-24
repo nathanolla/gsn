@@ -23,6 +23,14 @@ observations:
     network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The Turkish Moto Guzzi site (copyright 2026) still names Can Motor as a dealer for
+    Antalya in the dealer choice of its request form: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -15,7 +15,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.hamlincycles.com
+url: http://hamlincycles.com/
 phone: (203) 942-2232
 observations:
 - date: 2026-07-26
@@ -33,6 +33,24 @@ observations:
   fact: 'Re-check 2026-09-10: hamlincycles.com alive (HTTP 200 via redirect, SSL self-signed
     cert); confirms Moto Guzzi (11 mentions), Triumph, Bethel; no closure indicators; restored
     from unverified to active'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Hamlin Cycles, LLC", code
+    US0304, dealer and service: 44 Grassy Plain Street, Bethel, CT 06801, (203) 942-2232.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page shows Moto Guzzi promotions for November 2026, news of the 2027
+    models, opening hours and 203.942.2232, and calls itself a full-service motorcycle shop:
+    http://hamlincycles.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The https address shows a self-signed certificate, so browsers warn; the http address
+    works: http://hamlincycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 44 Grassy Plain Street, Bethel, CT 06801
+eras:
+- small-block
+- v100-pads

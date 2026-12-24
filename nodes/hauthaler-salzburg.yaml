@@ -14,18 +14,26 @@ functions:
 - sales
 - service
 url: https://www.2rad-hauthaler.at/de/motorrad-marke-motoguzzi-28
-phone: ''
+phone: +43 662 830404
 observations:
 - date: 2026-08-22
   method: website
   fact: The Moto Guzzi brand page exists at https://www.2rad-hauthaler.at/de/motorrad-marke-motoguzzi-28
-    but the site is bot-protected (403 to plain HTTP clients). Address Moosstraße
-    52a, 5020 Salzburg was captured via a reader proxy on 2026-08-22. Coordinates
-    were geocoded from that address (OSM POI 'Zweirad Hauthaler').
+    but the site is bot-protected (403 to plain HTTP clients). Address Moosstraße 52a, 5020
+    Salzburg was captured via a reader proxy on 2026-08-22. Coordinates were geocoded from
+    that address (OSM POI 'Zweirad Hauthaler').
 - date: 2026-08-22
   method: website
   fact: Listed on the guzzi.at links page as '2-Rad Hauthaler' (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has Hauthaler Vertriebs GmbH, Moosstraße 52a, 5020 Salzburg, for sales and service (DEALER-AT-57).
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi page of the shop answers with a bot check (403), so it was not read
+    (https://www.2rad-hauthaler.at/de/motorrad-marke-motoguzzi-28).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Moosstraße 52a, 5020 Salzburg

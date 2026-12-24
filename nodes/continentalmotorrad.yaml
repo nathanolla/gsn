@@ -5,19 +5,11 @@ state: ''
 country: NZ
 lat: -36.8521
 lon: 174.7632
-layer: franchise
+layer: independent
 capability:
-- full-service
+- satellite
 brands:
-- moto-guzzi
 - bmw-motorrad
-- ducati
-- honda-motorcycles
-- indian
-- kawasaki
-- suzuki
-- triumph
-- vespa
 functions:
 - sales
 - service
@@ -27,12 +19,24 @@ phone: 09 956 3841
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'continentalmotorrad.co.nz is live. The site shows Moto Guzzi motorcycles
-    for sale in Auckland and Wellington. Auckland: sales 09 956 3841, service 021
-    224 3649, parts 09 488 2000. Wellington: sales 04 499 9030. Multi-brand dealer
-    carrying BMW, Ducati, Honda, Indian, Kawasaki, Moto Guzzi, Suzuki, Triumph, and
-    Vespa. Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: 'continentalmotorrad.co.nz is live. The site shows Moto Guzzi motorcycles for sale
+    in Auckland and Wellington. Auckland: sales 09 956 3841, service 021 224 3649, parts 09
+    488 2000. Wellington: sales 04 499 9030. Multi-brand dealer carrying BMW, Ducati, Honda,
+    Indian, Kawasaki, Moto Guzzi, Suzuki, Triumph, and Vespa. Verified 2026-08-22.'
+- date: 2026-12-24
+  method: website
+  fact: The shop presents itself as a BMW Motorrad dealer with sales, service and parts in
+    Auckland and Wellington; Moto Guzzi is not named on the home, about, Auckland contact
+    or stock page. https://continentalmotorrad.co.nz/about-us/
+- date: 2026-12-24
+  method: website
+  fact: The stock page links used and new bikes of BMW, Ducati, Harley-Davidson, Kawasaki,
+    Triumph and Yamaha, not Moto Guzzi. https://continentalmotorrad.co.nz/stock-search/
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for New Zealand (5 shops, fetched 2026-12-24).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: 45 Wairau Road, Wairau Valley, Auckland 0627

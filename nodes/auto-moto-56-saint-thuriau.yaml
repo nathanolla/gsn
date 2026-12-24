@@ -1,0 +1,34 @@
+id: auto-moto-56-saint-thuriau
+name: Auto Moto 56
+city: Saint-Thuriau
+state: ''
+country: FR
+lat: 48.041235
+lon: -2.949541
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+- gilera
+functions:
+- sales
+- service
+url: https://piaggio.auto-moto-pontivy.fr/
+phone: 02 97 25 25 57
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR0033).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site is live and names Moto Guzzi with Piaggio, Vespa and Aprilia.
+    Its contact page gives the same telephone and address. It offers workshop appointments.
+    It describes an experienced workshop. https://piaggio.auto-moto-pontivy.fr/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue du Champ de Tir, Parc d'activités de Lann Velin Sud, 56300 Saint-Thuriau

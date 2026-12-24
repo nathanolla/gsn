@@ -1,0 +1,32 @@
+id: moto-kaufmann-lyss
+name: Moto Kaufmann Lyss
+city: Lyss
+state: ''
+country: CH
+lat: 47.065761
+lon: 7.2947395
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- suzuki
+functions:
+- service
+url: https://www.moto-kaufmann-lyss.ch/
+phone: +41 32 384 33 51
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Site live, with a workshop for service and repairs; it names Ducati, Aprilia and Suzuki
+    as its marques. Moto Guzzi is not named on the 3 pages read (home, events, gallery). Address
+    and telephone match the maker's entry (https://www.moto-kaufmann-lyss.ch/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Südstrasse 3, 3250 Lyss

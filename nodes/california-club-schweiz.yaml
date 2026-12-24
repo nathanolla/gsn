@@ -19,9 +19,16 @@ observations:
   method: website
   fact: 'Club site is live: "Moto Guzzi California Club Schweiz" at motoguzzicaliforniaclubschweiz.clubdesk.com/,
     with Verein (membership), Neumitglied (new members), and Impressum sections. National
-    Swiss club — no city stated on the fetched page; no coordinates per knowledge-node
-    doctrine.'
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+    Swiss club — no city stated on the fetched page; no coordinates per knowledge-node doctrine.'
+- date: 2026-12-24
+  method: website
+  fact: The club site is live, was updated in September 2026 and announces monthly meetings
+    and the general meeting of 2027-01-16 in Reiden (https://motoguzzicaliforniaclubschweiz.clubdesk.com/).
+- date: 2026-12-24
+  method: website
+  fact: The club says it was founded in 1976, has 42 members and organizes several rides a
+    year (https://motoguzzicaliforniaclubschweiz.clubdesk.com/verein).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

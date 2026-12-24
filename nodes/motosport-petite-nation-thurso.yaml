@@ -2,8 +2,8 @@ id: motosport-petite-nation-thurso
 name: Motosport Petite Nation
 city: Thurso
 country: CA
-lat: 45.6001
-lon: -75.243
+lat: 45.59523
+lon: -75.25101
 layer: franchise
 capability:
 - satellite
@@ -11,6 +11,7 @@ brands:
 - Moto Guzzi
 functions:
 - sales
+- service
 url: https://www.motosportpetitenation.com/en/
 phone: 819-659-0591
 observations:
@@ -23,6 +24,16 @@ observations:
   method: website
   fact: 'The current shop site confirms the Thurso business contact details but does not present
     Moto Guzzi service or parts-depth evidence: https://www.motosportpetitenation.com/en/contact/.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Motosport Petite Nation, 427 Rue Victoria,
+    Thurso J0X 3B0 (code CAN142, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page shows the same address and telephone and names a parts department
+    and mechanics. It does not name Moto Guzzi; its new-vehicle links show Segway, Hisun,
+    Cub Cadet, Pitster Pro, TGB and Scootterre: https://www.motosportpetitenation.com/en/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 427 Rue Victoria, Thurso J0X 3B0

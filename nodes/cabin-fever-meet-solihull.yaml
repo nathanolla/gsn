@@ -1,0 +1,32 @@
+id: cabin-fever-meet-solihull
+name: Cabin Fever Meet at the National Motorcycle Museum
+city: Solihull
+state: ''
+country: GB
+lat: 52.44473
+lon: -1.70639
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+- museum
+url: https://www.ukbuellgroup.co.uk/cabin-fever-meets
+event_start: 2026-12-29
+event_end: 2026-12-29
+address: National Motorcycle Museum, Solihull, B92 0EJ
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s diary (https://www.ukbuellgroup.co.uk/2027-events-diary): Cabin Fever
+    Meet on Tuesday 29 December 2026; the next one is given as Thursday 30 December 2027.
+    Coords: postcode B92 0EJ.'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Event board of the Moto Guzzi Riders Forum: post of 21 Nov 2026 by the organizer:
+    National Motorcycle Museum, Solihull, B92 0EJ, from 11:00 (https://www.guzziriders.org/events_forum4.html).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

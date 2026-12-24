@@ -1,0 +1,28 @@
+id: guzzit-museolla-lahti
+name: Guzzis at the Finnish Motorcycle Museum (Guzzit museolla)
+city: Lahti
+state: ''
+country: FI
+lat: 60.98267
+lon: 25.66151
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+- museum
+url: https://www.guzziclub.fi/hscms/tapahtumakalenteri.html
+event_start: 2027-06-05
+event_end: 2027-06-05
+address: Suomen Moottoripyörämuseo, Veistämönkatu 1, 15140 Lahti
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event calendar 2027 of Gruppo Moto Guzzi Finlandia (PDF of 23 Nov 2026, https://www.guzziclub.fi/hscms/tapahtumakalenteri.html):
+    Guzzi day on 5 June 2027 from 12:00 at the Finnish Motorcycle Museum, Veistämönkatu 1,
+    15140 Lahti. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

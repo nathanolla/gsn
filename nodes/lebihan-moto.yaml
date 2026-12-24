@@ -7,7 +7,7 @@ lat: 48.7503
 lon: -3.4603
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,15 +17,24 @@ phone: 02 96 48 92 62
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'lebihanmoto.fr live; title « Le Bihan Moto | Motos d''occasion et réparation
-    à Lannion ». Address: 16 avenue de la résistance, 22300 Lannion. Moto Guzzi mentioned
-    in customer reviews.'
+  fact: 'lebihanmoto.fr live; title « Le Bihan Moto | Motos d''occasion et réparation à Lannion
+    ». Address: 16 avenue de la résistance, 22300 Lannion. Moto Guzzi mentioned in customer
+    reviews.'
 - date: 2026-07-16
   method: community-endorsement
-  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour
-    16/07/2026), dept 22: LE BIHAN MOTO, 16 Avenue de la Résistance 22300 Lannion;
-    lat/lon geocoded from stated address (Nominatim).'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour 16/07/2026),
+    dept 22: LE BIHAN MOTO, 16 Avenue de la Résistance 22300 Lannion; lat/lon geocoded from
+    stated address (Nominatim).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site is live: used motorcycles, a workshop for all makes with diagnostic
+    tools, and the same address and telephone as ours. Moto Guzzi is not among the brands
+    that it shows: https://lebihanmoto.fr/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the dealer network, updated 2026-10-16,
+    still names Le Bihan Moto at 16 Avenue de la Résistance, Lannion: https://www.forumguzzi.fr/viewtopic.php?t=508'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 16 avenue de la résistance, 22300 Lannion

@@ -1,0 +1,33 @@
+id: lolamoto-cordoba
+name: Lolamoto Córdoba
+city: Córdoba
+state: ''
+country: ES
+lat: 37.901486
+lon: -4.771213
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://piaggio.lolamoto.com/
+phone: 957 10 17 04
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (dealer code ES0032S2).
+- date: 2026-12-24
+  method: website
+  fact: The company's page says it sells and officially repairs Moto Guzzi, Aprilia, Vespa
+    and Piaggio. Its shop list (https://piaggio.lolamoto.com/tiendas) has the Córdoba shop
+    at this address.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Av. Profesor Arnold J. Toynbee 23, 14006 Córdoba

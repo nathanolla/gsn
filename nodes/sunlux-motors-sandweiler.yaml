@@ -1,0 +1,40 @@
+id: sunlux-motors-sandweiler
+name: Sunlux Motors
+city: Sandweiler
+state: ''
+country: LU
+lat: 49.60603
+lon: 6.20151
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://sunlux.lu/
+phone: +352 35 05 83
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Luxembourg, for sales and service (code LU0488).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is a Moto Guzzi dealer since 2023 and does maintenance and
+    warranty work on Moto Guzzi, by appointment; it also has Moto Guzzi equipment and accessories:
+    https://sunlux.lu/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact part gives Zone Industrielle Rolach 4 with opening hours and a workshop
+    by appointment. It lists GridX, 4-6 rue des Trois Cantons, L-3980 Wickrange, as a showroom;
+    the company text calls this a second showroom since 18 April 2026. A banner on the same
+    page announces Wickrange as the new address from 24 August 2026: https://sunlux.lu/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Zone Industrielle Rolach 4, L-5280 Contern-Sandweiler

@@ -7,9 +7,11 @@ lat: 51.9666
 lon: 8.4596
 layer: independent
 capability:
-- satellite
+- full-service
+- heritage
 brands:
 - moto-guzzi
+- ducati
 functions:
 - service
 - parts
@@ -18,14 +20,26 @@ phone: 0521-402030
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Casa Di Moto GmbH: Spezialwerkstatt für italienische Motorräder
-    Bielefeld'' (https://www.casadimoto.com/, from casadimoto.de); site states Gütersloher
-    Str. 339, 33649 Bielefeld, phone 0521-402030, copyright 2026.'
+  fact: 'Site live: ''Casa Di Moto GmbH: Spezialwerkstatt für italienische Motorräder Bielefeld''
+    (https://www.casadimoto.com/, from casadimoto.de); site states Gütersloher Str. 339, 33649
+    Bielefeld, phone 0521-402030, copyright 2026.'
 - date: 2026-08-22
   method: website
   fact: Listed as German Moto Guzzi dealer ('Casa di Moto, Bielefeld') in the guzzifan.ch
     dealer directory (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The home page, with a Christmas greeting and copyright 2026, describes a workshop
+    for Italian motorcycles that names Ducati and Moto Guzzi as its focus; address and telephone
+    are as in our entry (https://www.casadimoto.com/).
+- date: 2026-12-24
+  method: website
+  fact: The service pages list maintenance, engine overhaul, cylinder-head work and restoration
+    of classics, with own parts stock and opening hours (https://www.casadimoto.com/leistungen/werkstattservice-fuer-motorraeder).
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Germany of 2026-12-24. Our entry does not call it a dealer.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Gütersloher Str. 339, 33649 Bielefeld

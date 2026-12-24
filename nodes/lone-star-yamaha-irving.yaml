@@ -1,0 +1,35 @@
+id: lone-star-yamaha-irving
+name: Lone Star Yamaha Irving
+city: Irving
+state: TX
+country: US
+lat: 32.83641
+lon: -96.95189
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- yamaha
+- triumph
+- aprilia
+- royal-enfield
+functions:
+- sales
+- service
+- parts
+url: https://www.lonestaryamahairving.com/
+phone: (972) 445-0825
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Live. The Irving store's own page names Moto Guzzi with Yamaha, Triumph, Aprilia and
+    Royal Enfield as its marques for new and used stock, and has service and parts departments.
+    Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 520 W Airport Frwy, Irving, TX 75062

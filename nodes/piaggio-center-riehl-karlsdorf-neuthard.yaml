@@ -1,0 +1,33 @@
+id: piaggio-center-riehl-karlsdorf-neuthard
+name: Piaggio Center Riehl
+city: Karlsdorf-Neuthard
+state: ''
+country: DE
+lat: 49.134603
+lon: 8.524511
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.piaggio-riehl.de/
+phone: +49 7251 42387
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The workshop page names a master workshop specialised in Piaggio, Vespa, Aprilia and
+    Moto Guzzi (https://www.piaggio-riehl.de/werkstatt-vespa-gilera-piaggio.html). The imprint
+    confirms address and telephone (https://www.piaggio-riehl.de/impressum-piaggio-center-riehl.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Im Klein Feld 16, 76689 Karlsdorf-Neuthard

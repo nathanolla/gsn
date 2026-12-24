@@ -1,0 +1,33 @@
+id: tifon-motor-tenerife-picasso
+name: Tifón Motor
+city: Santa Cruz de Tenerife
+state: ''
+country: ES
+lat: 28.46055825
+lon: -16.26421392
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://www.tifonmotor.es/
+phone: +34 922 21 46 66
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.tifonmotor.es/) says it sells and repairs Moto Guzzi, Aprilia,
+    Piaggio and Vespa as an official dealer in the Canary Islands, and lists this shop at
+    Calle Pablo Picasso 1 with sales hours. The workshop booking page (https://www.tifonmotor.es/cita-taller/)
+    offers El Sobradillo and Las Palmas, not this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Pablo Picasso 1, Local 4, 38007 Santa Cruz de Tenerife

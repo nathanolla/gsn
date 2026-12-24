@@ -3,24 +3,32 @@ name: Motodonía S.L.
 city: Castellón
 state: ''
 country: ES
-lat: 40.2519
-lon: -0.0615
+lat: 39.97820446
+lon: -0.04042692
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
-- sales
 - service
-url: ''
-phone: ''
+url: https://motodonia.com/taller-de-motos-en-castellon/
+phone: 964 256 929
 observations:
 - date: 2025-04-24
   method: official-locator
-  fact: 'Official Moto Guzzi dealer-locator page for ''motodonia-s-l'', Castellón
-    (snapshot 2025-04-24, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250424140710/https://www.motoguzzi.com/es_ES/dealer-locator/castell%C3%B3n/motodonia-s-l-1/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'Official Moto Guzzi dealer-locator page for ''motodonia-s-l'', Castellón (snapshot
+    2025-04-24, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250424140710/https://www.motoguzzi.com/es_ES/dealer-locator/castell%C3%B3n/motodonia-s-l-1/'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as Motodonia, S.L., Avda. Casalduch 51, 12005 Castellón,
+    listed for service only (no sales), dealer code ESS403. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The workshop page confirms Av. Casalduch 51 and general motorcycle repair. It names
+    Suzuki, SYM, Fantic, QJMotor, Macbor, Kove and Silence as its official brands and does
+    not name Moto Guzzi. https://motodonia.com/taller-de-motos-en-castellon/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Avenida de Casalduch 51, 12005 Castelló de la Plana

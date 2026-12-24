@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0411) 880386 / 880486
@@ -29,6 +30,15 @@ observations:
   fact: Also listed on official Moto Guzzi Indonesia dealer page (https://motoguzzi.co.id/dealer,
     fetched 2026-09-10) with the same address and phones. Service depth beyond the locator's
     bulk "dealers,services" classification is unverified — satellite pending review.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: Anugerah Aspac Pratama,
+    code DEALER-ID-58, Jl. Sultan Alauddin No. 78 A, Mangasa, Tamalate Makassar, type dealers
+    and services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists it at Jl. Sultan Alauddin 78 A, Makassar,
+    with the same 2 telephone numbers: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

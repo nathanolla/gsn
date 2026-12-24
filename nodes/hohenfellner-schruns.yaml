@@ -18,15 +18,22 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: Domain motoguzzi-hohenfellner.at is live but bot-protected (proof-of-work
-    wall) to plain HTTP clients. Listed on guzzi.at links page as 'Moto Guzzi Hohenfellner'
-    (http://www.guzzi.at/).
+  fact: Domain motoguzzi-hohenfellner.at is live but bot-protected (proof-of-work wall) to
+    plain HTTP clients. Listed on guzzi.at links page as 'Moto Guzzi Hohenfellner' (http://www.guzzi.at/).
 - date: 2026-08-22
   method: website
-  fact: 'The auto-motor.at Moto Guzzi dealer directory for Vorarlberg lists ''Schruns:
-    Moto Guzzi Hohenfellner'' with address Silvrettastraße 201, 6780 Schruns (https://auto-motor.at/Motorrad/Motorradhaendler/Moto-Guzzi-Motorrad-Haendler/Moto-Guzzi-Vorarlberg.html).
+  fact: 'The auto-motor.at Moto Guzzi dealer directory for Vorarlberg lists ''Schruns: Moto
+    Guzzi Hohenfellner'' with address Silvrettastraße 201, 6780 Schruns (https://auto-motor.at/Motorrad/Motorradhaendler/Moto-Guzzi-Motorrad-Haendler/Moto-Guzzi-Vorarlberg.html).
     Coordinates were geocoded from that address.'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has no Hohenfellner and no dealer in Schruns; its only entry in Vorarlberg is in Lauterach.
+- date: 2026-12-24
+  method: website
+  fact: The shop's address answers with a bot check (403, 2 tries), so nothing on it could
+    be confirmed (http://www.motoguzzi-hohenfellner.at/).
 last_verified: 2026-08-22
 verified_by: claude-zai-dach
-status: active
+status: unverified
 address: Silvrettastraße 201, 6780 Schruns

@@ -1,0 +1,56 @@
+id: appleyard-motorcycles-keighley
+name: Appleyard Motorcycles
+city: Keighley
+state: ''
+country: GB
+lat: 53.862419
+lon: -1.90823
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- bsa
+- benda
+- benelli
+- beta
+- hero
+- husqvarna
+- italjet
+- keeway
+- kove
+- lambretta
+- mgb
+- mondial
+- morbidelli
+- moto-morini
+- qjmotor
+- royal-enfield
+- sym
+- voge
+functions:
+- sales
+- service
+- parts
+url: https://www.appleyardmotorcycles.co.uk/
+phone: +44 1535 606311
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service (code GB5463S2).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page lists Moto Guzzi among its new motorcycle brands, with current models
+    and offers, and has a parts section: https://www.appleyardmotorcycles.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the same address and telephone as the maker: https://www.appleyardmotorcycles.co.uk/contact-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The FAQ page says the dealership has its own service department and works on all
+    makes: https://www.appleyardmotorcycles.co.uk/faq'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Wellington Road, Worth Way, Keighley, BD21 5AJ

@@ -1,0 +1,27 @@
+id: mgcn-nieuwjaarsborrel-midden
+name: MGCN New Year Drinks, Region Centre
+city: Montfoort
+state: ''
+country: NL
+lat: 52.04583
+lon: 4.95278
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-01-31
+event_end: 2027-01-31
+address: Cafe de Posthoorn, Achthoven Oost 28, Montfoort
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): New Year
+    drinks of the region Centre on Sunday 31 January 2027, from 15:00, at Cafe de Posthoorn,
+    Montfoort. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

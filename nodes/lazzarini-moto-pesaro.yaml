@@ -1,0 +1,29 @@
+id: lazzarini-moto-pesaro
+name: Lazzarini Moto
+city: Pesaro
+state: ''
+country: IT
+lat: 43.901342
+lon: 12.850857
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.lazzarinimoto.com/
+phone: 0721 24494
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.lazzarinimoto.com/) answered 403 to an automated request. Its
+    content could not be read; this is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via dei Carpini 25, 61122 Pesaro (PU)

@@ -1,0 +1,27 @@
+id: falcone-club-fruehlingstreffen
+name: Falcone Club Spring Meet
+city: Rheine
+state: ''
+country: DE
+lat: 52.2417
+lon: 7.52363
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://falcone-club.de/event/fruehlingstreffen-grenzland/
+event_start: 2027-04-23
+event_end: 2027-04-25
+address: Gaststaette Bockholter Faehre, Rheine-Elte
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Falcone Club (https://falcone-club.de/event/fruehlingstreffen-grenzland/):
+    spring meet, 23 to 25 April 2027, at the inn Bockholter Faehre on the river Ems, Rheine-Elte.
+    Registration through the club. Coords of the village Elte.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

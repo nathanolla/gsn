@@ -17,13 +17,21 @@ phone: 968 203 100
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''CIAO MOTO,
-    SL'' (Murcia), type=dealers,services, dealer code ESDAFT, address Avda. del Rocio,
-    8, 30007 Murcia; source: https://www.motoguzzi.com/es_ES/dealer-locator/murcia/ciao-moto-sl/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''CIAO MOTO, SL'' (Murcia),
+    type=dealers,services, dealer code ESDAFT, address Avda. del Rocio, 8, 30007 Murcia; source:
+    https://www.motoguzzi.com/es_ES/dealer-locator/murcia/ciao-moto-sl/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as CIAO MOTO, SL, Avda. del Rocio 8, 30007 Murcia,
+    listed for sales and service, dealer code ESDAFT. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The shop's page confirms Avenida del Rocío 8, 30007 Murcia and telephone 968 203 100,
+    gives workshop hours, and names official sales and repair of Moto Guzzi. https://www.ciaomoto.es/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Avda. del Rocio, 8, 30007 Murcia
+url: https://www.ciaomoto.es/

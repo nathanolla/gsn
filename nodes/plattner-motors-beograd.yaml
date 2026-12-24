@@ -29,7 +29,16 @@ observations:
   method: website
   fact: listed as authorized Piaggio group dealer and servicer on importer site https://www.piaggio.rs/ovlasceni-dileri/
     and https://www.piaggio.rs/ovlasceni-serviseri/, verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+- date: 2026-12-24
+  method: website
+  fact: Its Moto Guzzi page is live and offers new V7, V85, Stelvio and V100 models. https://plattner-motors.rs/moto-guzzi/
+- date: 2026-12-24
+  method: website
+  fact: Its contact page gives Vojislava Nanovića 27, Beograd, sales 064 822 92 45, service
+    and parts 064 822 92 50. https://plattner-motors.rs/kontakt/ The importer lists it today
+    as dealer and authorized service. https://www.piaggio.rs/ovlasceni-serviseri/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Vojislava Nanovića 27, Beograd

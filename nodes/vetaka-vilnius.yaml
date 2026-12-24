@@ -22,19 +22,28 @@ phone: +370 5 219 5574
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'UAB VeTaKa, Lvivo g. 75, Vilnius — "Oficialus Vespa motorolerių ir Piaggio
-    Group atstovas Lietuvoje" (official Piaggio Group representative in Lithuania,
-    15+ years). Sells new Moto Guzzi Stelvio, V100 Mandello, V7 and V85 plus Aprilia/Vespa/Piaggio;
-    certified service, original parts (servisas@aprilia.lt, +370 609 77222); sales
-    +370 684 688 55, info@aprilia.lt. 2026 price list published (Kainynas_2026-05-28.pdf).
-    © 2026 UAB Vetaka. Source: https://aprilia.lt/ and https://aprilia.lt/motociklai-ir-motoroleriai/moto-guzzi/
+  fact: 'UAB VeTaKa, Lvivo g. 75, Vilnius — "Oficialus Vespa motorolerių ir Piaggio Group
+    atstovas Lietuvoje" (official Piaggio Group representative in Lithuania, 15+ years). Sells
+    new Moto Guzzi Stelvio, V100 Mandello, V7 and V85 plus Aprilia/Vespa/Piaggio; certified
+    service, original parts (servisas@aprilia.lt, +370 609 77222); sales +370 684 688 55,
+    info@aprilia.lt. 2026 price list published (Kainynas_2026-05-28.pdf). © 2026 UAB Vetaka.
+    Source: https://aprilia.lt/ and https://aprilia.lt/motociklai-ir-motoroleriai/moto-guzzi/
     (fetched 2026-08-22).'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Lithuanian company registry aggregator rekvizitai.vz.lt lists VeTaKa, UAB
-    as "Oficialus PVG-Group atstovas Lietuvai" for Aprilia, Moto Guzzi, Piaggio and
-    Vespa motorcycles/scooters, corroborating importer status. Source: https://rekvizitai.vz.lt/imone/vetaka/
-    (DDG-indexed snippet, 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'Lithuanian company registry aggregator rekvizitai.vz.lt lists VeTaKa, UAB as "Oficialus
+    PVG-Group atstovas Lietuvai" for Aprilia, Moto Guzzi, Piaggio and Vespa motorcycles/scooters,
+    corroborating importer status. Source: https://rekvizitai.vz.lt/imone/vetaka/ (DDG-indexed
+    snippet, 2026-08-22).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page says it is the official Piaggio Group representative in Lithuania,
+    with certified service and original parts; sales and service are both at Lvivo g. 75,
+    Vilnius, same telephone as our entry. It links a price list dated 2026-09-17: https://aprilia.lt/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi page offers new Stelvio, V100 Mandello, V7 and V85: https://aprilia.lt/motociklai-ir-motoroleriai/moto-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Lvivo g. 75, Vilnius

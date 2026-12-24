@@ -1,0 +1,35 @@
+id: city-moto-plzen
+name: CITY MOTO
+city: Plzeň
+state: ''
+country: CZ
+lat: 49.722897
+lon: 13.349514
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- honda
+- aprilia
+- piaggio
+- vespa
+- beta
+- ycf
+functions:
+- sales
+- service
+url: https://www.citymoto.cz/
+phone: +420 376 719 320
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.citymoto.cz/) sells Moto Guzzi motorcycles, original accessories
+    and clothing, and takes bookings for its own motorcycle workshop in Plzeň.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Univerzitní 2857/11, 301 00 Plzeň

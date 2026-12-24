@@ -1,0 +1,25 @@
+id: jpg-motos-cernay-les-reims
+name: JPG Motos
+city: Cernay-lès-Reims
+state: ''
+country: FR
+lat: 49.237263
+lon: 4.088301
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 03 26 08 35 13
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7W76).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 7 Rue du Loup, Parc Champ Dolent, 51420 Cernay-lès-Reims

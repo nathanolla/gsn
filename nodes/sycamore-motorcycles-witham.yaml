@@ -1,0 +1,35 @@
+id: sycamore-motorcycles-witham
+name: Sycamore Motorcycles Witham
+city: Witham
+state: ''
+country: GB
+lat: 51.80692
+lon: 0.6466
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- bmw
+functions:
+- sales
+- service
+url: https://www.sycamoremotorcycles.co.uk/
+phone: 01376 324600
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The group's Moto Guzzi page (https://www.sycamoremotorcycles.co.uk/moto-guzzi-new-bikes)
+    offers new Guzzis for sale in Witham. Its service form (https://www.sycamoremotorcycles.co.uk/service-enquiry)
+    has a Witham location for Aprilia, Moto Guzzi, Piaggio and Vespa. The Witham telephone
+    agrees with the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2 Crittall Road, Witham, Essex, CM8 3DR

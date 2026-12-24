@@ -10,11 +10,15 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ktm
 functions:
 - sales
 - service
 url: https://horsepower84motos.be/
-phone: '3227925793'
+phone: +32 2 792 57 93
 observations:
 - date: 2026-08-22
   method: website
@@ -22,8 +26,21 @@ observations:
     à Waterloo » (3 Guzzi mentions)
 - date: 2026-08-22
   method: official-locator
-  fact: 'official Moto Guzzi BE locator (API be/G): HORSE POWER 84 SRL, Chaussée de
-    Bruxelles 572, 1410 Waterloo, type=dealers,services'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'official Moto Guzzi BE locator (API be/G): HORSE POWER 84 SRL, Chaussée de Bruxelles
+    572, 1410 Waterloo, type=dealers,services'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE0272): Horse Power 84 SRL, Chaussée
+    de Bruxelles 572, 1410 Waterloo, sales and service. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official Moto Guzzi dealer, lists the current models and
+    links workshop appointments. Address and telephone agree with the maker's list. https://horsepower84motos.be/brands/moto-guzzi.html
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Chaussée de Bruxelles 572, 1410 Waterloo
+eras:
+- small-block
+- v85
+- v100-pads

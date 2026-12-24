@@ -1,6 +1,6 @@
 id: duzyol-motor
 name: Düzyol Motor
-city: İzmir
+city: Çeşme
 country: TR
 lat: 38.28723
 lon: 26.37242
@@ -23,6 +23,11 @@ observations:
     Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has been served
     in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently shows the
     Stelvio/V100/V85/V7 lineup, copyright 2026).'
+- date: 2026-12-24
+  method: website
+  fact: The Turkish Moto Guzzi service page https://www.motoguzzi.com.tr/tr/yetkili-servisler.html
+    answers, but its shop list is empty today. Duzyol Motor could be neither confirmed nor
+    ruled out there.
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: active

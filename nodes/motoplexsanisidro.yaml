@@ -24,8 +24,19 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi Argentina dealer page at motoguzzioficial.com.ar/concesionarios/
     as a Moto Guzzi concessionnaire in San Isidro, Buenos Aires. Verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The official Moto Guzzi Argentina dealer page lists Motoplex San Isidro at Av. del
+    Libertador 13381 with sales, service and test rides: https://motoguzzioficial.com.ar/concesionarios/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own contact page gives the same address and our telephone number: https://motoplexsanisidro.com/contacto'
+- date: 2026-12-24
+  method: website
+  fact: 'The official workshop for Piaggio, Vespa, Aprilia and Moto Guzzi has its own address,
+    Av. del Libertador 15100, and telephone +54 9 11 2346-9461; service is by booking: https://motoplexsanisidro.com/postventa'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: Av. del Libertador 13381, B1640 San Isidro, Provincia de Buenos Aires

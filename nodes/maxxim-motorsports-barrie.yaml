@@ -2,8 +2,8 @@ id: maxxim-motorsports-barrie
 name: Maxxim Motorsports
 city: Barrie
 country: CA
-lat: 44.3894
-lon: -79.6903
+lat: 44.325792
+lon: -79.68787
 layer: franchise
 capability:
 - full-service
@@ -21,6 +21,15 @@ observations:
   fact: 'Maxxim calls itself Barrie’s authorized Moto Guzzi dealer and says it provides complete
     service, repairs, and genuine OEM Moto Guzzi parts: https://maxximmotorsports.com/Moto-Guzzi-Dealer-Barrie-Ontario/.
     City-level coordinates are used.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Maxxim Motorsports Inc. - Barrie (code CAN139)
+    as sales and service, 28 Commerce Park Dr D: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi page calls the shop an authorized dealer at 28 Commerce Park Drive,
+    Unit D, and offers Guzzi maintenance, diagnostics, warranty work and genuine parts: https://maxximmotorsports.com/Moto-Guzzi-Dealer-Barrie-Ontario/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 28 Commerce Park Drive, Unit D, Barrie, ON L4N 8W8

@@ -1,0 +1,35 @@
+id: dogghy-garage-genova
+name: Dogghy Garage
+city: Genova
+state: ''
+country: IT
+lat: 44.42093386
+lon: 8.94619714
+layer: franchise
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+- parts
+url: https://www.dogghygarage.it/
+phone: 010 6457393
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for service only.
+- date: 2026-12-24
+  method: website
+  fact: https://www.dogghygarage.it/ describes a workshop specialised in Moto Guzzi, now also
+    an authorised service point for the Piaggio group marques. It offers servicing, restoration,
+    control unit mapping and parts for older Guzzi, and is the seat of the Moto Guzzi Club
+    Genova. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Bobbio 214R, 16137 Genova (GE)

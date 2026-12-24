@@ -1,0 +1,36 @@
+id: adn-motos-madrid
+name: ADN Motos
+city: Madrid
+state: ''
+country: ES
+lat: 40.51231
+lon: -3.67281
+layer: franchise
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- cf-moto
+- kymco
+- voge
+- bmw
+functions:
+- service
+url: https://adnmotos.com/
+phone: 913 44 65 79
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: https://adnmotos.com/servicio-oficial-piaggio-madrid/ says that the workshop is official
+    service for Piaggio, Aprilia and Moto Guzzi, with Guzzi inspections, repairs, diagnosis
+    and warranty work. The shop also has a power bench. The contact page gives units 39-40.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Isabel Colbrand 10, Nave 39-40, 28050 Madrid

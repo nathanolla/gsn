@@ -1,0 +1,33 @@
+id: londonspeed-south-woodford
+name: LondonSpeed
+city: London
+state: ''
+country: GB
+lat: 51.599341
+lon: 0.020399
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- can-am
+- cfmoto
+- norton
+functions:
+- sales
+- service
+url: https://londonspeed.co.uk/
+phone: +44 20 8504 0011
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://londonspeed.co.uk/) says it stocks the Moto Guzzi range and
+    offers test rides. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 231 High Road, South Woodford, London, E18 2PB

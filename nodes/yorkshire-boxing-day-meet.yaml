@@ -1,0 +1,32 @@
+id: yorkshire-boxing-day-meet
+name: Yorkshire Boxing Day Meet
+city: Fridaythorpe
+state: ''
+country: GB
+lat: 54.02054
+lon: -0.66105
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.ukbuellgroup.co.uk/yorkshire-boxing-day-meets
+event_start: 2026-12-26
+event_end: 2026-12-26
+address: Seaways Cafe, Fridaythorpe, YO25 9RX
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page (https://www.ukbuellgroup.co.uk/yorkshire-boxing-day-meets): informal
+    meet for Buell and Moto Guzzi riders on Saturday 26 December 2026 at the Seaways Cafe,
+    from 11:00 to about 14:00. The organizer''s diary (https://www.ukbuellgroup.co.uk/2027-events-diary)
+    gives Sunday 26 December 2027 for the next one. Coords: postcode YO25 9RX.'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Event board of the Moto Guzzi Riders Forum: post of 21 Nov 2026 with the same date
+    and place, and a reply of 24 Dec 2026 that it goes ahead (https://www.guzziriders.org/yorkshire-boxing-day-meet-saturday-26th-december_topic16141.html).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

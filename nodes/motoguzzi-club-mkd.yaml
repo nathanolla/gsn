@@ -7,7 +7,7 @@ lat: 41.6171
 lon: 21.7168
 layer: knowledge
 capability:
-- satellite
+- knowledge
 brands:
 - moto-guzzi
 functions:
@@ -17,13 +17,17 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Facebook page "Moto Guzzi Club MKD Makedonija" — 149 likes; bio: "За оние
-    кои сакаат да се тркалаат на две тркала, а помеѓу нив да стои Moto Guzzi машина
-    ;)" (for those who love riding on two wheels with a Moto Guzzi between them).
-    Search-indexed activity timestamp 2025-04-24 (direct FB fetch not possible for
-    this fetcher). Small national community; no physical address stated, hence lat/lon
-    0.0.'
+  fact: 'Facebook page "Moto Guzzi Club MKD Makedonija" — 149 likes; bio: "За оние кои сакаат
+    да се тркалаат на две тркала, а помеѓу нив да стои Moto Guzzi машина ;)" (for those who
+    love riding on two wheels with a Moto Guzzi between them). Search-indexed activity timestamp
+    2025-04-24 (direct FB fetch not possible for this fetcher). Small national community;
+    no physical address stated, hence lat/lon 0.0.'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s Facebook page did not open without a login: HTTP 400 with a general error
+    page, 2 tries (https://www.facebook.com/MotoGuzziClubMKDMakedonija/). This says nothing
+    about whether the club is active.'
 last_verified: 2026-08-22
 verified_by: claude-lane-cee
-status: active
+status: unverified
 geocode: city-centroid

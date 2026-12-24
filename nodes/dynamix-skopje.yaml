@@ -26,14 +26,21 @@ phone: +389 76 948 008
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Dynamix — Skopje motorcycle dealership; brands page lists Moto Guzzi among
-    cooperating brands (with Aprilia, BMW Motorrad, Kawasaki, Benelli, Moto Morini,
-    Piaggio, Vespa, Malossi, Nolan etc.), © 2025. Locations per dynamix.mk/locations/:
-    Улица 1732 Br. 2 Lokal 9, Skopje 1000 (+389 76 948 008, hello@dynamix.com) and
-    Улица Skupi 18, Skopje 1000 (+389 71 262 227). Facebook page ~49,211 likes and
-    active (DDG-indexed). NOTE: lat/lon is a street-level centroid of "Улица 1732"
-    from OSM (building-level geocode unavailable). Sources: https://www.dynamix.mk/brands/
+  fact: 'Dynamix — Skopje motorcycle dealership; brands page lists Moto Guzzi among cooperating
+    brands (with Aprilia, BMW Motorrad, Kawasaki, Benelli, Moto Morini, Piaggio, Vespa, Malossi,
+    Nolan etc.), © 2025. Locations per dynamix.mk/locations/: Улица 1732 Br. 2 Lokal 9, Skopje
+    1000 (+389 76 948 008, hello@dynamix.com) and Улица Skupi 18, Skopje 1000 (+389 71 262
+    227). Facebook page ~49,211 likes and active (DDG-indexed). NOTE: lat/lon is a street-level
+    centroid of "Улица 1732" from OSM (building-level geocode unavailable). Sources: https://www.dynamix.mk/brands/
     and https://www.dynamix.mk/locations/ (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+- date: 2026-12-24
+  method: website
+  fact: The dealer's brand page still names Moto Guzzi, with Aprilia, Piaggio, Vespa and others
+    (https://www.dynamix.mk/brands/).
+- date: 2026-12-24
+  method: website
+  fact: The location page gives the same address (Ulica 1732 no. 2, unit 9, Skopje) and the
+    same telephone, plus a second location at Ulica Skupi 18 (https://www.dynamix.mk/locations/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

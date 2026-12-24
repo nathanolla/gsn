@@ -1,0 +1,30 @@
+id: camemovil-playa-honda
+name: Camemovil
+city: Playa Honda (San Bartolomé, Lanzarote)
+state: ''
+country: ES
+lat: 28.957375
+lon: -13.596086
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.camemovil.es/
+phone: '928817115'
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (dealer code ES8H41).
+- date: 2026-12-24
+  method: website
+  fact: The company's page (https://www.camemovil.es/instalaciones) shows a Ford car dealer
+    with a workshop on Avenida Mamerto Cabrera in Playa Honda. The home page and 2 location
+    pages do not name Moto Guzzi or motorcycles.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida Mamerto Cabrera Medina s/n, 35509 Playa Honda, Lanzarote

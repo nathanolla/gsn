@@ -1,0 +1,47 @@
+id: indalmar-motor-viator
+name: Indalmar Motor
+city: Viator
+state: ''
+country: ES
+lat: 36.8850533
+lon: -2.4191759
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ducati
+- ktm
+- triumph
+- suzuki
+- zontes
+- voge
+- tvs
+- gasgas
+- qjmotor
+- macbor
+- kove
+- bsa
+- bajaj
+functions:
+- sales
+- service
+- parts
+url: https://www.indalmarmotor.com/
+phone: 629 84 84 84
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (code ES8H48S1), at Sierra
+    de Cazorla 63, 04240 Viator.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page names its Viator store as an official Moto Guzzi dealer with workshop,
+    after-sales service and parts, and offers new Moto Guzzi models: https://www.indalmarmotor.com/motos-nuevas?marca=145'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Sierra de Cazorla 47, 04240 Viator, Almería

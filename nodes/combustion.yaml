@@ -13,8 +13,9 @@ brands:
 - bmw
 - triumph
 functions:
-- independent European service
-- machine work
+- motorcycle & scooter service
+- routine service for BMW and Ducati
+- sales
 url: https://www.combustioncycles.com/
 phone: (919) 688-5009
 observations:
@@ -34,7 +35,12 @@ observations:
     Vespa, HD, Indian, BMW, Ducati — still no Moto Guzzi mention on own site (third consecutive
     check). Node retained as Durham-area European service option per prior maintainer decision;
     scope question remains flagged.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; address and telephone match. It services Japanese makes and Triumph, but
+    offers only routine work (oil, tires, batteries) for BMW, Ducati, Harley-Davidson and
+    Indian; Moto Guzzi is not among its serviced makes: https://www.combustioncycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 911-C East Trinity Avenue, Durham, NC 27704

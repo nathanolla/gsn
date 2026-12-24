@@ -1,0 +1,24 @@
+id: acentro-cagliari
+name: Acentro
+city: Cagliari
+state: ''
+country: IT
+lat: 39.23824036
+lon: 9.1230558
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: 070 55051
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales only.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Calamattia 2, 09134 Cagliari (CA)

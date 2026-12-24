@@ -1,0 +1,35 @@
+id: bruttin-sierre
+name: Bruttin Frères SA
+city: Sierre
+state: ''
+country: CH
+lat: 46.285123
+lon: 7.517172
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://garage-bruttin.ch/
+phone: 027 455 07 20
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The garage names itself a dealer for Moto Guzzi, Aprilia, Piaggio and Vespa and has
+    a workshop for cars, motorcycles and scooters (https://garage-bruttin.ch/).
+- date: 2026-12-24
+  method: website
+  fact: Its history page gives Moto Guzzi and Aprilia since 2018, with no end date (https://garage-bruttin.ch/historique).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Route de Sion 79, 3960 Sierre

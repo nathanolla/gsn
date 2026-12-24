@@ -1,6 +1,6 @@
 id: altan-motostore
 name: Altan Motostore
-city: Balıkesir
+city: Edremit
 country: TR
 lat: 39.59011
 lon: 27.01387
@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html
+url: https://www.altanmotostore.com/
 phone: 0266 374 22 22
 observations:
 - date: 2026-09-10
@@ -23,6 +23,18 @@ observations:
     is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states
     Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site gives its Edremit branch at Hamidiye Mah. Dr. Kamil Emin Güneş
+    Cd. No: 12A, telephone 0266 374 22 22, the same as ours; it describes its own workshop
+    for maintenance, repair and fault finding: https://www.altanmotostore.com/servis.html'
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi is 1 of the brands in the model filter of the shop''s site: https://www.altanmotostore.com/modeller.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

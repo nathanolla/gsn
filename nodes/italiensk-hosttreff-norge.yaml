@@ -1,0 +1,30 @@
+id: italiensk-hosttreff-norge
+name: Italiensk høsttreff (Norsk Moto Guzzi Klubb)
+city: Vrådal
+state: ''
+country: 'NO'
+lat: 59.32783
+lon: 8.4157
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://motoguzzi.no/category/treffkalender/
+event_start: 2027-08-27
+event_end: 2027-08-29
+address: Vrådal ferieleiligheter, Tiurvegen 5, Vrådal
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Meet calendar of the Norsk Moto Guzzi Klubb (https://motoguzzi.no/category/treffkalender/):
+    Italian autumn meet, 27 to 29 August 2027, Vrådal.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of Moto Guzzi Mjøsa has the same dates and gives the site Vrådal ferieleiligheter,
+    Tiurvegen 5 (https://guzzimjosa.com/terminliste/italiensk-hosttreff-2027/). Coords city-level.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

@@ -22,15 +22,23 @@ phone: null
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: Society Motors is the exclusive distributor for Aprilia, Vespa, and Moto Guzzi
-    in the United Arab Emirates. A venture by Ghaf Investments L.L.C. Located in Al
-    Quoz Industrial 1, Dubai. Verified via dubizzle.com business profile, bikenationmag.com
-    dealer directory, and LinkedIn company page. Instagram @societymotors has 5,271
-    followers.
+  fact: Society Motors is the exclusive distributor for Aprilia, Vespa, and Moto Guzzi in
+    the United Arab Emirates. A venture by Ghaf Investments L.L.C. Located in Al Quoz Industrial
+    1, Dubai. Verified via dubizzle.com business profile, bikenationmag.com dealer directory,
+    and LinkedIn company page. Instagram @societymotors has 5,271 followers.
 - date: 2026-08-22
   method: website
-  fact: Facebook page 'Society Motors UAE' active as of Aug 12, 2026, posting about
-    Aprilia, Moto Guzzi, and Vespa ownership experiences. 680 likes, 731 followers.
+  fact: Facebook page 'Society Motors UAE' active as of Aug 12, 2026, posting about Aprilia,
+    Moto Guzzi, and Vespa ownership experiences. 680 likes, 731 followers.
+- date: 2026-12-24
+  method: website
+  fact: 'The Instagram page gave only an empty shell without a login (2 tries), so nothing
+    on it could be confirmed: https://www.instagram.com/societymotors/'
+- date: 2026-12-24
+  method: website
+  fact: 'Piaggio Group''s own magazine named Society Motors as its importer in the United
+    Arab Emirates, with a Motoplex showroom in Dubai. That article is from November 2020:
+    https://wide.piaggiogroup.com/en/articles/racing/society-motors-supports-lotfi-hamrouni/index.html'
 last_verified: 2026-08-22
 verified_by: claude-locator-xref
-status: active
+status: unverified

@@ -2,16 +2,19 @@ id: motoaction-zournatzis-thessaloniki
 name: ZOURNATZIS ATHA. NIKOLAOS (MOTOACTION)
 city: Thessaloniki
 country: GR
-lat: 40.6401
-lon: 22.9444
+lat: 40.615925543
+lon: 22.963095081
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
 - ducati
 - triumph
+- husqvarna
+- ktm
+- mv-agusta
 functions:
 - sales
 - service
@@ -36,6 +39,16 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΖΟΥΡΝΑΤΖΗΣ ΑΘΑ. ΝΙΚΟΛΑΟΣ'', ΘΕΣΣΑΛΟΝΙΚΗ, active:true, type=dealers,services —
     lane evidence confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR1149): ΖΟΥΡΝΑΤΖΗΣ ΑΘΑ. ΝΙΚΟΛΑΟΣ, Karamanli
+    Avenue 49, 54639 Thessaloniki, sales and service, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says it is an official dealer for Moto Guzzi and 6 other brands and
+    that its workshop services Moto Guzzi; same address, telephone 2310 988189: https://motoaction.gr/about-us/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Λεωφ. Κων. Καραμανλή 49, 54639 Θεσσαλονίκη
+phone: +30 2310 988189

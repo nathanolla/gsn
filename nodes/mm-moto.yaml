@@ -7,9 +7,12 @@ lat: 41.66530893
 lon: 13.37898113
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 url: https://www.motoguzzi.com/it_it/store-locator/veroli/mm-moto/
@@ -17,10 +20,18 @@ phone: 0775 308309
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "M&M MOTO";
-    address: Via Castelmassimo snc, 03029 Veroli (FR); type=dealers; dealerCd=ITA736S1;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "M&M MOTO"; address:
+    Via Castelmassimo snc, 03029 Veroli (FR); type=dealers; dealerCd=ITA736S1; verified via
+    official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has M&M MOTO (ITA736S1), Via Castelmassimo, no number,
+    03029 Veroli (FR), tel. 0775 308309, as dealer (sales), for Aprilia, Moto Guzzi, Piaggio
+    and Vespa: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s store page that we link answered 403 (Access Denied): https://www.motoguzzi.com/it_it/store-locator/veroli/mm-moto/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Castelmassimo snc, 03029 Veroli (FR)

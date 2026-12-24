@@ -1,0 +1,37 @@
+id: mototim-murska-sobota
+name: MotoTim
+city: Murska Sobota
+state: ''
+country: SI
+lat: 46.64919159999999
+lon: 16.149787
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- honda
+- zontes
+functions:
+- sales
+url: https://mototim.si/
+phone: +386 8 200 87 47
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: https://mototim.si/o-nas/ names Piaggio, Vespa, Aprilia, Moto Guzzi, Honda and Zontes
+    in its showroom. The page gives this address and an own telephone for the Murska Sobota
+    showroom.
+- date: 2026-12-24
+  method: website
+  fact: https://mototim.si/servis/ places the workshop in Maribor, not here.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kroška ulica 58, 9000 Murska Sobota

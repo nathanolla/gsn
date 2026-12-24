@@ -119,7 +119,9 @@ def test_bad_links_removed_and_senago_duplicate_merged():
         "motoguzzimx.com",
         "treblesmcservice.se",
         "motoplexjatim.com",
-        "motospazio.pt",
+        # the home page motospazio.pt is live and names Moto Guzzi (read twice, 2026-12-24); its branch pages are 404
+        "motospazio.pt/porto",
+        "motospazio.pt/evora",
         "virginia-motorsports.com",
         "motoguzzi-colombia.com/store/rider-room-medellin",
     )
@@ -131,4 +133,4 @@ def test_bad_links_removed_and_senago_duplicate_merged():
     assert dr["status"] == "active" and dr["capability"] == ["satellite"] and dr["phone"] == "030/720 555"
     msu = yaml.safe_load((ROOT / "nodes" / "msu-abingdon.yaml").read_text())
     assert "motorsportsunlimitedabingdon.shop" in msu["url"]
-    assert "18630 Lee Hwy" in msu.get("address", "")
+    assert msu.get("address", "").startswith("18630 Lee H")  # Hwy or Highway

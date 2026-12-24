@@ -8,6 +8,7 @@ lon: 3.81
 layer: independent
 capability:
 - full-service
+- heritage
 brands:
 - moto-guzzi
 functions:
@@ -17,25 +18,47 @@ phone: 0032 9 329 84 18
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'vramotors.be is live. Site title: "VRA Motors, de moto Guzzi specialist".
-    The shop describes itself as the official exclusive Moto Guzzi dealer, offering
-    new and used sales, maintenance, revision, conversion, and restoration.'
+  fact: 'vramotors.be is live. Site title: "VRA Motors, de moto Guzzi specialist". The shop
+    describes itself as the official exclusive Moto Guzzi dealer, offering new and used sales,
+    maintenance, revision, conversion, and restoration.'
 - date: 2026-08-22
   method: official-locator
   fact: Listed on the official Moto Guzzi Belgium locator (https://www.motoguzzi.com/be_FR/dealer-locator/,
-    data API .../dealerlocator/v2/be/G/stores) as VRA MOTORS, Geraardsbergsesteenweg
-    63, 9860 Oosterzele, type=services (service point, not sales dealer).
+    data API .../dealerlocator/v2/be/G/stores) as VRA MOTORS, Geraardsbergsesteenweg 63, 9860
+    Oosterzele, type=services (service point, not sales dealer).
 - date: 2017-03-28
   method: community-endorsement
-  fact: 'forumGUZZI.fr thread [Belgique] VRA MOTORS (viewtopic.php?t=5143): positive
-    reviews including "Je viens de déposer mon 1200 sport pour une panne sur le cylindre
-    droit, une synchro et un reset Tps. Super accueil […] ça sent la passion des motos
-    italiennes ! […] Pour l''instant que du bon !" and "Tu ne seras pas déçu ils travaillent
-    bien" (2017). Additional endorsement in viewtopic.php?t=8107 (2021-04-30): "VRA
-    motos à oosterzele à côté de Gand Belgique. Des vrais passionnés GUZZI". The same
-    thread records founders Raf Lachaert & Veerle Verliefde; Raf passed away in January
-    2021.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'forumGUZZI.fr thread [Belgique] VRA MOTORS (viewtopic.php?t=5143): positive reviews
+    including "Je viens de déposer mon 1200 sport pour une panne sur le cylindre droit, une
+    synchro et un reset Tps. Super accueil […] ça sent la passion des motos italiennes ! […]
+    Pour l''instant que du bon !" and "Tu ne seras pas déçu ils travaillent bien" (2017).
+    Additional endorsement in viewtopic.php?t=8107 (2021-04-30): "VRA motos à oosterzele à
+    côté de Gand Belgique. Des vrais passionnés GUZZI". The same thread records founders Raf
+    Lachaert & Veerle Verliefde; Raf passed away in January 2021.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE8070): VRA Motors, Geraardsbergsesteenweg
+    63, 9860 Oosterzele, service only. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official Moto Guzzi service point and shows new and used
+    Guzzis, at the same address and telephone. https://www.vramotors.be/
+- date: 2026-12-24
+  method: website
+  fact: A restoration page shows finished work on Guzzis from a 1970 V7 Sport to a 2005 Breva
+    1100. https://www.vramotors.be/moto-guzzi/restauratie.html
+- date: 2026-12-24
+  method: website
+  fact: The shop announces a Christmas closure from 24 December 2026 to 4 January 2027. https://www.vramotors.be/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Geraardsbergsesteenweg 63, 9860 Oosterzele
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+- v100-pads

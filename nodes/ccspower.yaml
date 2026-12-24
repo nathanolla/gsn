@@ -3,11 +3,11 @@ name: CC's Powersports
 city: Forty Fort
 state: PA
 country: US
-lat: 41.279
-lon: -75.878
+lat: 41.27434
+lon: -75.88351
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - piaggio
@@ -43,7 +43,19 @@ observations:
   fact: 'Re-check: site live (HTTP 200); active promotions for Vespa, Aprilia, Moto Guzzi
     ("Super Summer", "Military & First Responders"), and Piaggio; phone 570-301-6065 matches
     node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has CC''s Powersports (US0483), 1340 Wyoming Ave, Forty
+    Fort, PA, tel. (570) 301-6065, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page is live, names Moto Guzzi among its lines and shows the same
+    address and telephone as ours: https://www.ccspowersports.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers work on all makes, custom work and full restorations of old
+    motorcycles: https://www.ccspowersports.com/Dealer-Services/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1340 Wyoming Ave., Forty Fort, PA 18704

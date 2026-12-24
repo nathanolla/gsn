@@ -12,17 +12,30 @@ brands:
 - moto-guzzi
 functions:
 - parts
-url: https://motodnr.lt/brand/moto-guzzi
+url: https://motodalys.lt/
 phone: +370 603 444 34
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'MOTO DNR, MB — Vilnius moto parts/gear retailer, Kalvarijų g. 206, LT-08314
-    Vilnius, +370 603 444 34, info@motodnr.lt. Maintains a dedicated Moto Guzzi brand
-    page (motodnr.lt/brand/moto-guzzi) listing Guzzi among stocked brands. CAVEAT:
-    direct fetch of the page is Cloudflare-blocked for this fetcher (also via reader
-    proxy); details confirmed from the search-engine index of the same URL (DuckDuckGo
-    via jina reader, 2026-08-22). Inventory depth for Guzzi parts unverified.'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
-status: active
+  fact: 'MOTO DNR, MB — Vilnius moto parts/gear retailer, Kalvarijų g. 206, LT-08314 Vilnius,
+    +370 603 444 34, info@motodnr.lt. Maintains a dedicated Moto Guzzi brand page (motodnr.lt/brand/moto-guzzi)
+    listing Guzzi among stocked brands. CAVEAT: direct fetch of the page is Cloudflare-blocked
+    for this fetcher (also via reader proxy); details confirmed from the search-engine index
+    of the same URL (DuckDuckGo via jina reader, 2026-08-22). Inventory depth for Guzzi parts
+    unverified.'
+- date: 2026-12-24
+  method: website
+  fact: The old web address motodnr.lt now forwards to https://motodalys.lt/, a live web shop
+    for motorcycle parts of the same company (MOTO DNR, MB) with the same street address and
+    telephone.
+- date: 2026-12-24
+  method: website
+  fact: 'Its store page lists the Vilnius shop with opening hours, Monday to Friday 11 to
+    18 h: https://motodalys.lt/parduotuves'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi brand page is still there but says that it has no products: https://motodalys.lt/brand/moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
+address: Kalvarijų g. 206, LT-08314 Vilnius

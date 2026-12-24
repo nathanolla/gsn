@@ -1,0 +1,25 @@
+id: motosport-gijon
+name: Motosport
+city: Gijón
+state: ''
+country: ES
+lat: 43.5398
+lon: -5.67032
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: 985 168 602
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS419), at Carretera
+    Vizcaina 3 Bajo, 33207 Gijon.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carretera Vizcaína 3, bajo, 33207 Gijón

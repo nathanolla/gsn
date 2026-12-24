@@ -1,0 +1,39 @@
+id: motorrad-diele-suedbrookmerland
+name: Motorrad-Diele
+city: Südbrookmerland
+state: ''
+country: DE
+lat: 53.47811
+lon: 7.36781
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- aprilia
+- vespa
+- kymco
+- beta
+- brixton
+- voge
+- fantic
+- hyosung
+functions:
+- sales
+- service
+url: https://www.motorrad-diele.de/
+phone: +49 4942 204008
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service (code DE45BV).
+- date: 2026-12-24
+  method: website
+  fact: The shop says it is an authorised dealer for Moto Guzzi among other makes, and has
+    new and used Guzzi models on offer for winter 2026/2027 (https://www.motorrad-diele.de/,
+    https://www.motorrad-diele.de/moto-guzzi).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Auricher Str. 21, 26624 Südbrookmerland

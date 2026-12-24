@@ -7,20 +7,63 @@ lat: 41.90674503
 lon: 12.52312807
 layer: independent
 capability:
-- full-service
+- satellite
+- depot
 brands:
 - moto-guzzi
 functions:
 - service
+- parts
+- sales
 url: https://www.motoguzzi.com/it_it/store-locator/roma/a-m-i-srl/
 phone: 06 45504254
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "A.M.I. srl";
-    address: Via Tiburtina 251, 00162 Roma (RM); type=services; dealerCd=IT5231; verified
-    via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "A.M.I. srl"; address:
+    Via Tiburtina 251, 00162 Roma (RM); type=services; dealerCd=IT5231; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Anima Guzzista thread 2018-03-31: Roxxana ''Se sei di mano a via Tiburtina c''è A.M.I.
+    Moto Guzzi Roma, storico ricambista e più di recente diventato concessionario, che ha
+    anche officina'' — https://forum.animaguzzista.com/viewtopic.php?t=57673'
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Anima Guzzista thread 2026-08-14: santuz ''Ami sulla Tiburtina davanti al verano,
+    storico meccanico Guzzi''; 2026-08-17 same user on his V100 Mandello ''io l''ho sempre
+    portata da loro... abbiamo trovato e risolto il problema'' — https://forum.animaguzzista.com/viewtopic.php?t=61269;
+    lat/lon 0.0: location described only as via Tiburtina facing the Verano cemetery, no street
+    number published'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24, as service
+    point only (code IT5231): Via Tiburtina 251, 00162 Roma, telephone 06 45504254. Same as
+    our entry.'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, 2026-08-17: a member with a V100 Mandello says that they always
+    take their motorcycle there and that a cooling fault was found and solved: https://forum.animaguzzista.com/viewtopic.php?t=61269'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, 2018-03-31: a member describes A.M.I. as a long-standing Guzzi
+    parts seller in Rome that also has a workshop: https://forum.animaguzzista.com/viewtopic.php?t=57673'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s page for this shop, which our entry links, refused our automated request
+    (HTTP 403). No page of the shop itself was found: https://www.motoguzzi.com/it_it/store-locator/roma/a-m-i-srl/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24 has 1 A.M.I.
+    in Rome: A.M.I. srl, Via Tiburtina 251 (code IT5231). That is our entry ami-srl.'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, 2026-08-14: a member places the Guzzi workshop Ami on Via Tiburtina,
+    facing the Verano cemetery. The street and area fit the maker''s entry at number 251:
+    https://forum.animaguzzista.com/viewtopic.php?t=61269'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Tiburtina 251, 00162 Roma (RM)
+eras:
+- v100-pads

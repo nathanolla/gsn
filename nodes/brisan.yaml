@@ -3,8 +3,8 @@ name: Brisan Motorcycles
 city: Islington
 state: ''
 country: AU
-lat: -32.9144
-lon: 151.7492
+lat: -32.910688
+lon: 151.745419
 layer: franchise
 capability:
 - full-service
@@ -23,6 +23,8 @@ brands:
 - yamaha
 - sym
 - ajp
+- qjmotor
+- voge
 functions:
 - sales
 - service
@@ -32,11 +34,19 @@ phone: 02 4940 8777
 observations:
 - date: 2026-08-22
   method: website
-  fact: brisans.com.au/new-bikes/moto-guzzi is live showing the Moto Guzzi range.
-    Located at 250 Maitland Road, Islington NSW 2296 (Newcastle region). Multi-brand
-    authorised dealer with 15 brands. Verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: brisans.com.au/new-bikes/moto-guzzi is live showing the Moto Guzzi range. Located
+    at 250 Maitland Road, Islington NSW 2296 (Newcastle region). Multi-brand authorised dealer
+    with 15 brands. Verified 2026-08-22.
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Australia has Brisan Motorcycles, 250 Maitland Road, Islington
+    NSW 2296, for sales and service (DEALER-AU-31).
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself the Moto Guzzi dealer for Newcastle (https://www.brisans.com.au/new-bikes/moto-guzzi).
+    Its workshop booking form offers Moto Guzzi (https://www.brisans.com.au/book-service).
+    Address and telephone match our entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: 250 Maitland Road, Islington NSW 2296

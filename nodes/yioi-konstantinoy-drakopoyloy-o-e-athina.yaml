@@ -18,6 +18,11 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΥΙΟΙ  ΚΩΝΣΤΑΝΤΙΝΟΥ ΔΡΑΚΟΠΟΥΛΟΥ Ο.Ε'', ΚΛΑΖΟΜΕΝΩΝ 1-3,
     Αθηνα 10440; active:true; type=services; phone 210-8239610.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR0067: Klazomenon 1-3,
+    Athens 10440, service only, telephone 210-8239610 and 210-8230786 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Κλαζομενών 1-3, Αθήνα 104 40

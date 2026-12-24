@@ -2,8 +2,8 @@ id: grand-river-power-sports-brantford
 name: Grand River Power Sports
 city: Brantford
 country: CA
-lat: 43.1394
-lon: -80.2644
+lat: 43.151362
+lon: -80.183584
 layer: franchise
 capability:
 - full-service
@@ -25,6 +25,16 @@ observations:
   method: website
   fact: 'Its dealer page calls it an authorized Moto Guzzi dealer with genuine parts and factory-trained
     service: https://www.grandriverpowersports.ca/en/moto-guzzi-dealer-brantford/1/.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Grand River Power Sports (code CAN140) as sales
+    and service, 1264 Colborne St East: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'Its service page says the workshop is factory-trained for Moto Guzzi motorcycles
+    and does warranty and recall work: https://www.grandriverpowersports.ca/en/service/ A
+    notice gives a holiday closure from 24 December 13:00 until 4 January.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 1264 Colborne St East, Brantford, ON N3R 0C3

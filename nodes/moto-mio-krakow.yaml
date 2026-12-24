@@ -1,0 +1,41 @@
+id: moto-mio-krakow
+name: Moto Mio
+city: Kraków
+state: ''
+country: PL
+lat: 49.9978229
+lon: 19.9190429
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- piaggio
+- vespa
+- benelli
+- morbidelli
+- qj-motor
+- kymco
+- niu
+functions:
+- sales
+- service
+- parts
+url: https://motomio.pl/
+phone: +48 12 655 45 65
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Poland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://motomio.pl/kontakt/ and https://motomio.pl/serwis/ : the shop names Moto
+    Guzzi among its marques, gives Zakopiańska 171A for showroom and workshop, has a parts
+    desk, and says that its authorised workshop does warranty and later work on all marques
+    it sells.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ul. Zakopiańska 171A, 30-435 Kraków

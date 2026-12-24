@@ -7,7 +7,7 @@ lat: 45.534
 lon: 9.5973
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,17 +17,34 @@ phone: ''
 observations:
 - date: 2021-09-16
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2021-09-16: greybike ''mi sono appoggiato a Vailati
-    di Treviglio, ora non più concessionario ufficiale ma officina autorizzata, mi
-    hanno fatto un intervento in garanzia... mi sono trovato molto bene... l''anno
-    scorso è venuto a mancare il titolare Carlo Vailati, ora è rimasta la moglie Paola''
-    — https://forum.animaguzzista.com/viewtopic.php?t=59635'
+  fact: 'Anima Guzzista thread 2021-09-16: greybike ''mi sono appoggiato a Vailati di Treviglio,
+    ora non più concessionario ufficiale ma officina autorizzata, mi hanno fatto un intervento
+    in garanzia... mi sono trovato molto bene... l''anno scorso è venuto a mancare il titolare
+    Carlo Vailati, ora è rimasta la moglie Paola'' — https://forum.animaguzzista.com/viewtopic.php?t=59635'
 - date: 2024-04-11
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-04-11: greybike ''A Treviglio c''è Vailati, il
-    Carlo non c''è più però per me lavorano bene, abbastanza vicino si trova la stazione
-    ferroviaria'' — https://forum.animaguzzista.com/viewtopic.php?t=60387; lat/lon
-    are Treviglio comune centroid (approx)'
+  fact: 'Anima Guzzista thread 2024-04-11: greybike ''A Treviglio c''è Vailati, il Carlo non
+    c''è più però per me lavorano bene, abbastanza vicino si trova la stazione ferroviaria''
+    — https://forum.animaguzzista.com/viewtopic.php?t=60387; lat/lon are Treviglio comune
+    centroid (approx)'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Read again today, thread on Anima Guzzista: a post of 2021-09-16 says that the shop
+    is no longer an official dealer but an authorized workshop, and did warranty work on a
+    California: https://forum.animaguzzista.com/viewtopic.php?t=59635'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Read again today, thread on Anima Guzzista: a post of 2024-04-11 still recommends
+    Vailati in Treviglio for Guzzi work. No later sign of the shop was found in this check:
+    https://forum.animaguzzista.com/viewtopic.php?t=60387'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has no entry with the name Vailati and none in Treviglio:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2021-09-19
+  method: community-endorsement
+  fact: 'Anima Guzzista, same thread: a second rider, located in Treviglio, recommends Vailati
+    after 40 years of Guzzi without a problem: https://forum.animaguzzista.com/viewtopic.php?t=59635'
 last_verified: 2024-04-11
 verified_by: italy-community-lane
 status: unverified

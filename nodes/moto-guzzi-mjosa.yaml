@@ -33,6 +33,14 @@ observations:
   method: website
   fact: 'City-level coordinates for Moelv taken from Wikipedia (https://en.wikipedia.org/wiki/Moelv:
     60.92827°N, 10.70103°E).'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The page lives: local group of Norsk Moto Guzzi Klubb, coffee meeting on the first
+    Monday of each month at Cobee Restaurant, Storgata 105, Moelv. Next dates: 4 January,
+    1 February and 1 March 2027, 18:30: https://guzzimjosa.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The national club lists the group with the same meeting place: https://motoguzzi.no/category/lokallag/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

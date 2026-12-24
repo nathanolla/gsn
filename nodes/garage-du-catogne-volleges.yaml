@@ -1,0 +1,38 @@
+id: garage-du-catogne-volleges
+name: Garage du Catogne SA
+city: Vollèges
+state: ''
+country: CH
+lat: 46.0811
+lon: 7.15827
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- suzuki
+- zxmoto
+functions:
+- sales
+- service
+url: https://catogne.ch/
+phone: +41 27 785 18 34
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://catogne.ch/) calls it a car and motorcycle garage that officially
+    represents Moto Guzzi, Suzuki and Aprilia. Its workshop page (https://catogne.ch/nos-ateliers-motos/)
+    offers mechanical repair and diagnosis for all marques. Address and telephone match the
+    maker's entry.
+- date: 2026-12-24
+  method: website
+  fact: The motorcycle marques page (https://catogne.ch/nos-marques-motos/) names Moto Guzzi,
+    Suzuki, Aprilia and ZXMoto and invites requests for an offer.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Route de la Vallée 12, 1941 Vollèges

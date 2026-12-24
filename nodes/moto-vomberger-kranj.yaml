@@ -1,0 +1,44 @@
+id: moto-vomberger-kranj
+name: Moto Vomberger
+city: Kranj
+state: ''
+country: SI
+lat: 46.2567706
+lon: 14.3856319
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- honda
+- aprilia
+- piaggio
+- vespa
+- ycf
+functions:
+- sales
+- service
+- parts
+url: https://www.vomberger.si/
+phone: +386 4 234 26 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.vomberger.si/ says the firm is an authorised seller and service shop for
+    its marques, Moto Guzzi among them, and offers spare parts. It gives the same address
+    and sales telephone; service has its own number, +386 41 557 031.
+- date: 2026-12-24
+  method: website
+  fact: https://www.vomberger.si/motoguzzi.php offers Moto Guzzi Stelvio, V100 Mandello, V7
+    and V85 TT with prices.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Britof 180, 4000 Kranj
+eras:
+- small-block
+- v85
+- v100-pads

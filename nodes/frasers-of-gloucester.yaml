@@ -1,0 +1,37 @@
+id: frasers-of-gloucester
+name: Fraser's of Gloucester
+city: Gloucester
+state: ''
+country: GB
+lat: 51.8451776
+lon: -2.2626721
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- royal-enfield
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://www.frasersmotorcycles.co.uk/
+phone: 01452 306485
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.frasersmotorcycles.co.uk/) has Moto Guzzi among its marques
+    and shows the new Stelvio. Its workshop page (https://www.frasersmotorcycles.co.uk/workshop-services)
+    offers work from a basic service to an engine rebuild on any make, with factory-trained
+    technicians and an MOT station.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 261 Bristol Road, Quedgeley, Gloucester, GL2 5DB

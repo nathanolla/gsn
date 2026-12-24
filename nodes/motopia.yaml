@@ -3,8 +3,8 @@ name: Motopia NM
 city: Albuquerque
 state: NM
 country: US
-lat: 35.1107
-lon: -106.6056
+lat: 35.1136631
+lon: -106.6042771
 layer: franchise
 capability:
 - full-service
@@ -37,6 +37,19 @@ observations:
   fact: 'Re-verification pass: site returns HTTP 200; body text confirms ''new Triumphs, Royal-Enfields
     Aprilias, Moto Guzzis, and Beta dirt bikes''; shows ''Guzzit'' logo. Confirmed active
     and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0437): sales and service,
+    2839 Carlisle Blvd NE Suite 140, telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: About page names new Moto Guzzi, Triumph, Royal Enfield, Aprilia and Beta, and repair
+    by its own technicians; address and telephone match the maker's list. https://www.motopianm.com/aboutus
+- date: 2026-12-24
+  method: website
+  fact: Service list includes valve adjustment, engine rebuilds and shaft-drive fluid change.
+    https://www.motopianm.com/services
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 2839 Carlisle Blvd NE, Suite 140, Albuquerque, NM 87110

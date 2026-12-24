@@ -1,0 +1,28 @@
+id: scottish-guzzi-rally
+name: Scottish Moto Guzzi Rally (35th)
+city: Linlithgow
+state: ''
+country: GB
+lat: 55.9736
+lon: -3.61661
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/the-scottish-rally
+event_start: 2027-04-30
+event_end: 2027-05-02
+address: Linlithgow Rugby Club, Linlithgow, EH49 6DB
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): 35th
+    Scottish Rally, 30 April to 2 May 2027, at Linlithgow Rugby Club, EH49 6DB. Camping at
+    the site, tickets online. Coords: postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

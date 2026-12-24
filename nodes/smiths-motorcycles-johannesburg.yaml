@@ -12,16 +12,26 @@ brands:
 - moto-guzzi
 functions:
 - sales
+- service
 - parts
 url: https://www.smithsmotorcycles.co.za/
 phone: +27 83 250 4538
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Smith''s Motorcycles lists Moto Guzzi as a category on their website. Located
-    at 6 Forssman Cl, Barbeque Downs, Johannesburg, 1684. Phone: 083 250 4538. Website
-    shows motorcycle sales, parts & accessories, services, and storage. Note: No Moto
-    Guzzi products currently listed in stock (may be seasonal or by-order).'
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+  fact: 'Smith''s Motorcycles lists Moto Guzzi as a category on their website. Located at
+    6 Forssman Cl, Barbeque Downs, Johannesburg, 1684. Phone: 083 250 4538. Website shows
+    motorcycle sales, parts & accessories, services, and storage. Note: No Moto Guzzi products
+    currently listed in stock (may be seasonal or by-order).'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows motorcycle sales, a workshop for service and repairs, parts
+    and storage at 6 Forssman Cl, Barbeque Downs, Johannesburg, telephone 083 250 4538. https://www.smithsmotorcycles.co.za/services
+- date: 2026-12-24
+  method: website
+  fact: The home, about, services and events pages do not name Moto Guzzi today. The product
+    pages were not opened. https://www.smithsmotorcycles.co.za/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 6 Forssman Cl, Barbeque Downs, Johannesburg, 1684

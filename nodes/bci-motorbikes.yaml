@@ -1,5 +1,5 @@
 id: bci-motorbikes
-name: BCI Motorbikes (Peter Impens)
+name: BCI Motorbikes
 city: Vlijmen
 region: Noord-Brabant
 country: NL
@@ -20,16 +20,30 @@ phone: +31 73 511 6900
 observations:
 - date: 2026-08-22
   method: website
-  fact: bci.nl is live. The site describes BCI as "Uw Moto Guzzi specialist sinds
-    1982" and offers workshop services, restoration projects, and a parts webshop
-    at Grote Kerk 10, 5251 AA Vlijmen.
+  fact: bci.nl is live. The site describes BCI as "Uw Moto Guzzi specialist sinds 1982" and
+    offers workshop services, restoration projects, and a parts webshop at Grote Kerk 10,
+    5251 AA Vlijmen.
 - date: 2026-08-22
   method: community-endorsement
-  fact: Listed in Moto Guzzi Club Nederland''s dealer POI database as a previous Guzzi
-    dealer still operating (https://www.mgcn.nl/database/guzzi-dealers-gps).
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+  fact: Listed in Moto Guzzi Club Nederland''s dealer POI database as a previous Guzzi dealer
+    still operating (https://www.mgcn.nl/database/guzzi-dealers-gps).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop presents itself as a Moto Guzzi specialist with its own workshop, restorations,
+    engine, gearbox and final-drive overhaul, and a parts webshop with worldwide shipping:
+    https://bci.nl/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Grote Kerk 10, 5251 AA Vlijmen and +31 73 511 6900: https://bci.nl/contact-2/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it gave up its dealership in 1998 and is now an independent Guzzi
+    restorer: https://bci.nl/over-ons/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 geocode: city-centroid
 address: Grote Kerk 10, 5251 AA Vlijmen
+eras:
+- tonti

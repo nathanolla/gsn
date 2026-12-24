@@ -12,6 +12,8 @@ brands:
 - moto-guzzi
 - aprilia
 - ducati
+- mv-agusta
+- royal-enfield
 functions:
 - sales
 - service
@@ -33,7 +35,20 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms "Ducati, Aprilia, Moto Guzzi,
     Agusta and Royal Enfield"; meta description confirms Moto Guzzi; serving Los Angeles,
     Pasadena, Glendale, Burbank, Agoura'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0246): Pro Italia Motors, Inc., 3319
+    N Verdugo Rd, Glendale, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page shows new 2027 Guzzi stock (V85 TT Travel, V100 Mandello S) and current
+    Guzzi offers, with the same address and telephone. It also has MV Agusta and Royal Enfield:
+    https://www.proitalia.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that its technicians maintain Ducati, Aprilia and Moto Guzzi:
+    https://www.proitalia.com/service-repair-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3319 North Verdugo Rd., Glendale, CA 91208

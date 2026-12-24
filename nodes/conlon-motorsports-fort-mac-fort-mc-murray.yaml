@@ -1,13 +1,13 @@
 id: conlon-motorsports-fort-mac-fort-mc-murray
 name: Conlon Motorsports Fort Mac
-city: Fort Mc Murray
+city: Fort McMurray
 state: AB
 country: CA
 lat: 56.71114
 lon: -111.34247
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -20,7 +20,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Conlon Motorsports Fort Mac'', 351 Rickard Rd, Fort Mc
     Murray T9H 0E1; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Conlon Motorsports Fort Mac, 351 Rickard Rd,
+    Fort Mc Murray T9H 0E1 (code CAN127, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page shows the same address and telephone and lists Moto Guzzi among
+    its brands: https://www.conlonmotorsportsfortmac.ca/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own service department with technicians and online booking; the
+    text names no make: https://www.conlonmotorsportsfortmac.ca/service-repair-atvs-utvs-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: 351 Rickard Rd, Fort Mc Murray T9H 0E1
+address: 351 Rickard Rd, Fort McMurray T9H 0E1
+url: https://www.conlonmotorsportsfortmac.ca/

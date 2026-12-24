@@ -1,0 +1,35 @@
+id: moto-dagri-pradamano
+name: Moto Dagri
+city: Pradamano
+state: ''
+country: IT
+lat: 46.020187
+lon: 13.280047
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motodagri.com/
+phone: 0432 671190
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site (https://www.motodagri.com/) calls it an Aprilia, Moto Guzzi,
+    Piaggio and Vespa dealer and has December 2026 offers for the V7, V85, V100 and Stelvio.
+    It names repair, maintenance, accessories and parts (https://www.motodagri.com/chi-siamo/).
+    Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Nazionale 92, 33040 Pradamano (UD)

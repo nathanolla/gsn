@@ -1,0 +1,35 @@
+id: hermann-huenfeld
+name: Hermann Motorrad Service
+city: Hünfeld
+state: ''
+country: DE
+lat: 50.688314
+lon: 9.75464
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kymco
+- cfmoto
+- piaggio
+functions:
+- sales
+- service
+- used-sales
+url: https://www.hermann-motorrad-service.de/
+phone: 06652 9859425
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.hermann-motorrad-service.de/ is live: a contract dealer for Moto Guzzi,
+    Aprilia, Kymco, CFMOTO and Piaggio in Hünfeld, with new and used sales, maintenance and
+    repairs. It confirms address and telephone.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carl-Zeiss-Str. 3, 36088 Hünfeld

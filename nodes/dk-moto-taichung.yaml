@@ -3,8 +3,8 @@ name: DK Moto (名速車業)
 city: Taichung
 state: Taichung
 country: TW
-lat: 24.1876
-lon: 120.637
+lat: 24.1806156
+lon: 120.6355379
 layer: franchise
 capability:
 - full-service
@@ -21,15 +21,23 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: Listed on official Moto Guzzi Taiwan dealer locator (motoguzzi.com/tw_EN/legacy-map)
-    as "DK Moto" at No.1227, Sec.2, Huanzhong Rd., Xitun Dist., Taichung City 407009.
-    Phone +886-4-2451-8909, email dkmotoclub@gmail.com. Also listed on aprilia.com
-    as authorized dealer.
+    as "DK Moto" at No.1227, Sec.2, Huanzhong Rd., Xitun Dist., Taichung City 407009. Phone
+    +886-4-2451-8909, email dkmotoclub@gmail.com. Also listed on aprilia.com as authorized
+    dealer.
 - date: 2026-08-22
   method: community-endorsement
-  fact: Facebook page "DK MOTO" has 10,860 likes, 1,619 were here, 4.9/5 rating (161
-    reviews). Opened as Aprilia & Moto Guzzi 3S Motoplex CI flagship store on 2024-05-25
-    per supermoto8.com and bikein-net.com coverage. First 3S dealership for these
-    brands in central Taiwan. Also a Benelli central Taiwan dealer.
-last_verified: 2026-08-22
-verified_by: claude-asia-sweep
+  fact: Facebook page "DK MOTO" has 10,860 likes, 1,619 were here, 4.9/5 rating (161 reviews).
+    Opened as Aprilia & Moto Guzzi 3S Motoplex CI flagship store on 2024-05-25 per supermoto8.com
+    and bikein-net.com coverage. First 3S dealership for these brands in central Taiwan. Also
+    a Benelli central Taiwan dealer.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list has DK Moto (DEALER-TW-99) for sales and service at No.1227, Sec.2,
+    Huanzhong Rd., Xitun, Taichung, telephone +886-4-2451-8909: https://www.motoguzzi.com/tw_EN/legacy-map'
+- date: 2026-12-24
+  method: website
+  fact: The Facebook page https://www.facebook.com/dkmotoclub did not show its content to
+    an anonymous request (HTTP 400, 2 tries). That says nothing about the shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

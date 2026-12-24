@@ -10,6 +10,17 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- bimota
+- cfmoto
+- ducati
+- honda
+- husqvarna
+- kawasaki
+- ktm
+- suzuki
+- triumph
+- yamaha
 functions:
 - sales
 - service
@@ -18,13 +29,22 @@ phone: 0172-650005
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "GOEDHART MOTOREN
-    BV" (Bodegraven), type dealers/services, dealer code NL2226, address Europaweg
-    1D, 2411 NE Bodegraven. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/bodegraven/goedhart-motoren-bv/
+  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "GOEDHART MOTOREN BV"
+    (Bodegraven), type dealers/services, dealer code NL2226, address Europaweg 1D, 2411 NE
+    Bodegraven. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/bodegraven/goedhart-motoren-bv/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, sales and service, code NL2226, Europaweg
+    1D, 2411 NE Bodegraven (https://www.motoguzzi.com/nl_NL/dealer-locator/).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live with the same address and telephone, and lists Moto Guzzi
+    among its new motorcycles: https://www.goedhartmotoren.nl/ Its workshop page offers minor
+    and major service, repair and a test bench: https://www.goedhartmotoren.nl/werkplaats'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Europaweg 1D, 2411 NE Bodegraven

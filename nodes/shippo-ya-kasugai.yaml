@@ -1,0 +1,34 @@
+id: shippo-ya-kasugai
+name: Shippo-ya (Moto Guzzi Nagoya Kita)
+city: Kasugai
+state: ''
+country: JP
+lat: 35.2665734
+lon: 137.0379853
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- piaggio
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.shippo-ya.com/
+phone: 0568-52-6051
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.shippo-ya.com/shop/ says that it is an authorised Piaggio Group Japan
+    dealer under the name Moto Guzzi Nagoya Kita, with a service workshop. https://www.shippo-ya.com/maintenance/
+    names Moto Guzzi service. Address and telephone agree with the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2-124 Kozojicho-kita, Kasugai, Aichi 487-0016

@@ -17,15 +17,22 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: Site live (http://www.guzzi.at/). The site identifies itself as 'Moto Guzzi
-    Kirchberg' / 'Kirchberger Guzzisten' (Kirchberg am Wechsel) and hosts a maintained
-    Moto Guzzi links directory covering dealers, specialists, and international clubs.
-    No coordinates per knowledge-node doctrine.
+  fact: Site live (http://www.guzzi.at/). The site identifies itself as 'Moto Guzzi Kirchberg'
+    / 'Kirchberger Guzzisten' (Kirchberg am Wechsel) and hosts a maintained Moto Guzzi links
+    directory covering dealers, specialists, and international clubs. No coordinates per knowledge-node
+    doctrine.
 - date: 2026-08-22
   method: website
-  fact: Listed in guzzisti.de clubs directory as 'Kirchberger Guzzisten, 2880 Kirchberg
-    am Wechsel, Österreich' (https://www.guzzisti.de/clubs/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: Listed in guzzisti.de clubs directory as 'Kirchberger Guzzisten, 2880 Kirchberg am
+    Wechsel, Österreich' (https://www.guzzisti.de/clubs/).
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is live, with news of new members and of its Moto Guzzi meeting: http://www.guzzi.at/'
+- date: 2026-12-24
+  method: website
+  fact: 'The dates page lists the club''s 30th international Moto Guzzi meeting at Kirchberg
+    am Wechsel for 3 to 5 July 2026; no 2027 date is given yet: http://www.guzzi.at/Pages/Termine/termine.htm'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

@@ -1,0 +1,28 @@
+id: mgcgb-summer-camp
+name: Moto Guzzi Club GB Summer Camp
+city: Winster
+state: ''
+country: GB
+lat: 53.13879
+lon: -1.64616
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/summer-camp-1st-derby-dales-rally
+event_start: 2027-07-02
+event_end: 2027-07-04
+address: The Miners Standard, Bank Top, Winster, Matlock, DE4 2DR
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): Summer
+    Camp, 2 to 4 July 2027, at the Miners Standard pub, Bank Top, Winster, near Matlock, DE4
+    2DR. Second year in the Peak District. Coords: postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

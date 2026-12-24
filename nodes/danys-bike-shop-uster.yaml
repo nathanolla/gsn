@@ -1,0 +1,33 @@
+id: danys-bike-shop-uster
+name: Dany's Bike-Shop GmbH
+city: Uster
+state: ''
+country: CH
+lat: 47.343736
+lon: 8.698399
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://danysbikeshop.ch/
+phone: +41 44 940 34 15
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://danysbikeshop.ch/) offers new Moto Guzzi models, maintenance and
+    repair; its Moto Guzzi page (https://danysbikeshop.ch/moto-guzzi/) shows the current V7,
+    V85, V100 and Stelvio. Telephone and street match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Seestrasse 125a, 8612 Uster

@@ -1,0 +1,30 @@
+id: teasdale-motorcycles-thirsk
+name: Teasdale Motorcycles
+city: Thirsk
+state: ''
+country: GB
+lat: 54.236227
+lon: -1.339974
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +44 1845 523310
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The web address in the maker's list is cut off (teasdaleyorkshire.piaggiogroup.c).
+    The likely full form, teasdaleyorkshire.piaggiogroup.co.uk, shows only an empty server
+    page.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 80 Long Street, Thirsk, YO7 1AU

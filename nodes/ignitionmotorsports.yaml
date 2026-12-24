@@ -3,8 +3,8 @@ name: Ignition Motorsports
 city: Duncan
 state: ''
 country: CA
-lat: 48.7787
-lon: -123.708
+lat: 48.776953
+lon: -123.707934
 layer: franchise
 capability:
 - full-service
@@ -31,8 +31,16 @@ observations:
   fact: 'Its Moto Guzzi page calls Ignition Moto Guzzi specialists offering “Sales, parts
     and service”; its service page says staff are factory trained on Moto Guzzi: https://ignitionmotorsports.ca/pages/moto-guzzi
     and https://ignitionmotorsports.ca/pages/service. City-level coordinates are used.'
-last_verified: '2026-09-10'
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Ignition Motorsports
+    (code CAN121), 277 Government St, Duncan, as a sales and service dealer: https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: https://ignitionmotorsports.ca/ and its service page answered 403 with a browser check
+    today. That is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: 277 Government St, Duncan, BC

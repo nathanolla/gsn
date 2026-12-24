@@ -1,0 +1,28 @@
+id: motorrad-schenk-idstein
+name: Motorrad Schenk Idstein GbR
+city: Idstein
+state: ''
+country: DE
+lat: 50.19991175
+lon: 8.25795135
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: https://www.motorrad-schenk.de/de
+phone: 06126 91988
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motorrad-schenk.de/de answers with a bot check (HTTP 403), so its content
+    could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Am Frauwald 5, 65510 Idstein

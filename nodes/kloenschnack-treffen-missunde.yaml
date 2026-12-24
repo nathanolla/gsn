@@ -1,0 +1,29 @@
+id: kloenschnack-treffen-missunde
+name: Klönschnack Treffen (Ostsee Italo IG)
+city: Missunde
+state: ''
+country: DE
+lat: 54.52308
+lon: 9.72389
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://ostseeitalo.de/?p=216
+event_start: 2027-09-03
+event_end: 2027-09-05
+address: Campingplatz Wees, 24354 Missunde
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page (https://ostseeitalo.de/?p=216): meet for riders of Italian motorcycles,
+    3 to 5 September 2027, on the meadow next to Campingplatz Wees, 24354 Missunde. Bring
+    your own food. The page is for all Italian makes and does not name Moto Guzzi. Coords
+    of the campsite from http://www.italotreff.de/.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

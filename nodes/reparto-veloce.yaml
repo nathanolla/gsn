@@ -8,6 +8,7 @@ lon: -111.834601
 layer: franchise
 capability:
 - full-service
+- performance
 brands:
 - moto-guzzi
 - aprilia
@@ -32,7 +33,19 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms "Motorcycle & Scooter Dealer,
     Chandler AZ | Aprilia, Moto Guzzi, Vespa, Piaggio"; meta description confirms all four
     brands; DX1 platform active with Aprilia inventory links on homepage'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0367, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Reparto Veloce, 430 E. Warner Rd, Suite 5, Chandler, AZ 85225, sales and service, qualified
+    for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The contact page shows the same address and telephone, open Tuesday to Saturday. https://www.repartoveloce.com/Contact
+- date: 2026-12-24
+  method: website
+  fact: The service page offers authorized Moto Guzzi service, warranty work, diagnostics,
+    suspension work and dyno tuning on its own dyno. https://www.repartoveloce.com/Service-Parts/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 430 E. Warner Rd Suite 5, Chandler, AZ 85225

@@ -17,13 +17,23 @@ phone: 0341-732335
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'valpolini.com live 2026-08-22: Via Francesco Petrarca 20, 23826 Mandello
-    del Lario (LC), tel 0341-732335 — Piaggio-group parts house at scale by mail,
-    in Mandello itself'
+  fact: 'valpolini.com live 2026-08-22: Via Francesco Petrarca 20, 23826 Mandello del Lario
+    (LC), tel 0341-732335 — Piaggio-group parts house at scale by mail, in Mandello itself'
 - date: 2026-08-22
   method: community-endorsement
   fact: 'Anima Guzzista thread 2026-06-25: antocave names https://www.valpolini.com/home-it/
     among the usual trusted sources Guzzi riders near Mandello go to — https://forum.animaguzzista.com/viewtopic.php?t=61212'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: it sells and ships Moto Guzzi parts in Italy and abroad
+    (https://www.valpolini.com/home-it/chi-siamo/). Address Via Francesco Petrarca 20, 23826
+    Mandello del Lario, telephone 0341-732335 (https://www.valpolini.com/home-it/dove-siamo/).'
+- date: 2026-12-24
+  method: website
+  fact: The home page announces a holiday closure from 2026-12-24 to 2027-01-06 (https://www.valpolini.com/home-it/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Francesco Petrarca 20, 23826 Mandello del Lario (LC)
+eras:
+- tonti

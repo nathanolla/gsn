@@ -1,0 +1,25 @@
+id: motorbike-moya-albacete
+name: Motorbike Moya
+city: Albacete
+state: ''
+country: ES
+lat: 38.99593
+lon: -1.87202
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: 601 206 830
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS389), at C/Benavente,
+    32, 02006 Albacete.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C/ Benavente 32, 02006 Albacete

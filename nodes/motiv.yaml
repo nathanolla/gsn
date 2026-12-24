@@ -3,8 +3,8 @@ name: MOTIV Cycle Works
 city: Oklahoma City
 state: OK
 country: US
-lat: 35.4675602
-lon: -97.5164276
+lat: 35.551183
+lon: -97.517709
 layer: franchise
 capability:
 - full-service
@@ -35,7 +35,19 @@ observations:
   method: website
   fact: 'Re-verification: site alive (HTTP 200); meta description confirms Moto Guzzi, Ducati,
     MV Augusta among brands; address still 245 W Wilshire Blvd, Oklahoma City OK'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: NOT on the maker's US dealer list as fetched on 2026-12-24; it was listed on 2026-07-26.
+- date: 2026-12-24
+  method: website
+  fact: 'Own page is up: repair, service, fabrication and paint for motorcycles, with Moto
+    Guzzi named as a brand it knows. It still shows a Moto Guzzi dealer image under an authorised-dealer
+    heading, but all 3 new 2024 Guzzis shown are out of stock. https://www.motivcycleworks.net/'
+- date: 2026-12-24
+  method: website
+  fact: Address 245 W Wilshire Blvd, Unit A, Oklahoma City, OK 73116 and telephone 405-641-1801
+    match our entry. https://www.motivcycleworks.net/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 245 W Wilshire Blvd, Unit A, Oklahoma City, OK 73116

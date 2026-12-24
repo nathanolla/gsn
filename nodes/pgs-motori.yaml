@@ -22,15 +22,23 @@ phone: +381 11 6690 916
 observations:
 - date: 2026-08-22
   method: website
-  fact: official Piaggio Group importer and distributor for Serbia (Piaggio, Vespa,
-    Gilera, Aprilia, Moto Guzzi) with showroom at Vladimira Popovica 48a, Blok 19a,
-    11070 Novi Beograd, per https://www.piaggio.rs/o-nama/ and https://www.piaggio.rs/kontakt/,
-    verified 2026-08-22
+  fact: official Piaggio Group importer and distributor for Serbia (Piaggio, Vespa, Gilera,
+    Aprilia, Moto Guzzi) with showroom at Vladimira Popovica 48a, Blok 19a, 11070 Novi Beograd,
+    per https://www.piaggio.rs/o-nama/ and https://www.piaggio.rs/kontakt/, verified 2026-08-22
 - date: 2026-08-22
   method: website
   fact: PGS SERVIS, Bulevar Mihaila Pupina 10 Z, listed as authorized service on importer
     site https://www.piaggio.rs/ovlasceni-serviseri/, verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+- date: 2026-12-24
+  method: website
+  fact: The importer's contact page is live and gives Vladimira Popovića 48a, Blok 19a, 11070
+    Novi Beograd, telephone +381 11 6690 916. https://www.piaggio.rs/kontakt/
+- date: 2026-12-24
+  method: website
+  fact: Its service list names its own workshop, PGS Servis, at Bulevar Mihaila Pupina 10
+    Ž, telephone 011/3120-852. https://www.piaggio.rs/ovlasceni-serviseri/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Vladimira Popovića 48a, Blok 19a, 11070 Novi Beograd

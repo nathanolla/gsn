@@ -21,15 +21,24 @@ phone: 05 62 68 82 18
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'moto-guzzi-32.fr live; title « MAGASIN PATRICK SALLES votre concessionnaire
-    MOTO GUZZI, PIAGGIO, VESPA, APRILIA à LECTOURE (32) ». Address: Zone Industrielle
-    La Couture rue De L''artisanat, 32700 Lectoure.'
+  fact: 'moto-guzzi-32.fr live; title « MAGASIN PATRICK SALLES votre concessionnaire MOTO
+    GUZZI, PIAGGIO, VESPA, APRILIA à LECTOURE (32) ». Address: Zone Industrielle La Couture
+    rue De L''artisanat, 32700 Lectoure.'
 - date: 2026-08-22
   method: official-locator
   fact: 'Official Moto Guzzi FR locator (API fr/G): MAGASIN PATRICK SALLES, Zone Industrielle,
-    32700 Lectoure, type=dealers,services, dealerCd FRMG0273; sister dealers-only
-    entry at Boé (Lot-et-Garonne, FRMG0273S1).'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+    32700 Lectoure, type=dealers,services, dealerCd FRMG0273; sister dealers-only entry at
+    Boé (Lot-et-Garonne, FRMG0273S1).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    MAGASIN PATRICK SALLES, Zone Industrielle, 32700 Lectoure, code FRMG0273, listed for sales
+    and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page presents it as dealer for Moto Guzzi, Piaggio, Vespa and Aprilia,
+    with the same address and telephone as our entry and a workshop appointment link: https://www.moto-guzzi-32.fr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Zone Industrielle La Couture rue De L'artisanat, 32700 Lectoure

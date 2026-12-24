@@ -1,0 +1,36 @@
+id: motorrad-dippold-untersiemau
+name: Motorrad Dippold
+city: Untersiemau
+state: ''
+country: DE
+lat: 50.19034178
+lon: 10.95921104
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- mv-agusta
+- indian
+- horex
+- cagiva
+- peugeot
+functions:
+- sales
+- service
+url: https://www.dippold-racing.de/
+phone: +49 9565 1088
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.dippold-racing.de/) names Moto Guzzi among its brands
+    and has a separate Moto Guzzi section, which answers HTTP 403 with a bot check. Address
+    and telephone are the same as the maker's (https://www.dippold-racing.de/Impressum).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Gewerbering 16, 96253 Untersiemau

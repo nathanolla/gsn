@@ -1,0 +1,34 @@
+id: borchardt-bielefeld
+name: Motorradhaus Borchardt Bielefeld
+city: Bielefeld
+state: ''
+country: DE
+lat: 51.97739061
+lon: 8.47717026
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- aprilia
+- honda
+functions:
+- sales
+- service
+- parts
+url: https://borchardt-mobil.de/
+phone: +49 521 55776370
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service (code DE44VUS1).
+- date: 2026-12-24
+  method: website
+  fact: The contact page lists the Bielefeld motorcycle house at this address with service,
+    parts sales and motorcycle sales; the home page names Moto Guzzi among the makes of the
+    motorcycle houses (https://borchardt-mobil.de/kontakt/, https://borchardt-mobil.de/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Winterstraße 51, 33649 Bielefeld

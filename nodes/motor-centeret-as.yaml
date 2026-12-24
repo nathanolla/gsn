@@ -4,19 +4,17 @@ city: Bryne
 country: 'NO'
 lat: 58.73521
 lon: 5.65256
-layer: franchise
+layer: independent
 capability:
 - satellite
 brands:
-- Moto Guzzi
-- Aprilia
-- Vespa
-- QJ Motor
-- VOGE
-- Husqvarna
-- Kawasaki
-- Honda
 - BSA
+- Peugeot
+- Suzuki
+- Voge
+- Kymco
+- QJMotor
+- Honda
 functions:
 - sales
 - service
@@ -52,6 +50,22 @@ observations:
   fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
     not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
     same bar applied across the whole 2026-09 sweep.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The shop is open and its menu of makes has BSA, Peugeot, Suzuki, Voge, Kymco and
+    QJMotor. The pages read (home, workshop, contact) do not name Moto Guzzi: https://www.m-centeret.no/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page says that it works on all makes, old and new, and is an authorised
+    Honda workshop: https://www.m-centeret.no/verksted'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Morenefaret 1, 4340 Bryne, with opening hours: https://www.m-centeret.no/kontakt-oss'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s dealer list for Norway (fetched 2026-12-24), which has 2 dealers:
+    Askim and Rud. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/no/G/stores'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Morenefaret 1, 4340 Bryne

@@ -11,6 +11,8 @@ capability:
 brands:
 - moto-guzzi
 - aprilia
+- piaggio
+- vespa
 - suzuki
 - ktm
 - indian
@@ -24,19 +26,31 @@ observations:
 - date: 2026-08-22
   method: website
   fact: 'SIA "Motofavorīts", Valgales iela 2a, Rīga LV-1029 (+371 67892256, info@motofavorits.lv)
-    operates the dedicated Latvian Moto Guzzi site motoguzzi.lv listing the full current
-    lineup (V7 Stone/Special/Sport, V100 Mandello family, V85 TT/Travel/Strada, Stelvio
-    1000, Duecento Tributo). Fresh dealer news on the site: "Moto Guzzi World Days
-    2026" (2026-08-03) and up-to-4-year commercial warranty on selected Piaggio Group
-    models (2026-07-07); motorcycle storage/transport services; service section. ©
-    2025 SIA Motofavorīts. Sources: https://www.motoguzzi.lv/ and https://www.motofavorits.lv/
-    (fetched 2026-08-22).'
+    operates the dedicated Latvian Moto Guzzi site motoguzzi.lv listing the full current lineup
+    (V7 Stone/Special/Sport, V100 Mandello family, V85 TT/Travel/Strada, Stelvio 1000, Duecento
+    Tributo). Fresh dealer news on the site: "Moto Guzzi World Days 2026" (2026-08-03) and
+    up-to-4-year commercial warranty on selected Piaggio Group models (2026-07-07); motorcycle
+    storage/transport services; service section. © 2025 SIA Motofavorīts. Sources: https://www.motoguzzi.lv/
+    and https://www.motofavorits.lv/ (fetched 2026-08-22).'
 - date: 2026-08-22
   method: website
-  fact: 'Motofavorīts runs a parts/accessories e-shop at motoveikals.lv with a Moto
-    Guzzi brand catalogue including original (Oriģināldaļas) Guzzi parts in stock;
-    parts store address K.Ulmaņa gatve 21, Rīga LV-1004, +371 25626667. Source: https://motoveikals.lv/moto-guzzi
+  fact: 'Motofavorīts runs a parts/accessories e-shop at motoveikals.lv with a Moto Guzzi
+    brand catalogue including original (Oriģināldaļas) Guzzi parts in stock; parts store address
+    K.Ulmaņa gatve 21, Rīga LV-1004, +371 25626667. Source: https://motoveikals.lv/moto-guzzi
     (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says the shop is the official Moto Guzzi dealer in Latvia and does
+    maintenance, repair and fitting of accessories, at Valgales iela 2a and at K. Ulmaņa gatve
+    21, both in Rīga: https://www.motoguzzi.lv/lv/article/51-serviss'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Moto Guzzi site has a news item of 2026-12-17 about its holiday opening
+    hours, and the same address and telephone as our entry: https://www.motoguzzi.lv/'
+- date: 2026-12-24
+  method: website
+  fact: 'The company''s main site also lists Piaggio and Vespa scooters: https://www.motofavorits.lv/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Valgales iela 2a, Rīga LV-1029

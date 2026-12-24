@@ -1,11 +1,11 @@
 id: classic-co-madrid
-name: Classic Co. (Mauro Abbadini)
+name: Classic Co.
 city: Madrid
 region: Madrid
 country: ES
 lat: 40.43777
 lon: -3.66552
-layer: independent
+layer: franchise
 capability:
 - full-service
 - heritage
@@ -20,21 +20,38 @@ phone: 91 872 91 65
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''CLASSIC CO''
-    (Madrid), type=services, address Calle Oltra area (lat/lon from locator feed);
-    source: https://www.motoguzzi.com/es_ES/dealer-locator/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''CLASSIC CO'' (Madrid),
+    type=services, address Calle Oltra area (lat/lon from locator feed); source: https://www.motoguzzi.com/es_ES/dealer-locator/
+    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22.'
 - date: 2026-08-22
   method: website
   fact: 'classicco.biz live: independent Guzzi specialist since 1994 (repairs, restorations,
-    race prep, all models from late 60s); Calle Oltra 2, Madrid; phone (+34) 918 729
-    165. Parts store at classicco.es.'
+    race prep, all models from late 60s); Calle Oltra 2, Madrid; phone (+34) 918 729 165.
+    Parts store at classicco.es.'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Recommended in pinned Guzzistas club thread ''Listado buenos Concesionarios
-    Guzzi'' (''En Classicos tienen un buen cocinero. Doy fe''): https://guzzistas.mforos.com/652460/7216198-listado-buenos-concesionarios-guzzi/'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+  fact: 'Recommended in pinned Guzzistas club thread ''Listado buenos Concesionarios Guzzi''
+    (''En Classicos tienen un buen cocinero. Doy fe''): https://guzzistas.mforos.com/652460/7216198-listado-buenos-concesionarios-guzzi/'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as CLASSIC CO, C/ Oltra 2, 28028 Madrid, listed
+    for service only, dealer code ES0161. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: classicco.biz and its shop classicco.es did not answer over https today (timeout after
+    15 s, several tries); over http classicco.biz only redirects to https. https://classicco.biz/
+- date: 2026-12-24
+  method: website
+  fact: An archived copy of the shop's page of 2026-08-09 shows official Moto Guzzi service,
+    repair, restoration and parts at Calle Oltra 2, Madrid, telephone 91 872 91 65. https://web.archive.org/web/20260809164215/https://www.classicco.biz/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
-address: Calle Oltra 2, Madrid
+address: Calle Oltra 2, 28028 Madrid
+eras:
+- loop-frame
+- tonti
+- small-block
+- carc

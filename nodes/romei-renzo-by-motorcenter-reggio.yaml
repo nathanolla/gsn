@@ -7,7 +7,7 @@ lat: 44.71261371
 lon: 10.59114921
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,10 +17,19 @@ phone: 0522-302975
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Romei Renzo
-    by MOTORCENTER REGGIO"; address: Via Carlo Cafiero 2, 42124 Reggio Emilia (RE);
-    type=services; dealerCd=IT472S; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Romei Renzo by MOTORCENTER
+    REGGIO"; address: Via Carlo Cafiero 2, 42124 Reggio Emilia (RE); type=services; dealerCd=IT472S;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24, as service
+    point only (code IT472S): Via Carlo Cafiero 2, 42124 Reggio Emilia, telephone 0522-302975.
+    Same as our entry.'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s page for this shop, which our entry links, refused our automated request
+    (HTTP 403). No page of the shop itself was found: https://www.motoguzzi.com/it_it/store-locator/reggio-emilia/romei-renzo-by-motorcenter-reggio/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Carlo Cafiero 2, 42124 Reggio Emilia (RE)

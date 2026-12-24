@@ -10,6 +10,13 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- benelli
+- ducati
+- indian
+- piaggio
+- suzuki
+- vespa
 functions:
 - sales
 - service
@@ -18,13 +25,21 @@ phone: 04 253 68 37
 observations:
 - date: 2026-08-22
   method: website
-  fact: motostoreliege.be is live. Moto Guzzi is listed among the official brands
-    on the homepage.
+  fact: motostoreliege.be is live. Moto Guzzi is listed among the official brands on the homepage.
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi BE locator (API be/G): MOTO STORE - LIÈGE, Quai du Halage
-    6, 4400 Flémalle, type=dealers,services, info@motostoreliege.be'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi BE locator (API be/G): MOTO STORE - LIÈGE, Quai du Halage 6,
+    4400 Flémalle, type=dealers,services, info@motostoreliege.be'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Belgium has MOTO STORE - LIÈGE, Quai du Halage 6, 4400 Flémalle,
+    for sales and service (BE0389).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop names itself official dealer for Moto Guzzi, for sales, maintenance and
+    repair. Address and telephone match our entry. It is closed for holidays from 24 December
+    to 3 January: https://www.motostoreliege.be/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Quai du Halage 6, 4400 Flémalle

@@ -34,7 +34,19 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: euroutah.com live (HTTP 200); confirms Moto Guzzi, Aprilia,
     Ducati, BMW, Triumph dealer; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0502 'Aprilia & Moto Guzzi
+    Of Utah', sales and service, with the same address and telephone as ours.
+- date: 2026-12-24
+  method: website
+  fact: The service page names Moto Guzzi among the brands that its own workshop services,
+    with factory-trained technicians. https://www.euroutah.com/service/
+- date: 2026-12-24
+  method: website
+  fact: A Moto Guzzi page lists the Stelvio, V100, V85, V9 and V7 at 339 W. 9000 South, Sandy.
+    https://www.euroutah.com/moto-guzzi-home/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 339 W. 9000 South, Sandy, UT 84070

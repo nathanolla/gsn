@@ -3,8 +3,8 @@ name: North American Warhorse
 city: Dunmore
 state: PA
 country: US
-lat: 41.4248
-lon: -75.6083
+lat: 41.416367
+lon: -75.600411
 layer: franchise
 capability:
 - full-service
@@ -39,7 +39,20 @@ observations:
   method: website
   fact: 'Re-verification pass: site returns HTTP 200; ''Moto Guzzi at North American Warhorse''
     nav link with image present (/inventory/v1/Current/Moto-Guzzi). Confirmed active and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "North American Warhorse" (US0136),
+    Dunmore, PA, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Has a Moto Guzzi page with the current model line, and says that not every model is
+    in stock. https://www.nawarhorse.com/inventory/v1/Current/Moto-Guzzi
+- date: 2026-12-24
+  method: website
+  fact: Service page describes a full workshop with factory-trained technicians and warranty
+    work; Aprilia is named in its brand list, Moto Guzzi is not. Address 1000 Dunham Dr.,
+    Dunmore, PA 18512, telephone 570.346.2453. https://www.nawarhorse.com/we-repair-your-atv-motorcycle-scooter-utility-vehicle-watercraft--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1000 Dunham Dr., Dunmore, PA 18512

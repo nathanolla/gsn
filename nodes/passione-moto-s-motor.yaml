@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://smotor.com.tr/moto-guzzi/
 phone: 0537 264 72 18
 observations:
 - date: 2026-09-10
@@ -23,6 +23,15 @@ observations:
     data. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The dealer choice in the quote form of the importer''s Moto Guzzi site names Passione
+    Moto – S Motor under Istanbul, without address or telephone: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    . The dealer map on the same page is empty today.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site shows the Stelvio, V100, V85 and V7 and gives its main branch
+    as Water Garden AVM, B Blok 8 K, Atasehir, telephone 0537 264 72 18: https://smotor.com.tr/moto-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

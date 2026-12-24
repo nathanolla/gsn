@@ -1,0 +1,33 @@
+id: liberty-motors-lodz
+name: Liberty Motors Łódź
+city: Łódź
+state: ''
+country: PL
+lat: 51.7348724919529
+lon: 19.51723693541342
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://libertymotors.pl/
+phone: +48 42 214 47 70
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Poland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://libertymotors.pl/ is live. The site of the Liberty Motors group has a Moto
+    Guzzi section and lists a Łódź showroom with telephone +48 42 214 47 70. The street address
+    was not found in the parts of the site that could be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ul. Gen. Jarosława Dąbrowskiego 215, 93-231 Łódź

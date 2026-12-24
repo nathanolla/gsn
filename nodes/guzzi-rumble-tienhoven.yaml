@@ -1,0 +1,32 @@
+id: guzzi-rumble-tienhoven
+name: Guzzi Rumble - International Moto Guzzi Rally (MGCN)
+city: Tienhoven aan de Lek
+state: ''
+country: NL
+lat: 51.96188
+lon: 4.94489
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-06-18
+event_end: 2027-06-20
+address: Camping de Koekoek, Lekdijk 47, 4235 VM Tienhoven aan de Lek
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): the Rumble,
+    the international meet of the club, 18 to 20 June 2027, at Camping de Koekoek, Tienhoven
+    aan de Lek.'
+- date: 2026-12-24
+  method: website
+  fact: The event list of the Moto Guzzi Club GB has the same start date and site, Lekdijk
+    47, 4235 VM (https://www.motoguzziclub.co.uk/events). Coords of the campsite from http://www.italotreff.de/.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

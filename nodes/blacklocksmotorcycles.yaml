@@ -3,8 +3,8 @@ name: Blacklocks Motorcycles
 city: Albury
 state: ''
 country: AU
-lat: -36.0738
-lon: 146.9135
+lat: -36.0787273
+lon: 146.9167878
 layer: franchise
 capability:
 - full-service
@@ -26,11 +26,19 @@ phone: 02 6049 5500
 observations:
 - date: 2026-08-22
   method: website
-  fact: blacklocksmotorcycles.com.au is live. Part of Tony White Group. Dealership
-    at 418 Swift Street, Albury, NSW 2640. Sells Moto Guzzi Enduro/Naked/Custom range.
-    Offers sales, parts, service, and finance/insurance. Verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: blacklocksmotorcycles.com.au is live. Part of Tony White Group. Dealership at 418
+    Swift Street, Albury, NSW 2640. Sells Moto Guzzi Enduro/Naked/Custom range. Offers sales,
+    parts, service, and finance/insurance. Verified 2026-08-22.
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Australia, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/au/G/stores),
+    has Blacklocks, 418 Swift St, Albury NSW 2640, telephone 02 6049 5500, for sales and service
+    (DEALER-AU-2).
+- date: 2026-12-24
+  method: website
+  fact: The shop's site gave an empty answer (code 202, 2 pages tried), so it was not read
+    (https://blacklocksmotorcycles.com.au/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: 418 Swift Street, Albury, NSW 2640

@@ -23,6 +23,10 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: Amazon listing alive (HTTP 200); book URL still valid and returning
     full page content'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'The Amazon page for Guzziology Version 9 is live and in stock: 711 pages, independently
+    published, 3 December 2018. https://www.amazon.com/dp/1790479215'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

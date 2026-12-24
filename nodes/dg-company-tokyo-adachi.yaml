@@ -1,0 +1,29 @@
+id: dg-company-tokyo-adachi
+name: DG Company (Moto Guzzi Tokyo Adachi)
+city: Tokyo
+state: ''
+country: JP
+lat: 35.7769894
+lon: 139.839511
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: http://dgcompany.info/
+phone: 03-3629-6701
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: http://dgcompany.info/ did not answer within 15 s (2 tries, and 1 with https). The
+    name still resolves to an address. This is not proof of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3-1-1 Oyata, Adachi-ku, Tokyo 120-0001

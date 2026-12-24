@@ -10,10 +10,10 @@ capability:
 - performance
 brands:
 - ducati
-- mv-agusta
-- aprilia
-- bimota
 functions:
+- sales
+- service
+- parts
 - in-house dyno tuning
 url: https://www.wowmotorcycles.com/
 phone: (770) 424-8804
@@ -36,7 +36,20 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "WOW Motorcycles - New & Used Motorcycles Sales,
     Service, and Parts in Marietta, GA"; address 522 Cobb Pkwy N confirmed in JSON-LD schema;
     phone (770) 424-8804 matches node. Still a motorcycle dealership.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The shop is open at 522 Cobb Parkway North, telephone (770) 424-8804, sells new and
+    used motorcycles, and its workshop services all major brands and model years. Moto Guzzi
+    is not named. https://www.wowmotorcycles.com/service-department
+- date: 2026-12-24
+  method: website
+  fact: The dyno page says that the shop took over DucShop, a specialist for Italian and European
+    motorcycle engines, in 2021 and does dyno tuning in house. https://www.wowmotorcycles.com/dyno-tuning
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US list (fetched 2026-12-24). The entry Moto Guzzi Marietta (US0199MG)
+    is Vespa Marietta at 793 Roswell St NE, another business.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 522 Cobb Pkwy N, Marietta, GA 30062

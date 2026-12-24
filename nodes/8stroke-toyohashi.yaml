@@ -1,0 +1,29 @@
+id: 8stroke-toyohashi
+name: 8stroke
+city: Toyohashi
+state: ''
+country: JP
+lat: 34.7233891
+lon: 137.4371813
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://8stroke.com/
+phone: 0532-74-8819
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://8stroke.com/ answers with HTTP 403, so the page could not be read. This is
+    not proof of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 71-6 Hongo, Oiwa-cho, Toyohashi, Aichi 441-3147

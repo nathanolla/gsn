@@ -1,0 +1,35 @@
+id: west-road-bike-venezia
+name: West Road Bike Venezia
+city: Mestre
+state: ''
+country: IT
+lat: 45.510251
+lon: 12.22944
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.westroadbike.it/
+phone: 041 5070400
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site (https://www.westroadbike.it/) runs current offers for Moto Guzzi,
+    Aprilia, Piaggio and Vespa, with news up to 16 December 2026. Its service menu names a
+    workshop and a parts store (https://www.westroadbike.it/services/accessori_ed_abbigliamento?locale=it).
+    Address and telephone of the Venice site match the maker's entry (https://www.westroadbike.it/information/venezia?locale=it).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Don Federico Tosatto 125, 30174 Mestre (VE)

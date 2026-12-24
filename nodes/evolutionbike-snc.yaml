@@ -7,7 +7,7 @@ lat: 45.4838427
 lon: 8.9408031
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,10 +17,18 @@ phone: 02-90112260
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "EVOLUTIONBIKE
-    S.N.C."; address: V. Monte Bianco ang.lo Monte Rosa, 20010 Vittuone (MI); type=services;
-    dealerCd=IT258A; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "EVOLUTIONBIKE S.N.C.";
+    address: V. Monte Bianco ang.lo Monte Rosa, 20010 Vittuone (MI); type=services; dealerCd=IT258A;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as IT258A, for service
+    only (no sales), with the same address, telephone and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s store page for this shop answered 403 to our request, so it could not
+    be read: https://www.motoguzzi.com/it_it/store-locator/vittuone/evolutionbike-s-n-c/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Monte Bianco ang. Monte Rosa, 20010 Vittuone

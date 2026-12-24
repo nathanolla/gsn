@@ -39,6 +39,22 @@ observations:
   method: website
   fact: 'City-level coordinates for Brandbu taken from Wikipedia (https://en.wikipedia.org/wiki/Brandbu:
     60.42214°N, 10.50428°E).'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The home page still names Moto Guzzi among the makes that it sells new, with Honda,
+    Aprilia, Kymco and CFMOTO: https://hadelandmc.no/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Storlinna 131, 2760 Brandbu, telephone 61 33 19 46, with opening
+    hours from 1 November: https://hadelandmc.no/kontakt/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page says that it services and repairs all makes: https://hadelandmc.no/verksted/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s dealer list for Norway (fetched 2026-12-24), which has 2 dealers:
+    Askim and Rud. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/no/G/stores'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Storlinna 131, 2760 Brandbu

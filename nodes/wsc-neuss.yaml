@@ -1,0 +1,36 @@
+id: wsc-neuss
+name: WSC-Neuss
+city: Neuss
+state: ''
+country: DE
+lat: 51.14813
+lon: 6.704177
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- zero
+- can-am
+- zxmoto
+functions:
+- sales
+- service
+- parts
+- used-sales
+url: https://www.wsc-neuss.info/
+phone: 02137 959974
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.wsc-neuss.info/zweir%C3%A4der/ says that the sale of new Aprilia and Moto
+    Guzzi motorcycles ends on 2026-12-31. Workshop, repair, spare parts and accessories for
+    Moto Guzzi continue from 2027-01-01. The home page confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Am Hagelkreuz 10, 41469 Neuss

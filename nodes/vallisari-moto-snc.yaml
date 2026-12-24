@@ -17,9 +17,19 @@ phone: 0444-625014
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Vallisari Moto
-    snc"; address: VIA B. BIOLO, 17, 36072 CHIAMPO (VI); type=services; dealerCd=IT160G;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Vallisari Moto snc";
+    address: VIA B. BIOLO, 17, 36072 CHIAMPO (VI); type=services; dealerCd=IT160G; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: Service point IT160G on the maker's public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24), with the same name and telephone as our entry; address Via B.
+    Biolo 17, 36072 Chiampo (VI).
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop, https://www.motoguzzi.com/it_it/store-locator/chiampo/vallisari-moto-snc/,
+    answered 403 to our check. That is a bot wall, not a sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via B. Biolo, 17, 36072 Chiampo (VI)

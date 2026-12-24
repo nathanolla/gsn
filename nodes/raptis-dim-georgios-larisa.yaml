@@ -1,6 +1,6 @@
 id: raptis-dim-georgios-larisa
 name: Ραπτης Δημ. Γεωργιος
-city: Λαρισα
+city: Συκουριο
 country: GR
 lat: 39.75875
 lon: 22.58073
@@ -18,6 +18,12 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΡΑΠΤΗΣ ΔΗΜ. ΓΕΩΡΓΙΟΣ'', ΣΥΚΟΥΡΙΟ - ΛΑΡΙΣΑΣ, Λαρισα 40006;
     active:true; type=services; phone 24950-51849.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: On the Moto Guzzi dealer list for Greece today (code GR0815, type services), with
+    the same telephone number as our entry. Its postcode 40006 and its position are in Sykourio,
+    not in the city of Larisa. https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Συκούριο - Λάρισας, 40006

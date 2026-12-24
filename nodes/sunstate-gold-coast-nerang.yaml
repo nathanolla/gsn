@@ -1,0 +1,45 @@
+id: sunstate-gold-coast-nerang
+name: Sunstate Motorcycles Gold Coast
+city: Nerang
+state: QLD
+country: AU
+lat: -28.00202
+lon: 153.342543
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- triumph
+- suzuki
+- gasgas
+functions:
+- sales
+- service
+- parts
+url: https://sunstatemotorcycles.com.au/
+phone: +61 7 5520 2300
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-40).
+- date: 2026-12-24
+  method: website
+  fact: The company's page shows new Moto Guzzi models with prices (https://sunstatemotorcycles.com.au/new/moto-guzzi/).
+    It does not say which store has them.
+- date: 2026-12-24
+  method: website
+  fact: The company names a Gold Coast store (https://sunstatemotorcycles.com.au/about-us/find-a-store/),
+    a dealership in Nerang (https://sunstatemotorcycles.com.au/) and workshop service on the
+    Gold Coast (https://sunstatemotorcycles.com.au/service/).
+- date: 2026-12-24
+  method: website
+  fact: The company's contact page gives the Gold Coast store at 28/12 Lawrence Drive, Nerang
+    QLD 4211, telephone 07 5520 2300, and names Moto Guzzi among the makes of that store (https://sunstatemotorcycles.com.au/contact/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Unit 28, 12 Lawrence Drive, Nerang QLD 4211

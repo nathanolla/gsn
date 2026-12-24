@@ -3,8 +3,8 @@ name: Warhorse Camp Hill
 city: Camp Hill
 state: PA
 country: US
-lat: 40.2398
-lon: -76.9197
+lat: 40.21653
+lon: -76.93852
 layer: franchise
 capability:
 - full-service
@@ -33,7 +33,19 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Warhorse Camp Hill" (Camp
     Hill, PA); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Warhorse Camp Hill" (US0434), Camp
+    Hill, PA, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Home page says it is a franchised dealer for Moto Guzzi, at 3809 Hartzdale Dr., Camp
+    Hill, PA 17011, telephone 717.761.6192. https://www.warhorsecamphill.com/
+- date: 2026-12-24
+  method: website
+  fact: Service page describes its own workshop, from routine maintenance to engine diagnosis
+    and repair; it does not name Guzzi there. https://www.warhorsecamphill.com/service-repair-motorcycles-atvs-utvs-dealership--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3809 Hartzdale Dr., Camp Hill, PA 17011

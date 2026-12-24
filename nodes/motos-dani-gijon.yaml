@@ -1,0 +1,36 @@
+id: motos-dani-gijon
+name: Motos Dani
+city: Gijón
+state: ''
+country: ES
+lat: 43.53403
+lon: -5.69156
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- cfmoto
+- mitt
+- zairon
+functions:
+- service
+url: https://motosdani.com/
+phone: 984 09 38 39
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS404), at Avenida de
+    los Campones 11, 33213 Gijon.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page says it is an authorised workshop of the Piaggio group and names
+    Aprilia, Piaggio and Vespa; it does not name Moto Guzzi. Address and telephone match the
+    maker''s entry: https://motosdani.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida de los Campones 11, 33213 Gijón

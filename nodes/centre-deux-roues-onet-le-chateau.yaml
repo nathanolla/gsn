@@ -1,0 +1,33 @@
+id: centre-deux-roues-onet-le-chateau
+name: Centre Deux Roues
+city: Onet-le-Château
+state: ''
+country: FR
+lat: 44.36365
+lon: 2.5868
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://centredeuxroues.fr/
+phone: 05 65 42 56 49
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7S22).
+- date: 2026-12-24
+  method: website
+  fact: https://centredeuxroues.fr/ presents the shop as a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi, with a Moto Guzzi range page and a link to book the workshop. Its contact
+    page gives the same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 220 route de Vabre, 12850 Onet-le-Château

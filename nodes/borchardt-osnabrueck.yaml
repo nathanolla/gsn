@@ -1,0 +1,38 @@
+id: borchardt-osnabrueck
+name: Motorradhaus Borchardt
+city: Osnabrück
+state: ''
+country: DE
+lat: 52.269342
+lon: 8.098576
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://borchardt-mobil.de/
+phone: 0541 9997337
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://borchardt-mobil.de/ names Moto Guzzi, Aprilia, Suzuki and Honda among the
+    marques of its motorcycle houses. https://borchardt-mobil.de/kontakt/ lists the Osnabrück
+    house at this address with motorcycle service, parts and sales.
+- date: 2026-12-24
+  method: website
+  fact: https://motorrad.borchardt-mobil.de/de answers HTTP 403 with a bot check on 2026-12-24.
+    The page could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Weiße Breite 1, 49084 Osnabrück

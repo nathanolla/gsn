@@ -1,0 +1,36 @@
+id: dupasquier-motos-sorens
+name: Dupasquier Motos SA
+city: Sorens
+state: ''
+country: CH
+lat: 46.6684679
+lon: 7.0720357
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- zontes
+- swm
+- wottan
+functions:
+- service
+url: http://www.dupasquier-motos.ch/
+phone: +41 26 915 10 35
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi page: from 2026 the shop is a service point only for the marque, with
+    a few new motorcycles left from stock (http://www.dupasquier-motos.ch/marques/moto-guzzi/).'
+- date: 2026-12-24
+  method: website
+  fact: Home page says its workshop does after-sales service for Moto Guzzi; address and telephone
+    match the maker's entry (http://www.dupasquier-motos.ch/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Route Principale 22, 1642 Sorens

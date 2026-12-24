@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0877) 77019777
@@ -24,6 +25,15 @@ observations:
     fetched 2026-09-10) lists "Mobilitas Total Tujuan" at Jl. Selaparang No. 168, Mayura,
     Cakranegara, Mataram, phone (0877) 77019777, brand AGPV, dealer code DEALER-ID-61, flagged
     Motoplex. Same listing on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: Mobilitas Total Tujuan,
+    code DEALER-ID-61, Jl. Selaparang, No. 168, Mayura, Cakranegara, Mataram, type dealers
+    and services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists the Lombok outlet at Jl. Selaparang
+    168, Cakranegara, Mataram, with the same telephone: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

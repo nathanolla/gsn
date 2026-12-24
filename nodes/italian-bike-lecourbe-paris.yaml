@@ -1,0 +1,33 @@
+id: italian-bike-lecourbe-paris
+name: Italian Bike Lecourbe
+city: Paris
+state: ''
+country: FR
+lat: 48.839048
+lon: 2.290295
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://italian-bike-lecourbe.fr/
+phone: 01 45 58 67 29
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://italian-bike-lecourbe.fr/) says that Scooters Lecourbe is now Italian
+    Bike Lecourbe. It offers Piaggio, Vespa and Aprilia here. It names Moto Guzzi only for
+    the group, in connection with the opening of the Versailles and Porte de Vincennes shops.
+    Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 262 Rue Lecourbe, 75015 Paris

@@ -1,0 +1,25 @@
+id: auto-shop-kamei-kurashiki
+name: Auto Shop Kamei
+city: Kurashiki
+state: ''
+country: JP
+lat: 34.473472
+lon: 133.77382
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 086-475-1144
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 690-1 Kojima-Shionasu, Kurashiki, Okayama 711-0934

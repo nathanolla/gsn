@@ -18,18 +18,30 @@ phone: 282 764 947
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''R&S MOTOS''
-    (Lagos), type=dealers,services, dealer code DEALER-PT-30, address Urbanização
-    Parque do Pinheiral, Lote 16, 8600-306 Lagos; source: https://www.motoguzzi.com/pt_PT/dealer-locator/lagos/rs-motos/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''R&S MOTOS'' (Lagos),
+    type=dealers,services, dealer code DEALER-PT-30, address Urbanização Parque do Pinheiral,
+    Lote 16, 8600-306 Lagos; source: https://www.motoguzzi.com/pt_PT/dealer-locator/lagos/rs-motos/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores);
     verified 2026-08-22'
 - date: 2026-08-22
   method: website
-  fact: Own site contacts section shows address as "Parque Industrial do Pinheiral,
-    Lote 16 Chincato, Lagos" (no postcode displayed on site); phone 282764947; email
-    geral@rsmotos.pt; hours Seg-Sex 9:00-13:00 and 15:00-19:00; verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+  fact: Own site contacts section shows address as "Parque Industrial do Pinheiral, Lote 16
+    Chincato, Lagos" (no postcode displayed on site); phone 282764947; email geral@rsmotos.pt;
+    hours Seg-Sex 9:00-13:00 and 15:00-19:00; verified 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-30, sales and service.
+    Telephone and address agree with our entry. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live, names Moto Guzzi among its brands, and gives the industrial
+    estate Pinheiral, lot 16, Lagos, and telephone 282764947: https://www.rsmotos.com.pt/'
+- date: 2026-12-24
+  method: website
+  fact: 'The services page names Moto Guzzi among the motorcycles sold and describes an own
+    workshop: servicing, diagnosis, engine repair, parts: https://www.rsmotos.com.pt/Home/Servicos.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Parque Industrial do Pinheiral, Lote 16 Chincato, Lagos

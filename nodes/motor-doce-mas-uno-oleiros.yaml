@@ -1,0 +1,37 @@
+id: motor-doce-mas-uno-oleiros
+name: Motor Doce Más Uno (Motor 12+1)
+city: Oleiros
+state: ''
+country: ES
+lat: 43.32621856
+lon: -8.36339512
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- beta
+- rieju
+- sherco
+- trs
+- vertigo
+functions:
+- service
+url: https://motordocemasuno.com/
+phone: 981 66 56 05
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ESS405).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://motordocemasuno.com/) shows an off-road specialist with its
+    own workshop at this address, with Aprilia, Piaggio and Vespa in stock. The 3 pages read
+    do not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rúa Zeus 15, 15172 Oleiros

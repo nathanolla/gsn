@@ -1,0 +1,29 @@
+id: prvni-kozi-susice
+name: První kozí
+city: Sušice
+state: ''
+country: CZ
+lat: 49.2273504
+lon: 13.514954999999986
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: https://www.prvnikozi.cz/
+phone: +420 602 545 921
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Czechia, for service only, with Moto Guzzi (code DEALER-CZ-12).
+- date: 2026-12-24
+  method: website
+  fact: The site https://www.prvnikozi.cz/ is a Moto Guzzi site with the same telephone number.
+    Its front page names Moto Guzzi repairs, warranty service and parts in a block of keywords.
+    The next page gives 18 December 2026 as its last update.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Volšovská 1224, 342 01 Sušice

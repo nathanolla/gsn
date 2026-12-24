@@ -1,5 +1,5 @@
 id: trinco-ugo-snc
-name: TRINCO UGO SNC
+name: Trinco Ugo S.r.l.
 city: Rovereto
 state: ''
 country: IT
@@ -11,15 +11,31 @@ capability:
 brands:
 - moto-guzzi
 functions:
+- sales
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/rovereto/trinco-ugo-snc/
+- parts
+url: https://www.trinco.it/
 phone: 0464-430479
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TRINCO UGO
-    SNC"; address: Via Halbherr, 27, 38068 Rovereto (TN); type=services; dealerCd=IT043G;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TRINCO UGO SNC"; address:
+    Via Halbherr, 27, 38068 Rovereto (TN); type=services; dealerCd=IT043G; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: TRINCO UGO SNC,
+    Via Halbherr, 27, 38068 Rovereto, code IT043G, listed for service only, same telephone
+    as ours (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live: authorized Moto Guzzi seller with its own workshop
+    for Moto Guzzi service, original parts and vehicle inspection. Same address and telephone
+    as the maker''s list: https://www.trinco.it/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Halbherr, 27, 38068 Rovereto (TN)
+eras:
+- tonti
+- small-block

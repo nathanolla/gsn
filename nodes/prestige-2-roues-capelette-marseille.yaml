@@ -1,0 +1,33 @@
+id: prestige-2-roues-capelette-marseille
+name: Prestige 2 Roues Capelette
+city: Marseille
+state: ''
+country: FR
+lat: 43.279713
+lon: 5.412023
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://prestige2roues.fr/contact
+phone: 04 91 44 61 31
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7W88).
+- date: 2026-12-24
+  method: website
+  fact: https://prestige2roues.fr/contact gives the same address and telephone as the maker's
+    list. The site names Piaggio, Vespa and Aprilia, and has a link to book the workshop;
+    the home page and the 2 contact pages do not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 263 avenue de la Capelette, 13010 Marseille

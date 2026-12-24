@@ -1,0 +1,35 @@
+id: sud-est-moto-la-ravoire
+name: Sud Est Motos
+city: La Ravoire
+state: ''
+country: FR
+lat: 45.561641
+lon: 5.970751
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- suzuki
+- honda
+functions:
+- sales
+- service
+url: https://www.sudestautomoto.com/sud-est-motos/
+phone: 04 79 68 23 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service. The maker gives 1911
+    RD 1006.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.sudestautomoto.com/sud-est-motos/) presents Moto Guzzi among
+    its marques and gives the motorcycle shop at 2088 RD 1006, with sales and workshop hours.
+    Telephone matches the maker's entry; the street number does not.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2088 RD 1006, 73490 La Ravoire

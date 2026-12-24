@@ -6,13 +6,13 @@ lat: 39.78862
 lon: 30.47411
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://kocaelikayamotor.com.tr/
 phone: 0533 017 51 20
 observations:
 - date: 2026-09-10
@@ -24,6 +24,22 @@ observations:
     20. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi site for Türkiye names Eskişehir Kaya Motor under Eskişehir
+    in the dealer list of its enquiry form. The map and address list on the same page is empty
+    today, so address and telephone could not be compared there: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop shares a site with Kocaeli Kaya Motor. It gives the shop at Hoşnudiye Mah.
+    İsmet İnönü-1 Blv. No: 131 (0222 335 21 28) and the authorized workshop at Uluönder Mah.
+    Baksan Sanayi Sitesi No: 20 Blok No: 8, Tepebaşı (0533 017 51 20): https://kocaelikayamotor.com.tr/iletisim/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers maintenance, repair, diagnostics, original parts and warranty
+    work at the Eskişehir workshop, and names Moto Guzzi among its brands. Workshop hours
+    are Mon-Sat 09:00-18:00: https://kocaelikayamotor.com.tr/servis/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 'Uluönder Mah. Baksan Sanayi Sitesi No: 20 Blok No: 8, 26190 Tepebaşı/Eskişehir'

@@ -1,36 +1,54 @@
 id: trebles-mc-service
-name: Treble's MC-service
+name: Treble's MC AB
 city: Trelleborg
 country: SE
 lat: 55.38388
 lon: 13.1134261
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
+- sales
 - service
-url: ''
+url: https://www.treblesmc.se/
 phone: +46 410 460 09
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: Listed as "Treble´s MC-service *Endast verkstad*, Godsvägen 10, 231 62 Trelleborg,
     +46 410 460 09" on the official Moto Guzzi Nordic dealer map (https://www.google.com/maps/d/embed?mid=16WuIcU55clW7w7xr7CVsxD3F37Y)
-    linked from https://motoguzzinordic.com/sv/dealers — marked workshop-only; verified
-    2026-08-22
+    linked from https://motoguzzinordic.com/sv/dealers — marked workshop-only; verified 2026-08-22
 - date: 2026-08-22
   method: website
-  fact: Own site https://www.treblesmcservice.se/ has been taken over and now shows
-    a generic WordPress branding-agency template with placeholder lorem ipsum content
-    and a fake phone number (+1 123-456-7890). The domain no longer represents the
-    motorcycle workshop. Needs phone verification; verified 2026-08-22
+  fact: Own site https://www.treblesmcservice.se/ has been taken over and now shows a generic
+    WordPress branding-agency template with placeholder lorem ipsum content and a fake phone
+    number (+1 123-456-7890). The domain no longer represents the motorcycle workshop. Needs
+    phone verification; verified 2026-08-22
 - date: 2026-12-24
   method: official-locator
-  fact: Confirmed active dealer and service "Treble's MC AB", Godsvägen 10, phone
-    0410-46009, on official Piaggio/Moto Guzzi SE dealer locator API (2026-12-24);
-    removed taken-over website link.
+  fact: Confirmed active dealer and service "Treble's MC AB", Godsvägen 10, phone 0410-46009,
+    on official Piaggio/Moto Guzzi SE dealer locator API (2026-12-24); removed taken-over
+    website link.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Sweden today (code SE8500, https://www.motoguzzi.com/se_SV/dealer-locator/):
+    Treble''s MC AB, Godsvägen 10, 231 62 Trelleborg, telephone 0410-460 09, sales and service,
+    brands Moto Guzzi, Aprilia, Piaggio and Vespa.'
+- date: 2026-12-24
+  method: website
+  fact: Its own page is live at a new address. It says that the shop is authorized for the
+    Piaggio Group and has its own workshop, and it lists a new Moto Guzzi for sale. Street
+    and telephone match the maker's list. https://www.treblesmc.se/
+- date: 2026-12-24
+  method: website
+  fact: 'The old web address treblesmcservice.se no longer leads to a server: public DNS has
+    no address record for it.'
 last_verified: 2026-12-24
-verified_by: gsn-scandi-balkans-lane
+verified_by: gsn-refresh-2026-12
 status: active
+address: Godsvägen 10, 231 62 Trelleborg

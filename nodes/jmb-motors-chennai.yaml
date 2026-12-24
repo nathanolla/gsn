@@ -43,7 +43,16 @@ observations:
     Chennai 600083, Tamil Nadu; active:true; type=dealers,services; Motoplex store; Guzzi
     technical codes listed (G_10, G_C1400) — identical boilerplate across all 9 IN dealers,
     so graded satellite, not full-service (no independent service-depth evidence)'
-last_verified: '2026-09-10'
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as DEALER-IN-106,
+    for sales and service, at 4th Avenue, Ashok Nagar, Chennai 600083. Name, telephone and
+    position are the same as in our entry.
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer directory BikeWale lists it as the 1 Moto Guzzi showroom in Chennai, under
+    the name JMB Motoplex, on 4th Avenue, 600083, with the same telephone: https://www.bikewale.com/dealer-showrooms/motoguzzi/chennai/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 4th Avenue, Ashok Nagar, Chennai 600083, Tamil Nadu

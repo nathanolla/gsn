@@ -14,7 +14,7 @@ brands:
 functions:
 - sales
 - parts
-url: https://www.zigwheels.ph/new-motorcycles/moto-guzzi/dealers/caloocan/mlco-motocileta-co-4324
+url: ''
 phone: '639177073650'
 observations:
 - date: 2026-09-10
@@ -30,6 +30,14 @@ observations:
     at 363 Rizal Ave Ext, Grace Park West, Caloocan City (https://www.zigwheels.ph/new-motorcycles/moto-guzzi/dealers/caloocan/mlco-motocileta-co-4324,
     fetched 2026-09-10) — possibly the same dealer's former address; relocation unconfirmed.
     Service depth unverified — satellite pending review.
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for the Philippines fetched on 2026-12-24, which has 4 shops.
+    It was there on 2026-09-10 as DEALER-PH-12.
+- date: 2026-12-24
+  method: website
+  fact: 'The linked page, a third-party directory and not the shop''s own, refused the request
+    (HTTP 403, 1 try): https://www.zigwheels.ph/new-motorcycles/moto-guzzi/dealers/caloocan/mlco-motocileta-co-4324'
 last_verified: 2026-09-10
 verified_by: claude-qoder
-status: active
+status: unverified

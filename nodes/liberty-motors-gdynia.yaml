@@ -9,6 +9,9 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
@@ -16,16 +19,26 @@ url: https://libertymotors.pl/
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: Listed on the official Moto Guzzi dealer locator as "Liberty Motors Gdynia,
-    sprzedaż serwis Moto Guzzi pod adresem Gdynia". Archived snapshot 2025-12-14 at
-    https://web.archive.org/web/20251214173954/https://www.motoguzzi.com/pl_PL/dealer-locator/gdynia/liberty-motors-gdynia/
+  fact: Listed on the official Moto Guzzi dealer locator as "Liberty Motors Gdynia, sprzedaż
+    serwis Moto Guzzi pod adresem Gdynia". Archived snapshot 2025-12-14 at https://web.archive.org/web/20251214173954/https://www.motoguzzi.com/pl_PL/dealer-locator/gdynia/liberty-motors-gdynia/
     (live motoguzzi.com returned 503 on 2026-08-22).
 - date: 2026-08-22
   method: website
-  fact: libertymotors.pl is live (2026). The page title reads "Twoje nowe doświadczenie
-    jazdy na motocyklu | Liberty Motors". The site is a JavaScript single-page application;
-    no street address was extractable from the rendered content.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: libertymotors.pl is live (2026). The page title reads "Twoje nowe doświadczenie jazdy
+    na motocyklu | Liberty Motors". The site is a JavaScript single-page application; no street
+    address was extractable from the rendered content.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PL-27: Liberty
+    Motors Gdynia, ul. Morska 509, 81-002 Gdynia, sales and service for the 4 Piaggio Group
+    brands, with libertymotors.pl as its web address.'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer group''s page is live. Its page code links Moto Guzzi among its brands
+    and lists a Gdynia location with telephone 58 888 15 75: https://libertymotors.pl/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: ul. Morska 509, 81-002 Gdynia
+phone: +48 58 888 15 75

@@ -3,25 +3,34 @@ name: Zweirad Zimmermann e.K.
 city: Bornheim
 state: ''
 country: DE
-lat: 50.7628
-lon: 6.9891
+lat: 50.77567424
+lon: 6.93003572
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.zimmermann-bornheim.de/de
+phone: 02227 905400
 observations:
 - date: 2026-04-15
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''zweirad-zimmermann-e-k'', Bornheim
     (snapshot 2026-04-15, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260415094341/https://www.motoguzzi.com/de_DE/dealer-locator/bornheim/zweirad-zimmermann-e-k/
     ; region not determinable from listing alone (multiple Bornheims in DE)'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list of 2026-12-24 (code DE45LR) for sales and service, with
+    Moto Guzzi and Aprilia, at Bonn-Brühler-Straße 12, 53332 Bornheim.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page https://www.zimmermann-bornheim.de/de answered 403 with a check against
+    robots (1 try). Nothing on it could be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Bonn-Brühler-Straße 12, 53332 Bornheim

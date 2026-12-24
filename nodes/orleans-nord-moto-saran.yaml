@@ -1,0 +1,33 @@
+id: orleans-nord-moto-saran
+name: Orléans Nord Moto
+city: Saran
+state: ''
+country: FR
+lat: 47.945874
+lon: 1.893705
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://reseau.motoconcess.fr/onm
+phone: 02 38 43 32 09
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7U33).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site is live and names Moto Guzzi with Piaggio, Vespa and Aprilia.
+    Its contact page gives the same telephone and address. It offers workshop appointments.
+    https://reseau.motoconcess.fr/onm
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 940 Route Nationale 20, 45770 Saran

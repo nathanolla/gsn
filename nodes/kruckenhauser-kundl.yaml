@@ -3,8 +3,8 @@ name: Auto Kruckenhauser
 city: Kundl
 state: ''
 country: AT
-lat: 47.4691
-lon: 11.9846
+lat: 47.4675362
+lon: 11.9896747
 layer: franchise
 capability:
 - full-service
@@ -14,17 +14,26 @@ functions:
 - sales
 - service
 url: https://www.auto-kruckenhauser.at/index.php/motorrad/moto-guzzi
-phone: ''
+phone: +43 5338 86110
 observations:
 - date: 2026-08-22
   method: website
   fact: Moto Guzzi section live on dealer site (https://www.auto-kruckenhauser.at/index.php/motorrad/moto-guzzi),
-    page states 6250 Kundl; coordinates are a town-level approximation for Kundl (street
-    not captured).
+    page states 6250 Kundl; coordinates are a town-level approximation for Kundl (street not
+    captured).
 - date: 2026-08-22
   method: website
   fact: Listed in the auto-motor.at Moto Guzzi dealer directory for Tirol (https://auto-motor.at/Motorrad/Motorradhaendler/Moto-Guzzi-Motorrad-Haendler/Moto-Guzzi-Tirol.html)
     and on guzzi.at (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has Autohaus Kruckenhauser, Schieferrollstraße 17, 6250 Kundl, for sales and service (DEALER-AT-71).
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official Moto Guzzi, Vespa and Piaggio dealer with sales,
+    service and parts; address and telephone agree with the maker's list (https://www.auto-kruckenhauser.at/index.php/motorrad).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Schieferrollstraße 17, 6250 Kundl

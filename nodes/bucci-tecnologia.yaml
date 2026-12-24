@@ -7,7 +7,6 @@ lat: 45.0678
 lon: 7.6825
 layer: independent
 capability:
-- depot
 - heritage
 brands:
 - moto-guzzi
@@ -19,11 +18,19 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2026-06-24/25: vinbrulè "Io sono appena andato da Bucci
-    tecnologia a Torino, da non confondere con bucci ricambi a Parma" and "Dove vado
-    io fanno anche le rettifiche per i cilindri e hanno anche roba per moto ormai
-    d''epoca" — https://forum.animaguzzista.com/viewtopic.php?t=61212; lat/lon are
-    Torino city centroid (approx)'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2026-06-24/25: vinbrulè "Io sono appena andato da Bucci tecnologia
+    a Torino, da non confondere con bucci ricambi a Parma" and "Dove vado io fanno anche le
+    rettifiche per i cilindri e hanno anche roba per moto ormai d''epoca" — https://forum.animaguzzista.com/viewtopic.php?t=61212;
+    lat/lon are Torino city centroid (approx)'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Read again today: in an Anima Guzzista thread, a post of 2026-06-24 names Bucci Tecnologia
+    in Turin as the poster''s parts shop, and the same poster says on 2026-06-25 that the
+    shop also machines cylinders and has parts for older motorcycles: https://forum.animaguzzista.com/viewtopic.php?t=61212'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s dealer list for Italy, fetched 2026-12-24. That is no sign of
+    closing: the entry is a parts and machining shop, not a dealer.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

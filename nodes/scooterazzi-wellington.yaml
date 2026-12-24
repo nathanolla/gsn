@@ -1,0 +1,25 @@
+id: scooterazzi-wellington
+name: Scooterazzi
+city: Wellington
+state: ''
+country: NZ
+lat: -41.290352
+lon: 174.777839
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 04 978 7388
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for New Zealand, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Anvil House, 138 Wakefield Street, Te Aro, Wellington 6011

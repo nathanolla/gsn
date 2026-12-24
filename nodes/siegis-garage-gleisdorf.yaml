@@ -1,10 +1,10 @@
 id: siegis-garage-gleisdorf
-name: Siegis Garage
+name: Siegi's Garage
 city: Gleisdorf
-state: ''
+state: Steiermark
 country: AT
-lat: 47.1054
-lon: 15.7098
+lat: 47.1048646
+lon: 15.7043652
 layer: franchise
 capability:
 - full-service
@@ -13,16 +13,25 @@ brands:
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: http://www.siegisgarage.at/
+phone: +43 664 1214158
 observations:
 - date: 2026-05-20
   method: official-locator
-  fact: 'Official Moto Guzzi dealer-locator page for ''siegis-garage'', Gleisdorf
-    (snapshot 2026-05-20, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260520071639/https://www.motoguzzi.com/at_DE/dealer-locator/gleisdorf/siegis-garage/
-    . No own website found — siegis.at is an unrelated bakery and siegisgarage.at
-    refused connection (checked 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'Official Moto Guzzi dealer-locator page for ''siegis-garage'', Gleisdorf (snapshot
+    2026-05-20, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260520071639/https://www.motoguzzi.com/at_DE/dealer-locator/gleisdorf/siegis-garage/
+    . No own website found — siegis.at is an unrelated bakery and siegisgarage.at refused
+    connection (checked 2026-08-22).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list has Siegi''s Garage, Grazer Straße 8, 8200 Gleisdorf, for
+    sales and service, code DEALER-AT-92: https://www.motoguzzi.com/at_DE/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site is live as a temporary page. It says that the shop has been
+    in new premises in Gleisdorf since 2026-04-23, that visitors are welcome and that a new
+    site follows; the telephone matches the maker''s list: http://www.siegisgarage.at/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Grazer Straße 8, 8200 Gleisdorf

@@ -21,14 +21,22 @@ phone: 02 40 94 85 19
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'italiscoot.com live; title « ITALISCOOT concessionnaire Piaggio, Vespa, Gilera,
-    Aprilia et Moto guzzi à Rezé (Nantes) (44) ». Address: 129 Rue Des Sorinières,
-    44400 Rezé.'
+  fact: 'italiscoot.com live; title « ITALISCOOT concessionnaire Piaggio, Vespa, Gilera, Aprilia
+    et Moto guzzi à Rezé (Nantes) (44) ». Address: 129 Rue Des Sorinières, 44400 Rezé.'
 - date: 2026-08-22
   method: official-locator
   fact: 'Official Moto Guzzi FR locator (API fr/G): ITALISCOOT, 129 Route des Sorinières,
     44400 Rezé, type=dealers,services, dealerCd FR7S87.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    ITALISCOOT, 129 route des Sorinières, 44400 Rezé, code FR7S87, listed for sales and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page presents it as dealer for Piaggio, Vespa, Aprilia and Moto Guzzi,
+    with a workshop for maintenance and repair, at 129 rue des Sorinières, 44400 Rezé, 02
+    40 94 85 19: https://italiscoot.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 129 Rue Des Sorinières, 44400 Rezé

@@ -6,7 +6,7 @@ lat: 38.01534
 lon: 23.74341
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -19,6 +19,17 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ.ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', Λ.ΓΑΛΑΤΣΙΟΥ 58-60,
     Αθηνα 11141; active:true; type=dealers,services; phone 210-2288288.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR3111: Galatsiou 58-60,
+    Athens 11141, sales and service, telephone 210-2288288 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The firm's contact page lists this branch at Galatsiou 58-60, Athens 111 41, with
+    the same telephone 210 2288288 (https://lyberopoulos.gr/index.php/contacts). The web address
+    in the maker's list redirects to the firm's own site.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Λεωφ. Γαλατσίου 58-60, Αθήνα 111 41
+url: https://lyberopoulos.gr/index.php/contacts

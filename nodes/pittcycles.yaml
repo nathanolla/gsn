@@ -34,7 +34,19 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms "Motorcycle Dealers in Pittsburgh:
     Triumph, Royal Enfield, Aprilia, & Moto Guzzi"; meta description confirms Moto Guzzi among
     brands; site initially returned 403 but served content with browser User-Agent'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Aprilia Moto Guzzi of Pittsburgh (US0486), 65 Warrendale
+    Bayne Rd, Warrendale, PA, tel. (724) 779-1901, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live under the name Pitt Cycles and shows new 2025 to 2027 Moto
+    Guzzi models. Address and telephone match ours: https://www.pittcycles.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the shop specializes in Moto Guzzi and 3 other makes,
+    and that service is back at the Warrendale showroom: https://www.pittcycles.com/schedule-service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 65 Warrendale Bayne Rd, Warrendale, PA 15086

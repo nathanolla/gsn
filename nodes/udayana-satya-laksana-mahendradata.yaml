@@ -6,7 +6,7 @@ lat: -8.6864989
 lon: 115.1862759
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
@@ -14,8 +14,9 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
-url: https://motoguzzi.co.id/dealer
+url: ''
 phone: (0361) 8456339
 observations:
 - date: 2026-09-10
@@ -25,6 +26,20 @@ observations:
     Pemecutan Klod, Denpasar, phones (0361) 8456339/(0811) 3889905, brand AGPV, dealer code
     DEALER-ID-41. NOTE: this outlet is absent from the motoguzzi.co.id dealer list fetched
     the same day — cross-source discrepancy flagged for review.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-41, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia lists the firm's shops at Teuku Umar and Jimbaran
+    today, but not this one. The page of Aprilia Indonesia does the same. https://motoguzzi.co.id/en/dealer
+    and https://aprilia.co.id/en/dealer
+- date: 2026-12-24
+  method: website
+  fact: An importer article of 2021-11-15 describes the opening of this 4-brand shop, Moto
+    Guzzi included, with sales, workshop and spare parts. https://vespa.co.id/en/magazine/read/pt-piaggio-indonesia-continues-to-expand-its-4-brand-motoplex-pr
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. Mahendradata Selatan No. 99, Pemecutan Klod, Denpasar 80771

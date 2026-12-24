@@ -7,20 +7,29 @@ lat: 40.561014
 lon: 8.3210162
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/alghero/giulio-spanedda-eredi-snc/
+- parts
+url: https://www.spanedda.eu/
 phone: 079-953053
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GIULIO SPANEDDA
-    EREDI SNC"; address: C.SO VITTORIO EMANUELE 111, 07041 ALGHERO (SS); type=services;
-    dealerCd=ITAD1025; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GIULIO SPANEDDA EREDI
+    SNC"; address: C.SO VITTORIO EMANUELE 111, 07041 ALGHERO (SS); type=services; dealerCd=ITAD1025;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Italy (142 entries, none in the province of Sassari).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site offers workshop service, inspection, tyres and spare parts for
+    motorcycles of all makes. It names Aprilia, Piaggio, Vespa and Benelli, but not Moto Guzzi:
+    https://www.spanedda.eu/officina-specializzata/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: C.SO VITTORIO EMANUELE 111, 07041 Alghero (SS)
+address: Via Vittorio Emanuele II 109, 07041 Alghero (SS)

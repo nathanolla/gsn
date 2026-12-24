@@ -1,0 +1,32 @@
+id: piaggio-schumpp-haguenau
+name: Piaggio Schumpp Haguenau
+city: Haguenau
+state: ''
+country: FR
+lat: 48.795069
+lon: 7.805717
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://piaggio-schumpp.fr/contact-haguenau
+phone: 03 90 59 01 45
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's contact page for Haguenau (https://piaggio-schumpp.fr/contact-haguenau)
+    shows Moto Guzzi, Aprilia, Piaggio and Vespa for this site. Address and telephone match
+    the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 91 Route de Marienthal, 67500 Haguenau

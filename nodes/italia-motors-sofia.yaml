@@ -2,23 +2,46 @@ id: italia-motors-sofia
 name: Italia Motors Ltd.
 city: Sofia
 country: BG
-lat: 42.6977
-lon: 23.3217
+lat: 42.625163
+lon: 23.355459
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- benda
+- talaria
 functions:
 - sales
 - service
+- parts
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed as "Italia Motors Ltd. | Moto Guzzi Sofia" on the official Moto Guzzi
-    dealer locator for Bulgaria. The live page returned HTTP 503 on 2026-08-22; verified
-    via Wayback snapshot from 2026-02-07: https://web.archive.org/web/20260207131806/https://www.motoguzzi.com/bg_BG/dealer-locator/sofia/-italia-motors-ltd/'
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: 'Listed as "Italia Motors Ltd. | Moto Guzzi Sofia" on the official Moto Guzzi dealer
+    locator for Bulgaria. The live page returned HTTP 503 on 2026-08-22; verified via Wayback
+    snapshot from 2026-02-07: https://web.archive.org/web/20260207131806/https://www.motoguzzi.com/bg_BG/dealer-locator/sofia/-italia-motors-ltd/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Bulgarian dealer list of today (code DEALER-BG-1): Italia Motors
+    Ltd., Okolovrasten pat 243a (American College), 1756 Sofia, sales and service, Motoplex.
+    https://www.motoguzzi.com/bg_BG/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page lives, names itself official importer and home of Vespa, Piaggio,
+    Aprilia and Moto Guzzi, and gives the same address. https://italiamotors.bg/
+- date: 2026-12-24
+  method: website
+  fact: The service page takes workshop requests for Moto Guzzi and offers original parts.
+    https://italiamotors.bg/service/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+url: https://italiamotors.bg/
+phone: +359 2 892 13 37
+address: Sofia Ring Road (Okolovrasten pat) 243a, American College area, 1756 Sofia
+eras:
+- v85

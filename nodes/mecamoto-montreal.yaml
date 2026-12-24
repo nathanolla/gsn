@@ -7,10 +7,16 @@ lon: -73.5673
 layer: franchise
 capability:
 - satellite
+- full-service
 brands:
 - Moto Guzzi
+- moto-guzzi
+- honda
+- vespa
+- piaggio
 functions:
 - sales
+- service
 url: https://www.mecamoto.ca/en/
 phone: 514-842-1234
 observations:
@@ -20,6 +26,34 @@ observations:
     offers service for two-wheeled vehicles: https://www.mecamoto.ca/en/ and https://www.mecamoto.ca/en/service/.
     The site does not explicitly establish authorized status or Guzzi-specific service depth.
     City-level coordinates are used.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: '2026-09-10'
+  method: official-locator
+  fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
+    fetched 2026-09-10 by claude): ''Piaggio Vespa Moto Guzzi Montreal'', 4398 Rue De La Roche,
+    Montreal H2J 3J1; active:true; type=dealers,services.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CA, fetched 2026-12-24, code CAN093: 4398
+    Rue De La Roche, Montreal; type dealers and services.'
+- date: 2026-12-24
+  method: website
+  fact: The shop trades as Mecamoto at the same address and telephone, and lists new 2027
+    Moto Guzzi models in stock (https://www.mecamoto.ca/fr/neuf/motocyclette/inventaire/?make=Moto+Guzzi).
+- date: 2026-12-24
+  method: website
+  fact: It has its own service department for maintenance and larger repairs (https://www.mecamoto.ca/fr/service-entretien/).
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CA, fetched 2026-12-24, code CAN093: 4398
+    Rue De La Roche, Montreal; type dealers and services.'
+- date: 2026-12-24
+  method: website
+  fact: The shop trades as Mecamoto at the same address and telephone, and lists new 2027
+    Moto Guzzi models in stock (https://www.mecamoto.ca/fr/neuf/motocyclette/inventaire/?make=Moto+Guzzi).
+- date: 2026-12-24
+  method: website
+  fact: It has its own service department for maintenance and larger repairs (https://www.mecamoto.ca/fr/service-entretien/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+address: 4398 Rue De La Roche, Montreal H2J 3J1

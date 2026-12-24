@@ -1,0 +1,32 @@
+id: leupi-meggen
+name: Hans Leupi GmbH
+city: Meggen
+state: ''
+country: CH
+lat: 47.044272
+lon: 8.364494
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+functions:
+- sales
+- service
+url: https://www.leupimoto.ch/
+phone: 041 377 38 55
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop announced on 2025-10-28 that it is now an official Moto Guzzi agent (https://www.leupimoto.ch/aktuelles/motoguzzi/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Luzernerstrasse 38, 6045 Meggen

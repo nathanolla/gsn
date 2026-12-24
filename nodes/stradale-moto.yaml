@@ -21,13 +21,22 @@ phone: 0320811180
 observations:
 - date: 2026-08-22
   method: website
-  fact: stradalemoto.com live; title « STRADALE MOTO votre concessionnaire PIAGGIO,
-    APRILIA, VESPA, MOTO GUZZI à MARQUETTE-LEZ-LILLE » (21 Guzzi mentions)
+  fact: stradalemoto.com live; title « STRADALE MOTO votre concessionnaire PIAGGIO, APRILIA,
+    VESPA, MOTO GUZZI à MARQUETTE-LEZ-LILLE » (21 Guzzi mentions)
 - date: 2026-08-22
   method: official-locator
-  fact: 'official Moto Guzzi FR locator (API fr/G): STRADALE MOTO, 190 rue de Ménin
-    - Le Lazaro, 59520 Marquette-lez-Lille, type=dealers,services, dealerCd FRDAUQ'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'official Moto Guzzi FR locator (API fr/G): STRADALE MOTO, 190 rue de Ménin - Le Lazaro,
+    59520 Marquette-lez-Lille, type=dealers,services, dealerCd FRDAUQ'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    STRADALE MOTO, 190 rue de Menin, Le Lazaro, 59520 Marquette-lez-Lille, code FRDAUQ, listed
+    for sales and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page presents it as dealer for Piaggio, Aprilia, Vespa and Moto Guzzi,
+    with the same address and telephone as our entry and a workshop appointment link: https://stradalemoto.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Parc De L'innovation – Le Lazaro, 190 Rue De Menin – C05, 59520 Marquette-lez-Lille

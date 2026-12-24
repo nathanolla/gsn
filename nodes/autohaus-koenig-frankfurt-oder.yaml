@@ -1,0 +1,43 @@
+id: autohaus-koenig-frankfurt-oder
+name: Autohaus König
+city: Frankfurt (Oder)
+state: ''
+country: DE
+lat: 52.3457285
+lon: 14.5024142
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- mazda
+- byd
+functions:
+- sales
+url: https://www.autohaus-koenig.de/standorte/brandenburg/frankfurt-oder-4/
+phone: +49 335 41313339
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The branch page shows Nuhnenstraße 5 as a car dealer (Mazda) that also sells scooters
+    (https://www.autohaus-koenig.de/standorte/brandenburg/frankfurt-oder-4/). Its workshop
+    team is for cars and vans. The group's branch data name Moto Guzzi for it, but the group's
+    visible list of Moto Guzzi sites does not (https://www.rollerhaus-koenig.de/neue-roller/moto-guzzi/).
+- date: 2026-12-24
+  method: website
+  fact: The König group is insolvent and runs a clearance sale (https://www.rollerhaus-koenig.de/aktionen/insolvenzabverkauf).
+    A law firm's article of 2026-12-04 reports that the court opened the proceedings, that
+    open sites go on trading, and that some branches are closed, mainly on the two-wheeler
+    side; it names none (https://www.mtrlegal.com/magazin/insolvenzverfahren-bei-autohaus-koenig-eroeffnet/).
+    The group marks some of its branches as temporarily closed (https://www.autohaus-koenig.de/standorte/);
+    this branch is not marked and shows normal hours. Call before you go.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Nuhnenstraße 5, 15234 Frankfurt (Oder)

@@ -1,0 +1,36 @@
+id: ofrag-retail-lupfig
+name: OFRAG Retail
+city: Lupfig
+state: ''
+country: CH
+lat: 47.4483542
+lon: 8.2109579
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://www.ofrag-retail.ch/
+phone: +41 56 202 00 70
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live: names Moto Guzzi as 1 of its 4 marques, with showroom and test-ride motorcycles
+    (https://www.ofrag-retail.ch/de/).'
+- date: 2026-12-24
+  method: website
+  fact: Contact page gives the same address and telephone as the maker's entry, and separate
+    opening hours for its workshop (https://www.ofrag-retail.ch/de/kontakt-oeffnungszeiten-telefon-056-202-00-71-huebelacherstrasse-1-5242-lupfig).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hübelacherstrasse 1, 5242 Lupfig

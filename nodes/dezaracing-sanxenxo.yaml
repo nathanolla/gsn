@@ -1,0 +1,44 @@
+id: dezaracing-sanxenxo
+name: Dezaracing
+city: Sanxenxo
+state: ''
+country: ES
+lat: 42.4048202
+lon: -8.8285944
+layer: franchise
+capability:
+- satellite
+- performance
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- derbi
+- bmw
+- ducati
+- harley-davidson
+- honda
+- kawasaki
+- ktm
+- kymco
+- triumph
+- yamaha
+functions:
+- service
+url: https://dezaracing.com/
+phone: 639 140 895
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: 'https://dezaracing.com/ is live: a workshop for many marques with a power bench.
+    The Moto Guzzi logo stands in its row of marques; the text says it is official service
+    for the main marques but does not name Guzzi. Address and telephone agree with the maker''s
+    entry.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Lugar La Torre 7, Adina, 36979 Portonovo (Sanxenxo)

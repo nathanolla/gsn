@@ -1,0 +1,24 @@
+id: didi-garage-singapore
+name: DIDI Garage
+city: Singapore
+state: ''
+country: SG
+lat: 1.3286633
+lon: 103.8750247
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: +65 6396 0230
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Singapore, for service only.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 19 Genting Road, Singapore 349478

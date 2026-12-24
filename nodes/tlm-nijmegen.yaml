@@ -3,11 +3,12 @@ name: TLM
 city: Nijmegen
 state: ''
 country: NL
-lat: 51.8475
-lon: 5.8638
+lat: 51.84087
+lon: 5.8085
 layer: independent
 capability:
-- satellite
+- full-service
+- depot
 brands:
 - moto-guzzi
 - triumph
@@ -17,21 +18,38 @@ functions:
 - parts
 - sales
 url: https://tlm.nl/
-phone: 06-900-6789-09
+phone: +31 24 371 1111
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'tlm.nl is live. The site title reads "TLM Nijmegen: Triumph & CFMoto motor
-    dealer en onafhankelijk Moto Guzzi specialist." TLM is an independent (non-franchise)
-    Moto Guzzi specialist with a dedicated Moto Guzzi section including parts books
-    and service/maintenance. Socials: facebook.com/TLMNijmegen and instagram.com/tlmnijmegen.wkw.'
+  fact: 'tlm.nl is live. The site title reads "TLM Nijmegen: Triumph & CFMoto motor dealer
+    en onafhankelijk Moto Guzzi specialist." TLM is an independent (non-franchise) Moto Guzzi
+    specialist with a dedicated Moto Guzzi section including parts books and service/maintenance.
+    Socials: facebook.com/TLMNijmegen and instagram.com/tlmnijmegen.wkw.'
 - date: 2021-02-25
   method: official-locator
-  fact: 'TLM was listed on the official Moto Guzzi dealer locator under Nijmegen in
-    2021 (snapshot, accessed 2026-08-22): https://web.archive.org/web/20210225220302/https://www.motoguzzi.com/nl_NL/dealer-locator/nijmegen/tlm/
-    The current site self-describes as an independent specialist, so the franchise
-    status appears to have ended; layer set accordingly.'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'TLM was listed on the official Moto Guzzi dealer locator under Nijmegen in 2021 (snapshot,
+    accessed 2026-08-22): https://web.archive.org/web/20210225220302/https://www.motoguzzi.com/nl_NL/dealer-locator/nijmegen/tlm/
+    The current site self-describes as an independent specialist, so the franchise status
+    appears to have ended; layer set accordingly.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live and calls TLM an official Triumph and CFMoto dealer and
+    an independent Moto Guzzi specialist. It is closed for the holidays until 5 January 2027:
+    https://tlm.nl/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi service page offers all work on Guzzis, from small services to repair,
+    engine overhaul and restoration: https://tlm.nl/moto-guzzi-onderhoud/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Lagelandseweg 66, 6545 CG Nijmegen, telephone +31 24 371 1111:
+    https://tlm.nl/contact-openingstijden/'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's dealer list for the Netherlands; this fits its own description
+    as independent (https://www.motoguzzi.com/nl_NL/dealer-locator/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Lagelandseweg 66, 6545 CG Nijmegen

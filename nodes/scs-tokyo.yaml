@@ -3,8 +3,8 @@ name: SCS
 city: Tokyo
 state: ''
 country: JP
-lat: 35.6769
-lon: 139.7639
+lat: 35.7156763
+lon: 139.7516595
 layer: franchise
 capability:
 - full-service
@@ -27,12 +27,24 @@ phone: 03-3815-6221
 observations:
 - date: 2026-08-22
   method: website
-  fact: scs-tokyo.co.jp/motoguzzi/ live as official Moto Guzzi retailer in Tokyo;
-    postal code 112-0001; phone 03-3815-6221 / toll-free 0120-860-819; offers new
-    bike sales, mechanical upkeep, 24-month warranty, 24-hour roadside assistance,
-    promotional financing; also carries Honda/Yamaha/Suzuki/Kawasaki/Vespa/Aprilia/Kymco;
-    verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: scs-tokyo.co.jp/motoguzzi/ live as official Moto Guzzi retailer in Tokyo; postal code
+    112-0001; phone 03-3815-6221 / toll-free 0120-860-819; offers new bike sales, mechanical
+    upkeep, 24-month warranty, 24-hour roadside assistance, promotional financing; also carries
+    Honda/Yamaha/Suzuki/Kawasaki/Vespa/Aprilia/Kymco; verified 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as DEALER-JP-35,
+    for sales and service, under the name of its Hakusan main store, same address and telephone
+    as the shop's page.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Moto Guzzi page is up: authorised dealer, 2-year warranty on new motorcycles;
+    Moto Guzzi is shown and sold only at the Hakusan main store: https://scs-tokyo.co.jp/motoguzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page says that the workshop is over capacity, and that for the time being
+    it does not repair motorcycles that were bought elsewhere: https://scs-tokyo.co.jp/motoguzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 2-1-16 Hakusan, Bunkyo-ku, Tokyo 112-0001

@@ -19,11 +19,23 @@ phone: ''
 observations:
 - date: 2015-04-12
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2015-04-12: mikethebike ''ti consiglio l''officina
-    Only Racing di Ponte Florio... ho portato il mio 850T per alcune regolazioni e
-    sostituzioni di pezzi, e ne sono rimasto soddisfatto'' — https://forum.animaguzzista.com/viewtopic.php?t=54135;
-    STALE (2015) endorsement, no current verification, lat/lon are frazione centroid
-    (approx, no street given)'
+  fact: 'Anima Guzzista thread 2015-04-12: mikethebike ''ti consiglio l''officina Only Racing
+    di Ponte Florio... ho portato il mio 850T per alcune regolazioni e sostituzioni di pezzi,
+    e ne sono rimasto soddisfatto'' — https://forum.animaguzzista.com/viewtopic.php?t=54135;
+    STALE (2015) endorsement, no current verification, lat/lon are frazione centroid (approx,
+    no street given)'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: The Anima Guzzista thread of 2015-04-12 still stands. A rider was content with the
+    workshop's work on an 850T. It is the only source for this entry. https://forum.animaguzzista.com/viewtopic.php?t=54135
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on Moto Guzzi's list for Italy, and the list has no other entry within 6 km.
+- date: 2026-12-24
+  method: website
+  fact: 'No page of the shop was found: 1 web search gave nothing, and onlyracing.it did not
+    answer. onlyracing.com answers with an application that shows only the name Only Racing
+    to our reader, and nothing ties it to this workshop. https://www.onlyracing.com/'
 last_verified: 2015-04-12
 verified_by: italy-community-lane
 status: unverified

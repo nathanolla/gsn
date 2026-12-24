@@ -1,0 +1,32 @@
+id: tecnimoto-figueres
+name: Tecnimoto
+city: Figueres
+state: ''
+country: ES
+lat: 42.2721196
+lon: 2.9658975
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+- parts
+url: https://www.tecnimoto.com/
+phone: 972 51 06 48
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ESS391).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.tecnimoto.com/) calls itself a motorcycle dealer in Figueres
+    and names Moto Guzzi. Its web shop has a section with original Moto Guzzi parts (https://www.tecnimoto.com/103-recambios-moto-guzzi).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C. Tapioles 6, 17600 Figueres

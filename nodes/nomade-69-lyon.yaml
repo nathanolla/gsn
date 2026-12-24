@@ -21,15 +21,24 @@ phone: 04 78 60 01 36
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'nomade69.com live; title « NOMADE 69 concessionnaire Piaggio, Vespa, Gilera,
-    Aprilia et Moto guzzi ». Lyon address: 161 Avenue Maréchal De Saxe, 69003 Lyon.
-    Sister site at Brignais (5 Chemin De Sacuny, 69530, 04 78 05 60 80).'
+  fact: 'nomade69.com live; title « NOMADE 69 concessionnaire Piaggio, Vespa, Gilera, Aprilia
+    et Moto guzzi ». Lyon address: 161 Avenue Maréchal De Saxe, 69003 Lyon. Sister site at
+    Brignais (5 Chemin De Sacuny, 69530, 04 78 05 60 80).'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): NOMADE 69, 161 Av. Maréchal de
-    Saxe, 69003 Lyon, type=dealers,services, dealerCd FRDAFC; second site at Chemin
-    de Sacuny, 69530 Brignais (FR7R77).'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): NOMADE 69, 161 Av. Maréchal de Saxe, 69003
+    Lyon, type=dealers,services, dealerCd FRDAFC; second site at Chemin de Sacuny, 69530 Brignais
+    (FR7R77).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    NOMADE 69, 161 avenue Maréchal de Saxe, 69003 Lyon, code FRDAFC, listed for sales and
+    service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Lyon page names Moto Guzzi, Piaggio, Vespa and Aprilia, with 161 avenue
+    Maréchal de Saxe, 69003 Lyon and 04 78 60 01 36: https://nomade69.com/contact-lyon'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 161 Avenue Maréchal De Saxe, 69003 Lyon

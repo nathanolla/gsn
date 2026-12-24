@@ -18,6 +18,15 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΜΑΚΑΡΩΝΗΣ ΣΙΜΟΣ'', Λ.ΔΗΜΟΚΡΑΤΙΑΣ&ΔΟΛΟΓΓΟΥ ΓΩΝΙΑ, Αλεξανδρουπολη
     68100; active:true; type=services; phone 25510-32537.'
-last_verified: '2026-09-10'
-verified_by: claude
-status: active
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's Moto Guzzi dealer list for Greece today, and the list has no other
+    shop in or near Alexandroupoli (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).
+    It was on that list on 2026-09-10.
+- date: 2026-12-24
+  method: website
+  fact: Four web searches by name, town and telephone found no page of the shop and no notice
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified

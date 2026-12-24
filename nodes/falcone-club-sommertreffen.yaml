@@ -1,0 +1,28 @@
+id: falcone-club-sommertreffen
+name: Falcone Club Summer Meet
+city: Much
+state: ''
+country: DE
+lat: 50.90383
+lon: 7.40306
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://falcone-club.de/event/falcone-club-sommertreffen/
+event_start: 2027-07-30
+event_end: 2027-08-01
+address: Cafe Alte Schule, Niederbonrath 70, 53804 Much
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Falcone Club (https://falcone-club.de/event/falcone-club-sommertreffen/):
+    summer meet, 30 July to 1 August 2027, at Cafe Alte Schule, Niederbonrath 70, Much, with
+    tents, beds and a ride. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

@@ -9,7 +9,6 @@ capability:
 - satellite
 brands:
 - moto-guzzi
-- vespa
 - aprilia
 - piaggio
 functions:
@@ -18,15 +17,23 @@ url: https://www.facebook.com/Motoviaggiocr/
 observations:
 - date: 2026-08-22
   method: website
-  fact: Facebook page facebook.com/Motoviaggiocr (Heredia) announces it is the new
-    agency with representation of Vespa, Aprilia and Moto Guzzi brands, and posts
-    "Moto Guzzi Costa Rica ... auténtico con una V7 Stone" promoting new Guzzi sales.
+  fact: Facebook page facebook.com/Motoviaggiocr (Heredia) announces it is the new agency
+    with representation of Vespa, Aprilia and Moto Guzzi brands, and posts "Moto Guzzi Costa
+    Rica ... auténtico con una V7 Stone" promoting new Guzzi sales.
 - date: 2026-08-22
   method: website
-  fact: Directory autoyas.com listing "Motoviaggio, Antiguo Autos Xiri, La Valencia,
-    Heredia (2026)" with promo text "Súper liquidación en motos y scooters Vespa Piaggio";
-    coordinates geocoded from La Valencia, Heredia. No phone or dedicated website
-    found.
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
-status: active
+  fact: Directory autoyas.com listing "Motoviaggio, Antiguo Autos Xiri, La Valencia, Heredia
+    (2026)" with promo text "Súper liquidación en motos y scooters Vespa Piaggio"; coordinates
+    geocoded from La Valencia, Heredia. No phone or dedicated website found.
+- date: 2026-12-24
+  method: website
+  fact: https://www.facebook.com/Motoviaggiocr/ could not be read (HTTP 400 without login,
+    2 tries). 3 web searches found no other page of the shop.
+- date: 2026-12-24
+  method: website
+  fact: 'A newspaper reports that Grupo Suki & ALC has been the exclusive Vespa distributor
+    in Costa Rica since July 2026: https://www.larepublica.net/vespa-inaugura-su-primera-tienda-oficial-en-costa-rica-y-presenta-tres-ediciones-exclusivas/
+    (2026-11-23). It does not mention Moto Guzzi or Motoviaggio.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified

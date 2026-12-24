@@ -20,12 +20,16 @@ url: https://www.motoguzzi.com/en_EN/gmg/
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'GMG 2026 held September 3-6 at the renovated Mandello del Lario factory:
-    reopening of headquarters, new Moto Guzzi Museum and Motoplex store, 105th
-    anniversary, Saturday parade Lecco->Mandello; free registration at
-    gmg.motoguzzi.com. Sources: motoguzzi.com/en_EN/gmg/, roadracingworld.com
-    "Moto Guzzi World Days: Biggest-Ever Edition". Coords city-level (factory
+  fact: 'GMG 2026 held September 3-6 at the renovated Mandello del Lario factory: reopening
+    of headquarters, new Moto Guzzi Museum and Motoplex store, 105th anniversary, Saturday
+    parade Lecco->Mandello; free registration at gmg.motoguzzi.com. Sources: motoguzzi.com/en_EN/gmg/,
+    roadracingworld.com "Moto Guzzi World Days: Biggest-Ever Edition". Coords city-level (factory
     Via Parodi 57). Next edition: watch gmg.motoguzzi.com.'
+- date: 2026-12-24
+  method: website
+  fact: 'The event page refused the request (HTTP 403, 2 tries: https://www.motoguzzi.com/en_EN/gmg/
+    and https://gmg.motoguzzi.com/). That is a bot wall and says nothing about the event.
+    No date for 2027 could be read.'
 last_verified: 2026-09-10
 verified_by: claude
 status: active

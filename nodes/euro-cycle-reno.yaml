@@ -1,0 +1,36 @@
+id: euro-cycle-reno
+name: EuroCycle Reno
+city: Reno
+state: NV
+country: US
+lat: 39.494961
+lon: -119.7963784
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- bmw
+- triumph
+- ducati
+- mv-agusta
+- zero
+functions:
+- sales
+url: https://rideeurocycle.com/
+phone: (775) 358-3500
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales only; service is not marked.
+- date: 2026-12-24
+  method: website
+  fact: Live. Names Moto Guzzi among its marques; the contact page lists the Reno store at
+    125 Gentry Way with (775) 358-3500.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 125 Gentry Way, Reno, NV 89502

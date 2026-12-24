@@ -1,0 +1,44 @@
+id: limbaecher-reutlingen
+name: Limbächer Reutlingen
+city: Reutlingen
+state: ''
+country: DE
+lat: 48.5030977
+lon: 9.16855436
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- gasgas
+- honda
+- husqvarna
+- kawasaki
+- ktm
+- mv-agusta
+- piaggio
+- stark-future
+- suzuki
+- triumph
+- vespa
+- yamaha
+functions:
+- sales
+url: https://limbaecher-reutlingen.de/
+phone: +49 7121 95930
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales; the list does not name service
+    for this address.
+- date: 2026-12-24
+  method: website
+  fact: The home page of this branch lists new Moto Guzzi motorcycles and a finance offer
+    for them. It has a workshop section, but we saw no Moto Guzzi service named there (https://limbaecher-reutlingen.de/).
+    The group's locations page confirms address and telephone (https://www.limbaecher.de/pages/standorte).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Wannweiler Straße 65, 72770 Reutlingen

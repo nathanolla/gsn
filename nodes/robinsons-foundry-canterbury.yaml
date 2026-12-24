@@ -1,0 +1,39 @@
+id: robinsons-foundry-canterbury
+name: Robinsons Foundry
+city: Canterbury
+state: ''
+country: GB
+lat: 51.293084
+lon: 1.092448
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- indian
+- piaggio
+- royal-enfield
+- suzuki
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.robinsonsfoundry.co.uk/
+phone: +44 1227 378430
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.robinsonsfoundry.co.uk/) lists Moto Guzzi among its marques
+    and shows new models. The workshop page (https://www.robinsonsfoundry.co.uk/workshop-services)
+    offers service for the marques it is a dealer for. Address and telephone match the maker's
+    list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Broad Oak Road, Canterbury, Kent, CT2 7QG

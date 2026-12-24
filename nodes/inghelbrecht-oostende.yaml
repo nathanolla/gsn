@@ -1,0 +1,32 @@
+id: inghelbrecht-oostende
+name: M&M Inghelbrecht
+city: Oostende
+state: ''
+country: BE
+lat: 51.206096
+lon: 2.904227
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- bmw
+- piaggio
+- vespa
+functions:
+- service
+url: https://motos-inghelbrecht.be/
+phone: 059 70 19 19
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://motos-inghelbrecht.be/) says it is an official Moto Guzzi
+    service partner; it sells BMW motorcycles and Vespa and Piaggio scooters. It has its own
+    workshop (https://motos-inghelbrecht.be/werkplaats/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Torhoutsesteenweg 547, 8400 Oostende

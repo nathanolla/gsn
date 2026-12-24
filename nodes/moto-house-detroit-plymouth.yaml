@@ -1,0 +1,36 @@
+id: moto-house-detroit-plymouth
+name: Moto House Detroit
+city: Plymouth
+state: MI
+country: US
+lat: 42.37249
+lon: -83.46744
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- bmw
+- mv-agusta
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+url: https://www.motohousedetroit.com/
+phone: (734) 453-0500
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Live. Has a Moto Guzzi new-inventory page, and its service page names Moto Guzzi for
+    maintenance, diagnostics and repair (https://www.motohousedetroit.com/pages/service).
+    Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 14855 N Sheldon Road, Plymouth, MI 48170

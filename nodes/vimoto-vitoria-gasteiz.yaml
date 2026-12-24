@@ -1,0 +1,40 @@
+id: vimoto-vitoria-gasteiz
+name: Vimoto
+city: Vitoria-Gasteiz
+state: ''
+country: ES
+lat: 42.83296195
+lon: -2.65611385
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- sym
+- macbor
+- zontes
+- qjmotor
+- kove
+functions:
+- sales
+- service
+- parts
+url: https://vimoto.es/
+phone: 945 286 495
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS410), at Arkatxa 1
+    Pab. 5-6, 01006 Vitoria.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page presents it as an official dealer for Moto Guzzi and other marques,
+    with its own workshop by appointment and a parts line; same telephone and address as the
+    maker''s entry: https://vimoto.es/contacto/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Arkatza 1, Pab. 5, 6 y 7 (Pol. Ind. Uritiasolo), 01006 Vitoria-Gasteiz

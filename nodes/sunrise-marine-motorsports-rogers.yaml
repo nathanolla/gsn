@@ -1,0 +1,25 @@
+id: sunrise-marine-motorsports-rogers
+name: Sunrise Marine and Motorsports
+city: Rogers
+state: AR
+country: US
+lat: 36.35447914
+lon: -94.12919325
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: (479) 636-1351
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service (code US0527).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1100 W Hudson Rd, Rogers, AR 72756

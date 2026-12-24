@@ -1,0 +1,37 @@
+id: hors-piste-peronnes
+name: Hors-Piste
+city: Péronnes-lez-Binche
+state: ''
+country: BE
+lat: 50.423976
+lon: 4.125574
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- royal-enfield
+- benelli
+- lambretta
+- qjmotor
+- benda
+- morbidelli
+functions:
+- sales
+- service
+url: https://hors-piste.be/
+phone: +32 64 33 34 21
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://hors-piste.be/) shows Moto Guzzi among its marques of
+    new motorcycles and has a workshop for all marques, for maintenance and repair. Address
+    and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenue Léopold III 9, 7134 Péronnes-lez-Binche

@@ -1,0 +1,40 @@
+id: ts-sendai
+name: T's Sendai
+city: Sendai
+state: ''
+country: JP
+lat: 38.269767
+lon: 140.843262
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- royal-enfield
+- honda
+- yamaha
+- suzuki
+- kawasaki
+- piaggio
+- peugeot
+- kymco
+- benelli
+functions:
+- sales
+- service
+url: https://ts-sendai.co.jp/
+phone: 022-727-6737
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://ts-sendai.co.jp/) is live, with posts of December 2026. Its service
+    page (https://ts-sendai.co.jp/service) offers sales, servicing and the periodic vehicle
+    inspection, and lists many marques, Piaggio among them. Moto Guzzi is not named on the
+    home, shop and service pages. Address and telephone match the maker's entry (https://ts-sendai.co.jp/shop).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 5-2-1 Hachiman, Aoba-ku, Sendai, Miyagi 980-0871

@@ -3,8 +3,8 @@ name: ProItalia
 city: Piikkiö
 state: ''
 country: FI
-lat: 60.4233
-lon: 22.5197
+lat: 60.4351
+lon: 22.58188
 layer: independent
 capability:
 - full-service
@@ -13,6 +13,7 @@ brands:
 - moto-guzzi
 - ducati
 - laverda
+- royal-enfield
 functions:
 - service
 - repairs
@@ -36,7 +37,16 @@ observations:
     ''Proitalia on jatkossa Guzzin valtuutettu huoltopiste'' — authorized service point under
     SPG Nordic; earlier thread 5107 (2014-09): ''Makella on paras tietotaito Guzzeista tässä
     maassa''.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop''s home page says it is specialized in Moto Guzzi service and repair
+    with over 30 years of experience, also works on Ducati, Laverda and other Italian makes,
+    and is now an authorized Royal Enfield workshop: https://proitalia.fi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page confirms Tammisillantie 224, 21500 Piikkiö, telephone 044 308 3451,
+    and asks visitors to call first: https://proitalia.fi/411192487/411336762'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Tammisillantie 224, 21500 Piikkiö

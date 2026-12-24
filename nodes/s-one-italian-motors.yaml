@@ -1,26 +1,39 @@
 id: s-one-italian-motors
-name: S One Italian Motors
+name: S-ONE Italian Motors
 city: Ballainvilliers
 state: ''
 country: FR
-lat: 48.6752
-lon: 2.2945
+lat: 48.664234
+lon: 2.27829
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- piaggio
+- vespa
+- aprilia
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.s-one-italianmotors.com/
+phone: 01 69 80 12 00
 observations:
 - date: 2026-03-13
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''s-one-italian-motors'', Ballainvilliers
     (snapshot 2026-03-13, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260313145345/https://www.motoguzzi.com/fr_FR/dealer-locator/ballainvilliers/s-one-italian-motors/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's list as FR7Y08, S-ONE Italian Motors, sales and service, Motoplex,
+    RN 20, 58-60 Avenue de la Division Leclerc, 91160 Ballainvilliers (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fr/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site is live: official dealer for Piaggio, Vespa, Aprilia and Moto
+    Guzzi, with its own workshop for maintenance and repair of these brands. Address and telephone
+    match the maker''s list: https://www.s-one-italianmotors.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 58-60 Avenue de la Division Leclerc (RN 20), 91160 Ballainvilliers

@@ -3,24 +3,38 @@ name: Italmoto 84 by Gemelli
 city: Le Pontet
 state: ''
 country: FR
-lat: 45.4935
-lon: 6.2283
+lat: 43.976537
+lon: 4.857852
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- piaggio
+- vespa
+- aprilia
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://piaggio-avignon.fr/
+phone: 04 90 82 32 19
 observations:
 - date: 2025-01-18
   method: official-locator
-  fact: 'Official Moto Guzzi dealer-locator page for ''italmoto-84-by-gemelli'', Le
-    Pontet (snapshot 2025-01-18, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250118112554/https://www.motoguzzi.com/fr_FR/dealer-locator/le-pontet/italmoto-84-by-gemelli/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'Official Moto Guzzi dealer-locator page for ''italmoto-84-by-gemelli'', Le Pontet
+    (snapshot 2025-01-18, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250118112554/https://www.motoguzzi.com/fr_FR/dealer-locator/le-pontet/italmoto-84-by-gemelli/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    ITAL''MOTO 84 BY GEMELLI, 650 rue de la Péniche, 84130 Le Pontet, code FR7W43S1, listed
+    for sales only.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page presents it as dealer for Piaggio, Vespa, Aprilia and Moto Guzzi
+    at 650 rue de la Péniche, 84130 Le Pontet, 04 90 82 32 19: https://piaggio-avignon.fr/
+    Its workshop page names Moto Guzzi and takes maintenance and repair by telephone appointment:
+    https://www.piaggio-avignon.fr/atelier'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 650 rue de la Péniche, 84130 Le Pontet

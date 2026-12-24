@@ -3,11 +3,11 @@ name: WIKO Motorrad GmbH
 city: Dortmund
 state: ''
 country: DE
-lat: 51.5142
-lon: 7.4653
+lat: 51.54142175
+lon: 7.4529732
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 - aprilia
@@ -16,23 +16,30 @@ brands:
 - kawasaki
 - kymco
 functions:
-- sales
 - service
 url: https://www.wiko-motorrad.de/
 phone: 0231 818078
 observations:
 - date: 2026-08-22
   method: website
-  fact: wiko-motorrad.de behind bot-check (403 on 2026-08-22); address Lindenhorster
-    Str. 42, 44147 Dortmund and tel 0231 818078 from prior site visit; homepage brand
-    list shows Kawasaki, Aprilia, Vespa, Piaggio, Kymco (Moto Guzzi franchise evidenced
-    by locator listing below).
+  fact: wiko-motorrad.de behind bot-check (403 on 2026-08-22); address Lindenhorster Str.
+    42, 44147 Dortmund and tel 0231 818078 from prior site visit; homepage brand list shows
+    Kawasaki, Aprilia, Vespa, Piaggio, Kymco (Moto Guzzi franchise evidenced by locator listing
+    below).
 - date: 2026-01-19
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''wiko-motorrad-gmbh'', Dortmund
-    (snapshot 2026-01-19, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260119112931/https://www.motoguzzi.com/de_DE/dealer-locator/dortmund/wiko-motorrad-gmbh/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''wiko-motorrad-gmbh'', Dortmund (snapshot
+    2026-01-19, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260119112931/https://www.motoguzzi.com/de_DE/dealer-locator/dortmund/wiko-motorrad-gmbh/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Germany today (code DE44TK, https://www.motoguzzi.com/de_DE/dealer-locator/):
+    WIKO Motorrad GmbH, Lindenhorster Strasse 42, 44147 Dortmund, listed for service only,
+    not as a sales dealer.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.wiko-motorrad.de/de answered with a bot check (HTTP 403, 1 try). The page
+    could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: Lindenhorster Str. 42, 44147 Dortmund

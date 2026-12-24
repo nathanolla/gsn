@@ -1,0 +1,36 @@
+id: fratelli-costantino-bari
+name: F.lli Costantino S.r.l.
+city: Bari
+state: ''
+country: IT
+lat: 41.1173989
+lon: 16.8756669
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.costantinomoto.it/
+phone: 080 5542603
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.costantinomoto.it/servizi/tagliando.html describes an authorised workshop
+    at Via Capruzzi 42 that does the scheduled service on Moto Guzzi, with original parts
+    and maker diagnostics. The site has a section for new Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Capruzzi 42, 70126 Bari (BA)
+eras:
+- small-block

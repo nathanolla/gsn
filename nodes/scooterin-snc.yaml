@@ -7,9 +7,12 @@ lat: 45.64961284
 lon: 13.77946853
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/trieste/scooterin-s-n-c/
@@ -18,8 +21,14 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "SCOOTERIN S.N.C.";
-    address: Via della Sorgente 9/A, 34125 Trieste (TS); type=services; dealerCd=ITA053;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    address: Via della Sorgente 9/A, 34125 Trieste (TS); type=services; dealerCd=ITA053; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has SCOOTERIN S.N.C. (ITA053), Via della Sorgente 9/A,
+    34125 Trieste, tel. 040-3490092, as service only, for Aprilia, Moto Guzzi, Piaggio and
+    Vespa: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via della Sorgente 9/A, 34125 Trieste (TS)

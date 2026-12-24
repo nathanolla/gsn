@@ -16,7 +16,7 @@ functions:
 - parts
 - warranty
 url: https://www.motoguzzi.com/ph_EN/dealer-locator/pasig/rosario-bikes/
-phone: '639922153844'
+phone: +63 992 215 3844
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -32,6 +32,14 @@ observations:
     and https://www.zigwheels.ph/new-motorcycles/moto-guzzi/dealers/pasig/rosario-bikes-4323
     (both fetched 2026-09-10). Also indexed on the official Aprilia PH locator as "Aprilia
     Moto Guzzi Rosario" (https://www.aprilia.com/ph_EN/dealer-locator/pasig/rosario-bikes/).'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list has Aprilia Moto Guzzi Rosario, 43 Ortigas Ave, Rosario, Pasig City,
+    telephone +63 992 215 3844, for sales and service (DEALER-PH-52, fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: The dealer page on the maker's site answered HTTP 403 (1 try). https://www.motoguzzi.com/ph_EN/dealer-locator/pasig/rosario-bikes/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 43 Ortigas Ave, Rosario, Pasig City

@@ -1,0 +1,38 @@
+id: is-motorcycle-tokyo-ota
+name: iS Motorcycle
+city: Tokyo
+state: ''
+country: JP
+lat: 35.5602818
+lon: 139.7082301
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- fb-mondial
+- lambretta
+- fantic
+- brixton
+- royal-alloy
+functions:
+- sales
+- service
+- rental
+url: https://ismotorcycle.tokyo/
+phone: 03-3737-1811
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://ismotorcycle.tokyo/ has a Moto Guzzi campaign of 2026-11-13 and a V7 Sport
+    for test rides and rental (2026-02-13). https://ismotorcycle.tokyo/inspection/ offers
+    inspection, maintenance and repair. Address and telephone agree with the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3-31-14 Higashi-Yaguchi, Ota-ku, Tokyo 146-0094

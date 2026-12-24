@@ -1,0 +1,32 @@
+id: moto-guzzi-ichikawa
+name: Moto Guzzi Ichikawa (Goodwood)
+city: Ichikawa
+state: ''
+country: JP
+lat: 35.687259
+lon: 139.917447
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+functions:
+- sales
+- service
+url: http://motoguzzi-ichikawa.com/
+phone: 047-307-8015
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (http://motoguzzi-ichikawa.com/) says it is an official Moto Guzzi dealer.
+    Service is in a separate workshop of the same business at 3-3-10 Tomihama, Ichikawa 272-0115,
+    telephone 047-396-8019, with staff for Vespa and Moto Guzzi. Address and telephone of
+    the showroom match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 16-8 Sekigashima, Ichikawa, Chiba 272-0105

@@ -1,0 +1,33 @@
+id: moto-mania-vandoeuvre-les-nancy
+name: Moto Mania & Scoot Mania
+city: Vandœuvre-lès-Nancy
+state: ''
+country: FR
+lat: 48.65372
+lon: 6.18462
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://scootmania.fr/
+phone: 03 83 32 58 25
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7E87).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site is live and names Moto Guzzi with Piaggio, Vespa and Aprilia.
+    Its contact page gives the same telephone and address. It offers workshop appointments.
+    It announces that the workshop is closed from 22 to 26 December. https://scootmania.fr/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 5 Rue d'Albertville, 54500 Vandœuvre-lès-Nancy

@@ -16,31 +16,35 @@ url: https://motoguzzi-colombia.com/
 observations:
 - date: 2026-08-22
   method: website
-  fact: motoguzzi-colombia.com is titled "Moto Guzzi Colombia | Distribuidor Oficial";
-    its Nosotros page states "Distribuidora Los Autos de Colombia importador Oficial
-    2026". Site content includes the 2025 Stelvio (mosaic dated 2025/03). Notably,
-    no Auteco affiliation appears anywhere on the site (grep count 0).
+  fact: motoguzzi-colombia.com is titled "Moto Guzzi Colombia | Distribuidor Oficial"; its
+    Nosotros page states "Distribuidora Los Autos de Colombia importador Oficial 2026". Site
+    content includes the 2025 Stelvio (mosaic dated 2025/03). Notably, no Auteco affiliation
+    appears anywhere on the site (grep count 0).
 - date: 2026-08-22
   method: website
-  fact: Colombian company registries (empresite.eleconomistaamerica.co, colfirma.com)
-    list "Distribuidora Los Autos De Colombia SAS", NIT 900486347, locality Bogotá
-    D.C.; no street address published, so lat/lon 0.0. Site publishes a concesionarios
-    (dealer) map page and per-store pages.
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
+  fact: Colombian company registries (empresite.eleconomistaamerica.co, colfirma.com) list
+    "Distribuidora Los Autos De Colombia SAS", NIT 900486347, locality Bogotá D.C.; no street
+    address published, so lat/lon 0.0. Site publishes a concesionarios (dealer) map page and
+    per-store pages.
+- date: 2026-12-24
+  method: website
+  fact: https://motoguzzi-colombia.com/ is live, names Distribuidora Los Autos de Colombia
+    as official importer for 2026 and shows prices valid for December 2026. It lists dealers
+    in several cities; its WhatsApp button goes to +57 316 472 8923.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-phone: 787-333-0277
+phone: +57 316 472 8923
 REGION REPORT: Puerto Rico (beyond Power Sports)
 No Moto Guzzi club, independent Guzzi specialist, or parts house found beyond ERH Eurosports. Sources checked 2026-08-22: DDG
-  searches ("Moto Guzzi República Dominicana", "concesionario Moto Guzzi Santo Domingo
-  taller", "@motoguzzird/Moto Guzzi Dominicana website"). Moto Market (motomarket.com.do)
-  is a multi-brand marketplace with no Guzzi dealer listing reachable; Teruel & Co
-  (teruel.us) carries X1000/Zontes/Kove/Aprilia but no Moto Guzzi; Motomarcas Srl
-  shows no Guzzi among brands; only used-bike market activity (FB Marketplace V85TT
-  2023, Santo Domingo).
-Sources checked 2026-08-22: DDG ("Moto Guzzi Puerto Rico dealer"), powersportspr.com
-  pages, Cycle Trader PR dealer listing (blocked/no data returned), PR directories.
-  Only Power Sports PR surfaced as a Guzzi-carrying dealer; no Moto Guzzi club or
-  independent Guzzi specialist found. The official motoguzzi.com US dealer-locator
-  was not fetched (403-blocks fetchers per lane instructions).
+  searches ("Moto Guzzi República Dominicana", "concesionario Moto Guzzi Santo Domingo taller",
+  "@motoguzzird/Moto Guzzi Dominicana website"). Moto Market (motomarket.com.do) is a multi-brand
+  marketplace with no Guzzi dealer listing reachable; Teruel & Co (teruel.us) carries X1000/Zontes/Kove/Aprilia
+  but no Moto Guzzi; Motomarcas Srl shows no Guzzi among brands; only used-bike market activity
+  (FB Marketplace V85TT 2023, Santo Domingo).
+Sources checked 2026-08-22: DDG ("Moto Guzzi Puerto Rico dealer"), powersportspr.com pages,
+  Cycle Trader PR dealer listing (blocked/no data returned), PR directories. Only Power Sports
+  PR surfaced as a Guzzi-carrying dealer; no Moto Guzzi club or independent Guzzi specialist
+  found. The official motoguzzi.com US dealer-locator was not fetched (403-blocks fetchers
+  per lane instructions).
 geocode: city-centroid

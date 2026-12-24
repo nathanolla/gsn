@@ -23,7 +23,7 @@ functions:
 - service
 - parts
 url: https://www.peakeoffroad.com/
-phone: (315) 483-6916
+phone: (315) 483-0400
 observations:
 - date: 2026-07-26
   method: official-locator
@@ -44,7 +44,19 @@ observations:
   method: website
   fact: 'Re-verification: site alive (HTTP 200); homepage nav includes Moto Guzzi inventory
     link and "Moto Guzzi - Super Summer" promotion; still carries Moto Guzzi among brands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Peake Piaggio Vespa Aprilia Moto Guzzi"
+    (US0442), Williamson, NY, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: The shop now calls itself Peake Powersports and gives 6551 Pratt Rd, Williamson, NY
+    14589 and telephone 315-483-0400. https://www.peakeoffroad.com/Contact
+- date: 2026-12-24
+  method: website
+  fact: Home page says Moto Guzzi was added in 2023 with the other Piaggio brands; no Moto
+    Guzzi was among the few featured machines, and the menu names only Piaggio. https://www.peakeoffroad.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: 6551 Pratt Rd, Sodus, NY 14551
+address: 6551 Pratt Rd, Williamson, NY 14589

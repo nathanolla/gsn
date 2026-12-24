@@ -1,5 +1,5 @@
 id: vlachos-anast-vitas-charil-oe-chalkida
-name: Βλαχος Αναστ & Βητας Χαριλ Οε
+name: Motorun (ΑΝΑΣΤ.ΒΛΑΧΟΣ & ΣΩΤΗΡΙΑ ΒΗΤΑ Ο.Ε.)
 city: Χαλκιδα
 country: GR
 lat: 38.46631
@@ -9,15 +9,32 @@ capability:
 - satellite
 brands:
 - moto-guzzi
+- piaggio
+- vespa
+- aprilia
 functions:
+- sales
 - service
-phone: +30-22210-82382
+- parts
+phone: +30-22210-84162
 observations:
 - date: '2026-09-10'
   method: official-locator
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΒΛΑΧΟΣ ΑΝΑΣΤ & ΒΗΤΑΣ ΧΑΡΙΛ ΟΕ'', ΟΡΕΣΤΗ ΜΑΚΡΗ 20, Χαλκιδα
     34100; active:true; type=services; phone 22210-82382.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Greece has a service point GR0051 at the same address, Oresti
+    Makri 20, Chalkida 34100, under a changed company name and with telephone 22210-84162:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site (trading name Motorun) gives the same address and both telephones,
+    22210 84162 and 22210 82382. It offers sales, service and parts, and has pages for the
+    Guzzi V7, V9 and V85 TT: http://motorun.gr/contact-us/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Ορέστη Μακρή 20, 34100 Χαλκίδα
+url: http://motorun.gr/

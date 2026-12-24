@@ -3,8 +3,8 @@ name: Motor Cycle Center
 city: Villa Park
 state: IL
 country: US
-lat: 41.8886
-lon: -87.9895
+lat: 41.890002
+lon: -87.967791
 layer: franchise
 capability:
 - full-service
@@ -15,6 +15,7 @@ brands:
 - triumph
 - ktm
 - husqvarna
+- royal-enfield
 functions:
 - sales
 - service
@@ -36,7 +37,16 @@ observations:
   fact: 'Re-verified live. Content confirms Moto Guzzi among brands (Ducati, Triumph, Aprilia,
     Moto Guzzi, KTM, Husqvarna). Dedicated Moto Guzzi new inventory section. Address: 443
     E. Saint Charles Rd, Villa Park, IL 60181.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0493, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    MCC Motor Cycle Center, 443 E St. Charles Rd, Vila Park, IL 60181, sales and service,
+    qualified for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The shop shows 7 new Moto Guzzi motorcycles of model years 2026 and 2027 (https://www.teammcc.com/inventory/new/Moto-Guzzi/).
+    Its service page names Moto Guzzi among the brands its workshop repairs (https://www.teammcc.com/service/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 443 E. Saint Charles Rd, Villa Park, IL 60181

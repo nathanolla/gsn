@@ -1,10 +1,10 @@
 id: tb-motorcycles-didcot
-name: TB Motorcycles (Tony Botto)
+name: TB Motorcycles
 city: Didcot
 state: ''
 country: GB
-lat: 51.6064
-lon: -1.246
+lat: 51.620225
+lon: -1.248398
 layer: independent
 capability:
 - satellite
@@ -17,18 +17,26 @@ phone: 07970 855318
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'tbmotorcycles.co.uk live: ''TB Motorcycles - Motorcycle & Scooter service
-    & repair in Oxfordshire'' (general workshop; Guzzi specialism not stated on site)'
+  fact: 'tbmotorcycles.co.uk live: ''TB Motorcycles - Motorcycle & Scooter service & repair
+    in Oxfordshire'' (general workshop; Guzzi specialism not stated on site)'
 - date: 2020-08-16
   method: community-endorsement
   fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': rapheal_glynn (2020-08-16)
-    — ''Tony Botto at TB motorcycle Didcot who services my motorcycle, my nephews
-    motorcycle, and will shortly be overhauling a V35TT''; also iandunmore (2017-08-23)
-    same thread family: https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528 and
-    https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+    — ''Tony Botto at TB motorcycle Didcot who services my motorcycle, my nephews motorcycle,
+    and will shortly be overhauling a V35TT''; also iandunmore (2017-08-23) same thread family:
+    https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528 and https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live and offers service and repair of all types of motorcycles
+    and scooters, with collection and delivery. It does not name Moto Guzzi. Address and telephone
+    equal ours: https://www.tbmotorcycles.co.uk/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
+    workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
-address: Unit N4, Didcot Enterprise Centre, Southmead Industrial Est, Hawksworth,
-  Didcot, OX11 7PH
+address: Unit N4, Didcot Enterprise Centre, Southmead Industrial Est, Hawksworth, Didcot,
+  OX11 7PH

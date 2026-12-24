@@ -1,5 +1,5 @@
 id: ctx
-name: CTX Motoworks
+name: CTX Moto
 city: San Antonio
 state: TX
 country: US
@@ -18,7 +18,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.ctxmotoworks.com/
+url: https://www.ctxmoto.com/
 phone: 210-403-2100
 observations:
 - date: 2026-07-26
@@ -41,7 +41,19 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "New and Used Motorcycles San Antonio"; meta
     "Triumph, Moto Guzzi, Aprilia and Ducati"; nav links Ducati, Triumph, Aprilia, Moto Guzzi,
     MV Agusta; phone 210-403-2100 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0432, CTX Motoworks, 11007 Fredericksburg
+    Road, San Antonio, sales and service, telephone (210) 403-2100 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: Our link now leads to ctxmoto.com, where the shop calls itself CTX Moto. Address 11007
+    Fredericksburg Road and telephone 210.403.2100 match ours (https://www.ctxmoto.com/).
+- date: 2026-12-24
+  method: website
+  fact: The service page says its technicians are factory authorized for Moto Guzzi, Ducati,
+    Triumph, Aprilia and MV Agusta (https://www.ctxmoto.com/service-repair-ducati-motorcycles-dealership--service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 11007 Fredericksburg Road, San Antonio, TX 78249

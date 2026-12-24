@@ -3,8 +3,8 @@ name: Star Service
 city: Helsinki
 state: ''
 country: FI
-lat: 60.2769
-lon: 25.057
+lat: 60.27762
+lon: 25.01824
 layer: independent
 capability:
 - satellite
@@ -22,7 +22,16 @@ observations:
     tietääkseen saanut takas virallisen Guzzi-huollon statuksen''; a second owner reports
     good repair work. Own site (MP/ATV/marine workshop) never mentions Guzzi — single-thread
     2021 endorsement with hearsay, hence unverified.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page shows repair and service of motorcycles, mopeds, scooters and ATVs
+    at Tullikirjurinkuja 2, 00750 Helsinki, telephone 010 231 6000. It is authorized for Kawasaki,
+    Suzuki and Vespa among others; Moto Guzzi is not named: https://www.star-service.fi/koivuhaka'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page says the workshop is closed for the holidays from 19 December and opens
+    again on 18 January 2027: https://www.star-service.fi/koivuhaka'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
 address: Tullikirjurinkuja 2, 00750 Helsinki

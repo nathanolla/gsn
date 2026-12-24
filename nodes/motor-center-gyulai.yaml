@@ -24,14 +24,28 @@ phone: +36-70-376-6700
 observations:
 - date: 2026-08-22
   method: website
-  fact: dealer homepage states 'Hivatalos SUZUKI és YAMAHA márkakereskedés... (Benelli,
-    Keeway, Morbidelli, Benda, Aprilia, Moto Guzzi, Vespa, Piaggio...)' at Budapest
-    XVII., Hajdúcsárda utca 10, accessed 2026-08-22, https://www.motorcentergyulai.hu/
+  fact: dealer homepage states 'Hivatalos SUZUKI és YAMAHA márkakereskedés... (Benelli, Keeway,
+    Morbidelli, Benda, Aprilia, Moto Guzzi, Vespa, Piaggio...)' at Budapest XVII., Hajdúcsárda
+    utca 10, accessed 2026-08-22, https://www.motorcentergyulai.hu/
 - date: 2026-08-22
   method: website
-  fact: same address listed as 'PRESTIGE FLAT KFT. 1173 Budapest, Hajdúcsárda u. 10.'
-    on importer dealer list, accessed 2026-08-22, https://vespa.hu/kereskedok/
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: same address listed as 'PRESTIGE FLAT KFT. 1173 Budapest, Hajdúcsárda u. 10.' on importer
+    dealer list, accessed 2026-08-22, https://vespa.hu/kereskedok/
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live, names Moto Guzzi among the brands sold, and gives Hajducsarda
+    u. 10, 1173 Budapest, telephone +36 70 376 6700: https://motorcentergyulai.hu/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Guzzi page shows 10 models, among them V7, V9, V85 TT, V100 Mandello and Stelvio:
+    https://motorcentergyulai.hu/kategoria/moto-guzzi-motorok'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers workshop service for every make, and help with parts: https://motorcentergyulai.hu/szerviz'
+- date: 2026-12-24
+  method: website
+  fact: 'The Hungarian Vespa dealer list has the company at the same address: https://vespa.hu/kereskedok/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Hajdúcsárda u. 10, 1173 Budapest

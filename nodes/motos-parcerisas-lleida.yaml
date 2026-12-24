@@ -1,0 +1,25 @@
+id: motos-parcerisas-lleida
+name: Motos Parcerisas
+city: Lleida
+state: ''
+country: ES
+lat: 41.62765
+lon: 0.63098
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 973 221 861
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Corregidor Escofet 61, 25005 Lleida

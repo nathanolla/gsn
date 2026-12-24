@@ -30,6 +30,11 @@ observations:
     Guzzi Service and Repair Houston, TX''; body text confirms Mike Haven owner, Texas #1
     Guzzi dealer 2000-2016, servicing since 1980s, April 2025 service acceptance notice. Confirmed
     active and Guzzi-focused.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The site loads (after some 429 answers). It offers Moto Guzzi and BMW service and
+    repair in Hempstead, TX 77445, by appointment only; telephone 281-647-6557 matches ours
+    (https://mphcycles.com/contact/location/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

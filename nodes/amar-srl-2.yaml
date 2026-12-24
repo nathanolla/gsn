@@ -12,15 +12,35 @@ brands:
 - moto-guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com/it_it/store-locator/palermo/amar-s-r-l/
+- service
+url: https://amar.it/
 phone: 091-8601306
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "AMAR S.R.L.";
-    address: Via dell''Artigliere 8/20, 90143 Palermo (PA); type=dealers; dealerCd=ITA401S2;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "AMAR S.R.L."; address:
+    Via dell''Artigliere 8/20, 90143 Palermo (PA); type=dealers; dealerCd=ITA401S2; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: AMAR S.R.L., code ITA401S2,
+    Via dell''Artigliere 8/20, 90143 Palermo, type dealers (https://www.motoguzzi.com/ dealer
+    locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker lists the workshop of the same firm separately: code ITA401S3, Via Simone
+    Valguarnera 24, Palermo, same telephone, type services (https://www.motoguzzi.com/ dealer
+    locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page gives Via dell''Artigliere 8/18, Palermo, telephone 091
+    8601306: https://amar.it/contatti/1889879'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is an official Moto Guzzi dealer in Catania and Palermo with
+    its own workshop: https://amar.it/moto-guzzi/1887092 . Workshop appointments for Palermo
+    can be booked online: https://amar.it/servizi/1885666'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Via dell'Artigliere 8/20, 90143 Palermo (PA)
+address: Via dell'Artigliere 8/18, 90143 Palermo (PA)

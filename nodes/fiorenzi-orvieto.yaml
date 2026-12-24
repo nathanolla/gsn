@@ -1,0 +1,34 @@
+id: fiorenzi-orvieto
+name: Fiorenzi Orvieto
+city: Orvieto Scalo
+state: ''
+country: IT
+lat: 42.727319
+lon: 12.137864
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.chemoto.net/contatti
+phone: 0763 390055
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The Che Moto! group site, which belongs to Fiorenzi Srl, says it is an official Piaggio,
+    Vespa, Aprilia and Moto Guzzi dealer in Rome, Orvieto and Pescara (https://www.chemoto.net/).
+    Its contact page lists Fiorenzi Orvieto with a showroom, a workshop and the same telephone
+    as the maker's entry (https://www.chemoto.net/contatti).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via delle Acacie 22, 05018 Orvieto Scalo (TR)

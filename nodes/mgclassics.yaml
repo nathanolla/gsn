@@ -30,7 +30,15 @@ observations:
   method: website
   fact: Re-verified live. Content reads 'Moto Guzzi Classics is the world's longest-running
     independent Moto Guzzi shop.' Shows current date September 10, 2026.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 1831 Redondo Ave, Signal Hill, CA 90755 and (562) 986-0070.
+    It asks riders to call and confirm an appointment before they bring a motorcycle: https://www.motoguzziclassics.com/contact.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page describes service, full restorations and custom builds, and a stock
+    of new, used and NOS Guzzi parts. The site carries a 2026 copyright: https://www.motoguzziclassics.com/about.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: 1831 Redondo Avenue, Signal Hill, CA
+address: 1831 Redondo Ave, Signal Hill, CA 90755

@@ -21,13 +21,24 @@ phone: 04 67 20 96 06
 observations:
 - date: 2026-08-22
   method: website
-  fact: suttel-racing.fr live; title « SUTTEL RACING concessionnaire Piaggio, Vespa,
-    Gilera, Aprilia et Moto guzzi » (19 Guzzi mentions)
+  fact: suttel-racing.fr live; title « SUTTEL RACING concessionnaire Piaggio, Vespa, Gilera,
+    Aprilia et Moto guzzi » (19 Guzzi mentions)
 - date: 2026-08-22
   method: official-locator
-  fact: 'official Moto Guzzi FR locator (API fr/G): SUTTEL RACING, 199 rue Etienne
-    Lenoir, 34130 Mauguio, type=dealers,services, dealerCd FR7G44S5; group also runs
-    service points in Nîmes (FRDASQ) and Montpellier (FR7G44)'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'official Moto Guzzi FR locator (API fr/G): SUTTEL RACING, 199 rue Etienne Lenoir,
+    34130 Mauguio, type=dealers,services, dealerCd FR7G44S5; group also runs service points
+    in Nîmes (FRDASQ) and Montpellier (FR7G44)'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    SUTTEL RACING, 199 rue Etienne Lenoir, 34130 Mauguio, code FR7G44S5, listed for sales
+    and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The firm''s page names 4 shops (Montpellier, Mauguio, Sète, Nîmes) for Piaggio, Vespa,
+    Gilera, Aprilia and Moto Guzzi, and offers test rides at Mauguio: https://suttel-racing.fr/
+    Its Mauguio contact page showed the address and telephone of Montpellier to me: https://suttel-racing.fr/contact-mauguio'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 199 rue Etienne Lenoir, 34130 Mauguio

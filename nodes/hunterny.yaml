@@ -3,8 +3,8 @@ name: Hunter Motorsports
 city: Thornwood
 state: NY
 country: US
-lat: 41.1104
-lon: -73.7787
+lat: 41.122987
+lon: -73.78144
 layer: franchise
 capability:
 - satellite
@@ -28,7 +28,23 @@ observations:
   method: official-locator
   fact: Not found on the official Moto Guzzi US dealer locator as of 2026-07-26 (may be onboarding,
     a satellite listing, or a dropped franchise — treat franchise status as unconfirmed).
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US dealer list fetched 2026-12-24, and no unknown maker entry within
+    6 km. It was also absent on 2026-07-26.
+- date: 2026-12-24
+  method: website
+  fact: Its own page still calls the shop a certified Moto Guzzi dealer, but the page is dated
+    2018 and the vehicles shown are of 2016 to 2019. https://huntermotorcycle.com/showroom/?make=moto-guzzi&view_type=grid
+- date: 2026-12-24
+  method: website
+  fact: 'Service page: maintenance and repair of all motorcycle brands, state repair shop
+    7120039; address and telephone match. https://huntermotorcycle.com/service/'
+- date: 2026-12-24
+  method: website
+  fact: 'New York State''s register of licensed vehicle facilities has the shop at 873 Franklin
+    Avenue: repair licence valid to 2027-08-31, a dealer licence renewed 2026-03-10. https://data.ny.gov/resource/nhjr-rpi2.json?$q=873%20FRANKLIN'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 873 Franklin Avenue, Thornwood, NY 10594

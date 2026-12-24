@@ -1,0 +1,28 @@
+id: mm-car-isola-del-liri
+name: M&M Car Srl
+city: Isola del Liri
+state: ''
+country: IT
+lat: 41.67545415
+lon: 13.5623247
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: ''
+phone: 0776 802072
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Napoli 232, 03036 Isola del Liri (FR)

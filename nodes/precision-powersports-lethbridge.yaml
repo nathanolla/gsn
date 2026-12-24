@@ -2,13 +2,19 @@ id: precision-powersports-lethbridge
 name: Precision Powersports
 city: Lethbridge
 country: CA
-lat: 49.6956
-lon: -112.8451
+lat: 49.69787
+lon: -112.817567
 layer: franchise
 capability:
 - full-service
 brands:
-- Moto Guzzi
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- triumph
+- yamaha
+- cfmoto
 functions:
 - sales
 - parts
@@ -21,6 +27,19 @@ observations:
   fact: 'Precision calls itself an “Authorized Moto Guzzi dealer” and explicitly offers “Parts,
     service & financing” on its Moto Guzzi page: https://precisionpowersportsltd.com/brands/moto-guzzi.
     City-level coordinates are used.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Precision Powersports
+    (code CAN122), 1505 2nd Avenue South, Lethbridge, as a sales and service dealer: https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi page offers sales, genuine parts and factory-trained service for the
+    current Guzzi range; address and telephone equal the maker''s: https://precisionpowersportsltd.com/brands/moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1505 2nd Avenue South, Lethbridge, AB T1J 0E8
+eras:
+- small-block
+- v85
+- v100-pads

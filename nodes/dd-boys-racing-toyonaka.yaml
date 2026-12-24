@@ -1,0 +1,36 @@
+id: dd-boys-racing-toyonaka
+name: D.D.BOYS Racing (Moto Guzzi Osaka Toyonaka)
+city: Toyonaka
+state: ''
+country: JP
+lat: 34.780958
+lon: 135.453651
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+functions:
+- sales
+- service
+- parts
+url: http://www.racingdesign.co.jp/ddboys/index.html
+phone: 06-6850-0078
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own shop page (http://www.racingdesign.co.jp/ddboys/shop.html) says it is an official
+    dealer for Aprilia, Moto Guzzi and Vespa. The certified workshop does servicing, engine
+    overhaul and restoration of older models, has the maker's diagnostic system, and also
+    takes motorcycles bought elsewhere. It sells accessories and parts for the 3 marques.
+    The home page shows the year-end closing days. Address and telephone match the maker's
+    entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1-5-35 Hashirii, Toyonaka, Osaka 561-0891

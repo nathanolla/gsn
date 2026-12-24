@@ -10,17 +10,43 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
-url: https://www.motoguzzi.com/it_it/store-locator/cesena/f-lli-magnani-srl/
+- service
+url: https://fllimagnani.it/
 phone: 0547-631720
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "F.LLI MAGNANI
-    SRL"; address: Via Ravennate 905, 47521 Cesena (FC); type=dealers; dealerCd=ITB957S1;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "F.LLI MAGNANI SRL";
+    address: Via Ravennate 905, 47521 Cesena (FC); type=dealers; dealerCd=ITB957S1; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-08-22
+  method: official-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "F.LLI MAGNANI S.R.L.";
+    address: Via Ravennate 943, 47023 Cesena (FC); type=services; dealerCd=ITB957; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Italy today (code ITB957S1, https://www.motoguzzi.com/it_IT/dealer-locator/):
+    F.LLI MAGNANI SRL, Via Ravennate 905, 47521 Cesena, sales, Moto Guzzi among its brands.'
+- date: 2026-12-24
+  method: website
+  fact: https://fllimagnani.it/contatti/ and https://fllimagnani.it/servizi/ give 1 site for
+    showroom and workshop, Via Ravennate 943, Cesena, and name official service for Moto Guzzi,
+    Aprilia, Piaggio and Vespa.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Italy today (code ITB957, https://www.motoguzzi.com/it_IT/dealer-locator/):
+    F.LLI MAGNANI S.R.L., Via Ravennate 943, Cesena, service, Moto Guzzi among its brands.'
+- date: 2026-12-24
+  method: website
+  fact: https://fllimagnani.it/servizi/ gives the same address, Via Ravennate 943, for showroom
+    and workshop, and names official Moto Guzzi service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Via Ravennate 905, 47521 Cesena
+address: Via Ravennate 943, 47521 Cesena (FC)

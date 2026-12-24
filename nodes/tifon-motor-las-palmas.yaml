@@ -1,6 +1,6 @@
 id: tifon-motor-las-palmas
 name: Tifón Motor
-city: Las Palmas de Gran Canari
+city: Las Palmas de Gran Canaria
 region: Las Palmas
 country: ES
 lat: 28.09899
@@ -17,13 +17,22 @@ phone: 928 342350
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''TIFON MOTOR''
-    (Las Palmas de Gran Canaria), type=dealers,services, dealer code ESDBDR, address
-    C/ Eufemiano Fuentes Cabrera 13, 35014 Las Palmas de Gran Canaria; source: https://www.motoguzzi.com/es_ES/dealer-locator/las-palmas-de-gran-canari/tifon-motor/
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''TIFON MOTOR'' (Las
+    Palmas de Gran Canaria), type=dealers,services, dealer code ESDBDR, address C/ Eufemiano
+    Fuentes Cabrera 13, 35014 Las Palmas de Gran Canaria; source: https://www.motoguzzi.com/es_ES/dealer-locator/las-palmas-de-gran-canari/tifon-motor/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as TIFON MOTOR, C/ Eufemiano Fuentes Cabrera 13,
+    35014 Las Palmas de Gran Canaria, listed for sales and service, dealer code ESDBDR. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The shop's page confirms C/ Eufemiano Fuentes Cabrera 13 and telephone 928 342 350,
+    gives workshop hours there, and names official sales and repair of Moto Guzzi. https://www.tifonmotor.es/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: C/ Eufemiano Fuentes Cabrera 13, 35014 Las Palmas de Gran Canaria
+url: https://www.tifonmotor.es/

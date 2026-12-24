@@ -1,0 +1,34 @@
+id: vallescar-moto-sabadell
+name: Vallescar Moto
+city: Sabadell
+state: ''
+country: ES
+lat: 41.54575
+lon: 2.09706
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.vallescarmoto.com/
+phone: +34 937 45 14 07
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official dealer for Moto Guzzi in Sabadell. Its services
+    page (https://www.vallescarmoto.com/servicios/) names Moto Guzzi for the workshop and
+    offers original parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer de Joaquín Costa 7, 08206 Sabadell

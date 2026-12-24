@@ -2,11 +2,11 @@ id: piaggio-lyberopoulos-agios-dimitrios
 name: Piaggio Lyberopoulos (HQ)
 city: Agios Dimitrios (Athens)
 country: GR
-lat: 37.9472
-lon: 23.7381
+lat: 37.942607
+lon: 23.740136
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -15,8 +15,9 @@ brands:
 functions:
 - sales
 - service
+- parts
 url: https://lyberopoulos.gr/
-phone: +30 210 970 1400
+phone: +30 210 970 4500
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -34,6 +35,19 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ. ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', ΑΓΙΟΣ ΔΗΜΗΤΡΙΟΣ, active:true, type=dealers,services
     — lane evidence confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Greek list fetched today, code GR3077, dealers and services, Vouliagmenis
+    317, 17236 Agios Dimitrios, 210-9704500.
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live, names the firm official dealer and authorized service of the
+    Piaggio Group with Moto Guzzi among its brands, and gives Vouliagmenis 317: https://lyberopoulos.gr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page lists 5 shops. It gives 210 970 4500 for Vouliagmenis 317, and 210
+    970 1400 for another shop at Vouliagmenis 333: https://lyberopoulos.gr/index.php/contacts'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Leoforos Vouliagmenis 317, 172 36 Agios Dimitrios

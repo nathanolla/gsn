@@ -1,0 +1,31 @@
+id: amatore-group-salerno
+name: Amatore Group
+city: Salerno
+state: ''
+country: IT
+lat: 40.64817187
+lon: 14.84400201
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://amatoregroup.it/
+phone: 089 9357499
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://amatoregroup.it/chi-siamo/) says it is an official dealer for Aprilia
+    and Moto Guzzi with its own workshop for repair and maintenance. Address and telephone
+    match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via San Leonardo 161, 84131 Salerno (SA)

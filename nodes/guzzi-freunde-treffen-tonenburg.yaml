@@ -1,0 +1,27 @@
+id: guzzi-freunde-treffen-tonenburg
+name: Moto Guzzi Freunde Treffen at the Tonenburg
+city: Höxter
+state: ''
+country: DE
+lat: 51.81436
+lon: 9.40346
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.tonenburg.de/biker-termine
+event_start: 2027-07-16
+event_end: 2027-07-18
+address: Tonenburg, Thonenburg 1, 37671 Höxter-Albaxen
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the venue Tonenburg (https://www.tonenburg.de/biker-termine): meet
+    of the Moto Guzzi friends, 16 to 18 July 2027; everybody can book a room. The venue publishes
+    it; no page of the group itself was found. Address and coords from http://www.italotreff.de/.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

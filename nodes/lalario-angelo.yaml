@@ -7,20 +7,32 @@ lat: 41.09961974
 lon: 16.83282495
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/bari/lalario-angelo/
-phone: '3357633472'
+phone: +39-080-5044009
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LALARIO ANGELO";
-    address: Via Martiri delle Foibe 11/A, 70124 BARI (BA); type=services; dealerCd=IT336U;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LALARIO ANGELO"; address:
+    Via Martiri delle Foibe 11/A, 70124 BARI (BA); type=services; dealerCd=IT336U; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has LALARIO ANGELO (IT336U), Via Martiri delle Foibe
+    11/A, 70124 Bari, as service only, with the landline 080-5044009 next to the mobile number
+    we show: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s store page that we link answered 403 (Access Denied) to our request:
+    https://www.motoguzzi.com/it_it/store-locator/bari/lalario-angelo/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Martiri delle Foibe 11/A, 70124 Bari (BA)

@@ -28,10 +28,18 @@ observations:
     (live motoguzzi.com returned 503 on 2026-08-22)
 - date: 2026-08-22
   method: website
-  fact: 'own site https://www.motopark.cz/kontakt (2026): Ostrava branch Opavská 5637,
-    Ostrava-Třebovice 722 00, ''Autorizovaný prodejce a servis značek Yamaha, Honda
-    a Piaggio Group (Aprilia, Moto Guzzi, Piaggio, Vespa)'''
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: 'own site https://www.motopark.cz/kontakt (2026): Ostrava branch Opavská 5637, Ostrava-Třebovice
+    722 00, ''Autorizovaný prodejce a servis značek Yamaha, Honda a Piaggio Group (Aprilia,
+    Moto Guzzi, Piaggio, Vespa)'''
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list of 2026-12-24 (code DEALER-CZ-39) for sales and service,
+    with Moto Guzzi, at Opavská 5637, Ostrava.
+- date: 2026-12-24
+  method: website
+  fact: The shop's contact page and Ostrava branch page name it as authorised sales and service
+    for Moto Guzzi, with a workshop in Ostrava (https://www.motopark.cz/kontakt/, https://www.motopark.cz/prodejna-ostrava/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Opavská 5637, 722 00 Ostrava-Třebovice

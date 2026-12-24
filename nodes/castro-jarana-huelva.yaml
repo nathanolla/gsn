@@ -1,0 +1,32 @@
+id: castro-jarana-huelva
+name: Castro Jarana Huelva
+city: Huelva
+state: ''
+country: ES
+lat: 37.2599
+lon: -6.95477
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+url: https://www.castrojarana.es/tiendas
+phone: 959 245 100
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ES8G67).
+- date: 2026-12-24
+  method: website
+  fact: The company's shop list (https://www.castrojarana.es/tiendas) has this address and
+    telephone, and a workshop in Huelva at C. Rafael Guillén 24. The company's page advertises
+    new Moto Guzzi models until 2026-12-31.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Av. Alemania 56, 21002 Huelva

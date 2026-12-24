@@ -13,18 +13,34 @@ brands:
 - vespa
 functions:
 - sales
+- service
 url: https://www.jcn.com.gt/moto_guzzi/
 observations:
 - date: 2026-08-22
   method: website
-  fact: Brand page https://www.jcn.com.gt/moto_guzzi/ states "Actualmente Moto Guzzi
-    y sus modelos más icónicos los encuentras en JCN Motors" and notes Moto Guzzi
-    joined Grupo Piaggio in 2004; showcases Stelvio Duecento Tributo 1050.
+  fact: Brand page https://www.jcn.com.gt/moto_guzzi/ states "Actualmente Moto Guzzi y sus
+    modelos más icónicos los encuentras en JCN Motors" and notes Moto Guzzi joined Grupo Piaggio
+    in 2004; showcases Stelvio Duecento Tributo 1050.
 - date: 2026-08-22
   method: website
-  fact: 'JCN puntos-de-venta page lists Guatemala City locations: 20 calle 8-01 zona
-    10; 10 calle "A" 10-31 Av. Reforma zona 10; Calzada Aguilar Batres 24-05 zona
-    12. Coordinates geocoded from 20 calle 8-01 zona 10.'
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
+  fact: 'JCN puntos-de-venta page lists Guatemala City locations: 20 calle 8-01 zona 10; 10
+    calle "A" 10-31 Av. Reforma zona 10; Calzada Aguilar Batres 24-05 zona 12. Coordinates
+    geocoded from 20 calle 8-01 zona 10.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page is live and shows new Guzzi models with prices, among them a
+    V85 TT E5 2026: https://www.jcn.com.gt/moto_guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The sales page lists 3 Guatemala City branches (20 calle 8-01 zona 10; 10 calle A
+    10-31 zona 10; Calzada Aguilar Batres 24-05 zona 12), all on telephone 2299-4500: https://www.jcn.com.gt/puntos_de_venta_jcn/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names 1 motorcycle workshop, JCN Cayala, Paseo Cayala 105 to 112,
+    zona 16, telephone 3146-9195. The zona 10 and zona 12 workshops are for cars and trucks:
+    https://www.jcn.com.gt/centros_de_servicio_jcn/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+phone: +502 2299-4500
+address: 20 calle 8-01, zona 10, Guatemala City

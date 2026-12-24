@@ -2,11 +2,11 @@ id: piaggio-moraitis-heraklion
 name: Piaggio Moraitis
 city: Heraklion
 country: GR
-lat: 35.3387
-lon: 25.1442
+lat: 35.336995
+lon: 25.125442
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -33,6 +33,18 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΜΩΡΑΙΤΗΣ ΕΥΑΓΓ.& ΖΑΧ. ΟΕ'', ΗΡΑΚΛΕΙΟ, active:true, type=services — lane evidence
     confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR0264): ΜΩΡΑΙΤΗΣ ΕΥΑΓΓ.& ΖΑΧ. ΟΕ, Ai
+    Nikolioti 11, 71202 Heraklion, 2810-284714, listed for service, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Ainikolioti 3, 71201 Heraklion, and the same telephone: https://piaggiomoraitis.gr/en/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'The company page says it sells vehicles and parts, and maintains and repairs Piaggio,
+    Vespa, Aprilia and Moto Guzzi with specialist staff: https://piaggiomoraitis.gr/en/the-company/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Αϊ-Νικολιώτη 3, 71201 Ηράκλειο

@@ -1,0 +1,33 @@
+id: high-sierra-power-sports-carson-city
+name: High Sierra Power Sports
+city: Carson City
+state: NV
+country: US
+lat: 39.1936426
+lon: -119.77483674
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+url: https://www.highsierrapowersports.com/
+phone: (775) 900-8383
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Live. Its home page banners present it as a Piaggio Group dealer for Aprilia, Moto
+    Guzzi, Vespa and Piaggio, new in Northern Nevada. Address and telephone match the maker's
+    list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3917 N Carson St, Carson City, NV 89706

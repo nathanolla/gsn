@@ -16,8 +16,11 @@ brands:
 - kawasaki
 - kymco
 - benelli
-- segway
 - ssr
+- hisun
+- surron
+- vanderhall
+- hammerhead
 functions:
 - sales
 - service
@@ -38,7 +41,19 @@ observations:
     Moto Guzzi promo images and First Responders Discount slideshow present; ''Shop Moto Guzzi
     at New York Powersports in White Plains, NY'' brand section active. Confirmed active and
     Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "NEW YORK POWERSPORTS" (US0386), White
+    Plains, NY, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Home page shows new Moto Guzzi stock (2026 V7 Special and V100 Mandello, 2025 Stelvio
+    and V85). https://www.newyorkpowersports.com/
+- date: 2026-12-24
+  method: website
+  fact: Service page names Moto Guzzi among the brands it is a dealer for and gives its repair
+    shop at 98 West Post Rd., telephone (914) 949-1993. https://www.newyorkpowersports.com/Services/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 98 West Post Rd., White Plains, NY 10606

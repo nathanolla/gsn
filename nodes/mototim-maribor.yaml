@@ -1,0 +1,42 @@
+id: mototim-maribor
+name: MotoTim
+city: Maribor
+state: ''
+country: SI
+lat: 46.542551
+lon: 15.6536772
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- honda
+- zontes
+- sym
+- kymco
+- benelli
+functions:
+- sales
+- service
+- parts
+url: https://mototim.si/
+phone: +386 2 330 07 75
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://mototim.si/o-nas/ names Piaggio, Vespa, Aprilia, Moto Guzzi, Honda and Zontes
+    in its showroom.
+- date: 2026-12-24
+  method: website
+  fact: https://mototim.si/servis/ offers authorised service for Moto Guzzi and other marques,
+    and spare parts, at this address. The workshop has its own number, +386 31 796 708.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Belokranjska ulica 12, 2000 Maribor

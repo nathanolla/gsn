@@ -1,0 +1,25 @@
+id: motorradzentrum-ffb-fuerstenfeldbruck
+name: Motorradzentrum FFB
+city: Fürstenfeldbruck
+state: ''
+country: DE
+lat: 48.191836
+lon: 11.250166
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +49 8141 5359292
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rudolf-Diesel-Ring 6, 82256 Fürstenfeldbruck

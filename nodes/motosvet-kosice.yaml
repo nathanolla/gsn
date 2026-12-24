@@ -1,0 +1,41 @@
+id: motosvet-kosice
+name: MOTOSVET
+city: Košice
+state: ''
+country: SK
+lat: 48.68328
+lon: 21.2671759
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.motosvet.sk/
+phone: +421 911 450 250
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovakia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motosvet.sk/ sells new Moto Guzzi motorcycles, with the Stelvio and V85
+    TT on show. https://www.motosvet.sk/sk/kontakt gives this address and this telephone for
+    the Italian marques.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motosvet.sk/sk/sluzby/servis offers diagnostics and service and names
+    Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Barčianska 68/A, 040 17 Košice
+eras:
+- v85
+- v100-pads

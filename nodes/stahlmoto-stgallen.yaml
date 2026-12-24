@@ -3,30 +3,47 @@ name: Stahlmoto AG
 city: St. Gallen
 state: ''
 country: CH
-lat: 47.4256
-lon: 9.3762
+lat: 47.4209941
+lon: 9.3570061
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
-- yamaha
-- lambretta
 - moto-guzzi
+- yamaha
+- zontes
+- voge
+- piaggio
+- vespa
+- aprilia
 functions:
 - sales
 - service
-url: https://www.stahlmoto.ch/
-phone: ''
+url: https://stahlmoto.ch/
+phone: +41 71 277 50 50
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Stahlmoto AG - Yamaha & Lambretta St.Gallen Motorräder Roller''
-    (https://www.stahlmoto.ch/) with Moto Guzzi new-vehicle content; coordinates are
-    a town-level approximation for St. Gallen (street not captured).'
+  fact: 'Site live: ''Stahlmoto AG - Yamaha & Lambretta St.Gallen Motorräder Roller'' (https://www.stahlmoto.ch/)
+    with Moto Guzzi new-vehicle content; coordinates are a town-level approximation for St.
+    Gallen (street not captured).'
 - date: 2026-08-22
   method: website
   fact: Listed under 'Moto Guzzi Händler Schweiz (freie und offizielle)' in the guzzifan.ch
     directory as 'Stahlmoto, SG' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CH, fetched 2026-12-24, code DEALER-CH-282:
+    Stahlstrasse 2, 9000 St. Gallen; type services (no sales).'
+- date: 2026-12-24
+  method: website
+  fact: The shop is open at Stahlstrasse 2-4 with sales and a workshop, but names 6 official
+    brands (Yamaha, Vespa, Zontes, Voge, Piaggio, Aprilia) and not Moto Guzzi (https://stahlmoto.ch/).
+- date: 2026-12-24
+  method: website
+  fact: Its workshop page offers service and warranty work for the brands in its own range
+    (https://stahlmoto.ch/werkstatt/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Stahlstrasse 2-4, 9000 St. Gallen

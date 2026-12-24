@@ -3,8 +3,8 @@ name: Alberta Cycle Motorsports
 city: Edmonton
 state: ''
 country: CA
-lat: 53.5462
-lon: -113.4912
+lat: 53.58191
+lon: -113.490925
 layer: franchise
 capability:
 - full-service
@@ -41,8 +41,16 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Alberta Cycle'', 12505-97TH St NW, Edmonton T5G 1Z8;
     active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Alberta Cycle (code
+    CAN105), 12505-97TH St NW, Edmonton, as a sales and service dealer: https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: https://albertacycle.com/ answered 403 with a browser check today. That is no sign
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: 12505 97 Street NW, Edmonton, AB T5G 1Z8

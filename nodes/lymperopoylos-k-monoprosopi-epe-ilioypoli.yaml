@@ -17,6 +17,17 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ. ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', ΔΕΔΟΥΣΗ ΒΟΥΛΙΑΓΜΕΝΗΣ
     331, Ηλιουπολη 16346; active:true; type=dealers; phone n/a.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece as GR3248: Dedousi / Vouliagmenis
+    331, Ilioupoli 16346, sales only, no telephone (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The Greek magazine Motomag reported on 2026-02-26 a new Lyberopoulos shop at Vouliagmenis
+    331 only for Aprilia and Moto Guzzi, telephone 210 9701515 (https://www.motomag.gr/news/epikairotita/neo-katastima-aprilia-moto-guzzi-lyberopoulos).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Λεωφ. Βουλιαγμένης 331, 163 46 Ηλιούπολη
+phone: +30-210-9701515
+url: ''

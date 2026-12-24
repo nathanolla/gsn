@@ -13,18 +13,26 @@ brands:
 functions:
 - sales
 - service
-url: https://www.motoportrockanje.nl
+url: https://www.motoport.nl/rockanje
 phone: 0181-402455
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "MOTOPORT ROCKANJE"
-    (Rockanje), type dealers/services, dealer code NL4400, address Moolhoek 6, 3235
-    XK Rockanje. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/rockanje/motoport-rockanje-1/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
+    (Rockanje), type dealers/services, dealer code NL4400, address Moolhoek 6, 3235 XK Rockanje.
+    Source: https://www.motoguzzi.com/nl_NL/dealer-locator/rockanje/motoport-rockanje-1/ (data:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (NL, fetched 2026-12-24) as dealer code NL4400, dealer
+    and service: Moolhoek 6, 3235 XK Rockanje, 0181-402455. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The old domain now leads to the shop''s page at the MotoPort chain. It shows the
+    same address and telephone, opening hours and a workshop: https://www.motoport.nl/rockanje'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Moolhoek 6, 3235 XK Rockanje

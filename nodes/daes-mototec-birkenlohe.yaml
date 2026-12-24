@@ -1,33 +1,53 @@
 id: daes-mototec-birkenlohe
 name: Däs Mototec
-city: Birkenlohe (Unterschneidheim)
+city: Birkenlohe (Ruppertshofen)
 state: ''
 country: DE
-lat: 48.9409
-lon: 10.3639
+lat: 48.906919
+lon: 9.780849
 layer: independent
 capability:
 - performance
+- depot
 brands:
 - moto-guzzi
 functions:
 - parts
 - tuning
+- mail-order
 url: https://www.daes-mototec.de/
-phone: ''
+phone: 07176 3729
 observations:
 - date: 2026-08-22
   method: website
   fact: 'eShop live: ''Däs Mototec - Qualität und Perfektion bis ins Detail'' (https://www.daes-mototec.de/),
-    parts catalog covering V7 (2008-2024), V11, Stelvio, California, Griso, Norge
-    etc., copyright 2025; address Gschwender Str. 34, 73577 Birkenlohe stated on site.
-    Coordinates are a town-level approximation for Unterschneidheim (street not present
-    in OSM).'
+    parts catalog covering V7 (2008-2024), V11, Stelvio, California, Griso, Norge etc., copyright
+    2025; address Gschwender Str. 34, 73577 Birkenlohe stated on site. Coordinates are a town-level
+    approximation for Unterschneidheim (street not present in OSM).'
 - date: 2026-08-22
   method: website
   fact: Listed in guzzifan.ch dealer directory as 'Daes Mototec, Birkenlohe' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr)
     and on guzzi.at links page as 'DS Mototec'.
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The online shop is live and sells tuning, suspension and original parts for Moto Guzzi
+    (https://www.daes-mototec.de/). The legal page gives Gschwender Str. 34, 73577 Birkenlohe,
+    telephone 07176 3729 (https://www.daes-mototec.de/de/info/impressum.html).
+- date: 2026-12-24
+  method: website
+  fact: 'The page gives opening hours: Tuesday to Friday 14:00 to 18:30, Monday and Saturday
+    by appointment (https://www.daes-mototec.de/de/info/impressum.html).'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Germany of 2026-12-24. Our entry does not call it a dealer.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Gschwender Straße 34, 73577 Birkenlohe
+eras:
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+- v100-pads

@@ -10,6 +10,9 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- piaggio
+- vespa
+- aprilia
 functions:
 - sales
 - service
@@ -18,13 +21,22 @@ phone: 02 31 83 83 00
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'mary-moto.fr live; title « Mary Moto ». Address: Bieville-Beuville, 14118
-    Caen. Phone: 02 52 20 36 95. Moto Guzzi listed among 20 brands.'
+  fact: 'mary-moto.fr live; title « Mary Moto ». Address: Bieville-Beuville, 14118 Caen. Phone:
+    02 52 20 36 95. Moto Guzzi listed among 20 brands.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): MARY MOTO, P.A. de la Bijude,
-    Bd du Suffolk, 14112 Biéville-Beuville, type=dealers,services, dealerCd FR7Y06.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): MARY MOTO, P.A. de la Bijude, Bd du Suffolk,
+    14112 Biéville-Beuville, type=dealers,services, dealerCd FR7Y06.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's list as FR7Y06, sales and service, P.A. de la Bijude, Bd du Suffolk,
+    14112 Biéville-Beuville, with the same telephone as ours (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fr/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Moto Guzzi page presents it as Guzzi dealer for Caen, with workshop hours
+    and Guzzi maintenance. It gives the same address and 02 31 83 83 00: https://www.mary-moto.fr/marque/13-moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: P.A. de la Bijude, Bd du Suffolk, 14112 Biéville-Beuville

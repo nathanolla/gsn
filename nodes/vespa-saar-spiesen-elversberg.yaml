@@ -1,0 +1,32 @@
+id: vespa-saar-spiesen-elversberg
+name: Vespa Saar (Specht Auto-Service GmbH)
+city: Spiesen-Elversberg
+state: ''
+country: DE
+lat: 49.30557
+lon: 7.13467
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.vespa-saar.de/
+phone: +49 6821 7496607
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page is live and gives the same address as the maker. It names Aprilia,
+    Vespa and Piaggio, but not Moto Guzzi, on the home page and the contact page (https://www.vespa-saar.de/kontakt.php).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Gewerbepark 12, 66583 Spiesen-Elversberg

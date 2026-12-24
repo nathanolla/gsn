@@ -1,0 +1,28 @@
+id: mgcb-mezinarodni-sraz
+name: International Meet of the Moto Guzzi Club Bohemia (18th)
+city: Želiv
+state: ''
+country: CZ
+lat: 49.52984
+lon: 15.22181
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://mgcb.cz/kalendar-akci/
+event_start: 2027-07-30
+event_end: 2027-08-01
+address: RS Želivka, Vřesník 33, 396 01 Želiv
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event calendar of the Moto Guzzi Club Bohemia (https://mgcb.cz/kalendar-akci/): 18th
+    international meet, 30 July to 1 August 2027, RS Želivka, Vřesník 33, 396 01 Želiv. Coords
+    city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

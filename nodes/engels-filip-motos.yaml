@@ -12,8 +12,9 @@ brands:
 - moto-guzzi
 - ktm
 - aprilia
-- mv-agusta
 - vespa
+- indian
+- mv-agusta
 functions:
 - sales
 - service
@@ -22,13 +23,21 @@ phone: 0032 9 3285301
 observations:
 - date: 2026-08-22
   method: website
-  fact: engelsfilip-motos.be live; title « Engels Filip Moto's - Officieel KTM, Aprilia,
-    MV Agusta en Vespa dealer » with Guzzi also referenced on page (2 mentions)
+  fact: engelsfilip-motos.be live; title « Engels Filip Moto's - Officieel KTM, Aprilia, MV
+    Agusta en Vespa dealer » with Guzzi also referenced on page (2 mentions)
 - date: 2026-08-22
   method: official-locator
-  fact: 'official Moto Guzzi BE locator (API be/G): Engels Filip bvba, Colmanstraat
-    44, 9270 Laarne, type=dealers,services — Guzzi franchise point inside a multi-brand
-    dealer'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'official Moto Guzzi BE locator (API be/G): Engels Filip bvba, Colmanstraat 44, 9270
+    Laarne, type=dealers,services — Guzzi franchise point inside a multi-brand dealer'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE8020): Engels Filip bvba, Colmanstraat
+    44, 9270 Laarne, sales and service. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The page lives, shows the same address and telephone, links Moto Guzzi models and
+    takes workshop appointments. https://engelsfilip-motos.be/ and https://engelsfilip-motos.be/contact/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Colmanstraat 44, 9270 Laarne

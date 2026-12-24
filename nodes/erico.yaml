@@ -3,8 +3,8 @@ name: Erico Motorsports
 city: Denver
 state: CO
 country: US
-lat: 39.7392
-lon: -104.9903
+lat: 39.7619526
+lon: -104.9831161
 layer: franchise
 capability:
 - full-service
@@ -12,7 +12,7 @@ brands:
 - moto-guzzi
 - ducati
 - triumph
-- aprilia
+- piaggio
 - vespa
 functions:
 - sales
@@ -23,22 +23,37 @@ phone: 303-308-1811
 observations:
 - date: 2026-07-26
   method: community-endorsement
-  fact: Named by multiple members on wildguzzi.com as the go-to (and only) Guzzi dealer
-    service option in Colorado after Moto Italia Fort Collins closed, thread of 2019-07
-    (https://wildguzzi.com/forum/index.php?topic=102078.0).
+  fact: Named by multiple members on wildguzzi.com as the go-to (and only) Guzzi dealer service
+    option in Colorado after Moto Italia Fort Collins closed, thread of 2019-07 (https://wildguzzi.com/forum/index.php?topic=102078.0).
 - date: 2026-07-26
   method: website
-  fact: ericomotorsports.com live with Moto Guzzi inventory pages; Yelp listing updated
-    June 2026, 2855 Walnut St, Denver CO.
+  fact: ericomotorsports.com live with Moto Guzzi inventory pages; Yelp listing updated June
+    2026, 2855 Walnut St, Denver CO.
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator as "Erico Enterprises
-    Incorporated" (Denver, CO); type=dealers,services; verified 2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator as "Erico Enterprises Incorporated"
+    (Denver, CO); type=dealers,services; verified 2026-07-26.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Moto Guzzi among sold brands; copyright 2026; phone
-    matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Moto Guzzi among sold brands; copyright 2026; phone matches
+    node.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Erico Enterprises Incorporated",
+    code US0040, dealer and service: 2855 Walnut Street, Denver, CO 80205, (303) 308-1811.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The stock page shows 9 Moto Guzzis, new 2027 models among them: https://www.ericomotorsports.com/--inventory?make=moto%20guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop gives 2855 Walnut Street, Denver, CO 80205 and 303.308.1811, and has a service
+    department: https://www.ericomotorsports.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2855 Walnut Street, Denver, CO 80205
+eras:
+- small-block
+- v85
+- v100-pads

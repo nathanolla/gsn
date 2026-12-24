@@ -6,7 +6,7 @@ lat: -6.1616711
 lon: 106.8259383
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (021) 3442887
@@ -24,6 +25,15 @@ observations:
     fetched 2026-09-10) lists "Gunung Selamat Jaya" at Jl. SK. Wiryopranoto No. 56-64, Kebon
     Kelapa, Gambir, Jakarta Pusat, phone (021) 3442887, brand AGPV, dealer code DEALER-ID-60,
     flagged Motoplex. Same listing on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-60, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia lists this shop today at the same address.
+    The telephone is the same too. https://motoguzzi.co.id/en/dealer
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. S.K. Wiryopranoto No. 56-64, Kebon Kelapa, Gambir, Jakarta Pusat 10120

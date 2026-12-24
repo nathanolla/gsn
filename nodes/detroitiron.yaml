@@ -3,11 +3,11 @@ name: Detroit Iron Cycles
 city: White Lake
 state: MI
 country: US
-lat: 42.657
-lon: -83.533
+lat: 42.6507392
+lon: -83.4890032
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -24,18 +24,29 @@ phone: (248) 342-8225
 observations:
 - date: 2026-07-26
   method: website
-  fact: 'Own site calls itself Michigan''s #1 Moto Guzzi dealer — factory-authorized
-    sales/service/parts with a dedicated Moto Guzzi page; appears to be the sole current
-    Guzzi franchise in Michigan.'
+  fact: 'Own site calls itself Michigan''s #1 Moto Guzzi dealer — factory-authorized sales/service/parts
+    with a dedicated Moto Guzzi page; appears to be the sole current Guzzi franchise in Michigan.'
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator as "Detroit Iron Cycles"
-    (White Lake, MI); type=dealers,services; verified 2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator as "Detroit Iron Cycles" (White
+    Lake, MI); type=dealers,services; verified 2026-07-26.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Guzzi in brand keyword meta and 2026 references; phone
-    matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Guzzi in brand keyword meta and 2026 references; phone matches
+    node.'
+- date: 2026-12-24
+  method: website
+  fact: 'Site live. Calls itself a factory-authorized dealer with sales, service and parts,
+    and offers repair from tune-ups to restorations. Address and telephone match ours: https://www.detroitironcycles.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page shows 2025 and 2027 models, among them a 2027 V7 Sport, and a
+    November offer: https://www.detroitironcycles.com/moto-guzzi'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0354: Detroit Iron Cycles, 10325
+    Highland Rd Suite B, White Lake MI, dealers and services.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 10325 Highland Rd. (M-59) Suite B, White Lake, MI 48386

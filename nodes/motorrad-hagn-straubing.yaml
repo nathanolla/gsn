@@ -1,0 +1,42 @@
+id: motorrad-hagn-straubing
+name: Motorrad Hagn
+city: Straubing
+state: ''
+country: DE
+lat: 48.89907165
+lon: 12.58319666
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kymco
+functions:
+- sales
+- service
+- parts
+url: https://www.motorrad-hagn.de/
+phone: +49 9421 22972
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself a certified partner for Piaggio, Vespa, Aprilia, Moto Guzzi
+    and Kymco with full service. It says that its workshop team had maker training on the
+    Moto Guzzi V7 and V9 (https://www.motorrad-hagn.de/wir-ueber-uns). Address and telephone
+    are the same as the maker's.
+- date: 2026-12-24
+  method: website
+  fact: The shop's vehicle page names Moto Guzzi among the new vehicles that it orders for
+    customers (https://www.motorrad-hagn.de/fahrzeuge).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ziererstraße 5, 94315 Straubing
+eras:
+- small-block

@@ -1,0 +1,33 @@
+id: team-urgence-16e-paris
+name: Team Urgence 16ème
+city: Paris
+state: ''
+country: FR
+lat: 48.838458
+lon: 2.261587
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://team-urgence.fr/contact-16eme
+phone: 01 45 24 24 14
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The group's page (https://team-urgence.fr/) describes 7 dealerships with workshops
+    for Aprilia, Moto Guzzi, Vespa and Piaggio. The contact page for the 16th district (https://team-urgence.fr/contact-16eme)
+    shows Moto Guzzi for this site. Telephone matches the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 28 Rue Claude Terrasse, 75016 Paris

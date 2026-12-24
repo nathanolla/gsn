@@ -11,6 +11,7 @@ capability:
 - performance
 eras:
 - loop-frame
+- tonti
 brands:
 - moto-guzzi
 functions:
@@ -33,7 +34,18 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: theguzzidoctor.com live (HTTP 200); heavily Guzzi-focused (106
     mentions); references Lake Bluff; no closure indicators; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: https://theguzzidoctor.com/ is live and gives 13110 Rockland Rd Suite 5, Lake Bluff,
+    and 708-715-0360. It takes commissioned builds of Moto Guzzi and vintage motorcycles,
+    by appointment only, and says that it is not a service shop; the same page also invites
+    calls for Guzzi service.
+- date: 2026-12-24
+  method: website
+  fact: https://theguzzidoctor.com/services/ describes full restorations with engine, gearbox
+    and bevel drive work. https://theguzzidoctor.com/about-us/ names loop-frame and Tonti-frame
+    Guzzis as its main work.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 13110 Rockland Rd Suite 5, Lake Bluff, IL 60044

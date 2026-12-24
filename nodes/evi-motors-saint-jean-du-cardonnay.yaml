@@ -1,0 +1,25 @@
+id: evi-motors-saint-jean-du-cardonnay
+name: EVI Motors
+city: Saint-Jean-du-Cardonnay
+state: ''
+country: FR
+lat: 49.48608143436
+lon: 1.01952617903
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 02 35 63 00 93
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 10 Rue Pierre-Gilles de Gennes, 76150 Saint-Jean-du-Cardonnay

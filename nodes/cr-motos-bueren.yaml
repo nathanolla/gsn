@@ -1,0 +1,39 @@
+id: cr-motos-bueren
+name: CR-MOTOS GmbH
+city: Büren
+state: ''
+country: CH
+lat: 47.449816
+lon: 7.67383
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- royal-enfield
+- brixton
+functions:
+- service
+url: https://www.crmotos.ch/
+phone: 061 911 02 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop has a section for Moto Guzzi and Aprilia service, and says that it has represented
+    Moto Guzzi since 1976 (https://www.crmotos.ch/moto-guzzi-und-aprilia-service/moto-guzzi/).
+- date: 2026-12-24
+  method: website
+  fact: The menu of the site also lists repair, conversions, sidecar outfits, tank rust removal
+    and classic motorcycles (https://www.crmotos.ch/).
+- date: 2026-12-24
+  method: website
+  fact: The page on classic motorcycles answered with a bot wall (HTTP 403), so it was not
+    read (https://www.crmotos.ch/service-und-reparatur/oldtimer/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hofmatt 4, 4413 Büren

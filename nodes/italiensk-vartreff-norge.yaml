@@ -1,0 +1,26 @@
+id: italiensk-vartreff-norge
+name: Italiensk vårtreff (Norsk Moto Guzzi Klubb)
+city: Stryn
+state: ''
+country: 'NO'
+lat: 61.90259
+lon: 6.7179
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://motoguzzi.no/category/treffkalender/
+event_start: 2027-05-21
+event_end: 2027-05-23
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Meet calendar of the Norsk Moto Guzzi Klubb (https://motoguzzi.no/category/treffkalender/):
+    Italian spring meet, 21 to 23 May 2027, Stryn. The exact site is not given yet. The calendar
+    of Moto Guzzi Mjøsa has the same dates. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

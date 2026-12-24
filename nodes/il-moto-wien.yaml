@@ -1,0 +1,29 @@
+id: il-moto-wien
+name: IL Moto
+city: Wien
+state: ''
+country: AT
+lat: 48.2760428
+lon: 16.3883642
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +43 1 272500020
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service (DEALER-AT-5).
+- date: 2026-12-24
+  method: website
+  fact: https://www.ilmoto.at/ answers with 403 and a bot check. The shop's own page could
+    not be read, so this says nothing for or against the shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Prager Straße 147, 1210 Wien

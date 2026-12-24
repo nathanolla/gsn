@@ -1,6 +1,6 @@
 id: posarelli-ottorino
-name: POSARELLI OTTORINO
-city: PONTEA A EGOLA
+name: Posarelli Moto
+city: Ponte a Egola
 state: ''
 country: IT
 lat: 43.6926797
@@ -8,18 +8,60 @@ lon: 10.7860396
 layer: independent
 capability:
 - full-service
+- satellite
+- heritage
 brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/pontea-a-egola/posarelli-ottorino/
+- sales
+url: https://www.posarellimoto.it/
 phone: 0571-49379
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "POSARELLI OTTORINO";
-    address: VIA ROMAIANO, 56024 PONTEA A EGOLA (PI); type=services; dealerCd=IT193J;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    address: VIA ROMAIANO, 56024 PONTEA A EGOLA (PI); type=services; dealerCd=IT193J; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-08-22
+  method: website
+  fact: 'posarellimoto.it live 2026-08-22: Posarelli Moto, tel 0571 49379, Nuovo/Usato/Accessori/Assicurazioni
+    multi-brand dealer (Benelli, Kove among brands); address page not machine-readable on
+    2026-08-22'
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Anima Guzzista threads: Cane 2023-03-22 ''Oppure c''e'' Posarelli a Ponte a Egola...(guzzista
+    storico)'' — https://forum.animaguzzista.com/viewtopic.php?t=60079; MAUGUZZI 2025-08-22
+    ''Posarelli Ponte a Egola (Pi)'' — https://forum.animaguzzista.com/viewtopic.php?t=60892;
+    lat/lon are Ponte a Egola frazione centroid (approx)'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: POSARELLI OTTORINO, code
+    IT193J, Via Romaiano, 56024 Ponte a Egola, type services (https://www.motoguzzi.com/ dealer
+    locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site has the same telephone, 0571 49379. Its workshop page names
+    Moto Guzzi service in the title, a workshop with original parts and an authorised inspection
+    centre: https://www.posarellimoto.it/officina-moto-pisa-toscana-aprilia-motoguzzi/'
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's list for Italy as POSARELLI OTTORINO, Via Romaiano, 56024 Ponte a
+    Egola, for service only (code IT193J), with the same telephone 0571 49379 as this entry.
+- date: 2026-12-24
+  method: website
+  fact: The home page shows Moto Guzzi and Aprilia under official service, and other makes
+    under official dealer. https://www.posarellimoto.it/
+- date: 2026-12-24
+  method: website
+  fact: The workshop page says the business began in 1968 and names Moto Guzzi among the makes
+    it represented over the years; it has a workshop, original parts and an inspection centre.
+    https://www.posarellimoto.it/officina-moto-pisa-toscana-aprilia-motoguzzi/
+- date: 2026-12-24
+  method: website
+  fact: The shop's map link points to Posarelli Ottorino Moto, Via Romaiano 18, San Miniato.
+    https://www.posarellimoto.it/orari/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Romaiano 18, 56024 Ponte a Egola (PI)

@@ -1,0 +1,31 @@
+id: mgcn-klassieker-wintermiddag
+name: MGCN Classic Winter Afternoon
+city: Tienhoven aan de Lek
+state: ''
+country: NL
+lat: 51.96188
+lon: 4.94489
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-11-20
+event_end: 2027-11-20
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): winter
+    afternoon of the classics committee on Saturday 20 November 2027. The agenda gives no
+    place for 2027; the 2026 edition was at Camping de Koekoek, Tienhoven.'
+- date: 2026-12-24
+  method: website
+  fact: 'The calendar of the German Falcone Club gives the same date and the place Tienhoven
+    (https://falcone-club.de/event/kwa-klassieker-winter-middag/). Coords: the campsite of
+    2026.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

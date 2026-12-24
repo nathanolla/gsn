@@ -16,18 +16,38 @@ functions:
 - service
 - restoration
 url: https://radicalspeedshop.com/
-phone: ''
+phone: +49 9435 6393267
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Radical Speedshop'' (https://radicalspeedshop.com/); address
-    Nabburger Str. 40, 92521 Schwarzenfeld stated on site; coordinates geocoded from
-    that stated address.'
+  fact: 'Site live: ''Radical Speedshop'' (https://radicalspeedshop.com/); address Nabburger
+    Str. 40, 92521 Schwarzenfeld stated on site; coordinates geocoded from that stated address.'
 - date: 2026-08-22
   method: website
   fact: guzzifan.ch dealer directory lists 'Radical Guzzi - Guzziladen Stefan, Schwarzenfeld'
-    (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr); guzzi.at links page lists
-    'Guzziladen Radical Speedshop'.
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+    (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr); guzzi.at links page lists 'Guzziladen
+    Radical Speedshop'.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: custom Moto Guzzis, own parts, and service and repair of
+    motorcycles of most makes. It gives Nabburger Str. 40, 92521 Schwarzenfeld, telephone
+    +49 9435 6393267 (https://radicalspeedshop.com/impressum).'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page says that it has been an official Moto Guzzi service partner since
+    2015 (https://radicalspeedshop.com/wir). The maker's list of today does not confirm this.
+- date: 2026-12-24
+  method: website
+  fact: BikeBound published an interview with the shop about its Bellagio-based 1700 cc build
+    on 2025-10-06 (https://www.bikebound.com/2025/10/06/saetta-racer/).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Nabburger Str. 40, 92521 Schwarzenfeld
+eras:
+- tonti
+- carc

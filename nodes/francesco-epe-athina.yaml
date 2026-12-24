@@ -2,11 +2,11 @@ id: francesco-epe-athina
 name: FRANCESCO E.P.E.
 city: Athens
 country: GR
-lat: 37.9838
-lon: 23.7843
+lat: 37.964878
+lon: 23.728644
 layer: franchise
 capability:
-- satellite
+- full-service
 - depot
 brands:
 - moto-guzzi
@@ -35,6 +35,19 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''FRANCESCO Ε.Π.Ε.'', ΑΘΗΝΑ, active:true, type=dealers,services — lane evidence
     confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Greek list fetched today as FRANCESCO E.P.E., code GR0212, dealers
+    and services, Kallirrois 29, 11743 Athens, 210-9240650.
+- date: 2026-12-24
+  method: website
+  fact: 'The online shop is live with a Moto Guzzi parts category, and gives Kallirrois 29-31,
+    11743 and 210 9240650: https://b2c.francesco.gr/categories/06/moto-guzzi-/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the same street address for parts and accessories, with 2
+    more parts telephones, 210 9224730 and 210 9224732: https://www.francesco.gr/content/4/epikoinonia-/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Kallirrois 29-31, Neos Kosmos, 117 43 Athens

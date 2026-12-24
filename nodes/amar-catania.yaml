@@ -1,0 +1,39 @@
+id: amar-catania
+name: Amar Srl
+city: Catania
+state: ''
+country: IT
+lat: 37.51805612
+lon: 15.09657396
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- ktm
+- beta
+- qjmotor
+- tvs
+functions:
+- sales
+- service
+- parts
+url: https://amar.it/
+phone: 095 8291250
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://amar.it/ names Moto Guzzi among its marques, sells new and used motorcycles,
+    and takes workshop bookings for Catania and Palermo. https://amar.it/contatti/1889879
+    gives this address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via G. D'Annunzio 135/141, 95127 Catania (CT)

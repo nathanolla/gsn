@@ -19,7 +19,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''RPM Rive-Sud'', 226 Chemin des iles, Levis G6V 7M5; active:true;
     type=dealers.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has RPM Rive-Sud, 226 Chemin des iles, Levis G6V
+    7M5 (code CAN116MG, Moto Guzzi, sales only): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page shows the same address and telephone and lists Moto Guzzi among
+    its motorcycle makes: https://rpmrivesud.com/fr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own workshop that repairs motorcycles; the text does not say that
+    it services Moto Guzzi: https://rpmrivesud.com/fr/service-entretien/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 226 Chemin des iles, Levis G6V 7M5
+url: https://rpmrivesud.com/fr/

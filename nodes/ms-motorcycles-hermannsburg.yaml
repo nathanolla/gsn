@@ -1,0 +1,29 @@
+id: ms-motorcycles-hermannsburg
+name: MS Motorcycles GmbH
+city: Hermannsburg
+state: ''
+country: DE
+lat: 52.87200831
+lon: 10.02941489
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.ms-motorcycles.com/de
+phone: +49 5052 912798
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service (code DE45JH).
+- date: 2026-12-24
+  method: website
+  fact: https://www.ms-motorcycles.com/de answered with HTTP 403 and a bot check; the content
+    could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hetendorf 19a, 29320 Hermannsburg

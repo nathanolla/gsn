@@ -12,19 +12,23 @@ brands:
 functions:
 - sales
 url: https://usados.crmotos.com/motogranturismo/
-phone: 8332 4849
+phone: +506 8332 4849
 observations:
 - date: 2026-08-22
   method: website
-  fact: Used-motorcycle agency on Costa Rican portal crmotos; its catalog (files dated
-    08-2026) includes a used 2020 Moto Guzzi V85 TT listing, showing current Guzzi
-    stock handling.
+  fact: Used-motorcycle agency on Costa Rican portal crmotos; its catalog (files dated 08-2026)
+    includes a used 2020 Moto Guzzi V85 TT listing, showing current Guzzi stock handling.
 - date: 2026-08-22
   method: website
-  fact: 'Directory listings: es.cybo.com "Moto Gran Turismo - Paseo Colón, San José"
-    (coordinates geocoded from Paseo Colón) and autoyas/findglocal "Calle 40 y Avenida
-    14, Sabana Sur, San José"; phone 8332 4849 per todosbiz.com listing title. Facebook
-    page facebook.com/motogranturismo.'
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
+  fact: 'Directory listings: es.cybo.com "Moto Gran Turismo - Paseo Colón, San José" (coordinates
+    geocoded from Paseo Colón) and autoyas/findglocal "Calle 40 y Avenida 14, Sabana Sur,
+    San José"; phone 8332 4849 per todosbiz.com listing title. Facebook page facebook.com/motogranturismo.'
+- date: 2026-12-24
+  method: website
+  fact: https://usados.crmotos.com/motogranturismo/ is live with 21 used motorcycles, among
+    them a 2020 Moto Guzzi V85 TT. It gives Calle 40 y Avenida 14, Sabana Sur, San Jose and
+    telephone 8332-4849.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Calle 40 y Avenida 14, Sabana Sur, San José

@@ -18,6 +18,7 @@ brands:
 - cfmoto
 - suzuki
 - beta
+- kayo
 - arctic-cat
 functions:
 - sales
@@ -42,7 +43,17 @@ observations:
   fact: Re-verified live. Moto Guzzi model page exists (/Brands/Manufacturer-Models/Model-List/Moto-Guzzi)
     but Guzzi is not in the main brand navigation menu. Original observation about not foregrounding
     Guzzi still accurate.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0464, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Monty''s Motorsports, 1 Arch Rd Suite 8, Westfield, MA 01085, sales only (no service in
+    the entry), qualified for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.montysmotorsports.com/ is live with the same address and telephone. Moto
+    Guzzi is not in its brand menu, and its Moto Guzzi model page is empty today, while its
+    Aprilia model page is full (https://www.montysmotorsports.com/Brands/Manufacturer-Models/Model-List/Moto-Guzzi).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1 Arch Rd. Suite 8, Westfield, MA 01085

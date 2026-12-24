@@ -3,11 +3,11 @@ name: Palm Springs Motorsports
 city: Palm Desert
 state: CA
 country: US
-lat: 33.802
-lon: -116.39
+lat: 33.7914046
+lon: -116.3718922
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -18,6 +18,7 @@ brands:
 - suzuki
 - can-am
 - cfmoto
+- kayo
 functions:
 - sales
 - service
@@ -41,7 +42,16 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); meta description confirms Motoguzzi among
     brands; title lists Powersports Vehicles, Sales, Service, and Parts; serving Riverside,
     Temecula, Indio, Palm Desert, Los Angeles'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0463): Palm Springs Motorsports, 72750
+    Dinah Shore Drive Unit 107, Palm Desert, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the shop is an authorized service centre for Moto Guzzi,
+    among other brands, and does warranty work. Address and telephone are the same as ours:
+    https://www.palmspringsmotorsports.com/service-repair-powersports-vehicles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 72750 Dinah Shore Drive Unit 107, Palm Desert, CA 92211

@@ -1,0 +1,40 @@
+id: gabrielli-moto-vicenza
+name: Gabrielli Moto Vicenza
+city: Vicenza
+state: ''
+country: IT
+lat: 45.5428221
+lon: 11.571862
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ktm
+- husqvarna
+- gasgas
+- fantic
+- cfmoto
+functions:
+- sales
+- service
+- parts
+url: https://www.gabriellimoto.com/
+phone: 0444 304335
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site (https://www.gabriellimoto.com/) says it is an official dealer
+    for Piaggio, Moto Guzzi, Aprilia, KTM, Husqvarna, GasGas, Fantic and CFMoto. Its service
+    page names scheduled services, maintenance and original parts (https://www.gabriellimoto.com/servizi.html).
+    Address and telephone match the maker's entry (https://www.gabriellimoto.com/contatti.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via della Pace 101, 36100 Vicenza (VI)

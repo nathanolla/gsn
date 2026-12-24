@@ -1,0 +1,39 @@
+id: via-scooter-barcelona
+name: ViaScooter
+city: Barcelona
+state: ''
+country: ES
+lat: 41.40915539
+lon: 2.14828646
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- piaggio
+- aprilia
+- zontes
+- voge
+- cyclone
+- kymco
+- sym
+- honda
+functions:
+- service
+- parts
+url: https://viascooter.es/taller/
+phone: +34 931 650 112
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The workshop page (https://viascooter.es/taller/) says it is an official service point
+    for Moto Guzzi among other marques, and has original parts. The company page (https://viascooter.es/quienes-somos/)
+    lists a workshop at Avenida Vallcarca 65; República Argentina 81 is a showroom.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avinguda de Vallcarca 65, 08023 Barcelona

@@ -28,7 +28,20 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Moto Guzzi Brooklyn" (Brooklyn,
     NY); type=dealers; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 twice at 19 Vanderbilt Ave: Moto
+    Guzzi Brooklyn (US0114MG, sales) and Vespa Brooklyn (US0114, service). Same telephone
+    as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'Service page: authorized Moto Guzzi dealer with an own workshop, body shop and Guzzi
+    winter storage; address and telephone match. https://www.vespabk.com/repair-your-motorcycle-or-scooter-with-certified-technicians--service'
+- date: 2026-12-24
+  method: website
+  fact: The address that the maker gives for Moto Guzzi Brooklyn leads to the Vespa Brooklyn
+    site. https://www.motoguzzibrooklyn.com
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 19 Vanderbilt Avenue, Brooklyn, NY 11205

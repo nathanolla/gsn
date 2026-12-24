@@ -1,0 +1,35 @@
+id: hostettler-moto-eschenbach
+name: hostettler moto ag Eschenbach
+city: Neuhaus
+state: ''
+country: CH
+lat: 47.235961
+lon: 8.955327
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- yamaha
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://hostettler-moto.ch/de/standorte/eschenbach/
+phone: 055 250 58 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The page of this branch names Yamaha, Aprilia and Moto Guzzi as its marques, sells
+    spare parts and accessories, and takes service orders with pick-up within 30 km (https://hostettler-moto.ch/de/standorte/eschenbach/).
+- date: 2026-12-24
+  method: website
+  fact: The company calls itself an official Moto Guzzi agent (https://hostettler-moto.ch/de/marken/moto-guzzi/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Industriestrasse 4, 8732 Neuhaus SG

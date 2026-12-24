@@ -1,0 +1,42 @@
+id: nakamura-motors-annaka
+name: Nakamura Motors
+city: Annaka
+state: ''
+country: JP
+lat: 36.3122927
+lon: 138.8553639
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- aprilia
+- fantic
+- sym
+- honda
+- yamaha
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://nakamura-motors.com/
+phone: 027-385-8460
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-16).
+- date: 2026-12-24
+  method: website
+  fact: 'The page title says authorised dealer for Kawasaki and Moto Guzzi; it offers inspection,
+    repair, computer diagnosis, paint and the fitting of parts; same address and telephone
+    as the maker: https://nakamura-motors.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The sales page lists a Moto Guzzi V7 Stone for test rides and a new V7 Stone Corsa
+    for sale: https://nakamura-motors.com/bike/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1391-3 Haraichi, Annaka, Gunma 379-0133

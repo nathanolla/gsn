@@ -3,8 +3,8 @@ name: CRM Moto (Centro Riparazioni Moto)
 city: Porcia
 state: ''
 country: IT
-lat: 45.9466
-lon: 12.6018
+lat: 45.9679372
+lon: 12.6249955
 layer: independent
 capability:
 - full-service
@@ -13,21 +13,33 @@ brands:
 functions:
 - service
 url: https://www.crmmoto.com/
-phone: 338-3503559
+phone: 0434 370643
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'crmmoto.com live 2026-08-22: "CRM | Centro Riparazioni Moto | Pordenone"
-    — "Oggi, nel 2025, siamo pronti a scrivere un nuovo capitolo... rinnovata negli
-    uomini, nei luoghi, nelle attrezzature" (2025 restructuring, still trading); phones
-    338 3503559 / 349 0646331'
+  fact: 'crmmoto.com live 2026-08-22: "CRM | Centro Riparazioni Moto | Pordenone" — "Oggi,
+    nel 2025, siamo pronti a scrivere un nuovo capitolo... rinnovata negli uomini, nei luoghi,
+    nelle attrezzature" (2025 restructuring, still trading); phones 338 3503559 / 349 0646331'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista threads: Calidreaming 2025-09-20 "direi sicuramente CRM Moto
-    a Porcia PN" — https://forum.animaguzzista.com/viewtopic.php?t=60932; same user
-    2025-06-03 "CRM moto a Porcia (PN) è sempre stato un riferimento per il NE" —
-    https://forum.animaguzzista.com/viewtopic.php?t=60788; lat/lon are Porcia comune
-    centroid (approx)'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista threads: Calidreaming 2025-09-20 "direi sicuramente CRM Moto a Porcia
+    PN" — https://forum.animaguzzista.com/viewtopic.php?t=60932; same user 2025-06-03 "CRM
+    moto a Porcia (PN) è sempre stato un riferimento per il NE" — https://forum.animaguzzista.com/viewtopic.php?t=60788;
+    lat/lon are Porcia comune centroid (approx)'
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's list for Italy as CRM Vanguard S.a.s., Corso Lino Zanussi 20, 33080
+    Porcia, telephone 0434 370643, for service only (code IT226D). The entry links to crmmoto.com.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live. It announces a move to a larger site and says that the
+    old workshop stays open for customers until then. The last news is of 2025-04-07: work
+    goes on in the old workshop. https://www.crmmoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: The description in the page's code names official sales and service of Moto Guzzi
+    and Aprilia, used motorcycles and parts. https://www.crmmoto.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Corso Lino Zanussi 20, 33080 Porcia (PN)

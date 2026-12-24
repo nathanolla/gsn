@@ -1,0 +1,33 @@
+id: bruno-moto-paladina
+name: Bruno Moto
+city: Paladina
+state: ''
+country: IT
+lat: 45.732196
+lon: 9.609114
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://brunomoto.it/
+phone: 035 19965803
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://brunomoto.it/contatti/ lists a Paladina showroom for Aprilia, Moto Guzzi,
+    Vespa and Piaggio. It prints the street and telephone of the Almè and Orio al Serio showrooms
+    only.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Provinciale 8, 24030 Paladina (BG)

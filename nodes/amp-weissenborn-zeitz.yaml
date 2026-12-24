@@ -1,0 +1,26 @@
+id: amp-weissenborn-zeitz
+name: AMP Weißenborn
+city: Zeitz
+state: ''
+country: DE
+lat: 51.06444403
+lon: 12.12572826
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +49 3441 251124
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service, with Moto Guzzi (code
+    DE0847).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Weißenfelser Str. 53, 06712 Zeitz

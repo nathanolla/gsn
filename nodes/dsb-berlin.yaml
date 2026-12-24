@@ -1,0 +1,29 @@
+id: dsb-berlin
+name: DSB Berlin
+city: Berlin
+state: ''
+country: DE
+lat: 52.51024156
+lon: 13.53578732
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.dsb-berlin.de/de
+phone: +49 30 51656900
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.dsb-berlin.de/de answers with a bot check (403) on 2026-12-24; the page
+    could not be read. That is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Alt-Friedrichsfelde 65c, 10315 Berlin

@@ -3,24 +3,31 @@ name: Nuova Sport Car S.p.A.
 city: Catania
 state: ''
 country: IT
-lat: 37.5024
-lon: 15.0874
+lat: 37.462858
+lon: 15.0187
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
 url: ''
-phone: ''
+phone: 095 7491211
 observations:
 - date: 2025-04-24
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''nuova-sport-car-s-p-a'', Catania
-    (snapshot 2025-04-24, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250424142210/https://www.motoguzzi.com/it_IT/dealer-locator/catania/nuova-sport-car-s-p-a/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''nuova-sport-car-s-p-a'', Catania (snapshot
+    2025-04-24, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250424142210/https://www.motoguzzi.com/it_IT/dealer-locator/catania/nuova-sport-car-s-p-a/'
+- date: 2026-12-24
+  method: website
+  fact: https://nuovasportcar.com/ shows a notice that a new site is under construction. Its
+    logo picture includes Moto Guzzi, Aprilia, Piaggio and Vespa. It gives no address.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Strada Statale 192, Contrada Jungetto, 95121 Catania (CT)

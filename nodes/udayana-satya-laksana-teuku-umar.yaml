@@ -6,7 +6,7 @@ lat: -8.674243
 lon: 115.1843074
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0361) 8446722 / 8446727 / 8466015
@@ -24,6 +25,19 @@ observations:
     fetched 2026-09-10) lists "UDAYANA SATYA LAKSANA" at Jl. Teuku Umar Barat No. 108X, Padangsambian
     Klod, Denpasar, phones (0361) 8446722/8446727/8466015, brand AGPV, dealer code DEALER-ID-50.
     Same listing on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-50, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia lists this shop today at the same address.
+    The telephones are the same too. https://motoguzzi.co.id/en/dealer
+- date: 2026-12-24
+  method: website
+  fact: An importer article of 2023-01-26 describes the opening of this 4-brand shop, Moto
+    Guzzi included, with showroom and service area. https://vespa.co.id/en/magazine/read/pt-piaggio-indonesia-continues-to-strengthen-customers-premium-a
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. Teuku Umar Barat No. 108X, Padangsambian Klod, Denpasar

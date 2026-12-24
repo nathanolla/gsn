@@ -3,9 +3,9 @@ name: MotoPlex Seoul Seolleung Service Center (모토플렉스 서울 선릉 서
 city: Seoul
 state: Seoul
 country: KR
-lat: 37.5048
-lon: 127.0483
-layer: independent
+lat: 37.506867
+lon: 127.047214
+layer: franchise
 capability:
 - full-service
 brands:
@@ -14,22 +14,31 @@ brands:
 - vespa
 - aprilia
 functions:
+- sales
 - service
-url: https://www.aprilia.com/kr_ko/dealer-locator
+url: https://blog.naver.com/mpseoulseolleung
 phone: 02-543-4385
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Aprilia and Piaggio Korea dealer locators as "Motoplex
-    Seoul Seolleung Service Center (모토플렉스 서울 선릉 서비스센터)". Address: 서울 강남구 선릉로 529,
-    1층. Service center that became the primary Seoul service point after MotoPlex
-    Seoul main store closed on 2026-07-15 per official Moto Guzzi Korea Facebook announcement.'
+  fact: 'Listed on official Aprilia and Piaggio Korea dealer locators as "Motoplex Seoul Seolleung
+    Service Center (모토플렉스 서울 선릉 서비스센터)". Address: 서울 강남구 선릉로 529, 1층. Service center that
+    became the primary Seoul service point after MotoPlex Seoul main store closed on 2026-07-15
+    per official Moto Guzzi Korea Facebook announcement.'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Instagram @motoplex_seoul_seolleung (702 followers, 104 posts). Active Naver
-    blog at blog.naver.com/mpseoulseolleung with regular service promotions. Hours:
-    Mon-Fri 09:00-19:30, Sat 09:00-18:30. Confirmed as Piaggio/Vespa/Aprilia/Moto
-    Guzzi service point.'
-last_verified: 2026-08-22
-verified_by: claude-asia-sweep
+  fact: 'Instagram @motoplex_seoul_seolleung (702 followers, 104 posts). Active Naver blog
+    at blog.naver.com/mpseoulseolleung with regular service promotions. Hours: Mon-Fri 09:00-19:30,
+    Sat 09:00-18:30. Confirmed as Piaggio/Vespa/Aprilia/Moto Guzzi service point.'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as DEALER-KR-30,
+    for sales and service of Moto Guzzi, Aprilia, Piaggio and Vespa, same telephone and address.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s blog is up and gives the same address and telephone. Its posts show motorcycle
+    sales as well as service; the newest is of 2026-03-13: https://blog.naver.com/mpseoulseolleung'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 529 Seolleung-ro 1F, Gangnam-gu, Seoul 06149

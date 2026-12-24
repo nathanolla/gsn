@@ -8,6 +8,7 @@ lon: 28.8658
 layer: franchise
 capability:
 - full-service
+- satellite
 brands:
 - moto-guzzi
 - vespa
@@ -15,6 +16,8 @@ brands:
 - aprilia
 - suzuki
 - kymco
+- ktm
+- husqvarna
 functions:
 - sales
 - service
@@ -26,16 +29,55 @@ email: info@motohub.tr
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'MotoHub is an authorized dealer and service center in Istanbul Bahçelievler
-    for Vespa, Piaggio, Aprilia, Moto Guzzi, Suzuki, Kymco, and Silence. Address:
-    Bahçelievler Mah. Eski Londra Asfaltı Cad. No: 3A Bahçelievler / Istanbul. Services
-    include motorcycle sales, service & maintenance, spare parts, accessories, and
-    test rides. Phone: 0212 586 99 11.'
+  fact: 'MotoHub is an authorized dealer and service center in Istanbul Bahçelievler for Vespa,
+    Piaggio, Aprilia, Moto Guzzi, Suzuki, Kymco, and Silence. Address: Bahçelievler Mah. Eski
+    Londra Asfaltı Cad. No: 3A Bahçelievler / Istanbul. Services include motorcycle sales,
+    service & maintenance, spare parts, accessories, and test rides. Phone: 0212 586 99 11.'
 - date: 2026-08-22
   method: community-endorsement
-  fact: Listed on motorcular.com as a Moto Guzzi Istanbul dealer. Also appears in
-    Yahoo Search results for 'Moto Guzzi Turkey Istanbul dealer' alongside the official
-    motoguzzi.com.tr dealer locator.
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+  fact: Listed on motorcular.com as a Moto Guzzi Istanbul dealer. Also appears in Yahoo Search
+    results for 'Moto Guzzi Turkey Istanbul dealer' alongside the official motoguzzi.com.tr
+    dealer locator.
+- date: 2026-09-10
+  method: official-locator
+  fact: 'Official Moto Guzzi Turkiye locator https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    lists Motohub as authorized dealer (Yetkili Satici) and authorized service (Yetkili Servis);
+    published address: Bahçelievler Mahallesi Eski Londra Asfaltı Caddesi No: 3A Bahçelievler
+    - İstanbul; published business phone 0212 586 99 11; exact pin coordinates 41.01107,28.87693
+    taken from the page store data. Turkish network is operated by distributor Dogan Trend
+    (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has been served in Turkiye under
+    Dogan Trend assurance since 2016; motoguzzi.com.tr currently shows the Stelvio/V100/V85/V7
+    lineup, copyright 2026).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page names itself authorized for Moto Guzzi sales and service, with V7,
+    V85, V100 and Stelvio, parts and a workshop in the same shop: https://motohub.tr/markalar/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its home page gives the address Eski Londra Asfalti Cad. No: 5IA, Bahcelievler, and
+    telephone 0212 586 99 11. KTM and Husqvarna are among its 8 brands: https://motohub.tr/'
+- date: 2026-12-24
+  method: official-locator
+  fact: The quote form on the Turkish Moto Guzzi site https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    offers Motohub as a dealer in Istanbul.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The dealer choice in the quote form of the importer''s Moto Guzzi site names Motohub
+    under Istanbul, without address or telephone: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    . The dealer map on the same page is empty today.'
+- date: 2026-12-24
+  method: website
+  fact: 'No own page could be read: motohub.com.tr timed out (2 tries, 15 s each). It is not
+    known that this domain belongs to the shop.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The dealer choice in the quote form of the importer''s Moto Guzzi site names Motohub
+    under Istanbul, without address or telephone: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    . The dealer map on the same page is empty today.'
+- date: 2026-12-24
+  method: website
+  fact: 'No own page could be read: motohub.com.tr timed out (2 tries, 15 s each). It is not
+    known that this domain belongs to the shop.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

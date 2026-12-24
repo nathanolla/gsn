@@ -11,7 +11,10 @@ capability:
 - heritage
 brands:
 - moto-guzzi
+- piaggio
+- vespa
 functions:
+- sales
 - service
 - restoration
 url: https://www.mototek.it/
@@ -19,19 +22,47 @@ phone: 049-8979747
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'mototek.it live 2026-08-22: ''Centro Assistenza e Rivenditore Moto Padova'',
-    Via G. Galilei 13, 35030 Rubano (PD), tel 049 8979747'
+  fact: 'mototek.it live 2026-08-22: ''Centro Assistenza e Rivenditore Moto Padova'', Via
+    G. Galilei 13, 35030 Rubano (PD), tel 049 8979747'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-06-03: Baloo ''io mi trovo molto bene da Mototek
-    a Rubano, è un centro assistenza Guzzi e restaurano anche moto d''epoca. Sono
-    persone veramente serie e preparate, il problema è che sono sempre pieni di lavoro''
-    — https://forum.animaguzzista.com/viewtopic.php?t=60788'
+  fact: 'Anima Guzzista thread 2025-06-03: Baloo ''io mi trovo molto bene da Mototek a Rubano,
+    è un centro assistenza Guzzi e restaurano anche moto d''epoca. Sono persone veramente
+    serie e preparate, il problema è che sono sempre pieni di lavoro'' — https://forum.animaguzzista.com/viewtopic.php?t=60788'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-06-09: Baloo ''se tu volessi spostarti sul Padovano,
-    io consiglio Mototek a Rubano, tra Padova e Vicenza'' — https://forum.animaguzzista.com/viewtopic.php?t=60798'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2025-06-09: Baloo ''se tu volessi spostarti sul Padovano, io
+    consiglio Mototek a Rubano, tra Padova e Vicenza'' — https://forum.animaguzzista.com/viewtopic.php?t=60798'
+- date: 2026-08-22
+  method: official-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Mototek sas di Allegro
+    Daniele & c."; address: Via G. Galilei 13, 35020 Sarmeola di Rubano (PD); type=services;
+    dealerCd=IT241I; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: Mototek sas di
+    Allegro Daniele & c., Via G. Galilei 13, 35020 Sarmeola di Rubano, code IT241I, listed
+    for service only, same telephone as ours (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live: authorized service centre and official seller for Piaggio
+    and Moto Guzzi since 2009, at Via G. Galilei 13, 35030 Rubano, 049 8979747: https://www.mototek.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its service page names certified Moto Guzzi maintenance, repair and tuning, and the
+    restoration of vintage motorcycles, body and mechanics: https://www.mototek.it/servizi/
+    Its sales page shows the V7 and the V100: https://www.mototek.it/vendita/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: code IT241I, Via G. Galilei
+    13, 35020 Sarmeola di Rubano (PD), telephone 049 8979747, listed for service only (https://www.motoguzzi.com/
+    dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live. It shows the same street, number and telephone in Rubano,
+    says it is an authorized service centre for Moto Guzzi, Vespa and Piaggio, and offers
+    restoration of vintage motorcycles: https://www.mototek.it/servizi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via G. Galilei, 13, 35030 Rubano (PD)

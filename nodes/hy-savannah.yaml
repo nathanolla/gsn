@@ -7,7 +7,7 @@ lat: 31.98226
 lon: -81.15078
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - honda
@@ -22,7 +22,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.hondayamahaofsavannah.com/
+url: https://www.revhousepowersports.com/
 phone: (912) 927-7070
 observations:
 - date: 2026-07-26
@@ -40,6 +40,16 @@ observations:
   fact: Dealership has rebranded to 'Revhouse Powersports'. Site now live (no longer 403).
     Moto Guzzi remains in the brand lineup with a dedicated inventory link. Also added Aprilia,
     Vespa, Piaggio, KTM to the brand roster.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US list (fetched 2026-12-24) as RevHouse Powersports, 11512 Abercorn
+    St, Savannah, GA 31419, telephone (912) 927-7070, sales and service (US0480).
+- date: 2026-12-24
+  method: website
+  fact: The old address hondayamahaofsavannah.com now forwards to revhousepowersports.com.
+    The page shows the same street address and telephone and features new 2025 Moto Guzzi
+    V85 TT and V100 Mandello. https://www.revhousepowersports.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 11512 Abercorn St, Savannah, GA 31419

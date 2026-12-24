@@ -3,13 +3,16 @@ name: Leo's South
 city: Lakeville
 state: MN
 country: US
-lat: 44.6497
-lon: -93.2427
+lat: 44.7128497
+lon: -93.2817224
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 - kawasaki
 - suzuki
 - ski-doo
@@ -18,7 +21,7 @@ functions:
 - service
 - parts
 url: https://www.leossouth.com/
-phone: 855-536-7386
+phone: (952) 435-5371
 observations:
 - date: 2026-07-26
   method: website
@@ -32,7 +35,16 @@ observations:
   method: website
   fact: Site returns HTTP 403 on both attempts (Cloudflare challenge, cf-mitigated header
     present). Site is alive behind bot-protection but content cannot be programmatically verified.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0059: Leo''s South, Inc., 16375
+    Kenrick Ave., Lakeville MN, dealers and services, telephone (952) 435-5371, same web address
+    as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'Own page answered HTTP 403 with a bot check (2 tries), so its content was not read:
+    https://www.leossouth.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 16375 Kenrick Ave, Lakeville, MN 55044

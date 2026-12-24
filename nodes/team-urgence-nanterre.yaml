@@ -1,0 +1,36 @@
+id: team-urgence-nanterre
+name: Team Urgence Nanterre
+city: Nanterre
+state: ''
+country: FR
+lat: 48.884285
+lon: 2.193359
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://team-urgence.fr/contact-nanterre
+phone: 01 41 20 07 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The group's page (https://team-urgence.fr/) describes 7 dealerships with workshops
+    for Aprilia, Moto Guzzi, Vespa and Piaggio.
+- date: 2026-12-24
+  method: website
+  fact: The Nanterre page (https://team-urgence.fr/contact-nanterre) shows the Moto Guzzi
+    mark and the same address and telephone as the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 69 Avenue du Maréchal Joffre, 92000 Nanterre

@@ -1,0 +1,38 @@
+id: casa-capo-palma-2
+name: Casa Capo
+city: Palma de Mallorca
+state: ''
+country: ES
+lat: 39.5693507
+lon: 2.6618928
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- moto-morini
+- beta
+- derbi
+- gilera
+functions:
+- sales
+- service
+- parts
+url: https://casacapo.com/
+phone: +34 610 551 583
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official dealer for Moto Guzzi among other marques, with
+    sales and repair. Its services page (https://casacapo.com/nuestros-servicios/) names Moto
+    Guzzi for the workshop and offers original parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer General Ricardo Ortega 32, 07006 Palma

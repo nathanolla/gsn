@@ -3,8 +3,8 @@ name: Rahal Piaggio Indianapolis
 city: Zionsville
 state: IN
 country: US
-lat: 39.9433
-lon: -86.2523
+lat: 39.92918
+lon: -86.2319
 layer: franchise
 capability:
 - full-service
@@ -35,7 +35,17 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms "Motorcycle Dealer near Indianapolis,
     IN | Rahal Piaggio"; meta keywords include Moto Guzzi; serving Zionsville, Lebanon, Fishers,
     Avon, Indianapolis'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0440, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Piaggio Vespa Aprilia Moto Guzzi Indiana, 10814 Creek Way, Zionsville, IN 46077, sales
+    and service, qualified for Moto Guzzi, telephone 317-939-2145.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.rahalpiaggio.com/ is live with the same address and telephone, and features
+    new Moto Guzzi Stelvio and V85 Strada motorcycles. Its service page describes repairs
+    and diagnostics for Piaggio, Vespa and other brands (https://www.rahalpiaggio.com/service-repair-motorcycles-dealership--service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 10814 Creek Way, Zionsville, IN 46077

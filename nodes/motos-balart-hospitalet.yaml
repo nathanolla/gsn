@@ -1,0 +1,33 @@
+id: motos-balart-hospitalet
+name: Motos Balart L'Hospitalet
+city: L'Hospitalet de Llobregat
+state: ''
+country: ES
+lat: 41.3619095
+lon: 2.1064066
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+- parts
+url: https://www.motosbalart.com/concesionarios/motos-balart-lhospitalet/
+phone: +34 933 37 26 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's services page (https://www.motosbalart.com/servicios/) names Moto Guzzi
+    for its workshop and offers original parts. It lists this shop with workshop hours, and
+    the same address and telephone as the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avinguda Isabel la Catòlica 4, 08901 L'Hospitalet de Llobregat

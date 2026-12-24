@@ -1,0 +1,39 @@
+id: motocity-fairy-meadow
+name: Motocity Wollongong
+city: Fairy Meadow
+state: NSW
+country: AU
+lat: -34.4031757
+lon: 150.8904235
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- honda
+- kawasaki
+- suzuki
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motocity.com.au/
+phone: +61 2 4228 9683
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-309).
+- date: 2026-12-24
+  method: website
+  fact: The shop's brand page names Moto Guzzi among the makes it offers (https://www.motocity.com.au/cms/page/motorcycle-brands),
+    and its parts finder has Moto Guzzi (https://www.motocity.com.au/).
+- date: 2026-12-24
+  method: website
+  fact: It has its own workshop for scheduled service, fault finding and engine work (https://www.motocity.com.au/cms/page/service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3-5 Mount Ousley Road, Fairy Meadow NSW 2519

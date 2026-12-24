@@ -1,10 +1,10 @@
 id: msc-nottingham
-name: MSC (Nottingham)
-city: Nottingham
+name: MSC Nottingham (Motorcycle & Scooter Centre)
+city: Stapleford, Nottingham
 state: ''
 country: GB
-lat: 52.9534
-lon: -1.1496
+lat: 52.9353525
+lon: -1.2729173
 layer: franchise
 capability:
 - full-service
@@ -19,11 +19,19 @@ observations:
 - date: 2026-07-06
   method: community-endorsement
   fact: 'Moto Guzzi Club GB forum, thread ''1st Service, where to go.'' — member Horton916
-    (2026-07-06): ''MSC at Nottingham is probably next nearest https://scooters.co.uk/''
-    as a Guzzi service option; scooters.co.uk is Cloudflare bot-walled (403 on 2026-08-22)
-    so franchise scope not re-verified on-site'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+    (2026-07-06): ''MSC at Nottingham is probably next nearest https://scooters.co.uk/'' as
+    a Guzzi service option; scooters.co.uk is Cloudflare bot-walled (403 on 2026-08-22) so
+    franchise scope not re-verified on-site'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official GB dealer list, read today, has M.S.C. Ltd (code GB50EL),
+    30 Pasture Road, Stapleford, for sales and service: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page answered today. It sells new Moto Guzzis, and its workshop offers
+    servicing, repair and engine rebuilds by Piaggio-trained technicians: https://scooters.co.uk/our-services/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
-address: Pasture Road, Stapleford, Nottinghamshire, NG9 8GG
+address: 30 Pasture Road, Stapleford, Nottinghamshire, NG9 8GG

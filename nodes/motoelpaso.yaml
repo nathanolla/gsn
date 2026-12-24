@@ -34,6 +34,17 @@ observations:
   method: website
   fact: 'Re-verification pass: site returns HTTP 200; title ''MOTO ELPASO'' with SALES, PARTS,
     MOTO pages; JS-rendered site confirmed operational as a motorcycle dealership.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0334MG, Moto Guzzi El Paso, 3750
+    Gateway East, sales only; the same address is also US0334, Vespa El Paso, service, telephone
+    (915) 566-6666 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The home page, read in a browser, gives 3750 Gateway Blvd East, telephone (915) 566-6666
+    and open days Monday to Saturday. It tells of its own technicians and links to Moto Guzzi
+    (https://www.motoelpaso.com/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 3750 Gateway Blvd East, El Paso, TX 79905

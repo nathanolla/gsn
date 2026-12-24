@@ -1,0 +1,33 @@
+id: italian-bike-saint-mande
+name: Italian Bike Saint-Mandé
+city: Saint-Mandé
+state: ''
+country: FR
+lat: 48.846056395462
+lon: 2.42255555066
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: ''
+phone: 01 80 91 25 90
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The maker gives no web page for this branch. The page of the sister shop in Le Chesnay
+    (https://www.italian-bike-78.fr/) names Moto Guzzi, but its home and contact pages do
+    not mention Saint-Mandé.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 89-91 Avenue de Paris, 94160 Saint-Mandé

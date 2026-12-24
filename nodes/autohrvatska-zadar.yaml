@@ -1,0 +1,30 @@
+id: autohrvatska-zadar
+name: Autohrvatska Zadar
+city: Zadar
+state: ''
+country: HR
+lat: 44.1043311
+lon: 15.2631589
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 023 493 060
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.autohrvatska.hr/kontakti.aspx (car group of the same name) lists centres
+    in Zadar at Ulica 4. gardijske brigade 16 and Franka Lisice 85, for car marques. It shows
+    no number 54, no motorcycle centre and does not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ulica 4. gardijske brigade 54, 23000 Zadar

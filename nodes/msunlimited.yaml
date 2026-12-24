@@ -7,16 +7,16 @@ lat: 38.302
 lon: -80.832
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
-- vespa
-- piaggio
-- polaris
-- suzuki
-- yamaha
 - cfmoto
+- suzuki
+- arctic-cat
+- kayo
+- segway
+- ssr-motorsports
 functions:
 - sales
 - service
@@ -38,7 +38,19 @@ observations:
     | Motorsports Dealer in Princeton, WV''; current keywords list cfmoto, arctic cat, suzuki,
     kayo, ssr motorsports, segway — no Moto Guzzi, Aprilia, Vespa, or Piaggio in current keywords
     or homepage text. Brand lineup may have changed; recommend re-checking official locator.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list of today (code US0489): Motorsports Unlimited, 806
+    Northside Dr, Summersville, WV 26651, sales and service.'
+- date: 2026-12-24
+  method: website
+  fact: The shop's stock page shows 6 new Moto Guzzi motorcycles of model years 2025 to 2027
+    (V7, V85 TT, Stelvio). https://www.motorsportsunlimitedsummersville.shop/--inventory?make=moto%20guzzi
+- date: 2026-12-24
+  method: website
+  fact: The service page offers a workshop for motorcycles. It names CFMOTO, Arctic Cat and
+    Suzuki, but not Moto Guzzi. https://www.motorsportsunlimitedsummersville.shop/service-repair-atvs-utvs-motorcycles-dealership--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 806 Northside Dr, Summersville, WV 26651

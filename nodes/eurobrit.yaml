@@ -3,11 +3,12 @@ name: EuroBrit MotorBikes Australia
 city: Greensborough
 state: ''
 country: AU
-lat: -37.7037
-lon: 145.1079
+lat: -37.711984
+lon: 145.1126571
 layer: independent
 capability:
 - full-service
+- depot
 brands:
 - moto-guzzi
 - ducati
@@ -27,11 +28,24 @@ observations:
 - date: 2026-08-22
   method: website
   fact: eurobrit.com.au is live. Self-described 'Italian & British Motorbike Specialists'.
-    Located at Factory 5/10-14 Simms Road, Greensborough VIC 3088. Sells Moto Guzzi
-    motorcycles and parts, offers workshop manuals, wrecking inventory, and external
-    financing. Verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+    Located at Factory 5/10-14 Simms Road, Greensborough VIC 3088. Sells Moto Guzzi motorcycles
+    and parts, offers workshop manuals, wrecking inventory, and external financing. Verified
+    2026-08-22.
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Australia, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/au/G/stores),
+    has no EuroBrit and no dealer in Greensborough.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page offers new and used Guzzis, repairs, rebuilds, and new and used parts,
+    and calls the shop an authorised Guzzi agent (https://www.eurobrit.com.au/a/About-Us/About-Us).
+    The maker's list does not support the word authorised.
+- date: 2026-12-24
+  method: website
+  fact: The online shop has many Moto Guzzi parts sections; address, telephone 03 9432 6886
+    and weekday hours are as in our entry (https://www.eurobrit.com.au/). The Guzzi bikes-for-sale
+    page shows only a coming-soon item (https://www.eurobrit.com.au/store/BIKES-FOR-SALE/Moto-Guzzi-).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: Factory 5/10-14 Simms Road, Greensborough VIC 3088

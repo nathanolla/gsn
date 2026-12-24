@@ -39,6 +39,16 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: goazwest.com responds HTTP 403 (bot-challenge perimeter, server
     alive); consistent with all prior checks; locator listing stands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0348MG, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Moto Guzzi Peoria, 16844 N. Arrowhead Fountain Center Dr., Peoria, AZ 85382, telephone
+    (623) 322-6700, web goazwest.com, sales, qualified for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.goazwest.com and https://www.goaz.com/piaggio-group/vespa both answered
+    with a bot check (HTTP 403, 1 try each). The pages could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 16844 N. Arrowhead Fountain Center Dr., Peoria, AZ 85382

@@ -3,8 +3,8 @@ name: Stein-Dinse GmbH
 city: Schwülper
 state: ''
 country: DE
-lat: 52.346
-lon: 10.4499
+lat: 52.3273
+lon: 10.4761
 layer: independent
 capability:
 - depot
@@ -12,22 +12,38 @@ brands:
 - moto-guzzi
 - ducati
 - aprilia
+- piaggio
+- vespa
 functions:
 - mail-order
 - parts
 url: https://www.stein-dinse.com/
-phone: ''
+phone: +49 531 1233000
 observations:
 - date: 2026-08-22
   method: website
   fact: 'Online shop live: ''Ersatzteile für Moto Guzzi, Ducati & Aprilia - Stein-Dinse''
-    (https://www.stein-dinse.com/, front page bot-protected, verified via reader proxy;
-    guzzisti.de dealer listing states 38179 Braunschweig/Schwülper). Coordinates are
-    a town-level approximation for Schwülper.'
+    (https://www.stein-dinse.com/, front page bot-protected, verified via reader proxy; guzzisti.de
+    dealer listing states 38179 Braunschweig/Schwülper). Coordinates are a town-level approximation
+    for Schwülper.'
 - date: 2026-08-22
   method: website
-  fact: Listed on the guzzi.at links page as 'Stein-Dinse' under parts/specialist
-    suppliers (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: Listed on the guzzi.at links page as 'Stein-Dinse' under parts/specialist suppliers
+    (http://www.guzzi.at/).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: mail order for Moto Guzzi, Ducati and Aprilia parts, with
+    a notice of holiday closing and reopening on 2027-01-04 (https://www.stein-dinse.com/de/).'
+- date: 2026-12-24
+  method: website
+  fact: The page data give Waller See 11, 38179 Schwülper, telephone +49 531 1233000, and
+    a walk-in shop at the same address. The walk-in shop is closed until 2027-01-09 and then
+    opens on Saturdays, 9:00 to 13:00 (https://www.stein-dinse.com/de/).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Waller See 11, 38179 Schwülper

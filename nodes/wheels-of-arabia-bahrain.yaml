@@ -18,7 +18,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.wheelsofarabia.ae/
+url: ''
 phone: +973 7705 0333
 observations:
 - date: 2026-09-10
@@ -42,6 +42,18 @@ observations:
     2019, and wheelsofarabia.ae''s current homepage contains zero Moto Guzzi mentions (fetched
     today) — importer status confirmed historically, current Guzzi relationship unestablished;
     status set unverified, not active.'
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-12-24
+  method: website
+  fact: Our link is the Dubai showroom of a company with the same name. It names Ducati, MV
+    Agusta, Beta and others for the UAE, but not Moto Guzzi, and no address in Bahrain. https://www.wheelsofarabia.ae/
+- date: 2026-12-24
+  method: website
+  fact: 'The address that the importer profile of 2019 gives answers with an empty page. https://www.wheelsofarabia.com/
+    ; the profile: https://wide.piaggiogroup.com/en/articles/markets/wheels-of-arabia-importer-operations-creativity-and-passion/index.html'
+- date: 2026-12-24
+  method: website
+  fact: The Facebook page of the Bahrain shop did not open for our plain request (HTTP 400,
+    1 try). https://www.facebook.com/wheelsofarabia.bh
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

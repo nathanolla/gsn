@@ -1,30 +1,52 @@
 id: isler-oberrohrdorf
-name: Isler Motorräder
+name: Isler Motorräder GmbH
 city: Oberrohrdorf
 state: ''
 country: CH
-lat: 47.4218
-lon: 8.3165
+lat: 47.4265873
+lon: 8.3081383
 layer: franchise
 capability:
 - full-service
+- heritage
 brands:
 - moto-guzzi
+- voge
+- vespa
+- piaggio
+- fantic
+- swm
+- vent
 functions:
 - sales
 - service
 url: https://www.islermotorraeder.ch/
-phone: ''
+phone: +41 56 496 52 75
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Isler Motorräder'', 5452 Oberrohrdorf, current-model Moto Guzzi
-    listings (2025/2026) (https://www.islermotorraeder.ch/); coordinates are a town-level
-    approximation for Oberrohrdorf (street not captured).'
+  fact: 'Site live: ''Isler Motorräder'', 5452 Oberrohrdorf, current-model Moto Guzzi listings
+    (2025/2026) (https://www.islermotorraeder.ch/); coordinates are a town-level approximation
+    for Oberrohrdorf (street not captured).'
 - date: 2026-08-22
   method: website
-  fact: Listed in the guzzifan.ch Swiss dealer directory as 'Isler Motorräder, AG'
-    (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: Listed in the guzzifan.ch Swiss dealer directory as 'Isler Motorräder, AG' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CH, fetched 2026-12-24, code DEALER-CH-66:
+    Vorderi Böde 3, 5452 Oberrohrdorf; type services.'
+- date: 2026-12-24
+  method: website
+  fact: The shop says that it officially represents Moto Guzzi, does service, overhauls, tuning
+    and sales, and has its own dynamometer (https://www.islermotorraeder.ch/ueber-uns).
+- date: 2026-12-24
+  method: website
+  fact: It names old Moto Guzzi motorcycles as its speciality, with work on a V65 and a Sport
+    1100 (https://www.islermotorraeder.ch/oldtimer-service-und-reparatur-ist-unsere-staerke).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Vorderi Böde 3, 5452 Oberrohrdorf
+eras:
+- small-block
+- spine-frame

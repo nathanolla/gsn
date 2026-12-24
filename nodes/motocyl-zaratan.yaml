@@ -1,0 +1,43 @@
+id: motocyl-zaratan
+name: Motocyl
+city: Zaratán
+state: ''
+country: ES
+lat: 41.661170937888
+lon: -4.76677560686
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- qj-motor
+- kove
+- suzuki
+- silence
+- yadea
+functions:
+- sales
+- service
+url: https://www.motocyl.es/
+phone: +34 983 02 90 50
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.motocyl.es/) names Moto Guzzi among its new motorcycles and
+    takes bookings for its own workshop (https://www.motocyl.es/cita-taller). The telephone
+    matches the maker's entry; the contact page (https://www.motocyl.es/contacto) gives Av.
+    de Gijón 37A.
+- date: 2026-12-24
+  method: website
+  fact: The web address in the maker's entry, http://www.motcyl.es/, answers 404; it lacks
+    an o.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida de Gijón 37A, 47610 Zaratán

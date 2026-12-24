@@ -1,0 +1,39 @@
+id: motoport-leek
+name: MotoPort Leek
+city: Leek
+state: ''
+country: NL
+lat: 53.181061
+lon: 6.372305
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- suzuki
+- royal-enfield
+- qjmotor
+functions:
+- sales
+- service
+- repair
+url: https://www.motoport.nl/leek
+phone: 0594-511349
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page on the chain's site (https://www.motoport.nl/leek) says it is an official
+    Moto Guzzi dealer, sells new and used motorcycles and has its own workshop for service
+    and repair. Address and telephone match the maker's entry. The older address motoportleek.nl
+    timed out.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Zernikelaan 6A, 9351 VA Leek

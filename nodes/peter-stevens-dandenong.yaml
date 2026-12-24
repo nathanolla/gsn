@@ -1,0 +1,25 @@
+id: peter-stevens-dandenong
+name: Peter Stevens Motorcycles Dandenong
+city: Dandenong
+state: VIC
+country: AU
+lat: -37.994975
+lon: 145.216556
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +61 3 9791 7722
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 109 Lonsdale Street, Dandenong VIC 3175

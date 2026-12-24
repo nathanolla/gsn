@@ -1,0 +1,31 @@
+id: nr-bike-mazerolles
+name: NR Bike
+city: Mazerolles
+state: ''
+country: FR
+lat: 43.423385
+lon: -0.466944
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://aprilia64.fr/
+phone: 05 59 98 83 63
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7U96).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site is live and names Moto Guzzi with Aprilia. Its contact page gives
+    the same telephone. It offers workshop appointments. It gives the street as Chemin de
+    l'Ayguelongue; the maker's list says ZA de l'Ayguelongue. https://aprilia64.fr/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Chemin de l'Ayguelongue, 64230 Mazerolles

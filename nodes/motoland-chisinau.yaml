@@ -20,15 +20,23 @@ phone: +373 79 923 304
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'MOTOLAND, str. Pietrăriei 3A, Chișinău ("Motoland este expertul tău în domeniul
-    motociclismului din Moldova") sells NEW current-model Moto Guzzi in stock with
-    financing — V7 Special (197,888 MDL / €9,797, 5% discount) and Stelvio 2024 (325,214
-    MDL / €16,100) — alongside Yamaha and other brands; runs a service department
-    (Programare service) and parts sales. Sales phones +373 79 923 304/306/309, service
-    +373 79 923 301, contact@motoland.md. NOTE: no Piaggio/Moto Guzzi official importer
-    could be verified for Moldova, so franchise status is unverified — treated as
-    independent new-bike dealer. Sources: https://motoland.md/ro/product/moto-guzzi-v7-special
+  fact: 'MOTOLAND, str. Pietrăriei 3A, Chișinău ("Motoland este expertul tău în domeniul motociclismului
+    din Moldova") sells NEW current-model Moto Guzzi in stock with financing — V7 Special
+    (197,888 MDL / €9,797, 5% discount) and Stelvio 2024 (325,214 MDL / €16,100) — alongside
+    Yamaha and other brands; runs a service department (Programare service) and parts sales.
+    Sales phones +373 79 923 304/306/309, service +373 79 923 301, contact@motoland.md. NOTE:
+    no Piaggio/Moto Guzzi official importer could be verified for Moldova, so franchise status
+    is unverified — treated as independent new-bike dealer. Sources: https://motoland.md/ro/product/moto-guzzi-v7-special
     and https://motoland.md/ro/product/moto-guzzi-stelvio (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+- date: 2026-12-24
+  method: website
+  fact: The shop's site works and gives the same address (str. Pietrariei 3A, Chisinau), the
+    same sales telephone, and a service department with its own number (https://motoland.md/ro/).
+- date: 2026-12-24
+  method: website
+  fact: Moto Guzzi is still in the shop's brand list, but its Moto Guzzi page shows 0 products
+    (https://motoland.md/brands/moto-guzzi). The 2 product pages seen in August (V7 Special,
+    Stelvio) now answer 404.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

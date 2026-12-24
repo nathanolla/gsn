@@ -1,0 +1,35 @@
+id: kiss-motos-santander
+name: Kiss Motos Santander
+city: Santander
+state: ''
+country: ES
+lat: 43.45828
+lon: -3.80975
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://kissmotos.com/tiendas/
+phone: +34 942 06 42 34
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's home page (https://kissmotos.com/) says it is an official sales point
+    and authorised workshop for Moto Guzzi in Santander. Its shop page (https://kissmotos.com/tiendas/)
+    gives the showroom at Calle Castilla 16 and the workshop at Calle Castilla 40. It also
+    offers original parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Castilla 16, 39009 Santander

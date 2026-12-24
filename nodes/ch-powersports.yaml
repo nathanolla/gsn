@@ -7,7 +7,7 @@ lat: 31.84915
 lon: -102.37519
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -37,7 +37,15 @@ observations:
   method: website
   fact: 'Re-check: site live (HTTP 200); nav links Aprilia, Vespa, Piaggio, Moto Guzzi, Segway,
     Triumph; 2027 Aprilia RS 660 inventory visible; phone (432) 225-0479 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0494, C&H Power Sport, 208 E
+    2nd St, Odessa, sales and service, telephone (432) 225-0479 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The service page describes a repair shop at 208 E 2nd St, Odessa, and says the shop
+    is a dealer for Moto Guzzi, among others. Telephone 432-225-0479 matches ours (https://www.chpowersports.com/Service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 208 E 2nd St, Odessa, TX 79761

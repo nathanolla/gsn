@@ -40,6 +40,13 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: the central Piaggio locator API (jhgateway) returns
     ZERO records for PE, UY and VE — these markets run importer-side, so website evidence
     is the only official trail.'
+- date: 2026-12-24
+  method: website
+  fact: The linked news article answered HTTP 403, so it was not read today. https://www.nitro.pe/motos/zuauto-inaugura-local-de-motos-piaggio-en-miraflores.html
+- date: 2026-12-24
+  method: website
+  fact: The names zuauto.pe, www.zuauto.com.pe and motoguzzi-peru.com do not resolve today;
+    no page of the shop itself was found.
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: unverified

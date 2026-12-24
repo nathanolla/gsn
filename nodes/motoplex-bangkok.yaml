@@ -3,8 +3,8 @@ name: Motoplex Bangkok
 city: Bangkok
 state: Bangkok
 country: TH
-lat: 13.725
-lon: 100.569
+lat: 13.7196681
+lon: 100.5673751
 layer: franchise
 capability:
 - full-service
@@ -21,17 +21,26 @@ phone: 02-262-0846
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'BK Magazine (bkmagazine.com) confirms Motoplex Bangkok as the Piaggio Group
-    flagship dealership at A-Square, 128 Soi Sukhumvit 26, Khlong Toei, Bangkok 10110.
-    10,000 sq meter space carrying Aprilia, Moto Guzzi, Vespa, and Piaggio. Phone:
-    02-262-0846. Facebook page: Moto Guzzi Thailand Official (502,335+ likes). Coordinates
-    approximate, derived from Sukhumvit Soi 26 / A-Square location.'
+  fact: 'BK Magazine (bkmagazine.com) confirms Motoplex Bangkok as the Piaggio Group flagship
+    dealership at A-Square, 128 Soi Sukhumvit 26, Khlong Toei, Bangkok 10110. 10,000 sq meter
+    space carrying Aprilia, Moto Guzzi, Vespa, and Piaggio. Phone: 02-262-0846. Facebook page:
+    Moto Guzzi Thailand Official (502,335+ likes). Coordinates approximate, derived from Sukhumvit
+    Soi 26 / A-Square location.'
 - date: 2026-08-22
   method: official-locator
   fact: DuckDuckGo search result shows motoguzzi.com/th_TH/dealer-locator/klongtoey-/motoplex-bangkok/
-    confirming official Moto Guzzi dealer listing for Motoplex Bangkok in Klongtoey
-    district. Official Moto Guzzi Thailand dealer locator page at motoguzzi.com/th_TH/dealer-locator/
+    confirming official Moto Guzzi dealer listing for Motoplex Bangkok in Klongtoey district.
+    Official Moto Guzzi Thailand dealer locator page at motoguzzi.com/th_TH/dealer-locator/
     also indexed.
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Thailand today (code DEALER-TH-1): Motoplex Bangkok, A-Square,
+    128 Sukhumvit 26, 10110 Bangkok, sales and service, 0-2262-0888 and 0-2262-0846, https://www.motoguzzi.com/th_TH/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page did not open for our reader (HTTP 400), so it could not be read:
+    https://www.facebook.com/motoguzzithailandofficial/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: A-Square, 128 Sukhumvit 26, Bangkok 10110

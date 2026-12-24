@@ -2,8 +2,8 @@ id: moto-droulias-elefsina
 name: MOTO DROULIAS (Droulias St. Panagiotis)
 city: Elefsina
 country: GR
-lat: 38.0431
-lon: 23.5415
+lat: 38.04524
+lon: 23.547207
 layer: franchise
 capability:
 - satellite
@@ -12,6 +12,8 @@ brands:
 - piaggio
 functions:
 - sales
+- service
+- parts
 url: https://motodroulias.weebly.com/katastimata.html
 phone: +30 2105561511
 observations:
@@ -30,6 +32,20 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΔΡΟΥΛΙΑΣ ΣΤ.ΠΑΝΑΓΙΩΤΗΣ'', ΕΛΕΥΣΙΝΑ, active:true, type=services — lane evidence
     confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR0719): ΔΡΟΥΛΙΑΣ ΣΤ.ΠΑΝΑΓΙΩΤΗΣ, Souliou
+    73, 19200 Elefsina, 210-5561511, listed for service only, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s stores page gives Souliou 73, Elefsina, with the same telephone, and
+    a second store in Megara: https://motodroulias.weebly.com/katastimata.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says the shop has its own service area with trained staff, since
+    1992. The menu has new and used motorcycles and spare parts. The pages read do not name
+    Moto Guzzi: https://motodroulias.weebly.com/service.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Σουλίου 73, 19200 Ελευσίνα

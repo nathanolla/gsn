@@ -17,14 +17,25 @@ phone: +39 0341 731223
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'motofornituravalassi.it live 2026-08-22: ''RICAMBI PER MOTO GUZZI - SPEDIZIONI
-    RAPIDE 24/48h'', Via Parodi 29, 23826 Mandello del Lario (LC), tel 0341/731223'
+  fact: 'motofornituravalassi.it live 2026-08-22: ''RICAMBI PER MOTO GUZZI - SPEDIZIONI RAPIDE
+    24/48h'', Via Parodi 29, 23826 Mandello del Lario (LC), tel 0341/731223'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2026-06-24/25: saiot ''Valassi a Mandello (fa anche
-    ordini a distanza)''; antocave (lives ~17km from Mandello) lists motofornituravalassi.it
-    among his ''soliti noti'' — https://forum.animaguzzista.com/viewtopic.php?t=61212'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2026-06-24/25: saiot ''Valassi a Mandello (fa anche ordini
+    a distanza)''; antocave (lives ~17km from Mandello) lists motofornituravalassi.it among
+    his ''soliti noti'' — https://forum.animaguzzista.com/viewtopic.php?t=61212'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: new and used Moto Guzzi parts for models from the 1940s
+    to today, Via Parodi 29, Mandello del Lario, telephone 0341/731223 (https://www.motofornituravalassi.it/content/4-chi-siamo).'
+- date: 2026-12-24
+  method: website
+  fact: The web shop takes orders and offers shipping in 24 to 48 hours (https://www.motofornituravalassi.it/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Parodi, 29, 23826 Mandello del Lario (LC)
+eras:
+- loop-frame
+- tonti
+- small-block

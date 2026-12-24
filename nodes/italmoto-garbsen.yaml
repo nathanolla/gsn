@@ -1,0 +1,38 @@
+id: italmoto-garbsen
+name: ITALMOTO
+city: Garbsen
+state: ''
+country: DE
+lat: 52.44662
+lon: 9.61207
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- ducati
+- triumph
+- yamaha
+- aprilia
+- vespa
+- piaggio
+- royal-enfield
+functions:
+- sales
+- service
+- parts
+url: https://www.italmoto.de/
+phone: +49 5131 708560
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service (code DE43UB).
+- date: 2026-12-24
+  method: website
+  fact: The shop has its own Moto Guzzi page as a dealer in Garbsen near Hannover, and an
+    authorised workshop with parts service for its makes (https://www.italmoto.de/moto-guzzi-markenseite/,
+    https://www.italmoto.de/werkstatt/). Store closed from 2026-12-24 to 2027-01-10.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Heinkelstraße 29, 30827 Garbsen

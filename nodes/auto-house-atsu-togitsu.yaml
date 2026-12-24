@@ -1,0 +1,37 @@
+id: auto-house-atsu-togitsu
+name: Auto House Atsu
+city: Togitsu
+state: ''
+country: JP
+lat: 32.8326446
+lon: 129.8443625
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- bmw
+- ducati
+- ktm
+- aprilia
+functions:
+- sales
+- service
+url: https://atsu.co.jp/
+phone: 095-886-8177
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-107).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is the only authorised dealer in Nagasaki for BMW, Ducati,
+    Aprilia and Moto Guzzi; same address and telephone as the maker: https://atsu.co.jp/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes maintenance, breakdown repair, the vehicle inspection
+    and an equipped workshop: https://atsu.co.jp/service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 136-5 Urago, Togitsu-cho, Nishisonogi-gun, Nagasaki 851-2105

@@ -3,8 +3,8 @@ name: GP Motorcycles
 city: San Diego
 state: CA
 country: US
-lat: 32.7157
-lon: -117.1611
+lat: 32.7411462
+lon: -117.1790429
 layer: franchise
 capability:
 - full-service
@@ -41,6 +41,15 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: gpmotorcycles.com responds HTTP 403 (bot-challenge perimeter,
     server alive); consistent with prior checks; locator listing stands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0226): GP Motorcycles, 3617 India Street
+    Suite B, San Diego, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page answered with a browser check (HTTP 403, 2 tries), so it could not
+    be read. This is no sign of closing: https://gpmotorcycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 3617 India Street Suite B, San Diego, CA 92103

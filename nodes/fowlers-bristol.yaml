@@ -8,22 +8,42 @@ lon: -2.58167
 layer: franchise
 capability:
 - full-service
+- depot
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: http://www.fowlers.co.uk/
-phone: 01179 770466
+- parts
+- mail-order
+url: https://www.fowlers.co.uk/
+phone: 0117 977 0466
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''FOWLERS OF
-    BRISTOL LTD'' (BRISTOL), type=dealers,services, dealer code GB50KS, address 2
-    - 12 BATH ROAD, BS4 3DR BRISTOL; source: https://www.motoguzzi.com/gb_EN/dealer-locator/bristol/fowlers-of-bristol-ltd/
+  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''FOWLERS OF BRISTOL
+    LTD'' (BRISTOL), type=dealers,services, dealer code GB50KS, address 2 - 12 BATH ROAD,
+    BS4 3DR BRISTOL; source: https://www.motoguzzi.com/gb_EN/dealer-locator/bristol/fowlers-of-bristol-ltd/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for GB (fetched 2026-12-24): FOWLERS OF BRISTOL LTD,
+    2-12 Bath Road, Bristol BS4 3DR, dealers and services, code GB50KS, same telephone as
+    ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s motorcycle page is live and has Moto Guzzi among its brands, with the
+    V85 Strada shown as a new model: https://bikes.fowlers.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 2-12 Bath Road, Bristol BS4 3DR and the same telephone; the
+    shop also runs a service department: https://www.fowlers.co.uk/contact-us'
+- date: 2026-12-24
+  method: website
+  fact: 'Its parts shop has a catalogue page for original Moto Guzzi parts by mail: https://www.fowlersparts.co.uk/browser/manufacturer/moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: 2-12 Bath Road, Bristol, BS4 3DR

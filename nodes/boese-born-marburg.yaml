@@ -1,0 +1,29 @@
+id: boese-born-marburg
+name: Autohaus Boese & Born
+city: Marburg
+state: ''
+country: DE
+lat: 50.79361
+lon: 8.75191
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: https://www.autohaus-boese-born.de/
+phone: 06421 93630
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales only; the list does not name service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.autohaus-boese-born.de/ leads to the firm's page on volkswagen.de. The
+    page shows the same address and telephone as the maker's list. It presents a Volkswagen
+    car dealer and names neither Moto Guzzi nor motorcycles.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Stephan-Niderehe-Straße 24, 35037 Marburg

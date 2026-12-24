@@ -1,0 +1,48 @@
+id: sunstate-maroochydore
+name: Sunstate Motorcycles Maroochydore
+city: Maroochydore
+state: QLD
+country: AU
+lat: -26.6590403
+lon: 153.096762
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- ducati
+- triumph
+- indian
+- honda
+- kawasaki
+- suzuki
+- husqvarna
+- royal-enfield
+- cfmoto
+- gasgas
+- sherco
+functions:
+- sales
+- service
+- parts
+url: https://sunstatemotorcycles.com.au/
+phone: +61 7 5479 0544
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-27).
+- date: 2026-12-24
+  method: website
+  fact: The company's page shows new Moto Guzzi models with prices (https://sunstatemotorcycles.com.au/new/moto-guzzi/).
+    It does not say which store has them.
+- date: 2026-12-24
+  method: website
+  fact: The company names Maroochydore as its main store (https://sunstatemotorcycles.com.au/about-us/find-a-store/)
+    and offers workshop service on the Sunshine Coast (https://sunstatemotorcycles.com.au/service/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 86 Aerodrome Road, Maroochydore QLD 4558

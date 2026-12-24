@@ -17,12 +17,21 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2017-04-11: AlcideX "sicuramente Farinazzo a Rho o
-    Motorbike a Senago... entrambi ottimi" — https://forum.animaguzzista.com/viewtopic.php?t=56878;
-    2024-04-11 FlavioT3 lists it among the departed Milan-area names "farinazzo riposi
-    in pace... cassani da tempo... senago già dato" — https://forum.animaguzzista.com/viewtopic.php?t=60387;
+  fact: 'Anima Guzzista thread 2017-04-11: AlcideX "sicuramente Farinazzo a Rho o Motorbike
+    a Senago... entrambi ottimi" — https://forum.animaguzzista.com/viewtopic.php?t=56878;
+    2024-04-11 FlavioT3 lists it among the departed Milan-area names "farinazzo riposi in
+    pace... cassani da tempo... senago già dato" — https://forum.animaguzzista.com/viewtopic.php?t=60387;
     kept as defunct; lat/lon 0.0'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24. No maker
+    entry within 6 km of our position.
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, April 2024: 1 member counts the shop among those that are gone,
+    and another says that they lost it as their workshop. This is second-hand, not proof of
+    closing: https://forum.animaguzzista.com/viewtopic.php?t=60387'
 last_verified: 2026-08-22
 verified_by: italy-community-lane
-status: defunct
+status: unverified
 geocode: city-centroid

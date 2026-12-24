@@ -3,13 +3,16 @@ name: Wild West Motoplex
 city: Katy
 state: TX
 country: US
-lat: 29.7858
-lon: -95.8245
+lat: 29.7806138
+lon: -95.8125193
 layer: franchise
 capability:
 - satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 - honda
 - kawasaki
 - yamaha
@@ -17,6 +20,7 @@ brands:
 - bmw
 - can-am
 - sea-doo
+- zero
 functions:
 - sales
 - service
@@ -40,7 +44,19 @@ observations:
   fact: Pass-2 site check confirmed the address as 22515 Katy Fwy, Katy, TX 77450 and the
     phone as (281) 392-8850. Site also lists Aprilia, Piaggio, Vespa, and Zero Motorcycles
     beyond the brands currently captured in this node.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0445, Wild West Motoplex, 22515
+    Katy Freeway, Katy, sales and service, telephone (281) 392-8850 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The brand menu names Moto Guzzi, Aprilia, Piaggio, Vespa and Zero beside the brands
+    we have. Address 22515 Katy Fwy and telephone (281) 392-8850 match ours (https://www.wildwestmotoplex.com/).
+- date: 2026-12-24
+  method: website
+  fact: The service page describes an own workshop, but Moto Guzzi is not among the brands
+    it names as its specialities (https://www.wildwestmotoplex.com/service/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 22515 Katy Fwy, Katy, TX 77450

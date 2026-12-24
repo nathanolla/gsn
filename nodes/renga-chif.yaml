@@ -1,5 +1,5 @@
 id: renga-chif
-name: Garage Renga & Chif
+name: Moto Renga (Garage Renga & Chif)
 city: La Louvière
 state: ''
 country: BE
@@ -10,21 +10,40 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- ducati
+- mv-agusta
 functions:
 - sales
 - service
-url: https://www.renga.be/point-de-vente/
-phone: 0032(0)64232872
+url: https://motorenga.be/
+phone: +32 64 23 28 72
 observations:
 - date: 2026-08-22
   method: website
-  fact: renga.be is live but has transitioned to a Stellantis platform page. The page
-    shows location selectors for "Renga & Chif - La Louvière" and "Renga & Chif -
-    Gilly" but no street address is displayed.
+  fact: renga.be is live but has transitioned to a Stellantis platform page. The page shows
+    location selectors for "Renga & Chif - La Louvière" and "Renga & Chif - Gilly" but no
+    street address is displayed.
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi BE locator (API be/G): GARAGE RENGA & CHIF SA, Rue des
-    Sapeurs-Pompiers 1, 7100 La Louvière, type=dealers,services, rl@motorenga.be'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi BE locator (API be/G): GARAGE RENGA & CHIF SA, Rue des Sapeurs-Pompiers
+    1, 7100 La Louvière, type=dealers,services, rl@motorenga.be'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE9096): Garage Renga & Chif SA,
+    Rue des Sapeurs-Pompiers 1, 7100 La Louvière, sales and service. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The motorcycle shop trades as Moto Renga on its own site, at the same address and
+    sales telephone. It names itself official distributor of Moto Guzzi, Aprilia, Vespa and
+    Piaggio, with a separate after-sales line. https://motorenga.be/moto-renga-concessionnaire-officiel-aprilia-moto-guzzi-vespa-piaggio/
+- date: 2026-12-24
+  method: website
+  fact: Our old link shows only a selector for the group's car brands, without motorcycles.
+    https://www.renga.be/point-de-vente/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Rue des Sapeurs-Pompiers 1, 7100 La Louvière

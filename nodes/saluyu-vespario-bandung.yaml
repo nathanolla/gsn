@@ -6,7 +6,7 @@ lat: -6.9429628
 lon: 107.5911632
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
@@ -14,8 +14,9 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
-url: https://motoguzzi.co.id/dealer
+url: ''
 phone: (022) 20599125
 observations:
 - date: 2026-09-10
@@ -25,6 +26,19 @@ observations:
     Kaler, Bandung, West Java, phone (022) 20599125, brand AGPV, dealer code DEALER-ID-56.
     NOTE: absent from the motoguzzi.co.id dealer list fetched the same day — cross-source
     discrepancy flagged for review.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-56, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia does not list this shop today, nor does that
+    of Aprilia Indonesia. https://motoguzzi.co.id/en/dealer and https://aprilia.co.id/en/dealer
+- date: 2026-12-24
+  method: website
+  fact: A news report of 2024-02-22 describes the opening of this 4-brand shop, Moto Guzzi
+    included, at Jalan Raya Kopo 338, with sales, workshop and spare parts. https://www.industry.co.id/read/130535/pt-piaggio-indonesia-resmi-membuka-dealer-motoplex-4-brands-pertama-di-bandung
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. Raya Kopo No. 338, Kopo, Bojongloa Kaler, Bandung

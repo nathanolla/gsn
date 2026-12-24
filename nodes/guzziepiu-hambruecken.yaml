@@ -8,23 +8,38 @@ lon: 8.5542
 layer: independent
 capability:
 - performance
+- depot
 brands:
 - moto-guzzi
 functions:
 - parts
 - service
+- mail-order
 url: https://gpiu.de/
-phone: ''
+phone: +49 7255 397449
 observations:
 - date: 2026-08-22
   method: website
-  fact: Site live (guzziepiu.de redirects to https://gpiu.de/blog/ with onlineshop,
-    entries dated 2025/2026); address Brühler Str. 49, Hambrücken stated on site;
-    coordinates geocoded from that stated address.
+  fact: Site live (guzziepiu.de redirects to https://gpiu.de/blog/ with onlineshop, entries
+    dated 2025/2026); address Brühler Str. 49, Hambrücken stated on site; coordinates geocoded
+    from that stated address.
 - date: 2026-08-22
   method: website
-  fact: 'guzzifan.ch directory lists Guzziepiu under ''Spezialisten für Guzzi V35-V65
-    / small block Guzzis: Guzziepiu, Hambrücken'' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).'
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: 'guzzifan.ch directory lists Guzziepiu under ''Spezialisten für Guzzi V35-V65 / small
+    block Guzzis: Guzziepiu, Hambrücken'' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).'
+- date: 2026-12-24
+  method: website
+  fact: https://gpiu.de/blog is live, newest post 2026-12-22. It is a master workshop with
+    an online parts shop, specialised in the small Guzzi models V35 to V85.
+- date: 2026-12-24
+  method: website
+  fact: The page footer gives Wittumstr. 18, access via Brühler Str. 49-1, 76707 Hambrücken,
+    and telephone 07255 397449. Not on the maker's list; the site says it is not an official
+    Piaggio site.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Wittumstr. 18 (access via Brühler Str. 49-1), 76707 Hambrücken
+eras:
+- small-block
+- v85

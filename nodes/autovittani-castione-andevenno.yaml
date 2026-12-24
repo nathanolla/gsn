@@ -1,0 +1,32 @@
+id: autovittani-castione-andevenno
+name: Autovittani
+city: Castione Andevenno
+state: ''
+country: IT
+lat: 46.165398
+lon: 9.819534
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://www.autovittani.it/azienda/sedi/castione-andevenno
+phone: 0342 567931
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.autovittani.it/azienda/sedi/castione-andevenno) shows this branch
+    with the maker's address and telephone, but does not name Moto Guzzi there. The group's
+    motorcycle arm, Motovittani, sells new Moto Guzzi, Aprilia, Piaggio and Vespa (https://www.autovittani.it/moto/azienda/chi-siamo).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Rosette 29, 23012 Castione Andevenno (SO)

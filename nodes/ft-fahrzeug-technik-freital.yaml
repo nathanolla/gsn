@@ -1,0 +1,41 @@
+id: ft-fahrzeug-technik-freital
+name: F&T Fahrzeug-Technik GmbH
+city: Freital
+state: ''
+country: DE
+lat: 50.99401113
+lon: 13.64536787
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- sym
+functions:
+- sales
+- service
+url: https://www.ft-seifert.de/
+phone: +49 351 6520940
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service, with Moto Guzzi (code
+    DE0220).
+- date: 2026-12-24
+  method: website
+  fact: The home page says that the shop has been a contract dealer for Moto Guzzi and Aprilia
+    for more than 30 years. It offers the V7 Stone, V85, V100 Mandello and Stelvio, and asks
+    visitors to make an appointment first (https://www.ft-seifert.de/).
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes its own workshop: general service, accident repair and
+    custom work, with Moto Guzzi named (https://www.ft-seifert.de/unser-service).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dresdner Straße 263, 01705 Freital
+eras:
+- small-block
+- v85
+- v100-pads

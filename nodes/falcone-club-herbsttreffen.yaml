@@ -1,0 +1,27 @@
+id: falcone-club-herbsttreffen
+name: Falcone Club Autumn Meet
+city: Alpenrod
+state: ''
+country: DE
+lat: 50.63333
+lon: 7.86667
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://falcone-club.de/event/falcone-club-herbsttreffen-in-joeckels-alpenroder-huette/
+event_start: 2027-10-01
+event_end: 2027-10-03
+address: Alpenroder Hütte, Auf dem Gräbersberg, 57642 Alpenrod
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Falcone Club (https://falcone-club.de/event/falcone-club-herbsttreffen-in-joeckels-alpenroder-huette/):
+    autumn meet, 1 to 3 October 2027, at the Alpenroder Huette on the Graebersberg, 57642
+    Alpenrod. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

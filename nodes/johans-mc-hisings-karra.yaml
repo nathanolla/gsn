@@ -1,0 +1,39 @@
+id: johans-mc-hisings-karra
+name: Johans MC
+city: Hisings Kärra
+state: ''
+country: SE
+lat: 57.78303671
+lon: 11.99502961
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- triumph
+- kawasaki
+- suzuki
+- aprilia
+- piaggio
+- vespa
+- bimota
+- sherco
+functions:
+- sales
+- service
+- parts
+url: https://www.johansmc.se/
+phone: +46 31 787 77 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Sweden, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.johansmc.se/ and https://www.johansmc.se/motorcykel-verkstad/ : the shop
+    says it sells Moto Guzzi and that its workshop is authorised for Moto Guzzi. Address Tagenevägen
+    28; switchboard 031-787 77 00, workshop 031-787 77 70.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Tagenevägen 28, 425 37 Hisings Kärra

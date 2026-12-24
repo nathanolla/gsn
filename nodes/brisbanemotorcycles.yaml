@@ -1,20 +1,32 @@
 id: brisbanemotorcycles
 name: Brisbane Motorcycles
 city: Windsor
-state: ''
+state: QLD
 country: AU
-lat: -33.6055
-lon: 150.822
+lat: -27.4366665
+lon: 153.0317517
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- ducati
+- honda
+- husqvarna
+- kawasaki
+- ktm
+- piaggio
+- suzuki
+- sym
+- vespa
+- yamaha
 functions:
 - sales
 - service
+- parts
 url: https://www.brisbanemotorcycles.com.au/
-phone: ''
+phone: 07 3357 4333
 observations:
 - date: 2026-08-22
   method: official-locator
@@ -22,9 +34,18 @@ observations:
     as an authorised dealer in Windsor QLD. Verified 2026-08-22.
 - date: 2026-08-22
   method: website
-  fact: brisbanemotorcycles.com.au returns 403 (bot-protected) as of 2026-08-22. A
-    Yelp listing updated August 2026 confirms an active business at Windsor QLD.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: brisbanemotorcycles.com.au returns 403 (bot-protected) as of 2026-08-22. A Yelp listing
+    updated August 2026 confirms an active business at Windsor QLD.
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Australia has Brisbane Motorcycles, 205-209 Lutwyche Road, Windsor
+    QLD 4030, for sales and service (DEALER-AU-3).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answers today. It lists Moto Guzzi among its new bikes (https://www.brisbanemotorcycles.com.au/new-bikes/motoguzzi)
+    and gives the Windsor showroom as 207 Lutwyche Road, telephone (07) 3357 4333 (https://www.brisbanemotorcycles.com.au/form/contact-us).
+    It also takes workshop bookings.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 207 Lutwyche Road, Windsor QLD 4030

@@ -1,0 +1,30 @@
+id: quota-treffen
+name: Quota Treffen
+city: Houtskär
+state: ''
+country: FI
+lat: 60.28822
+lon: 21.44155
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.guzzi4you.at/guzzi-treffen-termine/
+event_start: 2027-07-09
+event_end: 2027-07-11
+address: Mossala Island Resort, Houtskär, 21770 Mossala
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Meet calendar of Guzzi4You, with the invitation of the Finnish organizers (https://www.guzzi4you.at/guzzi-treffen-termine/):
+    9 to 11 July 2027, Mossala Island Resort, Houtskär, 21770 Mossala. The organizers ask
+    riders not to book directly. Coords as published there.'
+- date: 2026-12-24
+  method: website
+  fact: The event calendar 2027 of Gruppo Moto Guzzi Finlandia has the same dates (https://www.guzziclub.fi/hscms/tapahtumakalenteri.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

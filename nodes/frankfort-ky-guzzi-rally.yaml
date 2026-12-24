@@ -3,8 +3,8 @@ name: Frankfort Kentucky Moto Guzzi Rally (26th)
 city: Frankfort
 state: KY
 country: US
-lat: 38.2
-lon: -84.87
+lat: 38.2869
+lon: -84.8692
 layer: event
 capability:
 - event
@@ -19,11 +19,19 @@ url: https://www.mgnoc.com/rally_calendar.html
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html,
-    checked 2026-09-10): 26th anniversary Frankfort KY Moto Guzzi Rally,
-    September 24-27 2026, Kentucky River Campground, 1489 Steel Branch Road.
-    Coords city-level.'
-last_verified: 2026-09-10
-verified_by: claude
+  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html, checked 2026-09-10):
+    26th anniversary Frankfort KY Moto Guzzi Rally, September 24-27 2026, Kentucky River Campground,
+    1489 Steel Branch Road. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s rally calendar still lists the 2026 edition: September 24-27 2026, Kentucky
+    River campground, 1489 Steel Branch Road, Frankfort 40601. The calendar holds no 2027
+    date for any rally yet: https://www.mgnoc.com/rally_calendar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s page of regular meetings lists a monthly meeting of the Kentucky riders
+    in Frankfort (not in December and January), so the local group is listed as running: https://www.mgnoc.com/club_meetings_and_rides.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Kentucky River Campground, 1489 Steel Branch Road, Frankfort, KY

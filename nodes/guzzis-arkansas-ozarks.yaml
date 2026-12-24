@@ -1,10 +1,10 @@
 id: guzzis-arkansas-ozarks
 name: Guzzis in the Arkansas Ozarks (1st Annual)
-city: Clarksville
+city: Ozone
 state: AR
 country: US
-lat: 35.471
-lon: -93.466
+lat: 35.6412
+lon: -93.4432
 layer: event
 capability:
 - event
@@ -19,10 +19,18 @@ url: https://www.mgnoc.com/rally_calendar.html
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html,
-    checked 2026-09-10): 1st Annual Guzzis in the Arkansas Ozarks, October
-    9-11 2026, So Live So Ride Camp, Clarksville AR area. Coords city-level.'
-last_verified: 2026-09-10
-verified_by: claude
+  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html, checked 2026-09-10):
+    1st Annual Guzzis in the Arkansas Ozarks, October 9-11 2026, So Live So Ride Camp, Clarksville
+    AR area. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: The club calendar still lists the first edition, 9 to 11 October 2026, at So Live
+    So Ride Camp. It lists no 2027 rally yet. https://www.mgnoc.com/rally_calendar.html
+- date: 2026-12-24
+  method: website
+  fact: The camp gives its address as 15211 Hwy 21, Ozone, AR 72854. Its 2027 event calendar
+    does not name a Guzzi rally. https://solivesoride.com/events/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: So Live So Ride Camp, Clarksville, AR
+address: So Live So Ride Moto Ranch, 15211 Hwy 21, Ozone, AR 72854

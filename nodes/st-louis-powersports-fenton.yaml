@@ -1,0 +1,32 @@
+id: st-louis-powersports-fenton
+name: St. Louis Powersports Fenton
+city: Fenton
+state: MO
+country: US
+lat: 38.54158
+lon: -90.46203
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+url: https://www.stlouispowersports.com/
+phone: (636) 529-0250
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: stlouispowersports.com answers HTTP 403 with a bot check; content not read. Not evidence
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 956 S Hwy Dr, Fenton, MO 63026

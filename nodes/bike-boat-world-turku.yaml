@@ -3,11 +3,11 @@ name: Bike & Boat World
 city: Kaarina
 state: ''
 country: FI
-lat: 60.49618
-lon: 22.25149
+lat: 60.42239
+lon: 22.3765
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - piaggio
@@ -31,7 +31,21 @@ observations:
   method: website
   fact: bikeworld.fi today has zero Moto Guzzi mentions (site search '?s=guzzi' 0 hits; /moottoripyorat/moto-guzzi
     404) — graded satellite on locator evidence only; own-site Guzzi evidence absent or stale.
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's FI dealer list fetched 2026-12-24 as 'Bike & Boat World', code DEALER-FI-2,
+    at the address Vahdontie 30, 20320 Turku, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own list of serviced brands names Moto Guzzi motorcycles, also Aprilia,
+    Piaggio and Vespa: https://www.bikeworld.fi/myymalat/bike-boat-world-turku/merkkikohtainen-huolto'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page gives the Turku shop''s address as Autoilijankatu 31, 20780 Kaarina,
+    telephone 0207 757 340: https://www.bikeworld.fi/myymalat/bike-boat-world-turku/merkkikohtainen-huolto'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Autoilijankatu 31, Kaarina
+address: Autoilijankatu 31, 20780 Kaarina
+url: https://www.bikeworld.fi/myymalat/bike-boat-world-turku/merkkikohtainen-huolto

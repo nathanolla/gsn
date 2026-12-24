@@ -1,0 +1,32 @@
+id: motorrad-bergel-bremerhaven
+name: Motorrad Bergel
+city: Bremerhaven
+state: ''
+country: DE
+lat: 53.58781
+lon: 8.60613
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.motorrad-bergel.de/
+phone: +49 471 76457
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service (code DE0264).
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself the Moto Guzzi authorised dealer in Bremerhaven and a workshop
+    for Aprilia and Moto Guzzi; its menu has maintenance, repair and spare parts (https://www.motorrad-bergel.de/,
+    https://www.motorrad-bergel.de/fahrzeugangebote/moto-guzzi-neufahrzeuge).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fritz-Erler-Straße 11, 27578 Bremerhaven

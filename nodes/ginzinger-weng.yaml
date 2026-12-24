@@ -1,41 +1,51 @@
 id: ginzinger-weng
-name: Zweirad Ginzinger (Weng branch)
-city: Weng
+name: Ginzinger Weng
+city: Weng im Innkreis
 state: ''
 country: AT
-lat: 47.9351
-lon: 13.176
-layer: franchise
+lat: 48.2530033
+lon: 13.1621405
+layer: independent
 capability:
-- full-service
+- satellite
 brands:
-- moto-guzzi
-- piaggio
+- ducati
 - vespa
 - aprilia
-- beta
-- yamaha
-- suzuki
-- kawasaki
-- moto-morini
-- zontes
+- piaggio
+- sym
+- vent
+- fantic
 functions:
 - sales
 - service
 - parts
-url: https://www.ginzinger.at/
-phone: ''
+url: https://www.ginzinger-weng.at/
+phone: +43 7723 5602
 observations:
 - date: 2026-08-22
   method: website
-  fact: ginzinger.at live (Zweirad Ginzinger chain); brand list includes Vespa Moto
-    Guzzi Piaggio Moto Morini Zontes plus Beta/Kawasaki/Suzuki/SYM/Yamaha; socials
-    facebook.com/zweirad.ginzinger and instagram.com/ginzinger_zweirad
+  fact: ginzinger.at live (Zweirad Ginzinger chain); brand list includes Vespa Moto Guzzi
+    Piaggio Moto Morini Zontes plus Beta/Kawasaki/Suzuki/SYM/Yamaha; socials facebook.com/zweirad.ginzinger
+    and instagram.com/ginzinger_zweirad
 - date: 2026-05-20
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''ginzinger-weng'' (snapshot
-    2026-05-20, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260520071106/https://www.motoguzzi.com/at_DE/dealer-locator/weng/ginzinger-weng/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''ginzinger-weng'' (snapshot 2026-05-20,
+    accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260520071106/https://www.motoguzzi.com/at_DE/dealer-locator/weng/ginzinger-weng/'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has no Ginzinger and no dealer in Weng.
+- date: 2026-12-24
+  method: website
+  fact: 'Ginzinger Weng has its own site and address: Elling 2, 4952 Weng, with sales and
+    service hours (https://www.ginzinger-weng.at/kontakt/). The home, contact and service
+    pages do not name Moto Guzzi; the title names Ducati and Vespa (https://www.ginzinger-weng.at/).'
+- date: 2026-12-24
+  method: website
+  fact: The Zweirad Ginzinger group lists 6 branches, none in Weng, and says that only its
+    Ried branch has Moto Guzzi at present (https://www.ginzinger.at/blog/moto-guzzi.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Elling 2, 4952 Weng im Innkreis

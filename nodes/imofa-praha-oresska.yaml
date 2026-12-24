@@ -1,0 +1,35 @@
+id: imofa-praha-oresska
+name: IMOFA
+city: Praha
+state: ''
+country: CZ
+lat: 50.027267
+lon: 14.29769
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.imofa.cz/kontakty/praha-oresska/
+phone: +420 230 233 233
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own branch page (https://www.imofa.cz/kontakty/praha-oresska/) shows hours for motorcycle
+    service and contacts for motorcycle sales, and names Moto Guzzi among the marques that
+    the company took on. The home page offers a new V100 Mandello. Address and telephone match
+    the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ořešská 873, 155 00 Praha 5

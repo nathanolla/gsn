@@ -1,0 +1,30 @@
+id: guzzi-himmelfahrtstreffen-bebra
+name: Guzzi Himmelfahrtstreffen (10th)
+city: Bebra
+state: ''
+country: DE
+lat: 50.97445
+lon: 9.79562
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.guzzisti.de/forum/topic/19733-10-guzzi-himmelfahrtstreffen-in-bebrahessisches-bergland-neuer-termin-03-06062027/
+event_start: 2027-06-03
+event_end: 2027-06-06
+observations:
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Meetings board of guzzisti.de (https://www.guzzisti.de/forum/forum/9-veranstaltungen-und-treffen/):
+    topic of 19 May 2026, its title gives Bebra and the new date 3 to 6 June 2027; last post
+    21 Nov 2026. Only the title was read, not the topic. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: http://www.italotreff.de/ has the same dates and names Motorrad-Hotel Sonnenblick
+    in Bebra as the site. The page of the hotel was not found.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

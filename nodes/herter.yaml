@@ -12,8 +12,8 @@ brands:
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
-phone: 0532 419 66 03
+url: https://www.herter.com.tr/
+phone: 0312 397 23 00
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -24,6 +24,23 @@ observations:
     from the page store data. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The Turkish Moto Guzzi site (copyright 2026) still names Herter as a dealer for Ankara
+    in the dealer choice of its request form: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own home page says that it is an authorized seller of Moto Guzzi motorcycles.
+    For authorized service it names car brands and, in the page header, Vespa, but not Moto
+    Guzzi: https://www.herter.com.tr/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its contact page gives İstanbul Yolu 7. Km. No: 148/1, Macunköy, Yenimahalle, Ankara,
+    and 0312 397 23 00 also for the motorcycle department: https://www.herter.com.tr/bize-ulasin/'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

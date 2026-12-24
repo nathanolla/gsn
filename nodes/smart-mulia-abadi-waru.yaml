@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: +62 31 8550300
@@ -24,6 +25,15 @@ observations:
     fetched 2026-09-10) lists "Smart Mulia Abadi" at Jl. Raya Waru No. 92, Gedangan, Sidoarjo,
     phone 62318550300, brand AGPV, dealer code DEALER-ID-62, flagged Motoplex. Same listing
     on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: Smart Mulia Abadi,
+    code DEALER-ID-62, Jl. Raya Waru No. 92, Gedangan, Sidoarjo, Jawa Timur, type dealers
+    and services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists the Waru outlet at Jl. Raya Waru 92,
+    Gedangan, Sidoarjo, with the same telephone: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

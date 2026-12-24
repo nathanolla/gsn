@@ -2,23 +2,37 @@ id: cocmotors-cluj
 name: COCMotors Service SRL
 city: Cluj-Napoca
 country: RO
-lat: 46.7694
-lon: 23.59
+lat: 46.7495366
+lon: 23.6027679
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator for Romania. The live page
-    returned HTTP 503 on 2026-08-22; verified via Wayback snapshot from 2025-06-20:
-    https://web.archive.org/web/20250620125137/https://www.motoguzzi.com/ro_RO/dealer-locator/cluj-napoca/cocmotors-service-srl/'
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: 'Listed on the official Moto Guzzi dealer locator for Romania. The live page returned
+    HTTP 503 on 2026-08-22; verified via Wayback snapshot from 2025-06-20: https://web.archive.org/web/20250620125137/https://www.motoguzzi.com/ro_RO/dealer-locator/cluj-napoca/cocmotors-service-srl/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Romania today (code XX131702, https://www.motoguzzi.com/ro_RO/dealer-locator/):
+    Strada Ștefan Luchian 1, 400506 Cluj-Napoca, sales and service, brands Moto Guzzi, Aprilia,
+    Piaggio and Vespa.'
+- date: 2026-12-24
+  method: website
+  fact: Its own page is under construction, but gives telephones for shop, sales (0740 637
+    371, the same as on the maker's list) and service (0741 186 895). It names no brand and
+    no street address. https://www.cocmotors.ro/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Strada Ștefan Luchian 1, 400506 Cluj-Napoca
+phone: +40 740 637 371
+url: https://www.cocmotors.ro/

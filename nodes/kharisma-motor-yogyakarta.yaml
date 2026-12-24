@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0274) 379998 / 4281747
@@ -24,6 +25,15 @@ observations:
     fetched 2026-09-10) lists "KHARISMA MOTOR" at Jl. Kolonel Sugiyono No. 3, Pojok Beteng
     Wetan, Mergangsan, Yogyakarta, phones (0274) 379998/4281747, brand AGPV, dealer code DEALER-ID-23.
     Same listing on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as DEALER-ID-23,
+    for sales and service, same address, telephones and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: 'The importer''s Indonesian Moto Guzzi dealer page lists Kharisma Motor, outlet Kol.
+    Sugiyono, at Jl. Kol. Sugiyono No. 3, Yogyakarta, with the same 2 telephone numbers: https://motoguzzi.co.id/en/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. Kolonel Sugiyono No. 3, Pojok Beteng Wetan, Mergangsan, Yogyakarta

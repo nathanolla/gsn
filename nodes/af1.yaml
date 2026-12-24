@@ -12,6 +12,11 @@ capability:
 brands:
 - moto-guzzi
 - aprilia
+- vespa
+- piaggio
+- triumph
+- moto-morini
+- mv-agusta
 functions:
 - national mail-order parts
 - fiche lookup
@@ -45,7 +50,16 @@ observations:
     brand logo bar adds Moto Morini, MV Agusta, Piaggio, Super73; current promotion "$250
     Off all new Aprilia, Moto Guzzi, Piaggio, and Vespa Models"; phone (512) 459-3966 matches
     node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0116, AF-1 Racing, 9900 North
+    Interstate 35, Austin, sales and service, telephone (512) 459-3966 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The shop's service page names Moto Guzzi among the brands its workshop works on, by
+    appointment, including diagnostics and ECU flashing. Address and telephone match ours
+    (https://www.af1racingaustin.com/service/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 9900 North Interstate Hwy 35 SB, Austin, TX 78753

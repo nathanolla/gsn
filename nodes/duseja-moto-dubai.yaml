@@ -26,12 +26,23 @@ phone: +971 4-3476712
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Duseja Moto has been operating in the UAE for 13+ years (since ~2009). Started
-    as exclusive importer for Aprilia, Moto Guzzi, Piaggio, Vespa, Gilera, Derbi,
-    and Triumph. Now the largest open-to-all-brand retail hub and service center for
-    motorcycles in the UAE. Address: Warehouse B3, Al Qouz Ind Area 3, Umm Suqeim
-    Road, Dubai. Factory-trained technicians. Services include sales, service/repair,
-    storage, transportation, RTA services, and customization.'
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+  fact: 'Duseja Moto has been operating in the UAE for 13+ years (since ~2009). Started as
+    exclusive importer for Aprilia, Moto Guzzi, Piaggio, Vespa, Gilera, Derbi, and Triumph.
+    Now the largest open-to-all-brand retail hub and service center for motorcycles in the
+    UAE. Address: Warehouse B3, Al Qouz Ind Area 3, Umm Suqeim Road, Dubai. Factory-trained
+    technicians. Services include sales, service/repair, storage, transportation, RTA services,
+    and customization.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page is live: used motorcycles for sale (a Moto Guzzi Griso 8V among
+    them), spare parts, storage, transport and a workshop with booking. It gives Warehouse
+    B3, Al Quoz Industrial Area 3, Umm Suqeim Road, Dubai, the same telephone as ours, and
+    hours Mon-Sat 09:30-18:30: https://dusejamoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact and about pages answered with a browser check (403), so they were not
+    read: https://dusejamoto.com/pages/contact-us'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Warehouse B3, Al Quoz Industrial Area 3, Umm Suqeim Road, Dubai

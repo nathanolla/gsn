@@ -1,33 +1,48 @@
 id: collmann-ostrhauderfehn
-name: HC Motorradtechnik (Collmann)
-city: Ostrhauderfehn
+name: MuTe Motorradtechnik (formerly HC Motorradtechnik)
+city: Ihlow
 state: ''
 country: DE
-lat: 53.1362
-lon: 7.5998
-layer: franchise
+lat: 53.4268
+lon: 7.4559
+layer: independent
 capability:
-- full-service
+- depot
 brands:
+- moto-guzzi
 - aprilia
 - piaggio
 - vespa
-- moto-guzzi
+- gilera
+- derbi
 functions:
-- sales
-- service
+- mail-order
+- parts
 url: https://collmann.eu/
-phone: +49 4952 8651
+phone: +49 4941 9866052
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''HC Motorradtechnik Fachhändler für Aprilia, Piaggio, Vespa,
-    Moto Guzzi'' (https://collmann.eu/); address Sandkamp 3, 26842 Ostrhauderfehn
-    stated on site; coordinates geocoded from that stated address.'
+  fact: 'Site live: ''HC Motorradtechnik Fachhändler für Aprilia, Piaggio, Vespa, Moto Guzzi''
+    (https://collmann.eu/); address Sandkamp 3, 26842 Ostrhauderfehn stated on site; coordinates
+    geocoded from that stated address.'
 - date: 2026-08-22
   method: website
   fact: Listed on the guzzi.at links page as 'HC Motorradtechnik' (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The shop's page says that HC Motorradtechnik was handed over in autumn 2026 and restarted
+    on 2026-10-01 as MuTe Motorradtechnik, with the same web shop (https://collmann.eu/ueber-uns/).
+- date: 2026-12-24
+  method: website
+  fact: Contact page and imprint give Mißgunster Weg 77, 26632 Ihlow, telephone 04941 9866052.
+    The pages describe a mail-order shop for Piaggio-group parts, Moto Guzzi included, and
+    I saw no workshop and no motorcycle sales on them (https://collmann.eu/kontakt/).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Sandkamp 3, 26842 Ostrhauderfehn
+address: Mißgunster Weg 77, 26632 Ihlow

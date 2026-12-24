@@ -1,0 +1,37 @@
+id: moto-riders-trento
+name: Moto Riders
+city: Trento
+state: ''
+country: IT
+lat: 46.13105416
+lon: 11.11039008
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- triumph
+- cfmoto
+- voge
+functions:
+- sales
+- service
+- parts
+url: https://www.motoriders.it/
+phone: 0461 994438
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.motoriders.it/) says it is a dealer for Moto Guzzi, Aprilia,
+    Vespa, Triumph, CF Moto and Voge, with an authorised Moto Guzzi workshop. Its Moto Guzzi
+    page (https://www.motoriders.it/concessionaria_in/MotoGuzzi) says a dealer since 2016,
+    with original parts. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Alto Adige 108, 38121 Trento (TN)

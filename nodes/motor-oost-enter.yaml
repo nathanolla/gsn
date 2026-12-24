@@ -1,0 +1,33 @@
+id: motor-oost-enter
+name: Motor Oost
+city: Enter
+state: ''
+country: NL
+lat: 52.290889
+lon: 6.560108
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- qj-motor
+- aprilia
+functions:
+- service
+- repair
+url: https://www.motoroost.nl/
+phone: 0548-512655
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own workshop page (https://www.motoroost.nl/werkplaats/) says it is an official service
+    dealer for Suzuki, Moto Guzzi, QJ Motor and Aprilia, and that it repairs and maintains
+    other marques too. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: De Bleek 20, 7468 DL Enter

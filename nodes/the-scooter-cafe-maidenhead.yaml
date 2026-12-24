@@ -1,0 +1,32 @@
+id: the-scooter-cafe-maidenhead
+name: The Scooter Cafe
+city: Maidenhead
+state: ''
+country: GB
+lat: 51.5208088
+lon: -0.7202048
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+url: https://www.thescootercafe.co.uk/
+phone: 01628 672000
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's home, about and service pages (https://www.thescootercafe.co.uk/) do not
+    name Moto Guzzi. They name Aprilia, Piaggio and Vespa; the service form also offers 'Other'.
+    Same address as the maker's entry. Closed for the holidays from 23 December to 4 January.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 71 Queen Street, Maidenhead, Berkshire, SL6 1LT

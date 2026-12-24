@@ -18,6 +18,16 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Κ. ΓΚΑΡΤΖΟΝΙΚΑΣ Α.Ε.Β.Ε'', 9 ΧΛΜ Ε.Ο ΙΩΑΝΝΙΝΩΝ - ΑΘΗΝΩΝ,
     Ιωαννινα 45500; active:true; type=services; phone 26510-85204.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR1135: 9th km of the
+    Ioannina - Athens road, service only, telephone 26510-85204 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The firm's page gives this address and telephone as its head office, and a separate
+    motorcycle branch at Vogianou 16 (https://gartzonikas.gr/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 9ο χλμ Ε.Ο. Ιωαννίνων - Αθηνών, Ιωάννινα 45500
+url: https://gartzonikas.gr/

@@ -18,6 +18,11 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΜΑΝΑΤΟΣ Σ.- ΜΟΝΑΣΤΗΡΙΩΤΗΣ Σ. Ο.Ε.'', 2ο ΧΛΜ ΕΘΝΙΚΗ ΠΕΛΕΚΑ,
     Κερκυρα 49100; active:true; type=services; phone 26610-31456.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR6043: 2nd km of the
+    Pelekas road, Corfu 49100, service only, telephone 26610-31456 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 2ο χλμ Εθνική Πέλεκα, Κέρκυρα 49100

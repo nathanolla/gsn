@@ -17,13 +17,19 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: forumguzzi.fr live (phpBB); French-language Moto Guzzi community forum with
-    dedicated sections « Concessionnaires - Agents - Bouclards Moto Guzzi » (f=18),
-    « L'atelier du Guzzi », model-specific sub-forums; community maintains a curated
-    independent-mechanics list (viewtopic.php?t=508, mise à jour 16/07/2026) and an
-    official-network list (viewtopic.php?t=507, mise à jour 13/06/2026); no coordinates
-    — knowledge node.
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: forumguzzi.fr live (phpBB); French-language Moto Guzzi community forum with dedicated
+    sections « Concessionnaires - Agents - Bouclards Moto Guzzi » (f=18), « L'atelier du Guzzi
+    », model-specific sub-forums; community maintains a curated independent-mechanics list
+    (viewtopic.php?t=508, mise à jour 16/07/2026) and an official-network list (viewtopic.php?t=507,
+    mise à jour 13/06/2026); no coordinates — knowledge node.
+- date: 2026-12-24
+  method: website
+  fact: 'The French-language Guzzi forum is live, with posts dated 2026-12-24: https://www.forumguzzi.fr/'
+- date: 2026-12-24
+  method: website
+  fact: Its list of mechanics outside the dealer network was updated on 2026-10-16 (https://www.forumguzzi.fr/viewtopic.php?t=508),
+    and its list of dealers on 2026-12-20 (https://www.forumguzzi.fr/viewtopic.php?t=507).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

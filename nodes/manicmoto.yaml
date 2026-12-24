@@ -3,8 +3,8 @@ name: Manic Moto
 city: Queen Creek
 state: AZ
 country: US
-lat: 33.2487
-lon: -111.6343
+lat: 33.24633
+lon: -111.61343
 layer: franchise
 capability:
 - full-service
@@ -14,6 +14,7 @@ brands:
 functions:
 - sales
 - service
+- parts
 url: https://www.manicmoto.com/
 phone: 480-783-3243
 observations:
@@ -30,6 +31,19 @@ observations:
   method: website
   fact: Re-verified live. Content reads 'Guzzi Dealer' and 'Guzzi authorized dealer'. Services
     all makes and models. Financing available for qualified buyers.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s dealer list for the US, fetched 2026-12-24 (https://www.motoguzzi.com/us_EN/dealer-locator/):
+    no entry by name, telephone or city. It was listed on 2026-07-26.'
+- date: 2026-12-24
+  method: website
+  fact: The home page is live and calls the shop the Queen Creek home for Beta and Moto Guzzi,
+    with a Guzzi sales offer and repairs on all makes. https://www.manicmoto.com/
+- date: 2026-12-24
+  method: website
+  fact: The about page says that it sells Beta and Moto Guzzi, sells parts and repairs all
+    makes, open Tuesday to Saturday, copyright 2026. https://www.manicmoto.com/about
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 22230 S Scotland Court, Queen Creek, AZ 85142

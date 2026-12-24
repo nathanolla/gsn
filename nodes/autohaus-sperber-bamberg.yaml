@@ -1,0 +1,36 @@
+id: autohaus-sperber-bamberg
+name: Autohaus Sperber
+city: Bamberg
+state: ''
+country: DE
+lat: 49.897006
+lon: 10.929626
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- bmw
+- honda
+- yamaha
+functions:
+- sales
+- service
+url: https://www.autohaus-sperber.de/piaggio-gruppe/
+phone: +49 951 9643330
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.autohaus-sperber.de/piaggio-gruppe/) says that it is
+    an authorised dealer for Piaggio, Aprilia, Moto Guzzi and Vespa, and offers motorcycle
+    service appointments in Bamberg. Address and telephone are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ohmstraße 10a, 96050 Bamberg

@@ -1,0 +1,39 @@
+id: ducdickel-waldbroel
+name: DucDickel GmbH
+city: Waldbröl
+state: ''
+country: DE
+lat: 50.87307983
+lon: 7.60931071
+layer: franchise
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- ducati
+- mv-agusta
+- benelli
+- moto-morini
+- bimota
+- aprilia
+- cagiva
+functions:
+- service
+- parts
+- tuning
+url: https://www.ducdickel.de/
+phone: 02291 4035
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.ducdickel.de/werkstatt names Moto Guzzi among the marques for maintenance,
+    repair, conversions and tuning, with dyno work and original parts. The home page shows
+    Moto Guzzi service. Same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Brölbahnstraße 26-30, 51545 Waldbröl

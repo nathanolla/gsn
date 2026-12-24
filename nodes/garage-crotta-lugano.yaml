@@ -1,0 +1,36 @@
+id: garage-crotta-lugano
+name: Garage Nedy Crotta
+city: Lugano
+state: ''
+country: CH
+lat: 46.013796
+lon: 8.962375
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- kawasaki
+functions:
+- sales
+- service
+url: https://garagecrotta.ch/
+phone: 091 972 18 28
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page says that the garage is an official Moto Guzzi dealer (https://garagecrotta.ch/).
+- date: 2026-12-24
+  method: website
+  fact: 'Own workshop for cars and motorcycles: repair, service, tyres, track preparation
+    and custom work (https://garagecrotta.ch/officina.php).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via al Campanile 1, 6900 Lugano

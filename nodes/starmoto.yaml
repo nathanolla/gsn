@@ -34,6 +34,15 @@ observations:
 - date: 2026-09-10
   method: website
   fact: 're-verification check: site still returning 403 Forbidden on both attempts'
-last_verified: 2026-07-26
-verified_by: claude-mimo
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0411, Star Powersports, LLC,
+    8422 Kingston Pike, Knoxville, sales and service, telephone (865) 851-8688 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The shop's site answered 403 with a bot check on 2 pages, so its content was not checked
+    (https://www.starpowersportstn.com/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 8422 Kingston Pike, Knoxville, TN 37919

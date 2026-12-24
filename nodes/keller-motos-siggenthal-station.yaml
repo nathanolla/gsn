@@ -1,0 +1,36 @@
+id: keller-motos-siggenthal-station
+name: Keller Motos
+city: Siggenthal Station
+state: ''
+country: CH
+lat: 47.5244444
+lon: 8.243611099999999
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- yamaha
+- aprilia
+functions:
+- sales
+- service
+url: https://keller-motos.ch/
+phone: +41 56 281 13 13
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: New-vehicle page says the shop sells the full range of Kawasaki, Yamaha, Aprilia and
+    Moto Guzzi (https://keller-motos.ch/neufahrzeuge/).
+- date: 2026-12-24
+  method: website
+  fact: Site live, with a repair and service section; address and telephone match the maker's
+    entry (https://keller-motos.ch/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Industriestrasse 17, 5301 Siggenthal Station

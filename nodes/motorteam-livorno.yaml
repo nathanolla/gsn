@@ -1,0 +1,34 @@
+id: motorteam-livorno
+name: Motorteam
+city: Livorno
+state: ''
+country: IT
+lat: 43.573674
+lon: 10.343901
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motorteampiaggio.com/
+phone: 0586 488166
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motorteampiaggio.com/ calls itself a Moto Guzzi dealer and names this
+    Livorno address beside its Pisa shop. It has a stock of Guzzi parts. https://www.motorteampiaggio.com/contatti/
+    gives this telephone and workshop hours for Livorno, open since 2024.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via degli Acquaioli 74, 57121 Livorno (LI)

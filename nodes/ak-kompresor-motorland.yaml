@@ -13,23 +13,36 @@ brands:
 - vespa
 - aprilia
 - gilera
+- kymco
+- qjmotor
 functions:
 - sales
 - service
-url: https://www.akkompresor.rs
+url: https://www.akkompresor.rs/motorland
 phone: 011/7155-619
 observations:
 - date: 2026-08-22
   method: website
-  fact: AK Kompresor became dealer for the full Piaggio group range including Moto
-    Guzzi from 29.05.2023 at two Belgrade locations (Dorcol, Dobracina 76 and Rakovica,
-    Patrijarha Dimitrija 1-3), per importer article https://www.piaggio.rs/uncategorized/ak-kompresor-novi-diler-za-piaggio-grupaciju-otkrijte-sarm-italijanskog-dizajna/
+  fact: AK Kompresor became dealer for the full Piaggio group range including Moto Guzzi from
+    29.05.2023 at two Belgrade locations (Dorcol, Dobracina 76 and Rakovica, Patrijarha Dimitrija
+    1-3), per importer article https://www.piaggio.rs/uncategorized/ak-kompresor-novi-diler-za-piaggio-grupaciju-otkrijte-sarm-italijanskog-dizajna/
     (2023), verified 2026-08-22
 - date: 2026-08-22
   method: website
   fact: listed as authorized dealer and authorized service on importer pages https://www.piaggio.rs/ovlasceni-dileri/
     and https://www.piaggio.rs/ovlasceni-serviseri/, verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+- date: 2026-12-24
+  method: website
+  fact: The shop's Motorland page says that it has a sales room and workshop for motorcycles
+    in Dorćol, and that it has represented the Piaggio group, Moto Guzzi included, since 2023.
+    Sales telephone 011/71-55-619. https://www.akkompresor.rs/motorland
+- date: 2026-12-24
+  method: website
+  fact: 'The Serbian importer lists it today as dealer and as authorized service at 2 Belgrade
+    addresses: Dobračina 76 (Dorćol) and Patrijarha Dimitrija 1-3 (Rakovica). https://www.piaggio.rs/ovlasceni-dileri/
+    https://www.piaggio.rs/ovlasceni-serviseri/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Dobračina 76, Dorćol, Beograd

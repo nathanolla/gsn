@@ -6,11 +6,15 @@ lat: 47.6528
 lon: 17.6615
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
 - vespa
-- ducati
+- cfmoto
+- italjet
+- moto-morini
 functions:
 - sales
 - service
@@ -20,13 +24,25 @@ phone: +36-70-394-8459
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'homepage features ''Moto Guzzi 2026'' models and MotoGuzzi accessories; contact
-    footer: 9028 Győr, Szent Imre út 179, (70) 394 8459, accessed 2026-08-22, https://interbike.hu/'
+  fact: 'homepage features ''Moto Guzzi 2026'' models and MotoGuzzi accessories; contact footer:
+    9028 Győr, Szent Imre út 179, (70) 394 8459, accessed 2026-08-22, https://interbike.hu/'
 - date: 2026-08-22
   method: website
-  fact: listed as 'INTERBIKE KFT. 9028 Győr, Szt. Imre út. 179.' on importer dealer
-    list, accessed 2026-08-22, https://vespa.hu/kereskedok/
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: listed as 'INTERBIKE KFT. 9028 Győr, Szt. Imre út. 179.' on importer dealer list,
+    accessed 2026-08-22, https://vespa.hu/kereskedok/
+- date: 2026-12-24
+  method: website
+  fact: The shop's Moto Guzzi page offers 12 models, V7, V85, Stelvio and V100, some of them
+    in stock, with a price list valid from 2026-01-01. https://interbike.hu/moto-guzzi
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives Szent Imre út 179, 9028 Győr, telephone +36 70 394 8459, and
+    a separate workshop telephone, +36 30 830 9739. https://interbike.hu/index.php?route=information/contact
+- date: 2026-12-24
+  method: website
+  fact: The Hungarian Vespa site still lists Interbike Kft. as a dealer, with the same address
+    and telephone. https://vespa.hu/kereskedok/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Szent Imre út 179, 9028 Győr

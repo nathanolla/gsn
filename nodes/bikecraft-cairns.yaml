@@ -1,0 +1,37 @@
+id: bikecraft-cairns
+name: Bikecraft
+city: Cairns
+state: QLD
+country: AU
+lat: -16.9361609
+lon: 145.7568357
+layer: franchise
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- ducati
+- triumph
+- aprilia
+- mv-agusta
+functions:
+- service
+url: https://bikecraft.com.au/
+phone: +61 7 4035 2300
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for service only (DEALER-AU-300).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page says it is the authorised service centre in Cairns for Moto Guzzi,
+    among other makes (https://bikecraft.com.au/service-centre/).
+- date: 2026-12-24
+  method: website
+  fact: It offers dyno tuning. The service centre is at 126 Scott Street; a second address,
+    197 Lyons Street, is its Triumph showroom (https://bikecraft.com.au/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 126 Scott Street, Bungalow QLD 4870

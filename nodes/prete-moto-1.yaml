@@ -12,14 +12,31 @@ brands:
 - moto-guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com/it_it/store-locator/caresanablot/prete-moto/
+- service
+url: https://pretemoto.it/
 phone: 0161 1921988
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "PRETE MOTO";
-    address: Via Vercelli 37, 13030 Caresanablot (VC); type=dealers; dealerCd=ITA172S1;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "PRETE MOTO"; address:
+    Via Vercelli 37, 13030 Caresanablot (VC); type=dealers; dealerCd=ITA172S1; verified via
+    official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24) twice: ITA172S1 for sales at Via Vercelli 37 and ITA172 for service
+    at Via Vercelli 35, both in Caresanablot with the same telephone.'
+- date: 2026-12-24
+  method: website
+  fact: 'https://pretemoto.it/ is live: official Piaggio, Vespa, Aprilia and Moto Guzzi dealer
+    with its own workshop for maintenance, repair and diagnostics. It gives Via Vercelli 37,
+    Caresanablot, telephone 0161 1921988, and a second site in Casale Monferrato (Strada Valenza
+    1).'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page shows the current range, Stelvio, V100 Mandello, V85 and V7:
+    https://pretemoto.it/motoguzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Vercelli, 37, 13030 Caresanablot (VC)

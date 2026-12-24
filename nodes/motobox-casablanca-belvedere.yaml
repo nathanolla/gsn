@@ -22,11 +22,18 @@ phone: +212 6 65 60 43 34
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Motobox contact page lists branch: "1 Rue Sijilmassa, Bélvédère, Casablanca",
-    tel 06 65 60 43 34; part of the Motobox Piaggio Group network incl. Moto Guzzi.
-    Source: https://motobox.ma/contact/ (fetched 2026-08-22). lat/lon: 0.0 — street
-    geocode of stated address returned no match.'
-last_verified: 2026-08-22
-verified_by: claude-zai-nafrica
+  fact: 'Motobox contact page lists branch: "1 Rue Sijilmassa, Bélvédère, Casablanca", tel
+    06 65 60 43 34; part of the Motobox Piaggio Group network incl. Moto Guzzi. Source: https://motobox.ma/contact/
+    (fetched 2026-08-22). lat/lon: 0.0 — street geocode of stated address returned no match.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Motobox contact page lists the Casablanca Bélvédère branch with the same address
+    and telephone as our entry: https://motobox.ma/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Motobox franchise page lists 4 shops and does not name this branch: https://motobox.ma/franchises/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: 1 Rue Sijilmassa, Bélvédère, Casablanca

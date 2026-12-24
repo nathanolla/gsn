@@ -1,0 +1,34 @@
+id: tifon-motor-tenerife-sobradillo
+name: Tifón Motor
+city: Santa Cruz de Tenerife
+state: ''
+country: ES
+lat: 28.4390919
+lon: -16.309314
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.tifonmotor.es/
+phone: +34 922 62 62 74
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.tifonmotor.es/) lists this site at Calle La Ceiba 11, telephone
+    922 626 274. Its service page (https://www.tifonmotor.es/servicios/) names mechanical
+    and electrical workshop work on Moto Guzzi, and the booking page (https://www.tifonmotor.es/cita-taller/)
+    lets a customer choose El Sobradillo.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle La Ceiba 11, El Sobradillo, 38107 Santa Cruz de Tenerife

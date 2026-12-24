@@ -1,0 +1,31 @@
+id: claus-carstens-hennstedt
+name: Claus Carstens GmbH
+city: Hennstedt
+state: ''
+country: DE
+lat: 54.28361
+lon: 9.15863
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+functions:
+- service
+url: https://www.claus-carstens.de/
+phone: +49 4836 1550
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only (code DE0198).
+- date: 2026-12-24
+  method: website
+  fact: Its home page offers current models of Ducati, Aprilia and Moto Guzzi; the workshop
+    does inspection, repair and conversions (https://www.claus-carstens.de/, https://www.claus-carstens.de/werkstatt-and-customize/).
+    Closed for holidays from 2027-01-02 to 2027-02-02.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fedderinger Straße 10, 25779 Hennstedt

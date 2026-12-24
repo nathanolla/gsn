@@ -3,8 +3,8 @@ name: Valkon Verstas
 city: Laitila
 state: ''
 country: FI
-lat: 60.8794
-lon: 21.6976
+lat: 60.92493
+lon: 21.68251
 layer: independent
 capability:
 - satellite
@@ -21,7 +21,15 @@ observations:
   fact: 'valkonverstas.fi/huolto-korjaus/moottoripyorat/: ''Huollamme myös muita MP-merkkejä
     kuten BMW, Yamaha, KTM, Triumph ja MotoGuzzi''; merkkihuolto page repeats Moto Guzzi in
     serviced brands. Linked from guzziclub.fi''s Guzzi page.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The motorcycle service page names Moto Guzzi among the other brands it services;
+    address Retkentie 72, 23840 Laitila, telephone 0400 701 114: https://valkonverstas.fi/huolto-korjaus/moottoripyorat/'
+- date: 2026-12-24
+  method: website
+  fact: 'The brand service page also names Moto Guzzi, as a brand it repairs without being
+    authorized for it: https://valkonverstas.fi/huolto-korjaus/merkkihuolto/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Retkentie 72, 23840 Laitila

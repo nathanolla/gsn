@@ -20,7 +20,16 @@ observations:
   fact: 'mpvaraosat.fi/moto-guzzi-varaosat/: ''Kaikkien Moto Guzzi moottoripyörien varaosat
     suoraan netistä… varaosia löytyy melkein jokaiseen malliin'' — Finland-based Guzzi parts
     webshop. Website-only evidence.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi parts page of the web shop is live and offers parts for almost every
+    model: https://mpvaraosat.fi/moto-guzzi-varaosat/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Riekkoniemi Oy, Ylöjärventie 356, 39310 Viljakkala, and the
+    same telephone as ours. The shop finds parts only by original part number, and prefers
+    questions in writing: https://mpvaraosat.fi/yhteystiedot/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
 address: Ylöjärventie 356, 39310 Viljakkala

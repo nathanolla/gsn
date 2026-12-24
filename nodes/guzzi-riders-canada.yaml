@@ -16,6 +16,11 @@ observations:
   fact: 'The public group identifies itself as “Guzzi Riders Canada,” with Canada-wide scope
     and a Moto Guzzi focus: https://www.facebook.com/groups/232461450819788/. No coordinates
     are assigned to this national knowledge group.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook group page opens and carries the name Guzzi Riders Canada. Its description
+    calls it a closed group with steps to complete before joining; no date of recent activity
+    is visible without a login: https://www.facebook.com/groups/232461450819788/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

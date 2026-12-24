@@ -1,0 +1,28 @@
+id: giava-motors-lissone
+name: Giava Motors
+city: Lissone
+state: ''
+country: IT
+lat: 45.5988457
+lon: 9.2385056
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: 039 2782704
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales; the entry does not name service.
+- date: 2026-12-24
+  method: website
+  fact: The maker gives http://www.giavamotors.net/. On 2026-12-24 it answered 404 with an
+    empty page, and https did not connect. This does not prove closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Strada Nuova Valassina 45, 20851 Lissone (MB)

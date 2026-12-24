@@ -3,8 +3,8 @@ name: Moto Gardunha
 city: Fundão
 region: Castelo Branco
 country: PT
-lat: 40.140131
-lon: -7.504154
+lat: 40.17697
+lon: -7.49074
 layer: franchise
 capability:
 - full-service
@@ -17,12 +17,26 @@ phone: '275751955'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO GARDUNHA"
-    (Fundão), type dealers/services, dealer code DEALER-PT-42, address Loteamento
-    da Boavista lote 20 R/Chão Esquerdo, 6230-287 Fundão. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/fundão/moto-gardunha/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO GARDUNHA" (Fundão),
+    type dealers/services, dealer code DEALER-PT-42, address Loteamento da Boavista lote 20
+    R/Chão Esquerdo, 6230-287 Fundão. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/fundão/moto-gardunha/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-42, sales and service.
+    The list gives the address Loteamento da Boavista lote 20. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page gives another address than the maker: Zona Industrial do
+    Fundão, lote 135, 6230-483 Fundão. The telephone 275 751 955 is the same: http://www.motogardunha.pt/CONTACTOS.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The page for new motorcycles links to an official Moto Guzzi page, and the menu has
+    a workshop and restorations: http://www.motogardunha.pt/NOVOS.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: Zona Industrial do Fundão, Lote 135, 6230-483 Fundão
+url: http://www.motogardunha.pt/

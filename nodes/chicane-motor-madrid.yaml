@@ -1,0 +1,32 @@
+id: chicane-motor-madrid
+name: Chicane Motor
+city: Madrid
+state: ''
+country: ES
+lat: 40.4326091
+lon: -3.6715174
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- suzuki
+functions:
+- service
+- parts
+url: https://chicanemotor.es/
+phone: 913 61 31 08
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: https://chicanemotor.es/ says that the workshop is official service for Aprilia, Moto
+    Guzzi and Suzuki, and that it stocks original Moto Guzzi parts and accessories. Address
+    and telephone agree with the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle de Martínez Izquierdo 5, 28028 Madrid

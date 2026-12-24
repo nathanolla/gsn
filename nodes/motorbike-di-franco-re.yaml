@@ -7,9 +7,10 @@ lat: 44.93723
 lon: 10.49194
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/viadana/motorbike-di-franco-re/
@@ -17,10 +18,15 @@ phone: '3387402934'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorbike di
-    Franco Re"; address: Via Carlo Tenca, 4, 46019 Viadana (MN); type=services; dealerCd=IT201M;
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorbike di Franco
+    Re"; address: Via Carlo Tenca, 4, 46019 Viadana (MN); type=services; dealerCd=IT201M;
     verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has MOTORBIKE DI FRANCO RE (IT201M), Via Carlo Tenca
+    4, 46019 Viadana (MN), with the same telephone as ours, as service only, for Aprilia and
+    Moto Guzzi: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Carlo Tenca, 4, 46019 Viadana (MN)

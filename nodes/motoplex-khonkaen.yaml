@@ -1,0 +1,25 @@
+id: motoplex-khonkaen
+name: Motoplex Khonkaen
+city: Khon Kaen
+state: ''
+country: TH
+lat: 16.4321938
+lon: 102.8236214
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +66 43 424 839
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Thailand, for sales and service (code DEALER-TH-3).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 157/95 M.16, Kanlapapruek Road, Mueang District, Khon Kaen 40000

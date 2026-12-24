@@ -2,8 +2,8 @@ id: international-motorsports-chilliwack
 name: International Motorsports
 city: Chilliwack
 country: CA
-lat: 49.1579
-lon: -121.9515
+lat: 49.146563
+lon: -121.994953
 layer: franchise
 capability:
 - satellite
@@ -25,6 +25,15 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores)
     lists ''International Motorcycle - Chilliwack'', active:true, type=dealers (name variant
     of this store).'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has International Motorsports - Chilliwack (code
+    CAN131) as sales only, without service, 7869 Enterprise Dr: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site answered with HTTP 403 and a bot check on 2 tries, so its own page
+    could not be read: https://www.internationalmotorsports.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 7869 Enterprise Dr, Chilliwack, BC V2R 5N8

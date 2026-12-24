@@ -26,7 +26,16 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Team Charlotte Motorsports"
     (Charlotte, NC); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; names Aprilia and Moto Guzzi as its brands, with a workshop for both,
+    at 3004 Freedom Dr, telephone (704) 847-8454: https://www.tseurocycles.com/service-repair-motorcycles-dealership--service'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s US list fetched today has this point as "Team Charlotte Motorsports",
+    3012 Freedom Dr, code US0385, dealers and services. Team Charlotte''s own site gives the
+    same address as T''s, 3004 Freedom Dr: https://www.teamcharlottemotorsports.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3004 Freedom Dr, Charlotte, NC 28208

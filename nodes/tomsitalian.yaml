@@ -12,6 +12,7 @@ capability:
 brands:
 - moto-guzzi
 - ducati
+- triumph
 functions:
 - service
 url: http://www.tomsitaliantuneandservice.com/
@@ -21,6 +22,15 @@ observations:
   method: website
   fact: tomsitaliantuneandservice.com live with contact page; owner Tom Hull is a factory-trained
     Ducati and Moto Guzzi technician per current directory listings.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The home page is live and offers repair, restoration and race preparation of European
+    motorcycles in Mesa, naming Ducati, Moto Guzzi and Triumph. The copyright line is of 2020.
+    http://www.tomsitaliantuneandservice.com/
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives the same telephone and says work is by appointment only; no
+    street address. http://www.tomsitaliantuneandservice.com/contact.html
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

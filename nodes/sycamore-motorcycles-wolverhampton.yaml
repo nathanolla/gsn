@@ -1,0 +1,32 @@
+id: sycamore-motorcycles-wolverhampton
+name: Sycamore Motorcycles
+city: Wolverhampton
+state: ''
+country: GB
+lat: 52.585433
+lon: -2.140324
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- harley-davidson
+functions:
+- sales
+- service
+url: https://www.sycamoremotorcycles.co.uk/
+phone: +44 1902 371600
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The contact page (https://www.sycamoremotorcycles.co.uk/contact) has this address
+    and telephone, but as the group's Harley-Davidson shop. The group sells Moto Guzzi; its
+    Moto Guzzi page (https://www.sycamoremotorcycles.co.uk/moto-guzzi-new-bikes) and its enquiry
+    form point to the Witham shop, not to Wolverhampton.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 37-43 Chapel Ash, Wolverhampton, WV3 0UF

@@ -1,0 +1,29 @@
+id: bike-ranch-wismar-gaegelow
+name: Bike Ranch Wismar GmbH & Co. KG
+city: Gägelow
+state: ''
+country: DE
+lat: 53.90272315
+lon: 11.38765679
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.bike-ranch-wismar.de/de
+phone: +49 3841 703695
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.bike-ranch-wismar.de/de answers with a bot check (403) on 2026-12-24;
+    the page could not be read. That is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Gewerbering 10B, 23968 Gägelow

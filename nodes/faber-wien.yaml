@@ -3,8 +3,8 @@ name: Faber Roller & Bike
 city: Wien (1230, Liesing)
 state: ''
 country: AT
-lat: 48.1486
-lon: 16.3431
+lat: 48.1365
+lon: 16.335999
 layer: franchise
 capability:
 - full-service
@@ -14,18 +14,28 @@ functions:
 - sales
 - service
 url: https://www.faber.at/roller-bikes/moto-guzzi/
-phone: +43 1 491590
+phone: +43 1 49159100
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Dealer brand page live: ''Moto Guzzi - stilechte Motorräder aus Italien |
-    Faber Roller & Bike'' (https://www.faber.at/roller-bikes/moto-guzzi/). Address
-    Richard-Strauss-Straße 36, 1230 Wien stated in site imprint. Coordinates geocoded
-    to that street in 1230 Wien (house number not resolved by geocoder).'
+  fact: 'Dealer brand page live: ''Moto Guzzi - stilechte Motorräder aus Italien | Faber Roller
+    & Bike'' (https://www.faber.at/roller-bikes/moto-guzzi/). Address Richard-Strauss-Straße
+    36, 1230 Wien stated in site imprint. Coordinates geocoded to that street in 1230 Wien
+    (house number not resolved by geocoder).'
 - date: 2026-08-22
   method: website
   fact: Listed on the guzzi.at links page as 'Fa. Faber' (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has Faber Roller & Bike - Wien 23, Richard-Strauß-Straße 36, 1230 Wien, for sales and
+    service (DEALER-AT-7).
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi page is live with new V7, V85 TT, V100 and Stelvio models (https://www.faber.at/roller-bikes/moto-guzzi/).
+    The contact page gives this store the telephone +43 1 49 159 - 100 and workshop hours
+    (https://www.faber.at/adressen-und-kontaktformular).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Richard-Strauss-Straße 36, 1230 Wien

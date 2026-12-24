@@ -7,7 +7,7 @@ lat: 41.1793
 lon: 19.8824
 layer: knowledge
 capability:
-- satellite
+- knowledge
 brands:
 - moto-guzzi
 functions:
@@ -17,13 +17,16 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Instagram @moto.guzzi.albania — bio: "Komuniteti zyrtar MotoGuzzi në Shqipëri
-    — Bashkohu me riders, evente dhe pasionin për Moto Guzzi" (self-described official
-    Moto Guzzi community in Albania; riders, events). 102 followers, 6 posts (DDG-indexed
-    profile data, 2026-08-22; direct IG fetch requires login). Tiny/emerging community
-    — "official" claim is self-declared, not verified with AMT/Piaggio. No physical
-    address stated, hence lat/lon 0.0.'
+  fact: 'Instagram @moto.guzzi.albania — bio: "Komuniteti zyrtar MotoGuzzi në Shqipëri — Bashkohu
+    me riders, evente dhe pasionin për Moto Guzzi" (self-described official Moto Guzzi community
+    in Albania; riders, events). 102 followers, 6 posts (DDG-indexed profile data, 2026-08-22;
+    direct IG fetch requires login). Tiny/emerging community — "official" claim is self-declared,
+    not verified with AMT/Piaggio. No physical address stated, hence lat/lon 0.0.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Instagram page gave only an empty shell without a login (2 tries), so the community
+    and its activity could not be confirmed: https://www.instagram.com/moto.guzzi.albania/'
 last_verified: 2026-08-22
 verified_by: claude-lane-cee
-status: active
+status: unverified
 geocode: city-centroid

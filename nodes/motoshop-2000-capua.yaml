@@ -1,0 +1,25 @@
+id: motoshop-2000-capua
+name: Motoshop 2000
+city: Capua
+state: ''
+country: IT
+lat: 41.097454
+lon: 14.223704
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 0823 622141
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Nazionale Appia per Santa Maria Capua Vetere snc, 81043 Capua (CE)

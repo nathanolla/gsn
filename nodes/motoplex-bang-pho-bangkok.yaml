@@ -1,0 +1,25 @@
+id: motoplex-bang-pho-bangkok
+name: Motoplex Bang Pho
+city: Bangkok
+state: ''
+country: TH
+lat: 13.8065
+lon: 100.5215
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +66 63 313 1122
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Thailand, for sales and service (code DEALER-TH-2).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 225/1, 225/2 Pracharat 1 Road, Bang Sue, Bangkok 10800

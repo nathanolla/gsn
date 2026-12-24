@@ -1,0 +1,44 @@
+id: lucky-u-cycles-wildwood
+name: Lucky U Cycles Wildwood
+city: Wildwood
+state: FL
+country: US
+lat: 28.88806
+lon: -82.03687
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.luckyuwildwood.com/
+phone: (352) 330-0047
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service (code US0533).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page has a Moto Guzzi menu for new models and stock, and shows a Moto
+    Guzzi V85 TT Travel of model year 2027: https://www.luckyuwildwood.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers maintenance and repairs in its own repair shop at this address:
+    https://www.luckyuwildwood.com/Service/Service-Department'
+- date: 2026-12-24
+  method: website
+  fact: 'The group''s page names 2 locations, Wildwood and Fort Myers, each with its own address
+    and telephone: https://www.luckyucycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 9049 N. Hwy 301, Wildwood, FL 34785
+eras:
+- v85

@@ -18,12 +18,25 @@ phone: ''
 observations:
 - date: 2016-05-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2016-05-22: antocave ''a Sassari conosco Enrico Alberghi,
-    ha un''officina moto con specializzazione Guzzi, lui stesso possiede un V11, è
-    in un vicolo chiuso di Corso Francesco Vico a Sassari praticamente di fronte alla
-    stazione'' (n.31); Gonares notes he ''si é trasferito giusto pochi passi più avanti''
-    — https://forum.animaguzzista.com/viewtopic.php?t=55852; endorsement from 2016,
-    treat as faded until reconfirmed'
+  fact: 'Anima Guzzista thread 2016-05-22: antocave ''a Sassari conosco Enrico Alberghi, ha
+    un''officina moto con specializzazione Guzzi, lui stesso possiede un V11, è in un vicolo
+    chiuso di Corso Francesco Vico a Sassari praticamente di fronte alla stazione'' (n.31);
+    Gonares notes he ''si é trasferito giusto pochi passi più avanti'' — https://forum.animaguzzista.com/viewtopic.php?t=55852;
+    endorsement from 2016, treat as faded until reconfirmed'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Read again today: the only source is an Anima Guzzista thread of 2016-05-22 that
+    places a Guzzi workshop near Sassari station; nothing newer found: https://forum.animaguzzista.com/viewtopic.php?t=55852'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's dealer list for Italy, fetched 2026-12-24, and the list has no
+    entry in Sassari. That is no proof of closing.
+- date: 2016-09-30
+  method: community-endorsement
+  fact: 'Anima Guzzista thread, posts of 2016-09-10 to 2016-09-30: the owner of a V11 Ballabio
+    reports that this workshop repaired its broken gearbox: https://forum.animaguzzista.com/viewtopic.php?t=55852'
 last_verified: 2016-05-22
 verified_by: italy-community-lane
 status: unverified
+eras:
+- spine-frame

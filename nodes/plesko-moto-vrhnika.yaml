@@ -1,0 +1,39 @@
+id: plesko-moto-vrhnika
+name: Pleško Moto
+city: Vrhnika
+state: ''
+country: SI
+lat: 45.9650315
+lon: 14.2971086
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- tm-racing
+functions:
+- sales
+- service
+url: https://pleskomoto.com/
+phone: +386 40 517 670
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service, still at the former
+    address in Brezovica.
+- date: 2026-12-24
+  method: website
+  fact: https://pleskomoto.com/ gives the shop at Tržaška cesta 3A, Vrhnika, with this telephone
+    and a service number, +386 31 498 949.
+- date: 2026-12-24
+  method: website
+  fact: 'A post of 2025-03-28 on its page says that sales, equipment and service moved from
+    Brezovica to Vrhnika, with a new workshop, and calls the shop an official Moto Guzzi representative:
+    https://pleskomoto.com/blog/2025/03/28/plesko-moto-vrhnika-nova-motoristicna-trgovina-in-servis-motorjev/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Tržaška cesta 3A, 1360 Vrhnika

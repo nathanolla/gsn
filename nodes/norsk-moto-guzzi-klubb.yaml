@@ -44,6 +44,14 @@ observations:
   method: website
   fact: 'City-level coordinates for Nesøya, Akershus taken from Wikipedia (https://en.wikipedia.org/wiki/Nes%C3%B8ya,_Akershus:
     59.863528°N, 10.520417°E).'
-last_verified: '2026-09-10'
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The club page lives: nationwide club, about 800 members, a magazine 4 times a year,
+    a spring and an autumn meeting each year: https://motoguzzi.no/'
+- date: 2026-12-24
+  method: website
+  fact: 'The calendar gives 2 meetings in 2027: spring in Stryn, 21 to 23 May, and autumn
+    in Vraadal, 27 to 29 August: https://motoguzzi.no/category/treffkalender/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

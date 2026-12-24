@@ -1,0 +1,35 @@
+id: motorrad-merkel-muenchen
+name: Motorrad Merkel
+city: München
+state: ''
+country: DE
+lat: 48.182755
+lon: 11.508352
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motorradmerkel.de/
+phone: +49 89 1414948
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.motorradmerkel.de/) says it is an authorised dealer for
+    Moto Guzzi, Aprilia, Vespa and Piaggio, with its own workshop for servicing, repairs and
+    accident repair, at Dachauer Straße 447. It also describes a changed way in because of
+    road works, and offers spare parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dachauer Straße 447, 80993 München

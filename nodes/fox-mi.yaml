@@ -7,7 +7,7 @@ lat: 42.8825953
 lon: -85.6825048
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -18,7 +18,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.foxpowersports.com
+url: https://www.foxpowersportsgr.com/
 phone: (616) 855-3660
 observations:
 - date: 2026-07-26
@@ -32,7 +32,22 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: foxpowersports.com live (HTTP 200); site title "Fox Powersports";
     no prominent Moto Guzzi branding on homepage but locator listing stands; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'foxpowersports.com is now only a front page for the group''s stores. It links the
+    Wyoming MI store to its own site: https://www.foxpowersportsgr.com/ . Address and telephone
+    there match ours: https://www.foxpowersportsgr.com/map-and-directions-dealership--hours'
+- date: 2026-12-24
+  method: website
+  fact: 'The store lists 2 new Moto Guzzi in stock, a 2027 V7 Special and a 2025 V85 TT: https://www.foxpowersportsgr.com/default.asp?page=xAllInventory&make=moto%20guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the makes its workshop looks after: https://www.foxpowersportsgr.com/service-repair-trailers-utvs-snowmobile-motorcycles-dealership--service'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0163: Fox Powersports, 720 44th
+    Street SW, Wyoming MI, dealers and services.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 720 44th Street SW, Wyoming, MI 49509

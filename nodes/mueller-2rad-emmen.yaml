@@ -1,0 +1,36 @@
+id: mueller-2rad-emmen
+name: müller 2rad AG
+city: Emmen
+state: ''
+country: CH
+lat: 47.082847
+lon: 8.308789
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- suzuki
+functions:
+- sales
+- service
+url: https://www.mueller-2rad.ch/
+phone: 041 269 89 89
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page shows Moto Guzzi among the shop's own marques, with the Stelvio (https://www.mueller-2rad.ch/).
+- date: 2026-12-24
+  method: website
+  fact: Own workshop for service, repair, conversions, tyres and inspection preparation, with
+    replacement vehicles for customers (https://www.mueller-2rad.ch/motorrader/werkstatt/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Grünmattstrasse 6, 6032 Emmen

@@ -1,0 +1,45 @@
+id: wigan-motorcycles-wigan
+name: Wigan Motorcycles
+city: Wigan
+state: ''
+country: GB
+lat: 53.543281
+lon: -2.643979
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- benda
+- benelli
+- hero
+- italjet
+- keeway
+- ktm
+- mgb
+- mondial
+- morbidelli
+- moto-morini
+- royal-enfield
+- sym
+- voge
+functions:
+- sales
+- service
+url: https://wiganmotorcycles.com/
+phone: +44 1942 491491
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://wiganmotorcycles.com/) lists Moto Guzzi among its new marques.
+    The service page (https://wiganmotorcycles.com/p/our-service-department) describes a multi-marque
+    workshop, says the technicians are not trained by one specific maker, and does not name
+    Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Pennyhurst Street, Wigan, Lancashire, WN3 4AS

@@ -33,6 +33,20 @@ observations:
   fact: 'Re-check: site live (HTTP 200, Squarespace static site); meta "Moto Borgotaro specializes
     in vintage European motorcycles sales and restoration. Ducati, Laverda, Moto Guzzi, BMW
     and MV Augusta"; still a by-appointment vintage European motorcycle shop.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US dealer list fetched 2026-12-24; it is an independent vintage
+    shop, so none is expected.
+- date: 2026-12-24
+  method: website
+  fact: 'Contact page: sales and service by appointment only, telephone as ours. https://motoborgotaro.com/contact'
+- date: 2026-12-24
+  method: website
+  fact: The Guzzi page has a V7 Sport listing whose web address carries 2026; all Guzzis on
+    the page that show a state are marked sold. https://motoborgotaro.com/moto-guzzi-motorcycles-for-sale
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+eras:
+- loop-frame
+- tonti

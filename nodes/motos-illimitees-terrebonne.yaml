@@ -19,7 +19,18 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Motos Illimitees'', 3300 Boulevard Des Entreprises, Terrebonne
     J6X 4J8; active:true; type=dealers.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CA, fetched 2026-12-24, code CAN117PV: 3300
+    Boulevard Des Entreprises, Terrebonne; type dealers (sales only).'
+- date: 2026-12-24
+  method: website
+  fact: The shop lists 5 new Moto Guzzi motorcycles, model years 2025 to 2027 (https://www.motosillimitees.com/fr/neuf/motocyclette/moto-guzzi/inventaire/).
+- date: 2026-12-24
+  method: website
+  fact: 'Contact page: 3250 Bd des Entreprises, Terrebonne J6X 4J8, 450 477-4000 (https://www.motosillimitees.com/fr/contact/).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: 3300 Boulevard Des Entreprises, Terrebonne J6X 4J8
+address: 3250 Bd des Entreprises, Terrebonne J6X 4J8
+url: https://www.motosillimitees.com/

@@ -1,0 +1,26 @@
+id: mgcn-voorjaarstreffen
+name: MGCN Spring Meet (Voorjaarstreffen)
+city: Oberhof
+state: ''
+country: DE
+lat: 50.70435
+lon: 10.72716
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-05-13
+event_end: 2027-05-17
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): spring
+    meet of the Dutch club, 13 to 17 May 2027, Oberhof in Thuringia, Germany. The exact site
+    is not given yet. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

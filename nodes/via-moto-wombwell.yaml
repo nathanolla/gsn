@@ -1,0 +1,32 @@
+id: via-moto-wombwell
+name: Via Moto
+city: Wombwell
+state: ''
+country: GB
+lat: 53.518271
+lon: -1.384284
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- yamaha
+functions:
+- sales
+- service
+url: https://via-moto.co.uk/
+phone: +44 1226 782590
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://via-moto.co.uk/) says it is an authorised dealer in South Yorkshire
+    for Yamaha, Moto Guzzi and Aprilia, and offers service for all makes in its own workshop.
+    The address matches the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Unit 8A, Everill Gate Business Park, Everill Gate Lane, Wombwell, Barnsley, S73 0FJ

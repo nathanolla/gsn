@@ -2,8 +2,8 @@ id: vos-motors-concord
 name: VOS Motors
 city: Concord
 country: CA
-lat: 43.797
-lon: -79.526
+lat: 43.8101835
+lon: -79.5006126
 layer: franchise
 capability:
 - satellite
@@ -26,6 +26,16 @@ observations:
   fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
     not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
     same bar applied across the whole 2026-09 sweep.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Vosmotors (code CAN104) as service only, not
+    sales, 3-8161 Keele Street: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'Its home page says it is an authorized dealer for Moto Guzzi: https://www.vosmotors.com/
+    The Moto Guzzi page offers parts and service support, but the first 6 motorcycles shown
+    there were of other brands: https://www.vosmotors.com/moto-guzzi-dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 8161 Keele St, Unit 3, Concord, ON L4K 1Z3

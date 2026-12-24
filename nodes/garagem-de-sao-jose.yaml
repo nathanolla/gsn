@@ -3,8 +3,8 @@ name: Garagem de São José
 city: Ponta Delgada
 region: Açores
 country: PT
-lat: 37.735256
-lon: -25.680673
+lat: 37.7390066
+lon: -25.6755703
 layer: franchise
 capability:
 - full-service
@@ -13,16 +13,31 @@ brands:
 functions:
 - sales
 - service
-phone: '296201920'
+phone: '296920130'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "GARAGEM DE
-    SÃO JOSÉ" (Ponta Delgada), type dealers/services, dealer code DEALER-PT-41, address
-    Parque Dinis da Mota 4, 9500-241 Ponta Delgada. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/ponta-delgada/garagem-de-são-josé/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "GARAGEM DE SÃO JOSÉ"
+    (Ponta Delgada), type dealers/services, dealer code DEALER-PT-41, address Parque Dinis
+    da Mota 4, 9500-241 Ponta Delgada. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/ponta-delgada/garagem-de-são-josé/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-41, sales and service.
+    The list gives Parque Dinis da Mota 4 and telephone 296201920. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: it shows Moto Guzzi V7, V85TT, V100 and Stelvio, and a
+    workshop for all makes with a price list. Hours Mon-Fri 09:00-18:00, Sat 10:00-13:00:
+    https://garagemdesaojose.pt/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page gives telephone 296 920 130, and its directions link leads to Rua de
+    Lisboa 16, 9500-208 Ponta Delgada. Both differ from the maker''s list: https://garagemdesaojose.pt/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: Rua de Lisboa 16, 9500-208 Ponta Delgada
+url: https://garagemdesaojose.pt/

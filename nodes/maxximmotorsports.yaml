@@ -3,8 +3,8 @@ name: Maxxim Motorsports
 city: Oakville
 state: ''
 country: CA
-lat: 43.4474
-lon: -79.6667
+lat: 43.436672
+lon: -79.699089
 layer: franchise
 capability:
 - full-service
@@ -35,7 +35,17 @@ observations:
   fact: 'Maxxim’s Oakville page identifies it as a Moto Guzzi dealer and says factory-trained
     technicians use genuine Moto Guzzi parts: https://maxximmotorsports.com/Moto-Guzzi-Dealer-Oakville/.
     City-level coordinates are used.'
-last_verified: '2026-09-10'
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Maxxim Motorsports (code
+    CAN135), 539-B Speers Road, Oakville, as a sales and service dealer: https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Oakville Guzzi page shows new 2026 and 2027 Guzzis in stock, and the shop runs
+    a motorcycle workshop in Oakville: https://maxximmotorsports.com/Moto-Guzzi-Dealer-Oakville/
+    and https://maxximmotorsports.com/Oakville-Service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: 539B Speers Road, Oakville, ON L6K 2G4

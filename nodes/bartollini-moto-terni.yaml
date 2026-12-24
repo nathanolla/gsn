@@ -1,0 +1,40 @@
+id: bartollini-moto-terni
+name: Bartollini Moto
+city: Terni
+state: ''
+country: IT
+lat: 42.57115265
+lon: 12.62692815
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.bartollinimoto.it/
+phone: 0744 300039
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The web address in the maker's entry (http://www.bartollini.it/) answers 404 with
+    an empty page; over https the connection is reset. That is no sign of closing.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site gives the same address and telephone as the maker's entry and
+    links to offers for Moto Guzzi, Aprilia, Piaggio and Vespa (https://www.bartollinimoto.it/).
+    Its workshop page lists scheduled services, mechanical repairs with original parts, electronic
+    diagnosis and restoration of classic motorcycles, with no marque named (https://www.bartollinimoto.it/officina.html).
+    It has a parts and accessories page (https://www.bartollinimoto.it/ricambi.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via del Sersimone 15, 05100 Terni (TR)

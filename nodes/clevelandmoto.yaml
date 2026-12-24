@@ -3,8 +3,8 @@ name: ClevelandMoto
 city: Cleveland
 state: OH
 country: US
-lat: 41.456
-lon: -81.829
+lat: 41.4506337
+lon: -81.8119176
 layer: franchise
 capability:
 - full-service
@@ -52,7 +52,19 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "ClevelandMoto"; Moto Guzzi slideshow banner
     image; nav "Shop Moto Guzzi in Cleveland, OH" with inventory link; also shows Moto Morini
     and Piaggio; meta describes Piaggio, Vespa, Zero; phone 216-795-5580 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Cleveland Moto Guzzi" (US0064), Cleveland,
+    OH, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Home page names Moto Guzzi among the brands it carries, at 16211 Lorain Ave., telephone
+    216.795.5580. https://www.clevelandmoto.com/
+- date: 2026-12-24
+  method: website
+  fact: Service page says the shop is an authorised service centre for Moto Guzzi, with original
+    parts. https://www.clevelandmoto.com/service-repair-atvs-motorcycles-utvs-dealership--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 16211 Lorain Ave., Cleveland, OH 44111

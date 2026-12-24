@@ -18,6 +18,11 @@ observations:
     page says it connects Guzzi owners across Ontario through breakfast rides and a Nipissing
     Lake rally: https://www.ontarioguzziriders.com/ and https://www.ontarioguzziriders.com/about.html.
     No coordinates are assigned to this provincial knowledge group.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is up and announces its 2026 West Nipissing Rally for 20 to 23 August
+    2026 in Lavigne, Ontario: https://www.ontarioguzziriders.com/ A 2026 ride calendar is
+    offered on its event page. No 2027 date is posted on the pages read.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

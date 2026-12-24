@@ -1,0 +1,39 @@
+id: probike-stockholm-taby
+name: Probike Stockholm
+city: Täby
+state: ''
+country: SE
+lat: 59.48472641
+lon: 18.06164463
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- harley-davidson
+- suzuki
+- qj-motor
+- moto-morini
+- aprilia
+- piaggio
+- vespa
+- sherco
+functions:
+- sales
+- service
+- parts
+url: https://www.probikebutiken.se/om-oss/butiker/stockholm
+phone: +46 8 120 799 50
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Sweden, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.probikebutiken.se/om-oss/butiker/stockholm : the Täby shop names Moto
+    Guzzi among the marques it sells and has its own workshop and parts desk at Åkerivägen
+    6.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Åkerivägen 6, 187 75 Täby

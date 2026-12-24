@@ -1,0 +1,36 @@
+id: loeber-zweirad-hainburg
+name: Löber Zweirad GmbH
+city: Hainburg
+state: ''
+country: DE
+lat: 50.0666
+lon: 8.96719
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- peugeot
+- swm
+functions:
+- sales
+- service
+- restoration
+url: https://zweirad-loeber.de/
+phone: 06182 66635
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+- date: 2026-12-24
+  method: website
+  fact: https://zweirad-loeber.de/ says it is a contract partner of Moto Guzzi for many years,
+    with new motorcycles, inspection, repair and restoration, and custom kits for the V7.
+    The contact page gives the same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Daimlerstraße 8, 63512 Hainburg
+eras:
+- small-block

@@ -10,17 +10,32 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
-url: http://www.tatta.it/
+- service
+url: https://www.tatta.it/
 phone: 0771-21574
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TATTA PASQUALE
-    DI TATTA"; address: VIA APPIA, 267 (LATO NAPOLI), 04023 FORMIA (LT); type=dealers;
-    dealerCd=ITA686; website: http://www.tatta.it/; verified via official Piaggio
-    Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TATTA PASQUALE DI TATTA";
+    address: VIA APPIA, 267 (LATO NAPOLI), 04023 FORMIA (LT); type=dealers; dealerCd=ITA686;
+    website: http://www.tatta.it/; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Italy today (code ITA686, https://www.motoguzzi.com/it_IT/dealer-locator/):
+    TATTA PASQUALE DI TATTA, Via Appia 267 (Lato Napoli), 04023 Formia, sales, Moto Guzzi
+    among its brands. A second entry (ITA686S2) is its service point at Via Vincenzo Bellini
+    9, Formia, telephone 0771-278047.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.tatta.it/contatti/contatti.htm gives Via Appia lato Napoli 267, Formia,
+    telephone 0771/21574. https://www.tatta.it/assistenza/assistenza.htm offers official service
+    and original parts and links to Moto Guzzi, Aprilia, Piaggio and Vespa.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Appia 267 (Lato Napoli), 04023 Formia (LT)

@@ -2,18 +2,18 @@ id: kocaeli-kaya-motor
 name: Kocaeli Kaya Motor
 city: Kocaeli
 country: TR
-lat: 40.76187
-lon: 29.95978
+lat: 40.75462
+lon: 29.96476
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
-phone: 0262 333 13 33
+url: https://kocaelikayamotor.com.tr/
+phone: 0538 643 62 05
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -24,6 +24,21 @@ observations:
     from the page store data. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi site for Türkiye names Kocaeli Kaya Motor under Kocaeli
+    in the dealer list of its enquiry form. The map and address list on the same page is empty
+    today, so address and telephone could not be compared there: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is at a new address: Ovacık, Kullar Cad. No: 248A Kat:2 Blok/5
+    (Koyaş/Opark), Başiskele. Shop 0538 643 62 05, service 0549 529 20 58; sales and workshop
+    are both there: https://kocaelikayamotor.com.tr/iletisim/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers maintenance, repair, diagnostics, original parts and warranty
+    work, and names Moto Guzzi among its brands. Workshop hours are Mon-Sat 09:00-18:00: https://kocaelikayamotor.com.tr/servis/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 'Ovacık, Kullar Cad. No: 248A Kat:2 Blok/5 (Koyaş/Opark), 41140 Başiskele/Kocaeli'

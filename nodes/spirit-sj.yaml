@@ -30,7 +30,15 @@ observations:
   method: website
   fact: 'Own site copyright 2026 with current Triumph and Moto Guzzi promotions running through
     August 2026, including Military & First Responder incentives. [source: https://www.spiritmotorcycles.com]'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0375MG): Spirit Moto Guzzi San Jose,
+    460 Meridian Ave, San Jose, listed for sales only. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the brands that its workshop services, including
+    warranty work. Address and telephone are the same as ours: https://www.spiritmotorcycles.com/Dealer-Services/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 460 Meridian Avenue, San Jose, CA 95126

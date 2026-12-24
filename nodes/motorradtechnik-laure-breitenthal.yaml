@@ -1,0 +1,35 @@
+id: motorradtechnik-laure-breitenthal
+name: Motorradtechnik Laure
+city: Breitenthal
+state: ''
+country: DE
+lat: 48.233438
+lon: 10.316695
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- gasgas
+- fantic
+- trs
+functions:
+- service
+url: https://www.motorradtechnik-laure.de/
+phone: +49 8282 826564
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.motorradtechnik-laure.de/) says it is a service partner
+    for Moto Guzzi, Aprilia and Vespa. The workshop page (https://www.motorradtechnik-laure.de/werkstatt)
+    says the team attends the technical training of these makers every year. Address and telephone
+    match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hauptstraße 1, 86488 Breitenthal

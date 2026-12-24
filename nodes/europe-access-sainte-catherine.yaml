@@ -1,0 +1,25 @@
+id: europe-access-sainte-catherine
+name: Europe'Access
+city: Sainte-Catherine
+state: ''
+country: FR
+lat: 50.319864
+lon: 2.76487
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 03 66 06 04 70
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7W73).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue du Berger, 62223 Sainte-Catherine

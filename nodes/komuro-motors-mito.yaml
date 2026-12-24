@@ -1,0 +1,42 @@
+id: komuro-motors-mito
+name: Komuro Motors
+city: Mito
+state: ''
+country: JP
+lat: 36.3349909
+lon: 140.4722511
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kawasaki
+- honda
+- yamaha
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://www.komuromotors.jp/
+phone: 029-247-5215
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-9).
+- date: 2026-12-24
+  method: website
+  fact: 'The page title says authorised dealer for Aprilia and Moto Guzzi; the shop sells
+    and fits parts and makes custom parts: https://www.komuromotors.jp/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi as 1 of 2 foreign marques, and describes an own
+    certified workshop with qualified mechanics: https://www.komuromotors.jp/service/index.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The access page gives the same address and telephone as the maker: https://www.komuromotors.jp/access/index.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 123-3 Sumiyoshi-cho, Mito, Ibaraki 310-0844

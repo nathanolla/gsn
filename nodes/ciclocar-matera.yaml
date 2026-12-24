@@ -1,0 +1,41 @@
+id: ciclocar-matera
+name: Ciclocar
+city: Matera
+state: ''
+country: IT
+lat: 40.6709227
+lon: 16.6023022
+layer: franchise
+capability:
+- full-service
+- depot
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- benelli
+- keeway
+- morbidelli
+- moto-morini
+- ligier
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://ciclocarsrl.com/
+phone: 0835 331450
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://ciclocarsrl.com/) calls it a dealer for Moto Guzzi and other marques,
+    with an authorised workshop with 5 motorcycle bays. Its web shop has a Moto Guzzi parts
+    group with 147 items. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Lupo Protospata 80, 75100 Matera (MT)

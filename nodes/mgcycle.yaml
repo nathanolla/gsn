@@ -24,7 +24,23 @@ observations:
   fact: 'Re-verified live. Content: ''MG Cycle, Moto Guzzi Parts and Accessories available
     online at MGCycle.com''. Sells Mistral exhaust systems. Address: 601 Ogden Ave. Albany,
     WI 53502.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The parts shop is live, with a December special, a 2026 copyright, and the same address
+    and telephone as ours. https://www.mgcycle.com/
+- date: 2026-12-24
+  method: website
+  fact: The home page sells parts for the V700, Ambassador and Eldorado, the V7 Sport and
+    850-T3, and the Griso, Breva, Norge and Stelvio, and it has a CARC parts section. https://www.mgcycle.com/
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US dealer list (fetched 2026-12-24), as expected for an independent
+    parts shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 601 Ogden Ave, Albany, WI 53502
+eras:
+- loop-frame
+- tonti
+- carc

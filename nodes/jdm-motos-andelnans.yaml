@@ -1,0 +1,33 @@
+id: jdm-motos-andelnans
+name: JDM Motos
+city: Andelnans
+state: ''
+country: FR
+lat: 47.6058
+lon: 6.858652
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://gp.jdm-motos.fr/
+phone: 03 84 56 19 90
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://gp.jdm-motos.fr/) presents it as a Piaggio, Vespa, Aprilia
+    and Moto Guzzi dealer near Belfort. It has a Moto Guzzi range page and a link to book
+    the workshop. Address and telephone agree with the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 12 bis Route de Montbéliard, 90400 Andelnans

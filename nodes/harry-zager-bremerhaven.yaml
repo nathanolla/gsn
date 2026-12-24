@@ -3,24 +3,34 @@ name: Harry Zager Motorräder e.K.
 city: Bremerhaven
 state: ''
 country: DE
-lat: 53.5505
-lon: 8.5852
+lat: 53.4873728
+lon: 8.6007993
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.zager.de/
+phone: +49 471 805599
 observations:
 - date: 2026-02-07
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''harry-zager-motorräder-e-k'',
-    Bremerhaven (snapshot 2026-02-07, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260207141928/https://www.motoguzzi.com/de_DE/dealer-locator/bremerhaven/harry-zager-motorr%C3%A4der-e-k/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''harry-zager-motorräder-e-k'', Bremerhaven
+    (snapshot 2026-02-07, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260207141928/https://www.motoguzzi.com/de_DE/dealer-locator/bremerhaven/harry-zager-motorr%C3%A4der-e-k/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Germany today (code DE44E3, https://www.motoguzzi.com/de_DE/dealer-locator/):
+    Harry Zager Motorräder e.K., Seeborg 3, 27572 Bremerhaven, sales and service, qualified
+    for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.zager.de/de answered with a bot check (HTTP 403, 1 try). The page could
+    not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Seeborg 3, 27572 Bremerhaven

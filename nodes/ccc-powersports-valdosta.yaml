@@ -1,0 +1,35 @@
+id: ccc-powersports-valdosta
+name: CCC Powersports
+city: Valdosta
+state: GA
+country: US
+lat: 30.74589
+lon: -83.26717
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- massimo
+- hammerhead
+functions:
+- sales
+- service
+- parts
+url: https://www.cccpowersports.com/
+phone: (229) 213-0414
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service (code US0476).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page shows the same address and telephone as the maker. It sells ATVs,
+    scooters, go-karts and motorcycles and says that it repairs all brands: https://www.cccpowersports.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home, about, contact and location pages do not name Moto Guzzi: https://www.cccpowersports.com/about-us'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3000 Touchton Rd, Valdosta, GA 31601

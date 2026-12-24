@@ -3,8 +3,8 @@ name: Darwazeh Motors
 city: Amman
 state: ''
 country: JO
-lat: 31.9539
-lon: 35.9106
+lat: 31.96904
+lon: 35.885979
 layer: franchise
 capability:
 - satellite
@@ -34,6 +34,16 @@ observations:
     confirms Shmeisani location.
 
     '
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is up, calls the shop the exclusive importer and retailer of Vespa,
+    Aprilia, Moto Guzzi and Piaggio for Jordan, and names a workshop; same telephone. The
+    page source says it was last published in June 2015: https://www.darwazehmotors.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Instagram page has posts up to 2026-12-24, so the business is running.
+    Its short text names only the Vespa import for Jordan, and we saw no recent Moto Guzzi
+    post: https://www.instagram.com/darwazeh.motors/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -1,0 +1,26 @@
+id: mgcn-snertrit
+name: MGCN Snertrit - Regional Ride South Limburg
+city: Eijsden
+state: ''
+country: NL
+lat: 50.78
+lon: 5.7177
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- ride-out
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-10-30
+event_end: 2027-10-30
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): autumn
+    ride on Saturday 30 October 2027. The place line names Eijsden and then the Ardennes or
+    the Eifel, so the route is still open. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

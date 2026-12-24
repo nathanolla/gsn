@@ -18,14 +18,17 @@ phone: +502 3033 5540
 observations:
 - date: 2026-08-22
   method: website
-  fact: Contact page (https://motoguzzigt.com/contacto/) lists address Diagonal 6
-    13-78 zona 10, Ciudad de Guatemala, Guatemala and phone +502 3033 5540.
+  fact: Contact page (https://motoguzzigt.com/contacto/) lists address Diagonal 6 13-78 zona
+    10, Ciudad de Guatemala, Guatemala and phone +502 3033 5540.
 - date: 2026-08-22
   method: website
-  fact: Site lists current models V7 Special, V7 Stone, V85TT, Stelvio, Mandello plus
-    a "Servicio y mantenimiento" section; site meta description surfaced via search
-    reads "Distribuidor oficial de Moto Guzzi en Guatemala ... Venta, repuestos y
-    servicio".
+  fact: Site lists current models V7 Special, V7 Stone, V85TT, Stelvio, Mandello plus a "Servicio
+    y mantenimiento" section; site meta description surfaced via search reads "Distribuidor
+    oficial de Moto Guzzi en Guatemala ... Venta, repuestos y servicio".
+- date: 2026-12-24
+  method: website
+  fact: 'The home page and the contact page answered 403 with a browser check, so nothing
+    on them could be read. This is no sign of closing: https://motoguzzigt.com/ and https://motoguzzigt.com/contacto/'
 last_verified: 2026-08-22
 verified_by: claude-zai-latam-lane
-status: active
+status: unverified

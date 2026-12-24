@@ -1,0 +1,36 @@
+id: moto-guzzi-kobe-nishi
+name: Moto Guzzi Kobe Nishi (MFD Moto Field Docker's Kobe)
+city: Kobe
+state: ''
+country: JP
+lat: 34.666607
+lon: 134.999964
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- suzuki
+- honda
+- fantic
+functions:
+- sales
+- service
+url: https://kobe.dockers.co.jp/
+phone: 078-974-8878
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own shop page (https://kobe.dockers.co.jp/about-us) says it is an official dealer
+    for Suzuki, Honda, Aprilia, Moto Guzzi, Vespa and Fantic, with licensed mechanics and
+    diagnostic equipment. It also says that the workshop at present takes no motorcycles bought
+    at other shops. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1084-1 Junna, Ikawadani-cho, Nishi-ku, Kobe, Hyogo 651-2124

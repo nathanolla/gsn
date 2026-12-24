@@ -18,13 +18,20 @@ phone: '930500267'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''Drivim''
-    (Badalona), type=dealers,services, dealer code ES8H35S1, address Calle Acer 24,
-    08915 Badalona; source: https://www.motoguzzi.com/es_ES/dealer-locator/badalona/drivim/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''Drivim'' (Badalona),
+    type=dealers,services, dealer code ES8H35S1, address Calle Acer 24, 08915 Badalona; source:
+    https://www.motoguzzi.com/es_ES/dealer-locator/badalona/drivim/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as Drivim, Calle Acer 24, 08915 Badalona, listed
+    for sales and service, dealer code ES8H35S1. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The centres page lists a dealer and workshop for Piaggio, Aprilia, Vespa and Moto
+    Guzzi at C/ de l'Acer 24, Badalona, telephone 930 500 267. https://www.drivim.com/concesionarios/?type=talleres_motos
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Calle Acer 24, 08915 Badalona

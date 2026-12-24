@@ -3,8 +3,8 @@ name: Blackmans Cycle
 city: Emmaus
 state: PA
 country: US
-lat: 40.5393
-lon: -75.4966
+lat: 40.5293
+lon: -75.501
 layer: franchise
 capability:
 - satellite
@@ -44,7 +44,23 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "Powersports Vehicles For Sale In Emmaus, Pennsylvania";
     current Moto Guzzi inventory includes 2026 V85 TT Travel, 2025 Stelvio, 2025 V85 Strada;
     dedicated Moto Guzzi nav link with brand logo; phone 610-965-9865 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Blackmans Cycle Center in Emmaus,
+    PA" (US0399), Emmaus, PA, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Home page has a Moto Guzzi inventory link and a current Moto Guzzi holiday finance
+    offer. https://www.blackmanscycle.com/
+- date: 2026-12-24
+  method: website
+  fact: Hours page gives 4911 Buckeye Road, Emmaus, PA 18049, telephone 610.965.9865, open
+    Monday to Saturday. https://www.blackmanscycle.com/map-and-hours-for-our-dealership--hours
+- date: 2026-12-24
+  method: website
+  fact: Service page describes its own workshop for the brands it sells, without naming Guzzi
+    work. https://www.blackmanscycle.com/service-repair-motorcycles-atvs-snowmobiles-dealership--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 4911 Buckeye Road, Emmaus, PA 18049

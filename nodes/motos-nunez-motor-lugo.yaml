@@ -1,0 +1,36 @@
+id: motos-nunez-motor-lugo
+name: Motos Núñez Motor
+city: Lugo
+state: ''
+country: ES
+lat: 43.02277
+lon: -7.55401
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- husqvarna
+- sherco
+- macbor
+- keeway
+- benelli
+- cf-moto
+- sym
+functions:
+- service
+url: https://www.xn--motosnuezmotor-wnb.es/
+phone: 982 240 623
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.xn--motosnuezmotor-wnb.es/ is live: a motorcycle shop with its own workshop,
+    at the same address and telephone as the maker''s entry. The home, workshop and contact
+    pages do not name Moto Guzzi.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rúa da Aguia 12-14, 27003 Lugo

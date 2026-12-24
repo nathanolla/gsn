@@ -10,20 +10,31 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
 functions:
 - sales
 - service
 url: https://antwerpbikestore.be/
-phone: 0032 -(0)3 481 8
+phone: ''
 observations:
 - date: 2026-08-22
   method: website
   fact: antwerpbikestore.be live (4 Guzzi mentions on homepage)
 - date: 2026-08-22
   method: official-locator
-  fact: 'official Moto Guzzi BE locator (API be/G): Antwerp Bike Store BV, Toekomstlaan
-    1, 2170 Antwerpen, type=dealers,services, info@antwerpbikestore.be; phone string
-    as returned by locator API appears truncated — treat with caution'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'official Moto Guzzi BE locator (API be/G): Antwerp Bike Store BV, Toekomstlaan 1,
+    2170 Antwerpen, type=dealers,services, info@antwerpbikestore.be; phone string as returned
+    by locator API appears truncated — treat with caution'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Belgium has Antwerp Bike Store BV, Toekomstlaan 1, 2170 Antwerpen,
+    for sales and service of Moto Guzzi and Aprilia (BE0994).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page refused our robot (403, 2 tries), so its content is not checked:
+    https://antwerpbikestore.be/. A company directory shows the firm as active at the same
+    address: https://www.companyweb.be/en/0892777805/antwerp-bike-store'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Toekomstlaan 1, 2170 Antwerpen

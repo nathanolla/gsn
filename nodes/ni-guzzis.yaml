@@ -9,7 +9,7 @@ brands:
 - moto-guzzi
 functions:
 - monthly club meets (Counties Down & Antrim)
-- annual rally organisation (Ulster Rally since 2009)
+- Ulster Rally organisation (2009, 2010, yearly since 2024; next 28-31 May 2027)
 - online community (Facebook/Instagram)
 url: https://belfastguzzi.com/
 phone: ''
@@ -35,6 +35,20 @@ observations:
     as "approximately 3,000 members in the UK, Ireland and Overseas… more than 40 local branches"
     — the NI branch is the only Ireland-listed branch. Same community as the belfastguzzi.com
     site: the about-page author identifies as the MGCGB NI Branch contact.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The community''s page is live and announces its next event: Moto Guzzi Ulster Rally
+    6, 28-31 May 2027, at The Shepherd''s Rest campsite and pub, 220 Sixtowns Road, Draperstown
+    BT45 7BH. Booking is not open yet: https://belfastguzzi.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its meets page gives the 2nd Wednesday evening of each month (a cafe at Castlebawn
+    Retail Park, Newtownards, from 18:30 in the winter; other places from spring) and the
+    2nd Sunday at noon at Lough Neagh Discovery Centre, Oxford Island: https://belfastguzzi.com/ni-monthly-meets/'
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi Club GB still lists the Northern Ireland branch, 2nd Wednesday at 19:00,
+    Conway Square, Newtownards, and links to belfastguzzi.com: https://www.motoguzziclub.co.uk/branches/northern-ireland'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (021) 53344883
@@ -25,6 +26,15 @@ observations:
     Jakarta Barat, phone (021) 53344883, brand AGPV, dealer code DEALER-ID-11. Same dealer
     on https://motoguzzi.co.id/dealer (Jln. Panjang no. 16A dan Jln. Lapangan Bola no. 16,
     Srengseng, Kebon Jeruk). Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: SINAR INTI HARAPAN,
+    code DEALER-ID-11, JL. LAPANGAN BOLA  NO. 16, KEBON JERUK, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists the Kebon Jeruk outlet at Jln. Panjang
+    16A and Jln. Lapangan Bola 16, West Jakarta, with the same telephone: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

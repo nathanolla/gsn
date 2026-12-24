@@ -35,8 +35,24 @@ observations:
     Surabaya.
 - date: 2026-12-24
   method: official-locator
-  fact: Confirmed active as DEALER-ID-31 on official Piaggio/Moto Guzzi ID dealer
-    locator API (2026-12-24); removed motoplexjatim.com link (domain is for sale).
+  fact: Confirmed active as DEALER-ID-31 on official Piaggio/Moto Guzzi ID dealer locator
+    API (2026-12-24); removed motoplexjatim.com link (domain is for sale).
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: SATYA MANDIRI MOTORS,
+    code DEALER-ID-31, JL. RAYA JEMURSARI NO.270, SIDOSERMO, WONOCOLO, type dealers and services
+    (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page does not show this shop today, although the
+    maker''s international list does: https://motoguzzi.co.id/dealer'
+- date: 2026-12-24
+  method: website
+  fact: 'The old shop domain shows a domain-for-sale page, so it stays off the entry: https://www.motoplexjatim.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'A local newspaper of 26 May 2026 reports the company at the IIMS Surabaya show with
+    Piaggio, Vespa, Aprilia and Moto Guzzi models; it does not name the Jemursari shop: https://beritajatim.com/?p=1511197'
 last_verified: 2026-12-24
-verified_by: claude-qoder
+verified_by: gsn-refresh-2026-12
 status: active

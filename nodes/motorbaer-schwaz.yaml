@@ -1,0 +1,36 @@
+id: motorbaer-schwaz
+name: Motorbär
+city: Schwaz
+state: ''
+country: AT
+lat: 47.359888
+lon: 11.720258
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- suzuki
+- cfmoto
+- rieju
+- italjet
+- benelli
+functions:
+- sales
+- service
+url: https://motorbaer.com/
+phone: +43 5242 63830
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The brands page (https://motorbaer.com/marken/) shows the Moto Guzzi logo. The shop
+    has its own workshop and an in-house museum of old vehicles. The contact page confirms
+    address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hermine-Berghofer-Straße 44, 6130 Schwaz

@@ -3,8 +3,8 @@ name: ArtMoto Garage
 city: Raleigh
 state: NC
 country: US
-lat: 35.7635
-lon: -78.6566
+lat: 35.78547
+lon: -78.6427
 layer: franchise
 capability:
 - full-service
@@ -13,7 +13,10 @@ brands:
 - triumph
 - ducati
 - bimota
+- aprilia
 - vespa
+- piaggio
+- suzuki
 functions:
 - warranty service
 - PADS diagnostics
@@ -43,6 +46,16 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "Art Moto Garage - Triumph, Ducati & Bimota";
     meta description lists Ducati, Triumph, Aprilia, Moto Guzzi, Suzuki, Vespa; still an active
     motorcycle dealership with Guzzi among its lines.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list fetched today as "Piaggio Vespa Aprilia Moto Guzzi Raleigh"
+    (1509 Lake Wheeler Road, Raleigh), code US0516, type dealers and services.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; it has a Moto Guzzi brand page and its sitemap lists 2027 Stelvio and
+    V100 Mandello and 2026 V7 Stone stock, updated 2026-12-24. Its site code gives 1509 Lake
+    Wheeler Rd and (919) 833-5575: https://artmotogarage.com/sitemap.xml'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 1509 Lake Wheeler Rd, Raleigh, NC 27603

@@ -1,0 +1,38 @@
+id: motovivo-sant-boi
+name: Motovivo
+city: Sant Boi de Llobregat
+state: ''
+country: ES
+lat: 41.32946549
+lon: 2.03858911
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ktm
+- husqvarna
+- gasgas
+- cfmoto
+functions:
+- sales
+- service
+- parts
+url: https://motovivo.es/
+phone: +34 935 95 50 88
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://motovivo.es/quienes-somos) says that it runs an official
+    workshop and sells parts for Moto Guzzi among other marques. Its location page (https://motovivo.es/instalaciones-detalle/grupo-piaggio)
+    gives the maker's address.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ctra. de la Santa Creu de Calafell 63, 08830 Sant Boi de Llobregat

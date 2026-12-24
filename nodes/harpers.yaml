@@ -3,14 +3,18 @@ name: Harper's Moto Guzzi
 city: Greenwood
 state: MO
 country: US
-lat: 38.852
-lon: -94.344
+lat: 38.845388
+lon: -94.207503
 layer: independent
 capability:
+- full-service
+- heritage
 - depot
 brands:
 - moto-guzzi
 functions:
+- service
+- restoration
 - NOS parts
 - parts for 1967-current models
 url: https://harpermoto.com
@@ -30,6 +34,25 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: harpermoto.com live (HTTP 200); heavily Guzzi-focused (486 mentions);
     extensive parts/NOS inventory (540 parts mentions); e-commerce still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'Shop live, sells Moto Guzzi parts by mail. A notice says it is closed from 2026-12-24
+    through 2027-01-03 and opens again on 2027-01-04: https://harpermoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers engine, transmission and rear-drive rebuilds for vintage
+    Guzzi, starter and generator repair, and full restorations: https://harpermoto.com/pages/moto-guzzi-service'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 32401 Stringtown Rd, Greenwood MO 64034 and the telephone
+    we have: https://harpermoto.com/pages/contact'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0268: Harper''s Moto Guzzi,
+    same address and telephone, type services only.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 32401 Stringtown Rd, Greenwood, MO 64034
+eras:
+- loop-frame

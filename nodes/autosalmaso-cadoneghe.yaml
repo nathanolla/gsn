@@ -3,8 +3,8 @@ name: Autosalmaso S.r.l.
 city: Cadoneghe
 state: ''
 country: IT
-lat: 45.4586
-lon: 11.9202
+lat: 45.46674
+lon: 11.919807
 layer: franchise
 capability:
 - full-service
@@ -13,16 +13,30 @@ brands:
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.autosalmaso.it/
+phone: 049 8843221
 observations:
 - date: 2026-04-16
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''autosalmaso-srl'', Cadoneghe
-    (snapshot 2026-04-16, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260416082221/https://www.motoguzzi.com/it_IT/dealer-locator/cadoneghe/autosalmaso-srl/
-    ; note: salmaso.it DNS currently resolves to a 000webhost parked host (checked
-    2026-08-22) — website status unclear'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''autosalmaso-srl'', Cadoneghe (snapshot
+    2026-04-16, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260416082221/https://www.motoguzzi.com/it_IT/dealer-locator/cadoneghe/autosalmaso-srl/
+    ; note: salmaso.it DNS currently resolves to a 000webhost parked host (checked 2026-08-22)
+    — website status unclear'
+- date: 2026-12-24
+  method: official-locator
+  fact: Dealer and service point ITA122S1 on the maker's public Moto Guzzi dealer list for
+    Italy (https://www.motoguzzi.com/it_it/store-locator/, list fetched 2026-12-24), at Viale
+    Maestri del Lavoro 1, 35010 Cadoneghe (PD).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page offers new Moto Guzzi motorcycles, among them 2026 models: https://www.autosalmaso.it/moto/?make=moto-guzzi.
+    The home page https://www.autosalmaso.it/ names the Cadoneghe site at the address of the
+    maker''s list and a second site in Vigodarzere.'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says that the company has its own workshop, but describes it for cars
+    and does not name Guzzi service: https://www.autosalmaso.it/chi-siamo/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Viale Maestri del Lavoro, 1, 35010 Cadoneghe (PD)

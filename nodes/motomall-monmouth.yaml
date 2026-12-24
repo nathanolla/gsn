@@ -10,6 +10,9 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- yamaha
+- cfmoto
 functions:
 - sales
 - service
@@ -30,7 +33,19 @@ observations:
     dealer but featured brands are now Yamaha and CFMoto; no Moto Guzzi mention found on current
     homepage or brand roster. Guzzi franchise may have been dropped; recommend re-checking
     official locator.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0484): sales and service,
+    Aprilia and Moto Guzzi, same address and telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: Home page does not name Moto Guzzi, but the shop's inventory page shows 5 new Moto
+    Guzzi in stock, among them a 2027 V7 Sport and V7 Stone. https://www.motorcyclemallofmonmouth.com/--inventory?make=moto%20guzzi
+- date: 2026-12-24
+  method: website
+  fact: Its service page offers maintenance and repair of motorcycles in an own workshop in
+    Middletown; Guzzi is not named there. https://www.motorcyclemallofmonmouth.com/atvs-utvs-motorcycles-dealership--powersports-service-middletown-nj
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 656 Highway 35, Middletown, NJ 07748

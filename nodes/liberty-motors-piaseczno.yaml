@@ -1,0 +1,33 @@
+id: liberty-motors-piaseczno
+name: Liberty Motors Piaseczno
+city: Piaseczno
+state: ''
+country: PL
+lat: 52.0893179
+lon: 21.0198631
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://libertymotors.pl/
+phone: +48 22 129 23 44
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Poland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://libertymotors.pl/ is live. The site of the Liberty Motors group has a Moto
+    Guzzi section and lists a Piaseczno showroom with telephone +48 22 129 23 44. The street
+    address was not found in the parts of the site that could be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ul. Puławska 44D, 05-500 Piaseczno

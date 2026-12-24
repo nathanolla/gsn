@@ -1,0 +1,34 @@
+id: motos-balart-barcelona-calvet
+name: Motos Balart Barcelona Calvet
+city: Barcelona
+state: ''
+country: ES
+lat: 41.39586
+lon: 2.14214
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motosbalart.com/concesionarios/motos-balart-barcelona-calvet/
+phone: +34 931 93 10 22
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's services page (https://www.motosbalart.com/servicios/) names Moto Guzzi
+    for its workshop and offers original parts. It lists this shop with workshop hours, and
+    the same address and telephone as the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer de Calvet 49, 08021 Barcelona

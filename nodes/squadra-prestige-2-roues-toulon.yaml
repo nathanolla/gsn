@@ -1,0 +1,34 @@
+id: squadra-prestige-2-roues-toulon
+name: Squadra Prestige 2 Roues
+city: Toulon
+state: ''
+country: FR
+lat: 43.126648
+lon: 5.93606
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.squadra-toulon.fr/squadra-toulon
+phone: 04 98 00 34 34
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.squadra-toulon.fr/squadra-toulon) presents it as a dealer
+    for Piaggio, Vespa, Aprilia and Moto Guzzi, with a workshop for maintenance and repair
+    and a parts shop. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 78 Boulevard du Commandant Joseph Nicolas, 83000 Toulon

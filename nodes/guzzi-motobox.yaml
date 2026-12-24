@@ -20,16 +20,27 @@ phone: +34 977 445 663
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'guzzimotobox.com live: dedicated Moto Guzzi / classic-bike specialist 25+
-    years (restoration, preparation, parts, imports); address Pol. Ind. la Ravaleta
-    12, 43520 Roquetes (Tortosa), Tarragona confirmed on site; phone +34 977 445 663.'
+  fact: 'guzzimotobox.com live: dedicated Moto Guzzi / classic-bike specialist 25+ years (restoration,
+    preparation, parts, imports); address Pol. Ind. la Ravaleta 12, 43520 Roquetes (Tortosa),
+    Tarragona confirmed on site; phone +34 977 445 663.'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Recommended in pinned Guzzistas club list and dedicated praise threads (''un
-    taller de la ostia... De 10''): https://guzzistas.mforos.com/652460/11812891-para-los-que-no-aun-no-conoceis-guzzi-motobox/'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+  fact: 'Recommended in pinned Guzzistas club list and dedicated praise threads (''un taller
+    de la ostia... De 10''): https://guzzistas.mforos.com/652460/11812891-para-los-que-no-aun-no-conoceis-guzzi-motobox/'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page is live, gives Pol. Ind. la Ravaleta 12, 43520 Roquetes and telephone
+    977 445 663, and offers repair, restoration and preparation of Moto Guzzi and other classic
+    motorcycles. https://www.guzzimotobox.com/contacto/
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's Spanish list; it is an independent workshop, so this says nothing
+    against it. https://www.motoguzzi.com/es_ES/dealer-locator/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 geocode: city-centroid
 address: Pol. Ind. la Ravaleta 12, 43520 Roquetes
+eras:
+- tonti

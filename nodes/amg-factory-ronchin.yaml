@@ -1,0 +1,29 @@
+id: amg-factory-ronchin
+name: AMG Factory
+city: Ronchin
+state: ''
+country: FR
+lat: 50.608611
+lon: 3.107499
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 03 28 77 87 78
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7T38).
+- date: 2026-12-24
+  method: website
+  fact: The web address on the maker's list, piaggiogroup-ronchin.fr, does not exist in DNS
+    (NXDOMAIN, 2 resolvers). This is not proof of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1 Rue Jules Verne, 59790 Ronchin

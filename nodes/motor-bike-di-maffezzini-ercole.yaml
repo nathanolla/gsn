@@ -7,7 +7,7 @@ lat: 45.57986314
 lon: 9.14132365
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,25 +17,28 @@ phone: 02 99056094
 observations:
 - date: 2017-04-11
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2017-04-11 (merged from duplicate motorbike-senago):
-    AlcideX ''sicuramente Farinazzo a Rho o Motorbike a Senago dovrebbero essere abbastanza
-    vicini a te e sicuramente sono entrambi ottimi'' — https://forum.animaguzzista.com/viewtopic.php?t=56878'
+  fact: 'Anima Guzzista thread 2017-04-11 (merged from duplicate motorbike-senago): AlcideX
+    ''sicuramente Farinazzo a Rho o Motorbike a Senago dovrebbero essere abbastanza vicini
+    a te e sicuramente sono entrambi ottimi'' — https://forum.animaguzzista.com/viewtopic.php?t=56878'
 - date: 2024-04-11
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-04-11 (merged from duplicate motorbike-senago):
-    gis ''adesso che anche Rho non è più la stessa cosa la scelta più comoda è Senago''
-    — https://forum.animaguzzista.com/viewtopic.php?t=60387'
+  fact: 'Anima Guzzista thread 2024-04-11 (merged from duplicate motorbike-senago): gis ''adesso
+    che anche Rho non è più la stessa cosa la scelta più comoda è Senago'' — https://forum.animaguzzista.com/viewtopic.php?t=60387'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motor Bike
-    di Maffezzini Ercole"; address: Via Volta 249, 20030 Senago (MI); type=services;
-    dealerCd=IT225D; verified via official Piaggio Group dealerlocator API 2026-08-22'
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motor Bike di Maffezzini
+    Ercole"; address: Via Volta 249, 20030 Senago (MI); type=services; dealerCd=IT225D; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
 - date: 2026-12-24
   method: official-locator
-  fact: 'Confirmed active on official Piaggio/Moto Guzzi IT dealer locator (Via Volta
-    249, Senago, phone 02 99056094); merged duplicate motorbike-senago entry into
-    this record.'
+  fact: Confirmed active on official Piaggio/Moto Guzzi IT dealer locator (Via Volta 249,
+    Senago, phone 02 99056094); merged duplicate motorbike-senago entry into this record.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: MOTOR BIKE DI MAFFEZZINI
+    ERCOLE, VIA VOLTA 249, 20030 SENAGO, code IT225D, listed for service only, same telephone
+    as ours (https://www.motoguzzi.com/ dealer locator).'
 last_verified: 2026-12-24
-verified_by: claude-it-locator
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Volta 249, 20030 Senago (MI)

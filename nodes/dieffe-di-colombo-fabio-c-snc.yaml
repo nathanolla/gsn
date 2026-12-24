@@ -1,5 +1,5 @@
 id: dieffe-di-colombo-fabio-c-snc
-name: DIEFFE DI COLOMBO FABIO & C. SNC
+name: Dieffe Moto
 city: PIANENGO
 state: ''
 country: IT
@@ -11,16 +11,26 @@ capability:
 brands:
 - moto-guzzi
 functions:
+- sales
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/pianengo/dieffe-di-colombo-fabio-c-snc-1/
+url: http://www.dieffemoto.it/
 phone: 0373-74965
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "DIEFFE DI COLOMBO
-    FABIO & C. SNC"; address: VIA ROMA 9, 26010 PIANENGO (CR); type=services; dealerCd=IT014M;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "DIEFFE DI COLOMBO FABIO
+    & C. SNC"; address: VIA ROMA 9, 26010 PIANENGO (CR); type=services; dealerCd=IT014M; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: DIEFFE SNC, code IT014M,
+    Via Roma 9, 26010 Pianengo, type services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site gives Via Roma 9, Pianengo, and telephone 0373 74965. It calls
+    the shop an official dealer and shows Aprilia, Vespa, Moto Guzzi and Piaggio; a used V7
+    II is on offer, and a workshop for maintenance is named: http://www.dieffemoto.it/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Roma 9, 26010 Pianengo

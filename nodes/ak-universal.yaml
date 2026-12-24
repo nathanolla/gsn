@@ -1,6 +1,6 @@
 id: ak-universal
 name: Ak Universal
-city: Antalya
+city: Alanya
 country: TR
 lat: 36.54108
 lon: 32.03131
@@ -23,6 +23,14 @@ observations:
     Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+- date: 2026-12-24
+  method: website
+  fact: 'No own web page found. Ak Universal is not in the dealer choice of the request form,
+    but that choice seems to hold sellers only and this is a service point: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: active

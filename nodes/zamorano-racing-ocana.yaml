@@ -1,0 +1,41 @@
+id: zamorano-racing-ocana
+name: Zamorano Racing
+city: Ocaña
+state: ''
+country: ES
+lat: 39.95653
+lon: -3.49843
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- cfmoto
+- segway
+- linhai
+- rieju
+- zontes
+- um
+functions:
+- sales
+- service
+- parts
+url: https://zamoranoracing.com/
+phone: +34 925 12 12 34
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://zamoranoracing.com/) says it is an official dealer of Moto Guzzi,
+    Aprilia, Piaggio and Vespa, with its own workshop, official service for the marques it
+    sells and original parts. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Fernando Cadalso 13B, 45300 Ocaña

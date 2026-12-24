@@ -10,6 +10,9 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- suzuki
+- norton
 functions:
 - sales
 - service
@@ -18,9 +21,9 @@ phone: 04 91 01 41 39
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'lm-marseille.fr/motos-guzzi/ live; title « Luisetti Moto - Concessionnaire
-    moto Guzzi Marseille La Valentine ». Address: 13 avenue de Saint Menet, 13011
-    Marseille. Exclusive Moto Guzzi dealer.'
+  fact: 'lm-marseille.fr/motos-guzzi/ live; title « Luisetti Moto - Concessionnaire moto Guzzi
+    Marseille La Valentine ». Address: 13 avenue de Saint Menet, 13011 Marseille. Exclusive
+    Moto Guzzi dealer.'
 - date: 2026-08-22
   method: official-locator
   fact: Listed on official Moto Guzzi France locator (https://www.motoguzzi.com/fr_FR/dealer-locator/,
@@ -31,7 +34,17 @@ observations:
   method: community-endorsement
   fact: Listed in forumGUZZI.fr network list (viewtopic.php?t=507, mise à jour 13/06/2026)
     with dedicated Guzzi page link https://lm-marseille.fr/motos-guzzi/.
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    LUISETTI MOTO MARSEILLE, 13 avenue de Saint-Menet, 13011 Marseille, code FR7Y07, listed
+    for sales and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Moto Guzzi page says its own workshop maintains and repairs Moto Guzzi,
+    with 13 avenue de Saint Menet, 13011 Marseille and 04 91 01 41 39. The menu also shows
+    Suzuki, Aprilia and Norton: https://lm-marseille.fr/motos-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 13 avenue de Saint Menet, 13011 Marseille

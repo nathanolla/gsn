@@ -22,14 +22,18 @@ phone: +355 68 571 1111
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Moto Italia, Rruga Dritan Hoxha, Tiranë 1001 (ph 068 571 1111) — Trusted
-    Seller shop profile on Albania''s main classifieds portal (MerrJep.al): "Motorra
-    te perdorur dhe me 0 km, Pjese kembimi origjinale, Servis i specializuar piaggio,
-    vespa, guzzi, aprilia" — used and 0-km motorcycles, original spare parts, and
-    specialized service for Piaggio/Vespa/Guzzi/Aprilia. Facebook page active (DDG-indexed
-    activity timestamp 2026-05-27); Instagram @motoitalia.al. Source: https://www.merrjep.al/moto-italia
-    (fetched 2026-08-22); Cybo/gjithebiznesi listings corroborate address but are
-    bot-blocked for direct fetch.'
+  fact: 'Moto Italia, Rruga Dritan Hoxha, Tiranë 1001 (ph 068 571 1111) — Trusted Seller shop
+    profile on Albania''s main classifieds portal (MerrJep.al): "Motorra te perdorur dhe me
+    0 km, Pjese kembimi origjinale, Servis i specializuar piaggio, vespa, guzzi, aprilia"
+    — used and 0-km motorcycles, original spare parts, and specialized service for Piaggio/Vespa/Guzzi/Aprilia.
+    Facebook page active (DDG-indexed activity timestamp 2026-05-27); Instagram @motoitalia.al.
+    Source: https://www.merrjep.al/moto-italia (fetched 2026-08-22); Cybo/gjithebiznesi listings
+    corroborate address but are bot-blocked for direct fetch.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s profile on the classifieds portal answered 403, a bot wall, on 2 tries:
+    https://www.merrjep.al/moto-italia . Its Instagram page gave only an empty shell without
+    a login: https://www.instagram.com/motoitalia.al/'
 last_verified: 2026-08-22
 verified_by: claude-lane-cee
-status: active
+status: unverified

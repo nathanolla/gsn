@@ -7,20 +7,27 @@ lat: 43.09259349
 lon: 12.31420123
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
 functions:
 - sales
-url: http://www.mdmoto.it/
+- service
+url: https://mdmoto.it/
 phone: 075-5173004
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MD MOTO"; address:
-    Via Salvador Allende 1, 06073 Corciano (PG); type=dealers; dealerCd=ITA846; website:
-    http://www.mdmoto.it/; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    Via Salvador Allende 1, 06073 Corciano (PG); type=dealers; dealerCd=ITA846; website: http://www.mdmoto.it/;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: website
+  fact: https://mdmoto.it/ (read in a browser) shows the same address and telephone. It names
+    Triumph and TVS as its brands, for sales and official service. The 3 pages read do not
+    name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Salvador Allende 1, 06073 Corciano (PG)

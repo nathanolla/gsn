@@ -7,7 +7,7 @@ lat: 38.38431
 lon: -121.36935
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - indian
@@ -28,17 +28,27 @@ phone: (916) 714-7223
 observations:
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator (Elk Grove, CA); verified
-    2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator (Elk Grove, CA); verified 2026-07-26.
 - date: 2026-07-26
   method: website
-  fact: 'Site loads with 2026 copyright and promotions dated July 1-31 2026. [source:
-    https://www.egpowersports.com]'
+  fact: 'Site loads with 2026 copyright and promotions dated July 1-31 2026. [source: https://www.egpowersports.com]'
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Moto Guzzi among brand keywords; heavy 2026 references
-    and copyright 2026; phone matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Moto Guzzi among brand keywords; heavy 2026 references and copyright
+    2026; phone matches node.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0070): Elk Grove Powersports, LLC, 10297
+    E. Stockton Blvd., Elk Grove, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site is live with the same address and telephone. It has a Moto Guzzi
+    stock page and offers to order models it does not have: https://www.egpowersports.com/Inventory/All-Inventory/Moto-Guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes its own workshop with warranty and recall work. It names
+    several brands "and more", but not Moto Guzzi: https://www.egpowersports.com/Service/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 10297 E. Stockton Blvd, Elk Grove, CA 95624

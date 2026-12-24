@@ -14,9 +14,12 @@ brands:
 - ducati
 - triumph
 - royal-enfield
-- zero
 - vespa
+- piaggio
 - aprilia
+- mv-agusta
+- ktm
+- husqvarna
 functions:
 - sales
 - service
@@ -37,7 +40,17 @@ observations:
   fact: 'Re-verification pass: site returns HTTP 200 (403 on default curl, responds to browser
     UA); ''Moto Guzzi'' nav link, Moto Guzzi homepage section with logo (uploaded 2025-08),
     and code comments ''Add Aprilia and Moto Guzzi'' present. Confirmed active and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0115, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Vespa Aprilia Moto Guzzi Chicago, 1901 S. Western Ave., Chicago, IL 60608, sales and service,
+    qualified for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The shop shows 13 new Moto Guzzi motorcycles, model year 2027 included, at 1901 S
+    Western Ave (https://www.motoworkschicago.com/inventory/new/Moto-Guzzi/). Its own service
+    department is described at https://www.motoworkschicago.com/service/.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1901 S Western Ave, Chicago, IL 60608

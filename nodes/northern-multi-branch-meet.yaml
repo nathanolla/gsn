@@ -1,0 +1,27 @@
+id: northern-multi-branch-meet
+name: Northern Multi Branch Meet (Moto Guzzi Club GB)
+city: Leyburn
+state: ''
+country: GB
+lat: 54.32922
+lon: -1.82638
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.motoguzziclub.co.uk/events/northern-multi-branch-meet
+event_start: 2027-07-17
+event_end: 2027-07-17
+address: Manor Farm Cafe, Leyburn, DL8 5QH
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): second
+    meet of the northern branches, 17 July 2027, from 12:00, Manor Farm Cafe, Leyburn DL8
+    5QH. The club says that more details follow. Coords: postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

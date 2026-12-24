@@ -12,7 +12,7 @@ brands:
 - moto-guzzi
 functions:
 - community
-url: https://www.mgc-paderborn.de/
+url: https://mgc-paderborn.de/
 phone: ''
 observations:
 - date: 2026-08-22
@@ -21,9 +21,17 @@ observations:
     per knowledge-node doctrine.'
 - date: 2026-08-22
   method: website
-  fact: Listed in guzzisti.de clubs directory as 'Moto Guzzi Club Paderborn, 33100
-    Paderborn, Deutschland' (https://www.guzzisti.de/clubs/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: Listed in guzzisti.de clubs directory as 'Moto Guzzi Club Paderborn, 33100 Paderborn,
+    Deutschland' (https://www.guzzisti.de/clubs/).
+- date: 2026-12-24
+  method: website
+  fact: The club page is live, with news dated 2026-12-24 and a monthly club evening in Delbrück
+    (https://mgc-paderborn.de/).
+- date: 2026-12-24
+  method: website
+  fact: The club calendar lists its 34th Moto Guzzi meeting for 7 to 9 May 2027 at Bad Wünnenberg-Haaren
+    (https://mgc-paderborn.de/events).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

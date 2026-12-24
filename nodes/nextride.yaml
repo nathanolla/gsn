@@ -46,7 +46,21 @@ observations:
     ''Moto Guzzi Days'' promotion slideshow (up to $1,500 off or 4.99% APR for 48 months),
     15% off factory services for Aprilia/Moto Guzzi/MV Agusta, and ''Moto Guzzi Inventory''
     brand link present. Confirmed active and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows 7202 E. Adamo Drive, Tampa, telephone 813-443-5399, with a Moto
+    Guzzi menu and a Guzzi sales promotion; its about page names Aprilia, Moto Guzzi and MV
+    Agusta and an own service department. https://www.nextride.com/about-us-motorcycles-dealership--info
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's US list (fetched 2026-12-24) has Next Ride, LLC only at its other address,
+    3375 E. Bay Dr., Largo, telephone (727)559-1191, sales and service (US0403). The Tampa
+    address is not on the list.
+- date: 2026-12-24
+  method: website
+  fact: The contact page offers Tampa as the only location; the Largo address is left only
+    in the home page's machine-readable data. https://www.nextride.com/contact-email-motorcycles-dealership--xcontact
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 7202 E. Adamo Drive, Tampa, FL 33619

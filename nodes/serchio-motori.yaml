@@ -3,28 +3,41 @@ name: Serchio Motori
 city: Lucca
 state: ''
 country: IT
-lat: 43.8428
-lon: 10.5029
+lat: 43.8381411
+lon: 10.5080818
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
+- parts
 url: https://www.gruppoferrando.it/it/serchio-motori-lucca
 phone: 0583-954275
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'serchiomotori.it redirects to gruppoferrando.it/it/serchio-motori-lucca (live
-    2026-08-22): Serchio Motori is a dealer of Gruppo Ferrando (Lucca), tel 0583 954275'
+  fact: 'serchiomotori.it redirects to gruppoferrando.it/it/serchio-motori-lucca (live 2026-08-22):
+    Serchio Motori is a dealer of Gruppo Ferrando (Lucca), tel 0583 954275'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-08-20: Calidreaming ''Firenze non so ma zona Livorno
-    sicuramente direi serchio motori'' — https://forum.animaguzzista.com/viewtopic.php?t=60892;
-    lat/lon are Lucca comune centroid (approx)'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2025-08-20: Calidreaming ''Firenze non so ma zona Livorno sicuramente
+    direi serchio motori'' — https://forum.animaguzzista.com/viewtopic.php?t=60892; lat/lon
+    are Lucca comune centroid (approx)'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi list for Italy today as ITA870: Via Mazzini 20, 55100
+    Lucca, sales and service, telephone 0583-954275 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: Via Mazzini 20, a Motoplex with Moto Guzzi, an original
+    parts centre and a workshop, telephone 0583 954275 (https://www.gruppoferrando.it/it/serchio-motori-lucca).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Mazzini 20, 55100 Lucca (LU)
+eras:
+- small-block
+- v100-pads

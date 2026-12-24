@@ -131,7 +131,8 @@ def main():
         lat, lon, st = n.get("lat"), n.get("lon"), n.get("state")
         if (lat is None) != (lon is None):
             err(f, "lat/lon must both be set or both null")
-        if lat is not None and st in STATE_BBOX:
+        # US states only: WA is also Western Australia, SA and NT are no US states at all
+        if lat is not None and n.get("country") == "US" and st in STATE_BBOX:
             a, b, c, d = STATE_BBOX[st]
             if not (a <= lat <= b and c <= lon <= d):
                 err(f, f"coords ({lat},{lon}) outside claimed state {st}")

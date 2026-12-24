@@ -3,11 +3,11 @@ name: D2 Powersports Greer
 city: Greer
 state: SC
 country: US
-lat: 34.9181
-lon: -82.2372
+lat: 34.93857
+lon: -82.22739
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -22,8 +22,9 @@ brands:
 - royal-enfield
 - cfmoto
 functions:
-- service booking
-- PADS diagnostics
+- sales
+- service
+- parts
 url: https://www.d2powersports-greer.com/
 phone: (864) 879-2119
 observations:
@@ -33,13 +34,25 @@ observations:
     Guzzi/Vespa/Piaggio.
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator as "D2 Powersports" (Greer,
-    SC); type=dealers,services; verified 2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator as "D2 Powersports" (Greer, SC);
+    type=dealers,services; verified 2026-07-26.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Moto Guzzi brand slide and in-stock inventory link;
-    phone matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Moto Guzzi brand slide and in-stock inventory link; phone matches
+    node.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has D2 Powersports (US0479), 1700 S. Highway 14, Greer,
+    SC, tel. (864) 879-2119, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live, with Moto Guzzi in the brand slides and a current Moto Guzzi
+    offer. Address and telephone match ours: https://www.d2powersports-greer.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has a service department and a parts department; the service page does not
+    name Moto Guzzi: https://www.d2powersports-greer.com/Parts-Service/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1700 S Hwy 14, Greer, SC 29650

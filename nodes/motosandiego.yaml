@@ -34,7 +34,19 @@ observations:
     UA); meta description confirms ''BMW, Aprilia, and Moto Guzzi bikes, parts, and service'';
     ''Moto Guzzi Promotions'' nav link and ''MOTO GUZZI'' brand lineup present. Confirmed
     active and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0443): Moto San Diego Aprilia Moto Guzzi,
+    1040 Los Vallecitos Blvd, Suite 102, San Marcos, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live with the same address and telephone, and names BMW, Aprilia, Moto
+    Guzzi and Moto Morini as its brands: https://www.motosandiego.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page puts BMW first, and says that the workshop also services other makes.
+    It does not name Guzzi there: https://www.motosandiego.com/service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1040 Los Vallecitos Blvd Suite 102, San Marcos, CA 92069

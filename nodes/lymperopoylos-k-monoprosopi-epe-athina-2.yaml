@@ -6,7 +6,7 @@ lat: 38.01687
 lon: 23.7284
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -19,6 +19,16 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ.ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', ΑΧΑΡΝΩΝ 362, Αθηνα
     15341; active:true; type=dealers,services; phone 210-2116644.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR0588: Acharnon 362,
+    Athens, sales and service, telephone 210-2116644 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The firm's contact page lists this branch at Acharnon 362, Athens 111 45, with the
+    same telephone 210 2116644 (https://lyberopoulos.gr/index.php/contacts).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Αχαρνών 362, Αθήνα 111 45
+url: https://lyberopoulos.gr/index.php/contacts

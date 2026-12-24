@@ -1,0 +1,36 @@
+id: motos-aladro-madrid
+name: Motos Aladro
+city: Madrid
+state: ''
+country: ES
+lat: 40.45731
+lon: -3.70799
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- moto-morini
+- bajaj
+- rieju
+- kymco
+functions:
+- service
+url: https://vespaaladro.com/ambrosio-vallejo-19/
+phone: 913 11 20 09
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: https://vespaaladro.com/ shows this workshop in Tetuán as official service for 9 marques,
+    and Moto Guzzi is one of them. Address and telephone agree with the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Ambrosio Vallejo 19, 28039 Madrid

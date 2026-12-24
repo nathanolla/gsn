@@ -25,6 +25,18 @@ observations:
   method: website
   fact: foorumi.guzziclub.fi active this week (posts dated 2026-09-07 and today at fetch time);
     38k+ posts in the general board; Nordic travel board.
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is alive with news up to late 2026 and a meeting in Jyväskylä on 9
+    January 2027: https://www.guzziclub.fi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s English page still says founded 1982, registered since 2006, over 500
+    members in 2025, magazine Il Falcone twice a year: https://www.guzziclub.fi/hscms/gruppo-in-english.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s 2027 calendar gives its Guzziralli as 6-8 August 2027; the place is not
+    named yet and dates may change: https://www.guzziclub.fi/hscms/uploads/Tapahtumakalenteri%202027%20231126.pdf'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

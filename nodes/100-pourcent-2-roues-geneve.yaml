@@ -1,0 +1,36 @@
+id: 100-pourcent-2-roues-geneve
+name: 100% 2-Roues
+city: Genève
+state: ''
+country: CH
+lat: 46.2160058
+lon: 6.129988699999999
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- aprilia
+- kymco
+functions:
+- sales
+- service
+url: https://www.cpc2r.ch/
+phone: +41 22 901 08 70
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi page: sells the current range, with test rides (https://www.cpc2r.ch/moto-guzzi/).
+    The home page calls the marque new at this shop.'
+- date: 2026-12-24
+  method: website
+  fact: Workshop page offers service, fault finding and breakdown help; address and telephone
+    match the maker's entry (https://www.cpc2r.ch/atelier/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue Pestalozzi 5, 1202 Genève

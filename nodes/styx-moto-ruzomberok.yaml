@@ -1,0 +1,25 @@
+id: styx-moto-ruzomberok
+name: Styx Moto
+city: Ružomberok
+state: ''
+country: SK
+lat: 49.0697724
+lon: 19.3140209
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +421 905 214 309
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovakia, for sales and service (code DEALER-SK-3).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bystrická cesta 4129/45G, 034 01 Ružomberok

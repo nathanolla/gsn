@@ -1,0 +1,28 @@
+id: pricker-buss-haren
+name: Pricker & Buß GmbH Motorradhandel
+city: Haren
+state: ''
+country: DE
+lat: 52.784407
+lon: 7.304709
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: https://www.pricker-buss.de/
+phone: 05932 996262
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales only; the list does not name service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.pricker-buss.de/ answers HTTP 403 with a bot check. The page could not
+    be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: An der Bundesstraße 1, 49733 Haren

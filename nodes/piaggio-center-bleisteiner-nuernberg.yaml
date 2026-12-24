@@ -1,0 +1,32 @@
+id: piaggio-center-bleisteiner-nuernberg
+name: Piaggio-Center Bleisteiner
+city: Nürnberg
+state: ''
+country: DE
+lat: 49.4613857
+lon: 11.0874672
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+functions:
+- service
+- parts
+url: https://piaggio-center-bleisteiner.de/
+phone: +49 911 555990
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://piaggio-center-bleisteiner.de/) has a Moto Guzzi section,
+    offers Moto Guzzi accessories and clothing, and says that its workshop repairs all marques
+    that it carries. Address and telephone are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Pirckheimerstraße 103, 90409 Nürnberg

@@ -2,8 +2,8 @@ id: xanthoulis-piaggio-thessaloniki
 name: E. XANTHOULIS & SIA E.E. (Xanthoulis Piaggio)
 city: Thessaloniki
 country: GR
-lat: 40.6401
-lon: 22.9444
+lat: 40.617222911
+lon: 22.956319296
 layer: franchise
 capability:
 - satellite
@@ -11,12 +11,22 @@ capability:
 brands:
 - moto-guzzi
 - piaggio
+- vespa
 functions:
 - service
 - parts
-url: https://www.facebook.com/piaggio.xanthoulis/
+url: https://xanthoulis.com/
 phone: +30 2310812580
 observations:
+- date: 2026-08-22
+  method: official-locator
+  fact: listed as 'Ε. ΞΑΝΘΟΥΛΗΣ ΚΑΙ ΣΙΑ Ε.Ε' in ΘΕΣΣΑΛΟΝΙΚΗ on official Moto Guzzi dealer
+    locator, archived snapshot 2026-05-09, https://web.archive.org/web/20260509193341/https://www.motoguzzi.com/gr_EL/dealer-locator/%CE%B8%CE%B5%CF%83%CF%83%CE%B1%CE%BB%CE%BF%CE%BD%CE%B9%CE%BA%CE%B7/%CE%B5-%CE%BE%CE%B1%CE%BD%CE%B8%CE%BF%CF%85%CE%BB%CE%B7%CF%82-%CE%BA%CE%B1%CE%B9-%CF%83%CE%B9%CE%B1-%CE%B5-%CE%B5/,
+    verified 2026-08-22
+- date: 2026-08-22
+  method: website
+  fact: company eshop xanthoulis.com ('Service + Ανταλλακτικά μηχανών', 'Από το 1967') has
+    ΑΞΕΣΟΥΑΡ MOTOGUZZI category; phone +30 2310 812 580, accessed 2026-08-22, https://xanthoulis.com/
 - date: 2026-09-10
   method: official-locator
   fact: 'Official MG Greece locator https://www.motoguzzi.com/gr_EL/dealer-locator/θεσσαλονικη/ε-ξανθουλης-και-σια-ε-ε/
@@ -34,6 +44,23 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''Ε. ΞΑΝΘΟΥΛΗΣ ΚΑΙ ΣΙΑ Ε.Ε'', ΘΕΣΣΑΛΟΝΙΚΗ, active:true, type=services — lane evidence
     confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR0278): Ε. ΞΑΝΘΟΥΛΗΣ ΚΑΙ ΣΙΑ Ε.Ε, Velissariou
+    54, 54640 Thessaloniki, 2310-812580, listed for service, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page answered with an error (HTTP 400, 1 try) and could not be read:
+    https://www.facebook.com/piaggio.xanthoulis/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Greece has 1 Xanthoulis today (code GR0278): Velissariou 54,
+    54640 Thessaloniki, 2310-812580, service. That is the address and telephone of this entry,
+    https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site did not answer (timeout after 15 s, 2 tries, and 1 with www): https://xanthoulis.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Βελισσαρίου 54, Θεσσαλονίκη 546 40

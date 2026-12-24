@@ -7,7 +7,7 @@ lat: 45.659
 lon: 9.2202
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,15 +17,25 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'ellemotors.it live 2026-08-22: "Ellemotors - Riparazioni moto - via Londra
-    16 - 20831 Seregno MB" (site in costruzione, repairs activity stated)'
+  fact: 'ellemotors.it live 2026-08-22: "Ellemotors - Riparazioni moto - via Londra 16 - 20831
+    Seregno MB" (site in costruzione, repairs activity stated)'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-04-11: carlo59 "Ellemotors Seregno... la mia brevina
-    ha 96k KM ed è in forma smagliante"; Darth Micius "anche io vado li e anche a
-    me lo ha consigliato Ube, mi trovo molto bene"; LucaF "ellemotors mi e'' stato
-    consigliato anche dal bruno, per cui io ci andrei" — https://forum.animaguzzista.com/viewtopic.php?t=60387'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2024-04-11: carlo59 "Ellemotors Seregno... la mia brevina ha
+    96k KM ed è in forma smagliante"; Darth Micius "anche io vado li e anche a me lo ha consigliato
+    Ube, mi trovo molto bene"; LucaF "ellemotors mi e'' stato consigliato anche dal bruno,
+    per cui io ci andrei" — https://forum.animaguzzista.com/viewtopic.php?t=60387'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live: it still says under construction, and gives motorcycle repairs
+    at Via Londra 16, 20831 Seregno. It names no brand and no telephone: https://www.ellemotors.it/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Read again today: in an Anima Guzzista thread, 3 posts of 2024-04-11 recommend the
+    shop for Guzzi service, 1 of them for a Breva 750 with 96,000 km: https://forum.animaguzzista.com/viewtopic.php?t=60387'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Londra 16, 20831 Seregno
+eras:
+- small-block

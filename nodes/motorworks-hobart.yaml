@@ -1,0 +1,39 @@
+id: motorworks-hobart
+name: Motorworks
+city: Hobart
+state: TAS
+country: AU
+lat: -42.874571
+lon: 147.3202122
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- husqvarna
+- ktm
+- piaggio
+- royal-enfield
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motorworks.com.au/
+phone: +61 3 6234 3888
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-10).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page says it is an authorised dealer for Moto Guzzi, among other makes,
+    and gives the address 248 Argyle Street (https://www.motorworks.com.au/).
+- date: 2026-12-24
+  method: website
+  fact: It has its own workshop for scheduled service, fault finding and repairs (https://www.motorworks.com.au/motorcycle-service-repairs-hobart).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 248 Argyle Street, Hobart TAS 7000

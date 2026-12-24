@@ -1,0 +1,29 @@
+id: mgcn-zijspantreffen
+name: MGCN Sidecar Meet (Zijspantreffen)
+city: Laag-Soeren
+state: ''
+country: NL
+lat: 52.08149
+lon: 6.0783
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-07-09
+event_end: 2027-07-11
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): sidecar
+    meet of the classics committee, 9 to 11 July 2027, Laag-Soeren. The exact site is not
+    given yet. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the German Falcone Club has the same dates and place (https://falcone-club.de/event/zijspantreffen/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

@@ -1,0 +1,34 @@
+id: gm-motorbike-albacete
+name: GM Motorbike
+city: Albacete
+state: ''
+country: ES
+lat: 38.97882023
+lon: -1.875305
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.motoralba.com/
+phone: 675 09 28 39
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (code ES8H53), at C/ Vereda
+    Santa Cruz, S/N, 02006 Albacete.
+- date: 2026-12-24
+  method: website
+  fact: 'The page of the parent group Motoralba shows the Moto Guzzi logo with a link to GM
+    Motorbike''s page at the maker, and has a used Stelvio; the group''s address is C/ Santa
+    Cruz s/n, 02006 Albacete: https://www.motoralba.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C/ Vereda Santa Cruz, s/n, 02006 Albacete

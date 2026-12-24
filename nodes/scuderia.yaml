@@ -31,7 +31,16 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Scuderia West" (San Francisco,
     CA); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0219): Scuderia West, 1070 Maryland
+    St, Suite 112 At Pier 70 Bldg 12, San Francisco, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live with the same address and telephone. It names Moto Guzzi among its
+    new brands, next to Aprilia, KTM, Vespa, Royal Enfield and Kove, and takes service bookings
+    at the Pier 70 shop: https://scuderiawest.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1070 Maryland St, Suite 112, Pier 70 Bldg 12, San Francisco, CA 94107

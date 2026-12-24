@@ -1,0 +1,33 @@
+id: suttel-racing-montpellier
+name: Suttel Racing Montpellier
+city: Montpellier
+state: ''
+country: FR
+lat: 43.60505
+lon: 3.87606
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+functions:
+- service
+url: https://suttel-racing.fr/contact-montpellier
+phone: 04 67 92 36 14
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The group's page (https://suttel-racing.fr/) calls it a dealer for Moto Guzzi, Aprilia,
+    Piaggio, Vespa and Gilera in Montpellier. The Montpellier page (https://suttel-racing.fr/contact-montpellier)
+    gives this address and telephone; they match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 10-12 rue du Grand Saint Jean, 34000 Montpellier

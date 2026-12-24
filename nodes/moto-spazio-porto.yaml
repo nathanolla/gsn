@@ -13,22 +13,31 @@ brands:
 functions:
 - sales
 - service
-url: ''
+url: https://motospazio.pt/
 phone: '225072580'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO
-    PORTO" (Porto), type dealers/services, dealer code DEALER-PT-39, address Rua de
-    Camões 700, 4000-142 Porto. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/porto/moto-spazio-porto/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO PORTO"
+    (Porto), type dealers/services, dealer code DEALER-PT-39, address Rua de Camões 700, 4000-142
+    Porto. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/porto/moto-spazio-porto/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
 - date: 2026-12-24
   method: official-locator
-  fact: Confirmed active as DEALER-PT-39 (phone 225072580) on official Piaggio/Moto
-    Guzzi PT dealer locator API (2026-12-24); removed 404 website link motospazio.pt.
+  fact: Confirmed active as DEALER-PT-39 (phone 225072580) on official Piaggio/Moto Guzzi
+    PT dealer locator API (2026-12-24); removed 404 website link motospazio.pt.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-39, sales and service.
+    Address and telephone agree with our entry. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The company''s page is live today (200): dealer for Vespa, Piaggio, Aprilia and Moto
+    Guzzi with shops in Aveiro, Évora, Lisboa and Porto, and workshops for servicing and repair:
+    https://motospazio.pt/'
 last_verified: 2026-12-24
-verified_by: claude-es-pt-nl-uk-locator
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Rua de Camões 700, 4000-142 Porto

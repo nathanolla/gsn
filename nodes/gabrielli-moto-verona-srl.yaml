@@ -7,9 +7,12 @@ lat: 45.38719035
 lon: 10.98258062
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/verona/gabrielli-moto-verona-s-r-l-2/
@@ -17,10 +20,15 @@ phone: 045 8230726
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GABRIELLI MOTO
-    VERONA S.R.L."; address: Via Flavio Gioia 14, 37135 Verona (VR); type=services;
-    dealerCd=IT107G; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GABRIELLI MOTO VERONA
+    S.R.L."; address: Via Flavio Gioia 14, 37135 Verona (VR); type=services; dealerCd=IT107G;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has GABRIELLI MOTO VERONA S.R.L. (IT107G), Via Flavio
+    Gioia 14, 37135 Verona, tel. 045 8230726, as service only, for Aprilia, Moto Guzzi, Piaggio
+    and Vespa: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Flavio Gioia 14, 37135 Verona (VR)

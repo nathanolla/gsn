@@ -38,6 +38,20 @@ observations:
   fact: Moto Guzzi Indonesia news (https://motoguzzi.co.id/en/news/pt-piaggio-indonesia-resmi-membuka-motoplex-4-brand-ke-11-kali-ini-di-kawasan-elit-sudirman-central-business-district-scbd-lokas)
     states Piaggio Indonesia opened its 11th Motoplex 4-brand store on 2023-03-16 at SCBD
     Lot 8, operated by PT Anugerah Sinergi Pratama.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-57, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia lists this shop today at the same address.
+    The telephone is the same too. https://motoguzzi.co.id/en/dealer
+- date: 2026-12-24
+  method: website
+  fact: The shop's own pages answer. They name it an official dealer of Vespa, Piaggio, Aprilia
+    and Moto Guzzi and offer sales, accessories and service, telephone (021) 5155280. https://motoplexsinergi.co.id/contact-us/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: SCBD Park Lot 8-J, Jl. Jend. Sudirman Kav. 52-53, Senayan, Kebayoran Baru, Jakarta
+  Selatan 12190

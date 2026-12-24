@@ -1,0 +1,40 @@
+id: mo-vi-moto-beinasco
+name: Mo.Vi Moto Beinasco
+city: Beinasco
+state: ''
+country: IT
+lat: 45.00905448
+lon: 7.60674019
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ktm
+- moto-morini
+- mv-agusta
+- phelon-and-moore
+- um-motorcycles
+functions:
+- sales
+- service
+- parts
+url: https://motoguzzi.movispa.it/
+phone: 011 0628390
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The business has its own Moto Guzzi page (https://motoguzzi.movispa.it/). It says
+    it is an official Moto Guzzi dealer, describes a specialised Moto Guzzi workshop, and
+    lists a motorcycle showroom and a motorcycle workshop at Via Rondò Bernardo 28. Its workshop
+    site offers original parts (https://officina.movispa.it/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Rondò Bernardo 28, 10092 Beinasco (TO)

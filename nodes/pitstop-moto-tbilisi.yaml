@@ -3,8 +3,8 @@ name: Pitstop Moto
 city: Tbilisi
 state: ''
 country: GE
-lat: 41.7151
-lon: 44.8271
+lat: 41.730231
+lon: 44.781397
 layer: independent
 capability:
 - satellite
@@ -12,6 +12,8 @@ brands:
 - moto-guzzi
 functions:
 - motorcycle retail listings
+- parts
+- accessories
 url: https://pitstopmoto.ge/en/store/?search=MOTO%20GUZZI
 phone: +995 599 99 40 99
 observations:
@@ -24,6 +26,15 @@ observations:
   method: website
   fact: https://pitstopmoto.ge/en/contact identifies Pitstop Moto at Eliava Market, 0154 Tbilisi
     and gives the business phone; coordinates are city-level for Tbilisi.
-last_verified: 2026-09-10
-verified_by: qgsn-caucasus-ca
+- date: 2026-12-24
+  method: website
+  fact: 'The store page lists 4 Moto Guzzi models with prices: V7 Stone, V7 Special, Stelvio
+    Duecento Tributo and V100 Mandello: https://pitstopmoto.ge/en/store/?search=MOTO%20GUZZI'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Eliava Market, 0154 Tbilisi, the same telephone as ours, daily
+    hours, and its own coordinates 41°43''48.83"N 44°46''53.03"E: https://pitstopmoto.ge/en/contact'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+address: Eliava Market, 0154 Tbilisi

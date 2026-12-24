@@ -21,16 +21,25 @@ phone: +48 722 226 228
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: Listed on the official Moto Guzzi dealer locator as "Motodream, sprzedaż serwis
-    Moto Guzzi pod adresem Bydgoszcz". Archived snapshot 2025-12-07 at https://web.archive.org/web/20251207195028/https://www.motoguzzi.com/pl_PL/dealer-locator/bydgoszcz/motodream/
+  fact: Listed on the official Moto Guzzi dealer locator as "Motodream, sprzedaż serwis Moto
+    Guzzi pod adresem Bydgoszcz". Archived snapshot 2025-12-07 at https://web.archive.org/web/20251207195028/https://www.motoguzzi.com/pl_PL/dealer-locator/bydgoszcz/motodream/
     (live motoguzzi.com returned 503 on 2026-08-22).
 - date: 2026-08-22
   method: website
-  fact: motodream.pl is live (2026). MotoDream is an authorized Piaggio Group dealer
-    in Bydgoszcz offering Aprilia, Moto Guzzi, Piaggio, and Vespa. Salon at ul. Jagiellońska
-    70, shop and service at ul. Jagiellońska 73, both 85-027 Bydgoszcz. Sales phone
-    +48 722 226 228, service +48 509 737 073.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: motodream.pl is live (2026). MotoDream is an authorized Piaggio Group dealer in Bydgoszcz
+    offering Aprilia, Moto Guzzi, Piaggio, and Vespa. Salon at ul. Jagiellońska 70, shop and
+    service at ul. Jagiellońska 73, both 85-027 Bydgoszcz. Sales phone +48 722 226 228, service
+    +48 509 737 073.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PL-31: Jagiellońska
+    70, Bydgoszcz, sales and service for the 4 Piaggio Group brands.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live and names an authorized Moto Guzzi workshop. Showroom at
+    Jagiellońska 70 (692 050 900), parts shop and workshop at no. 73 (shop 722 226 228, workshop
+    509 737 073): https://motodream.pl/kontakt/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: ul. Jagiellońska 70, 85-027 Bydgoszcz

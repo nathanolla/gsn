@@ -7,7 +7,7 @@ lat: 38.6582
 lon: -77.2497
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - yamaha
@@ -39,6 +39,15 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: wherethepoweris.com responds HTTP 403 (bot-challenge perimeter,
     server alive); consistent with all prior checks; locator listing stands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0496, sales and service, at
+    14105 Telegraph Rd, Woodbridge, VA 22192, with the same telephone as ours.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered HTTP 403 with a bot check, 2 tries. That is not a sign of
+    closing. https://www.wherethepoweris.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 14105 Telegraph Rd, Woodbridge, VA 22192

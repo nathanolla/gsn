@@ -17,11 +17,18 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-03-27: LIRO "A Como c''è Fasola Carlo (ha la serie
-    completa per uso personale)"; kiaikido "credo tu possa andare sul sicuro con...";
-    Bibobomio 2025-03-31 "Carlo Fasola a Como, bravo e onestissimo" — https://forum.animaguzzista.com/viewtopic.php?t=60707;
-    also suggested from Milano 2024 (ledzep, t=60387); lat/lon are Como comune centroid
-    (approx)'
+  fact: 'Anima Guzzista thread 2025-03-27: LIRO "A Como c''è Fasola Carlo (ha la serie completa
+    per uso personale)"; kiaikido "credo tu possa andare sul sicuro con..."; Bibobomio 2025-03-31
+    "Carlo Fasola a Como, bravo e onestissimo" — https://forum.animaguzzista.com/viewtopic.php?t=60707;
+    also suggested from Milano 2024 (ledzep, t=60387); lat/lon are Como comune centroid (approx)'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Italy today (https://www.motoguzzi.com/it_IT/dealer-locator/).
+    An independent mechanic would not be on it, so this says nothing about whether he works.
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, posts of 2025-03-27 and 2025-03-31, read again today: 2 riders
+    recommend this mechanic in Como for a Guzzi. No address or telephone is given. https://forum.animaguzzista.com/viewtopic.php?t=60707'
 last_verified: 2026-08-22
 verified_by: italy-community-lane
-status: active
+status: unverified

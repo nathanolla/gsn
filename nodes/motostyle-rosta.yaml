@@ -1,0 +1,42 @@
+id: motostyle-rosta
+name: Motostyle
+city: Rosta
+state: ''
+country: IT
+lat: 45.084553
+lon: 7.470348
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- benelli
+- suzuki
+- kawasaki
+- kymco
+- mv-agusta
+- fantic
+- beta
+- swm
+functions:
+- sales
+- service
+- parts
+url: https://motostyle-rivoli.it/
+phone: 011 9584831
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site says it is an official Moto Guzzi dealer with a workshop for scheduled
+    services and warranty work, and that it supplies original parts (https://motostyle-rivoli.it/azienda/).
+    Address and mobile number match the maker's entry; the site also gives a landline (https://motostyle-rivoli.it/contatti/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Corso Moncenisio 48, 10090 Rosta (TO)

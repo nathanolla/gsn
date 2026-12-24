@@ -1,0 +1,25 @@
+id: tenda-moto-tainan
+name: Tenda Moto
+city: Tainan
+state: ''
+country: TW
+lat: 22.9576871
+lon: 120.2175847
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +886 6 290 3038
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Taiwan, for sales and service (code DEALER-TW-5).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: No. 153, Sec. 3, Datong Rd., Rende Dist., Tainan City 717006

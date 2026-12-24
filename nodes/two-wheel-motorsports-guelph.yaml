@@ -20,7 +20,24 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Two Wheel Motorsports'', 5624 Hwy 6 North, RR1, Guelph
     N1H 6J2; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Two Wheel Motorsports, 5624 Hwy 6 North, RR1,
+    Guelph N1H 6J2 (code CAN082, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s web address https://www.twowheelmotorsport.com/ does not resolve. The
+    .com registry shows that the registration expired on 2026-11-05 and is in the redemption
+    period: https://rdap.verisign.com/com/v1/domain/twowheelmotorsport.com'
+- date: 2026-12-24
+  method: website
+  fact: The .ca address https://www.twowheelmotorsport.ca/ still answers, but only forwards
+    to the lapsed .com address.
+- date: 2026-12-24
+  method: website
+  fact: 'The Wellington County business directory (undated page, not the shop''s own) shows
+    the same address and telephone and says that the shop sells and services Moto Guzzi: https://www.wellington.ca/business-development/business-directory/two-wheel-motorsport'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 5624 Hwy 6 North, RR1, Guelph N1H 6J2

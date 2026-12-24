@@ -1,0 +1,26 @@
+id: motoshop-dmx-hodonin
+name: Motoshop DMX
+city: Hodonín
+state: ''
+country: CZ
+lat: 48.8514543
+lon: 17.1097005
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +420 773 145 404
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Czechia, for sales and service, with Moto Guzzi (code
+    DEALER-CZ-42).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Velkomoravská 81, 695 01 Hodonín

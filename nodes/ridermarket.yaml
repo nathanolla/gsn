@@ -7,7 +7,7 @@ lat: 29.28558
 lon: -81.05555
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - triumph
@@ -30,7 +30,15 @@ observations:
   method: website
   fact: 'Listed site daytonabeachmotos.com 301-redirects to ridermarketdaytona.com (live).
     [source: https://www.daytonabeachmotos.com/]'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US list (fetched 2026-12-24) as RiderMarket Daytona, 430 South Yonge
+    Street, telephone (386) 257-2269, sales and service (US0498).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page names Moto Guzzi among its new makes, lists new Stelvio, V100 and
+    V7, and has a service department at the same address. https://ridermarketdaytona.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 430 South Yonge Street, Ormond Beach, FL 32174

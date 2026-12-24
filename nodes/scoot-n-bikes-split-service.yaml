@@ -1,0 +1,38 @@
+id: scoot-n-bikes-split-service
+name: Scoot N Bikes (service)
+city: Split
+state: ''
+country: HR
+lat: 43.509704
+lon: 16.455155
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- benelli
+- royal-enfield
+- sym
+- kymco
+- zontes
+functions:
+- service
+url: https://www.scootnbikes.com/
+phone: +385 21 295 930
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for service only (code DEALER-HR-51).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page calls itself an authorised sales and service centre. It places the
+    workshop at Dubrovačka 10, telephone 021 295 930, and names Moto Guzzi among the marques
+    it services: https://www.scootnbikes.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dubrovačka 10, 21000 Split

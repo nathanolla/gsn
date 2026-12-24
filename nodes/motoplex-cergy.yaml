@@ -12,6 +12,7 @@ brands:
 - moto-guzzi
 - piaggio
 - vespa
+- aprilia
 functions:
 - sales
 - service
@@ -20,14 +21,28 @@ phone: 01 30 32 55 55
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'motoplex.fr live; title « MOTOPLEX concessionnaire PIAGGIO VESPA et GILERA
-    à ST OUEN L''AUMONE (95) ». Address: 11 Rue D''épluches, 95310 Saint-Ouen-l''Aumône.
-    Moto Guzzi not on homepage but dealer is Guzzi-locator listed.'
+  fact: 'motoplex.fr live; title « MOTOPLEX concessionnaire PIAGGIO VESPA et GILERA à ST OUEN
+    L''AUMONE (95) ». Address: 11 Rue D''épluches, 95310 Saint-Ouen-l''Aumône. Moto Guzzi
+    not on homepage but dealer is Guzzi-locator listed.'
 - date: 2026-08-22
   method: official-locator
   fact: 'Official Moto Guzzi FR locator (API fr/G): MOTOPLEX CERGY 95, 11 Rue d''Epluches,
     95310 Saint-Ouen-l''Aumône, type=dealers,services, dealerCd FR7U60.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for FR (fetched 2026-12-24): MOTOPLEX CERGY 95, 11 Rue
+    d''Epluches, 95310 Saint-Ouen-l''Aumône, dealers and services, code FR7U60, same telephone
+    as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live with the same address and telephone and online workshop
+    booking. It presents itself as dealer for Piaggio, Vespa, Gilera and Aprilia and does
+    not name Moto Guzzi as a franchise: https://motoplex.fr/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its page of used motorcycles counts 5 Moto Guzzi, among them a 2026 V85 TT with 151
+    km: https://motoplex.fr/occasion'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 11 Rue D'épluches, 95310 Saint-Ouen-l'Aumône

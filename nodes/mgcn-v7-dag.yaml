@@ -1,0 +1,29 @@
+id: mgcn-v7-dag
+name: MGCN V7 Day
+city: Doetinchem
+state: ''
+country: NL
+lat: 51.965
+lon: 6.28889
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-05-22
+event_end: 2027-05-22
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): V7 Day
+    on Saturday 22 May 2027. The agenda gives no place yet.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the German Falcone Club gives the same date and the town Doetinchem
+    (https://falcone-club.de/event/v7-dag/). Coords city-level.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

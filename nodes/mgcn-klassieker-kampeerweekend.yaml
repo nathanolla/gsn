@@ -1,0 +1,30 @@
+id: mgcn-klassieker-kampeerweekend
+name: MGCN Classic Camping Weekend
+city: Wezuperbrug
+state: ''
+country: NL
+lat: 52.84075
+lon: 6.72039
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-08-13
+event_end: 2027-08-15
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): camping
+    weekend for classic Guzzis, 13 to 15 August 2027. The agenda gives no place yet.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the German Falcone Club gives the place Wezuperbrug, but only the
+    date 15 August (https://falcone-club.de/event/klassieker-kampeer-weekend/). Coords city-level.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

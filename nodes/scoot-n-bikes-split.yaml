@@ -1,0 +1,31 @@
+id: scoot-n-bikes-split
+name: Scoot N Bikes
+city: Split
+state: ''
+country: HR
+lat: 43.5055791
+lon: 16.4604772
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://www.scootnbikes.com/
+phone: +385 21 209 833
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for sales only (code DEALER-HR-50).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page names this address as its shop 1, telephone 021 209 833, which sells
+    Piaggio, Vespa, Aprilia and Moto Guzzi: https://www.scootnbikes.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Poljička cesta 26, 21000 Split

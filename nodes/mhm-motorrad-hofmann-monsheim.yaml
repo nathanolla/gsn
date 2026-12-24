@@ -1,0 +1,25 @@
+id: mhm-motorrad-hofmann-monsheim
+name: MHM Motorrad Hofmann Monsheim
+city: Monsheim
+state: ''
+country: DE
+lat: 49.6302475
+lon: 8.2019629
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 06243 9099606
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carl-Benz-Str. 8, 67590 Monsheim

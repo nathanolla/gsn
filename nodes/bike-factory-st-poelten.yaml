@@ -1,0 +1,40 @@
+id: bike-factory-st-poelten
+name: Bike Factory St. Pölten
+city: St. Pölten
+state: ''
+country: AT
+lat: 48.174802
+lon: 15.639789
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- bmw
+- ducati
+- fantic
+- honda
+- kawasaki
+- piaggio
+- sherco
+- vespa
+- horwin
+functions:
+- sales
+- service
+- parts
+url: https://www.bikefactory.at/
+phone: +43 2742 44230
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The dealer has a Moto Guzzi page (https://www.bikefactory.at/moto-guzzi) with the
+    current models and names St. Pölten as one of its 2 locations. The site also offers a
+    workshop and spare parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Mathilde-Beyerknecht-Straße 1, 3104 St. Pölten

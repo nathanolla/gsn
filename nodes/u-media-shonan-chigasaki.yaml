@@ -1,0 +1,35 @@
+id: u-media-shonan-chigasaki
+name: U-MEDIA Shonan
+city: Chigasaki
+state: ''
+country: JP
+lat: 35.3323603
+lon: 139.3756896
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://u-media.ne.jp/maker/?makercd=13
+phone: 0467-83-9000
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-54).
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page of the U-MEDIA group names the Shonan shop as 1 of its 2 Moto
+    Guzzi shops, with the same address and telephone as the maker. It shows a used V7 Stone
+    at Shonan; the new V7 motorcycles shown are at the Yokohama shop: https://u-media.ne.jp/maker/?makercd=13'
+- date: 2026-12-24
+  method: website
+  fact: The same page lists a Shonan repair workshop among the group's certified workshops,
+    and a table of service prices.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 255 Nakajima, Chigasaki, Kanagawa 253-0073

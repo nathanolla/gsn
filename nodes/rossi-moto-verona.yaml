@@ -1,0 +1,37 @@
+id: rossi-moto-verona
+name: Rossi Moto
+city: Verona
+state: ''
+country: IT
+lat: 45.396275
+lon: 10.992487
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+- italjet
+- sym
+functions:
+- sales
+- service
+url: https://rossimoto.it/
+phone: 045 855 0295
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://rossimoto.it/promozioni/concessionaria-ufficiale-moto-guzzi) says
+    it is an official Moto Guzzi dealer, with the current models, original spare parts and
+    the maker's diagnostic tools for servicing. It has its own workshop (https://rossimoto.it/officina-rossi-moto).
+    Address and telephone match the maker's entry (https://rossimoto.it/dove-siamo).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Forte Tomba 58/b, 37135 Verona (VR)

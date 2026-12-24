@@ -3,24 +3,44 @@ name: Rollerhaus König
 city: Berlin
 state: ''
 country: DE
-lat: 52.5174
-lon: 13.3951
+lat: 52.5151649
+lon: 13.4573385
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.rollerhaus-koenig.de/standorte/berlin/friedrichshain/
+phone: 030 214534245
 observations:
 - date: 2025-12-09
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''rollerhaus-könig'', Berlin-Friedrichshain
     (snapshot 2025-12-09, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251209110330/https://www.motoguzzi.com/de_DE/dealer-locator/berlin-friedrichshain/rollerhaus-k%C3%B6nig/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list of 2026-12-24 (code DEDAZC) for sales and service, with
+    Moto Guzzi, at Frankfurter Allee 14, Berlin-Friedrichshain.
+- date: 2026-12-24
+  method: website
+  fact: The branch page gives the same address, 030 214534245, and hours for sales and workshop
+    (https://www.rollerhaus-koenig.de/standorte/berlin/friedrichshain/). The shop's Moto Guzzi
+    page names this branch as a Moto Guzzi location (https://www.rollerhaus-koenig.de/neue-roller/moto-guzzi/).
+- date: 2026-12-24
+  method: website
+  fact: The shop runs an insolvency clearance sale (https://www.rollerhaus-koenig.de/aktionen/insolvenzabverkauf).
+    A law firm's article of 2026-12-04 reports that the court opened proceedings for 2 companies
+    of the König group. It says that open sites go on trading, but that some branches are
+    closed, mainly on the two-wheeler side, and it does not name them (https://www.mtrlegal.com/magazin/insolvenzverfahren-bei-autohaus-koenig-eroeffnet/).
+    The shop's own branch list still shows this branch with opening hours. Call before you
+    go.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Frankfurter Allee 14, 10247 Berlin

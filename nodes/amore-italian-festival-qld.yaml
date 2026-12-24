@@ -1,0 +1,28 @@
+id: amore-italian-festival-qld
+name: AMORE - Italian Motorcycle & Scooter Festival
+city: Eagleby
+state: ''
+country: AU
+lat: -27.68333
+lon: 153.21667
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- show
+url: https://motoguzziclubqld.org/event-calendar/
+event_start: 2027-08-29
+event_end: 2027-08-29
+address: Distillery Road Market, 124 Distillery Road, Eagleby QLD 4207
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Moto Guzzi Club of Queensland (https://motoguzziclubqld.org/event-calendar/,
+    public Google calendar): Sunday 29 August 2027, Distillery Road Market, 124 Distillery
+    Road, Eagleby. The Ducati Owners Club of Queensland organizes it for all Italian makes;
+    the opening hours are not set. Not a Moto Guzzi event only. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

@@ -1,0 +1,39 @@
+id: motocentrum-barth-pardubice
+name: Motocentrum BARTH
+city: Pardubice
+state: ''
+country: CZ
+lat: 50.046665
+lon: 15.80833
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- bmw
+- ducati
+- yamaha
+- cfmoto
+- goes
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motocentrum-barth.cz/
+phone: +420 464 645 198
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own service page (https://www.motocentrum-barth.cz/servis/) says authorised workshop
+    for Moto Guzzi, warranty and later service, with original parts. The contact page confirms
+    the address and shows Moto Guzzi sales hours.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hůrka 1798, 530 12 Pardubice

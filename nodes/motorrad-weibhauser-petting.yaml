@@ -1,0 +1,39 @@
+id: motorrad-weibhauser-petting
+name: Motorrad Weibhauser
+city: Petting
+state: ''
+country: DE
+lat: 47.892588
+lon: 12.840909
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- fantic
+- derbi
+- gilera
+- fb-mondial
+functions:
+- sales
+- service
+- parts
+url: https://www.motorrad-weibhauser.de/
+phone: +49 8686 9844189
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.motorrad-weibhauser.de/) lists Moto Guzzi among its marques
+    for new and used motorcycles, and names maintenance, repair, accident repair and parts.
+    The contact page confirms address and telephone. A notice says the shop is closed for
+    holidays from 2026-12-24 to 2027-01-08.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Wasserbrenner 21, 83367 Petting

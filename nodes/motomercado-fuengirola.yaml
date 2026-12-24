@@ -1,0 +1,29 @@
+id: motomercado-fuengirola
+name: Motomercado
+city: Fuengirola
+state: ''
+country: ES
+lat: 36.55077305
+lon: -4.617396
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 952 47 25 51
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'The web address on the maker''s list, https://www.motomercadomalaga.com/, could not
+    be reached: the name lookup for the domain failed (SERVFAIL). This is no sign of closing.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida Nuestro Padre Jesús Cautivo 46, 29640 Fuengirola

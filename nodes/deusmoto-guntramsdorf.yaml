@@ -1,0 +1,40 @@
+id: deusmoto-guntramsdorf
+name: Deusmoto
+city: Guntramsdorf
+state: ''
+country: AT
+lat: 48.054184
+lon: 16.307957
+layer: franchise
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- royal-enfield
+- qj-motor
+- kove
+- benelli
+- moto-morini
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- restoration
+url: https://www.deusmoto.at/
+phone: +43 670 356 6009
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The services page (https://www.deusmoto.at/Services?selected=Leistungen) names the
+    shop as Moto Guzzi sales and service partner, with repair of all makes and sale of older
+    motorcycles. The site also has a restoration section. The contact page gives Triesterstrasse
+    85.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Triesterstrasse 85, 2353 Guntramsdorf

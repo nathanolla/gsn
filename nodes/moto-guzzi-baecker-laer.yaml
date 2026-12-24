@@ -1,0 +1,44 @@
+id: moto-guzzi-baecker-laer
+name: Moto Guzzi Bäcker
+city: Laer
+state: ''
+country: DE
+lat: 52.053262
+lon: 7.35283
+layer: franchise
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+- parts
+- used-sales
+- restoration
+url: https://motoguzzi-baecker.de/
+phone: 02554 6475
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://motoguzzi-baecker.de/ is live: a Moto Guzzi dealer in Laer since 1993, also
+    for Aprilia, with new and used motorcycles, service, original parts, accessories, engine
+    overhaul and tuning. It confirms address and telephone.'
+- date: 2026-12-24
+  method: website
+  fact: https://motoguzzi-baecker.de/restaurationen/ offers part and full restoration of Moto
+    Guzzi motorcycles and names 1969 and 1999 as examples of model years. It shows V7 Special
+    750, V7 850 Eldorado, V7 Sport, 750 S, 750 S3, 850 T, 850 T3 California and Le Mans I
+    and II.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Am Bült 4, 48366 Laer
+eras:
+- loop-frame
+- tonti

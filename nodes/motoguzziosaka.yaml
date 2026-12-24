@@ -3,8 +3,8 @@ name: Moto Guzzi Osaka Chuoh
 city: Osaka
 state: ''
 country: JP
-lat: 34.6938
-lon: 135.5015
+lat: 34.7080943
+lon: 135.5695399
 layer: franchise
 capability:
 - full-service
@@ -21,11 +21,19 @@ phone: 06-6991-8195
 observations:
 - date: 2026-08-22
   method: website
-  fact: bikejapan.jp/italiana/moto_guzzi.html live; authorised Moto Guzzi retailer
-    in Osaka at 大阪市鶴見区横堤4-26-34 2F; phone 06-6991-8195; carries Moto Guzzi, Aprilia,
-    Vespa; offers new bike sales, clothing, parts, brochure requests, consultations;
-    verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: bikejapan.jp/italiana/moto_guzzi.html live; authorised Moto Guzzi retailer in Osaka
+    at 大阪市鶴見区横堤4-26-34 2F; phone 06-6991-8195; carries Moto Guzzi, Aprilia, Vespa; offers
+    new bike sales, clothing, parts, brochure requests, consultations; verified 2026-08-22
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list (fetched 2026-12-24) has this shop as DEALER-JP-87,
+    for sales and service, same address and telephone as the shop's page.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is up: a dedicated Moto Guzzi shop on the 2nd floor, with new motorcycles,
+    clothing, accessories and technical support. Same telephone; it shows a Moto Guzzi offer
+    that started in March 2026: https://www.bikejapan.jp/italiana/moto_guzzi.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 4-26-34 Yokozutsumi 2F, Tsurumi-ku, Osaka

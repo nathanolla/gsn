@@ -7,7 +7,7 @@ lat: 53.55014
 lon: -113.46871
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -20,7 +20,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Cycle Works Edmonton'', 5688 75TH Street, Edmonton T6E
     5X6; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Cycle Works Edmonton, 5688 75TH Street, Edmonton
+    T6E 5X6 (code CAN123, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page shows the same address and telephone and has a Moto Guzzi showroom
+    link: https://www.cycleworksedmonton.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own service department. The text there names KTM, Husqvarna, Indian
+    and Polaris, not Moto Guzzi: https://www.cycleworksedmonton.com/service-repair-atvs-utvs-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 5688 75TH Street, Edmonton T6E 5X6
+url: https://www.cycleworksedmonton.com/

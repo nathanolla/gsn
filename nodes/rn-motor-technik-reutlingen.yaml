@@ -12,21 +12,31 @@ brands:
 - moto-guzzi
 functions:
 - engine-rebuild
-- gearbox-revision
-- service
 url: https://www.rn-motor-technik.de/
-phone: ''
+phone: +49 7121 161825
 observations:
 - date: 2026-08-22
   method: website
-  fact: Site live (https://www.rn-motor-technik.de/); address Hundsschleestr. 31,
-    72766 Reutlingen as stated on the site; coordinates geocoded from that stated
-    address.
+  fact: Site live (https://www.rn-motor-technik.de/); address Hundsschleestr. 31, 72766 Reutlingen
+    as stated on the site; coordinates geocoded from that stated address.
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'guzzisti.de forum, 2023-11-21, thread ''Werkstattempfehlung Raum Stuttgart
-    - Motor/Getriebe Revision - Calli EV 97 1100'' (https://www.guzzisti.de/forum/topic/12261-werkstattempfehlung-raum-stuttgart-motorgetriebe-revision-calli-ev-97-1100/):
+  fact: 'guzzisti.de forum, 2023-11-21, thread ''Werkstattempfehlung Raum Stuttgart - Motor/Getriebe
+    Revision - Calli EV 97 1100'' (https://www.guzzisti.de/forum/topic/12261-werkstattempfehlung-raum-stuttgart-motorgetriebe-revision-calli-ev-97-1100/):
     ''Für Dein Problem dürfte René Nesselhauf in Reutlingen die Lösung sein: https://www.rn-motor-technik.de/Home'''
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: overhaul of combustion engines of all kinds (crankshafts,
+    cylinders, heads, valves), with pistons for old Ducati and Moto Guzzi named (https://www.rn-motor-technik.de/WIR-MACHEN).'
+- date: 2026-12-24
+  method: website
+  fact: Contact page gives Hundsschleestr. 31, 72766 Reutlingen, telephone +49 7121 161825,
+    and another page gives opening hours Monday to Friday (https://www.rn-motor-technik.de/Kontakt).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Hundsschleestr. 31, 72766 Reutlingen

@@ -1,0 +1,34 @@
+id: hp-motori-pula
+name: HP Motori
+city: Pula
+state: ''
+country: HR
+lat: 44.8614179
+lon: 13.8522947
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- honda
+functions:
+- sales
+- service
+url: https://www.hpmotori.com/
+phone: +385 52 383 505
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for sales and service (code DEALER-HR-11).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page says it is an authorised seller and service point for Honda, Piaggio,
+    Vespa, Aprilia and Moto Guzzi, in Pula since 2002; address and telephone agree with the
+    maker: https://www.hpmotori.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Marsovo polje 10, 52100 Pula

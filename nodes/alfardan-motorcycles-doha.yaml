@@ -3,8 +3,8 @@ name: Alfardan Motorcycles
 city: Doha
 state: ''
 country: QA
-lat: 25.2854
-lon: 51.531
+lat: 25.36817
+lon: 51.55138
 layer: franchise
 capability:
 - satellite
@@ -18,6 +18,8 @@ brands:
 - vespa
 - gasgas
 - husqvarna
+- piaggio
+- mv-agusta
 functions:
 - sales
 - aftersales
@@ -40,6 +42,19 @@ observations:
     the operating entity.
 
     '
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-12-24
+  method: website
+  fact: 'The brand page for Moto Guzzi answers, but its model list loads by script and was
+    not seen: https://www.alfardanmotorcycles.com/brands/motoguzzi-qatar/'
+- date: 2026-12-24
+  method: website
+  fact: 'The enquiry page (footer 2026) names Moto Guzzi among the brands, offers service
+    and parts requests, and gives telephone 44208666: https://www.alfardanmotorcycles.com/brands/motoguzzi-qatar/enquire'
+- date: 2026-12-24
+  method: website
+  fact: 'The parent company''s page names Moto Guzzi among the brands, with a showroom at
+    Medina Centrale, The Pearl-Qatar, and a service centre in the Industrial Area: https://www.alfardan.com.qa/motorcycles'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Medina Centrale, The Pearl-Qatar, Doha

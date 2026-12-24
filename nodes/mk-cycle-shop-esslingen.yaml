@@ -1,0 +1,30 @@
+id: mk-cycle-shop-esslingen
+name: MK Cycle Shop
+city: Esslingen am Neckar
+state: ''
+country: DE
+lat: 48.73223563
+lon: 9.32055849
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://mk-cycle-shop.de/de
+phone: +49 711 2739500
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The web address from the maker's list answers with a bot check (HTTP page of the Anubis
+    filter), so its content could not be read (https://mk-cycle-shop.de/de). This is not a
+    sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ulmer Straße 38/3, 73728 Esslingen am Neckar

@@ -11,8 +11,17 @@ functions:
 - knowledge
 - community
 - events
+- touring-support
 url: https://motoguzziclub.gr/
 observations:
+- date: 2026-08-22
+  method: community-endorsement
+  fact: club site live with 2026 content (27th '36 Hours' Endurance Tour of Greece, 25-26
+    April 2026; results posted 2026-05-15); HQ map link on site points to 37.975496, 23.705535,
+    accessed 2026-08-22, https://motoguzziclub.gr/
+- date: 2026-08-22
+  method: community-endorsement
+  fact: public club forum online (server date 22 August 2026), accessed 2026-08-22, https://forum.motoguzziclub.gr/
 - date: 2026-09-10
   method: website
   fact: motoguzziclub.gr (fetched live today, dated Πέμπτη 10 Σεπτεμβρίου 2026) — national
@@ -20,6 +29,24 @@ observations:
     area, and long-running events (results post for the 27th "36ωρο Οδοιπορικό" rally of 2026);
     companion Facebook page facebook.com/motoguzziclubgr (~2,599 likes); xo.gr directory lists
     it as an association (Σύλλογος) based in Athens. Knowledge layer — no coordinates required.
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is live and current: news of 2026-12-09 about the club''s elections
+    and new board, and the results of the 27th 36 Hours tour (2026-05-15): https://motoguzziclub.gr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the same address (Praviou 21 & Megalou Vasileiou, 3rd floor,
+    11855 Rouf, Athens), telephone and position as our entry: https://motoguzziclub.gr/contact/site-contacts/contact.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is live and current: news of 2026-12-09 about the club''s elections
+    and new board, and the results of the 27th 36 Hours tour (2026-05-15): https://motoguzziclub.gr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the same address (Praviou 21 & Megalou Vasileiou, 3rd floor,
+    11855 Rouf, Athens), telephone and position as our entry: https://motoguzziclub.gr/contact/site-contacts/contact.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+phone: +30 210 3413369
+address: Πραβίου 21 & Μεγάλου Βασιλείου (3ος όροφος), 11855 Ρουφ, Αθήνα

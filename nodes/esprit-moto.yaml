@@ -19,14 +19,22 @@ phone: 05 59 55 87 48
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'esprit-moto-guzzi.fr live; title « ESPRIT MOTO votre concessionnaire MOTO
-    GUZZI, APRILIA à ST PIERRE D''IRUBE (64) ». Address: 1 Rue Urgain, 64990 Saint-Pierre-d''Irube.'
+  fact: 'esprit-moto-guzzi.fr live; title « ESPRIT MOTO votre concessionnaire MOTO GUZZI,
+    APRILIA à ST PIERRE D''IRUBE (64) ». Address: 1 Rue Urgain, 64990 Saint-Pierre-d''Irube.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (motoguzzi.com/fr_FR/dealer-locator/, API
-    fr/G): ESPRIT MOTO, Rue Urgain 1, 64990 Saint-Pierre-d''Irube, type=dealers,services,
-    dealerCd FRMG0111.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (motoguzzi.com/fr_FR/dealer-locator/, API fr/G): ESPRIT
+    MOTO, Rue Urgain 1, 64990 Saint-Pierre-d''Irube, type=dealers,services, dealerCd FRMG0111.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for FR (fetched 2026-12-24): ESPRIT MOTO, Rue Urgain
+    1, 64990 Saint-Pierre-d''Irube, dealers and services, code FRMG0111, same telephone as
+    ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: Moto Guzzi and Aprilia dealer with workshop booking for
+    both brands, at 1 Rue Urgain, same telephone, open Tuesday to Saturday: https://esprit-moto-guzzi.fr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1 Rue Urgain, 64990 Saint-Pierre-d'Irube

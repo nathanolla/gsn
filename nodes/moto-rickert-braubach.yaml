@@ -1,0 +1,38 @@
+id: moto-rickert-braubach
+name: Moto Rickert GmbH
+city: Braubach
+state: ''
+country: DE
+lat: 50.2841244
+lon: 7.6312452
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kawasaki
+- piaggio
+- vespa
+- ape
+- aixam
+- horwin
+functions:
+- sales
+- service
+- rental
+url: https://www.moto-rickert.de/
+phone: 02627 960490
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.moto-rickert.de/marken-fahrzeuge/motorraeder/moto-guzzi/ says it is the
+    Moto Guzzi contract dealer for the Koblenz region, with new models for sale or rent, maintenance
+    and repair. The contact page gives the same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Im Rosenacker 13, 56338 Braubach

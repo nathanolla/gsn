@@ -1,5 +1,5 @@
 id: kaffeemaschine-hamburg
-name: Kaffeemaschine (Axel Budde)
+name: Kaffeemaschine Motorcycles GmbH
 city: Hamburg
 state: ''
 country: DE
@@ -16,19 +16,33 @@ functions:
 - restoration
 - service
 url: https://www.kaffee-maschine.net/
-phone: ''
+phone: +49 40 23554039
 observations:
 - date: 2026-08-22
   method: website
   fact: 'Site live: ''KAFFEEMASCHINE – ride unfiltered – Unique café racers'' (https://www.kaffee-maschine.net/).
-    Workshop address Rotenhäuser Straße 75a, 21107 Hamburg as stated on the site;
-    coordinates geocoded from that stated address.'
+    Workshop address Rotenhäuser Straße 75a, 21107 Hamburg as stated on the site; coordinates
+    geocoded from that stated address.'
 - date: 2026-08-22
   method: community-endorsement
   fact: 'guzzisti.de forum, 2022-11-15 (https://www.guzzisti.de/forum/topic/10186-besuch-bei-axel-budde/):
     ''Habe heute mit einem Freund mal Axel Budde in HH besucht. Was für eine Traumwerkstatt,was
-    für Traummaschinen und dazu richtig guter Cappuccino! Und sehr freundlich und
-    kompetent!'''
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+    für Traummaschinen und dazu richtig guter Cappuccino! Und sehr freundlich und kompetent!'''
+- date: 2026-12-24
+  method: website
+  fact: https://www.kaffee-maschine.net/ is live (2026). The company builds one-off motorcycles
+    from classic Moto Guzzis in its Hamburg workshop.
+- date: 2026-12-24
+  method: website
+  fact: https://www.kaffee-maschine.net/kontakt confirms Rotenhäuser Straße 75a, 21107 Hamburg.
+    Visits are by appointment only.
+- date: 2026-12-24
+  method: website
+  fact: https://www.kaffee-maschine.net/philosophie offers service for motorcycles that the
+    company built. The pages read do not offer repair of other bikes.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Rotenhäuser Straße 75a, 21107 Hamburg
+eras:
+- tonti

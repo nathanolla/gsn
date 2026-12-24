@@ -3,11 +3,11 @@ name: Xtreme Powersports & Marine
 city: Accident
 state: MD
 country: US
-lat: 39.6287
-lon: -79.3195
+lat: 39.6200374
+lon: -79.3252173
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -39,7 +39,17 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "Xtreme Powersports"; meta keywords include
     "aprilia, beta, moto guzzi, piaggio, vespa"; phone 800-967-7738 matches node. Still a
     powersports dealership in Accident, MD.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0352, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Xtreme Powersports-Marine, 418 South Main Street, Accident, MD 21520, sales and service,
+    qualified for Moto Guzzi, telephone (301) 387-2095.'
+- date: 2026-12-24
+  method: website
+  fact: The shop's service page names Moto Guzzi among the brands its workshop specializes
+    in, with factory-trained technicians, warranty work and tuning (https://www.xps-usa.com/we-repair-your-motorcycle-scooter-atv-utv-or-boat--service).
+    Address and (800) 967-7738 are unchanged.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 418 S. Main St, Accident, MD 21520

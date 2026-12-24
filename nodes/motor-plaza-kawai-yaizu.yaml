@@ -1,0 +1,49 @@
+id: motor-plaza-kawai-yaizu
+name: Motor Plaza Kawai (Moto Guzzi Shizuoka)
+city: Yaizu
+state: ''
+country: JP
+lat: 34.8368545
+lon: 138.3092953
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- can-am
+- fb-mondial
+- ajs
+- sky-team
+- brixton
+- royal-alloy
+- scorpa
+- kymco
+- cfmoto
+- honda
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://mtpkawai.com/
+phone: 054-639-5889
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-66).
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page says authorised dealer, under the name Moto Guzzi Shizuoka since
+    2025, with the V7 series as its main line, a V7 Sport for test rides, and lowering of
+    seat and suspension on request: https://mtpkawai.com/moto-guzzi-%E3%83%A2%E3%83%88%E3%83%BB%E3%82%B0%E3%83%83%E3%83%84%E3%82%A3/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop page describes a certified workshop with qualified mechanics, and original
+    and other parts; same address and telephone as the maker: https://mtpkawai.com/shop-information/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 30-1 Dobara, Yaizu, Shizuoka 425-0055
+eras:
+- small-block

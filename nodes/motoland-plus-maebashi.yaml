@@ -1,0 +1,34 @@
+id: motoland-plus-maebashi
+name: Motoland Plus
+city: Maebashi
+state: ''
+country: JP
+lat: 36.3856962
+lon: 139.0781435
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+functions:
+- sales
+- service
+url: https://motoland.jp/
+phone: 027-243-7272
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-14).
+- date: 2026-12-24
+  method: website
+  fact: 'The page title says dealer for Vespa and Moto Guzzi; a Moto Guzzi campaign of November
+    2026 and a notice of 19 December 2026: https://motoland.jp/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop page gives the same address and telephone as the maker, and says that the
+    shop does repairs and the periodic vehicle inspection: https://motoland.jp/%e5%ba%97%e8%88%97%e3%83%bb%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2-2-19 Mikawa-cho, Maebashi, Gunma 371-0015

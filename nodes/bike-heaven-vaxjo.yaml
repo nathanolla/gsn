@@ -1,0 +1,35 @@
+id: bike-heaven-vaxjo
+name: Bike Heaven of Sweden AB
+city: Växjö
+state: ''
+country: SE
+lat: 56.88815
+lon: 14.77609
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- ktm
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://bikeheaven.com/
+phone: +46 470 121 46
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Sweden, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://bikeheaven.com/verkstad/ : the shop says it is an authorised dealer and service
+    centre for KTM, Piaggio, Vespa, Aprilia and Moto Guzzi, with its own workshop at Slöjdgatan
+    2. It also has a web shop for parts.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Slöjdgatan 2, 352 46 Växjö

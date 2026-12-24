@@ -1,0 +1,31 @@
+id: meras-motos-sevrey
+name: Meras Motos
+city: Sevrey
+state: ''
+country: FR
+lat: 46.73666
+lon: 4.83913
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://piaggio-chalon.fr/
+phone: 03 85 44 33 36
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://piaggio-chalon.fr/) calls the shop an Aprilia and Moto Guzzi dealer
+    in Sevrey and links to workshop booking for Moto Guzzi. Telephone matches the maker's
+    entry. The contact page gives Allée des Érables, Pôle Moto Sevrey, 71100 Chalon-sur-Saône.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Allée des Érables, Pôle Moto Sevrey, 71100 Sevrey

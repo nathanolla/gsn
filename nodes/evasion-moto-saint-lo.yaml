@@ -1,0 +1,33 @@
+id: evasion-moto-saint-lo
+name: Evasion Moto 50
+city: Saint-Lô
+state: ''
+country: FR
+lat: 49.1
+lon: -1.076573
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://piaggio-evasion.fr/
+phone: 02 33 57 06 74
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7T98).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site is live and names Moto Guzzi with Piaggio, Vespa and Aprilia.
+    Its contact page gives the same telephone and address. It offers workshop appointments.
+    https://piaggio-evasion.fr/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 864 Rue Jules Vallès, ZA La Chevalerie, 50000 Saint-Lô

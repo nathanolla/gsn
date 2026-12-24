@@ -1,0 +1,36 @@
+id: dos-ruedas-sevilla
+name: Dos Ruedas
+city: Sevilla
+state: ''
+country: ES
+lat: 37.40613
+lon: -5.95615
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://2ruedas.es/
+phone: +34 955 11 12 62
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales at Calle Aviación 23; a second entry
+    (ES8H40S1) has the service at number 3 of the same street.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://2ruedas.es/) says it is official dealer and official service for
+    Moto Guzzi, Aprilia, Piaggio and Vespa in Sevilla, with its own workshops and original
+    parts. Its shop list (https://2ruedas.es/tiendas) gives Calle Aviación 23, shop telephone
+    955 11 12 62 and workshop telephone 954 36 10 09.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Aviación 23, 41007 Sevilla

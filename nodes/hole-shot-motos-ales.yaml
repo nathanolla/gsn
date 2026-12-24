@@ -1,0 +1,33 @@
+id: hole-shot-motos-ales
+name: Hole Shot Motos 30
+city: Alès
+state: ''
+country: FR
+lat: 44.146179
+lon: 4.101966
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://holeshotmotos.com/
+phone: 04 66 55 69 63
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://holeshotmotos.com/) calls it a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi, with a Moto Guzzi range page and workshop booking. Address and telephone
+    match the maker's entry (https://holeshotmotos.com/contact).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 56 rue André Boulle, 30100 Alès

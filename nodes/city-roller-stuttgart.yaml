@@ -1,0 +1,41 @@
+id: city-roller-stuttgart
+name: City Roller
+city: Stuttgart
+state: ''
+country: DE
+lat: 48.7142321
+lon: 9.1654297
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- peugeot
+- kymco
+- sym
+- benelli
+- brixton
+- rieju
+- keeway
+- hyosung
+functions:
+- sales
+- service
+url: https://cityroller.de/
+phone: +49 711 3275620
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page calls the shop a certified dealer for Vespa, Moto Guzzi, Aprilia, Piaggio
+    and others, and confirms address and telephone (https://cityroller.de/). The service page
+    describes an own workshop with trained mechanics (https://cityroller.de/service-bei-city-roller/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Schelmenwasenstraße 7, 70567 Stuttgart

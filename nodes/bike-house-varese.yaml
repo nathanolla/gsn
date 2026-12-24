@@ -1,0 +1,37 @@
+id: bike-house-varese
+name: Bike House Varese
+city: Varese
+state: ''
+country: IT
+lat: 45.8227
+lon: 8.83661
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- mv-agusta
+- voge
+functions:
+- sales
+- service
+url: https://bikehousegroup.com/
+phone: 0332 1815700
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site says that Bike House has been a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi since 2026 (https://bikehousegroup.com/chi-siamo/). Its workshop page has
+    the Varese site as the one for the Piaggio group marques, with scheduled services and
+    repairs (https://bikehousegroup.com/officina/). Address and telephone match the maker's
+    entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale Belforte 2, 21100 Varese (VA)

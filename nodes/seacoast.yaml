@@ -8,6 +8,7 @@ lon: -71.299
 layer: franchise
 capability:
 - full-service
+- performance
 brands:
 - moto-guzzi
 - aprilia
@@ -31,7 +32,15 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Seacoast Sport Cycle" (Derry,
     NH); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list fetched today as "Seacoast Sport Cycle" (Derry, NH),
+    code US0165, type dealers and services.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; has a Moto Guzzi motorcycle section. The service page cites regular Moto
+    Guzzi training and an in-house Dynojet dynamometer; address and telephone match: https://seacoastsport.com/pages/service-department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 129 Rockingham Rd, Derry, NH 03038

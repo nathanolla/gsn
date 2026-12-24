@@ -7,9 +7,12 @@ lat: 41.992833
 lon: 14.998682
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/termoli/easy-rider-di-nicola-colella-s-a-s/
@@ -17,10 +20,15 @@ phone: 0875 / 551364
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "EASY RIDER
-    DI NICOLA COLELLA S.A.S."; address: Via Corsica 64H, 86039 Termoli (CB); type=services;
-    dealerCd=ITB465; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "EASY RIDER DI NICOLA
+    COLELLA S.A.S."; address: Via Corsica 64H, 86039 Termoli (CB); type=services; dealerCd=ITB465;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: EASY RIDER DI NICOLA COLELLA
+    S.A.S., code ITB465, Via Corsica 64H, 86039 Termoli (CB), telephone 0875 / 551364, listed
+    for service only (https://www.motoguzzi.com/ dealer locator).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Corsica 64H, 86039 Termoli

@@ -3,13 +3,17 @@ name: Millepercento
 city: Alzate Brianza
 state: ''
 country: IT
-lat: 45.7626
-lon: 9.2034
+lat: 45.761156
+lon: 9.206578
 layer: franchise
 capability:
 - full-service
+- performance
 brands:
 - moto-guzzi
+- aprilia
+- indian
+- benda
 functions:
 - sales
 - service
@@ -18,17 +22,30 @@ phone: +39-031-5621234
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'millepercento.com live 2026-08-22: ''MILLEPERCENTO concessionaria ufficiale
-    Moto Guzzi ad Alzate Brianza'', Strada Statale Briantea 342 N.104, Alzate Brianza
-    (CO), tel +39 031 5621234'
+  fact: 'millepercento.com live 2026-08-22: ''MILLEPERCENTO concessionaria ufficiale Moto
+    Guzzi ad Alzate Brianza'', Strada Statale Briantea 342 N.104, Alzate Brianza (CO), tel
+    +39 031 5621234'
 - date: 2026-08-22
   method: community-endorsement
   fact: 'Anima Guzzista thread 2025-03-27: kiaikido ''puoi andare sul sicuro con Millepercento
-    ad Alzate Brianza... nella loro officina ho visto spesso moto anche molto datate,
-    smontate e rimontate come dei Lego''; LIRO ''A Alzate Brianza c''è la Millepercento'';
-    Bibobomio 2025-03-31 ''Millepercento ad Alzate B. bravi e corretti'' — https://forum.animaguzzista.com/viewtopic.php?t=60707;
+    ad Alzate Brianza... nella loro officina ho visto spesso moto anche molto datate, smontate
+    e rimontate come dei Lego''; LIRO ''A Alzate Brianza c''è la Millepercento''; Bibobomio
+    2025-03-31 ''Millepercento ad Alzate B. bravi e corretti'' — https://forum.animaguzzista.com/viewtopic.php?t=60707;
     earlier: Falcone PS 2017 ''dei signori meccanici'' (t=56878)'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has MILLEPERCENTO S.R.L. (IT003451) with sales and service,
+    same address and telephone: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page says official Moto Guzzi dealer, now also for Indian and Benda; address
+    and telephone are the same as ours: https://millepercento.com/it'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page describes over 300 square metres, 5 technicians, service and warranty
+    work on Moto Guzzi and Aprilia, a brake dyno with engine mapping, and parts made in house:
+    https://millepercento.com/it/officina/officina'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Strada Statale Briantea 342 N° 104, Alzate Brianza, 22040 - Como

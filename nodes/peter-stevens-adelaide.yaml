@@ -1,0 +1,34 @@
+id: peter-stevens-adelaide
+name: Peter Stevens Motorcycles Adelaide
+city: Adelaide
+state: SA
+country: AU
+lat: -34.9280836
+lon: 138.5907046
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +61 8 2121 1494
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-12).
+- date: 2026-12-24
+  method: website
+  fact: https://www.peterstevens.com.au/ answers with 403. The shop's own page could not be
+    read, so this says nothing for or against the shop.
+- date: 2026-12-24
+  method: website
+  fact: The trade news site MCNews reports on 2026-09-30 that Motorcycle Holdings completed
+    its purchase of the Adelaide store in August 2025, after the former group entered administration
+    (https://www.mcnews.com.au/peter-stevens-frankston-teammoto-motorcycle-holdings/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 221 Franklin Street, Adelaide SA 5000

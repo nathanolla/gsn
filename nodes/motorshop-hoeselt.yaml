@@ -1,0 +1,34 @@
+id: motorshop-hoeselt
+name: Motorshop Hoeselt
+city: Hoeselt
+state: ''
+country: BE
+lat: 50.854097
+lon: 5.495617
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motorshophoeselt.be/
+phone: 089 51 11 63
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://www.motorshophoeselt.be/) is live, has a Moto Guzzi section,
+    and offers Moto Guzzi for sale and for test rides. It takes questions about parts and
+    accessories. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bilzersteenweg 36B, 3730 Hoeselt

@@ -1,0 +1,35 @@
+id: gall-superbikes-buetzberg
+name: Gall Superbikes AG
+city: Bützberg
+state: ''
+country: CH
+lat: 47.2121576
+lon: 7.7398128
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- suzuki
+- fantic
+- kymco
+functions:
+- service
+url: https://www.rgs-team.ch/
+phone: +41 62 958 50 20
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Workshop page names Moto Guzzi among the marques it looks after and describes a workshop
+    with 5 work places (https://www.rgs-team.ch/service/werkstatt/).
+- date: 2026-12-24
+  method: website
+  fact: Contact page gives the same address and telephone as the maker's entry (https://www.rgs-team.ch/ueber-uns/kontakt/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bernstrasse 68, 4922 Bützberg

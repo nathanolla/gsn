@@ -1,0 +1,42 @@
+id: el-motorista-jerez
+name: El Motorista Jerez
+city: Jerez de la Frontera
+state: ''
+country: ES
+lat: 36.69726
+lon: -6.1142
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- derbi
+- honda
+- kymco
+- suzuki
+- ktm
+- husqvarna
+- gasgas
+- can-am
+- rieju
+- askoll
+functions:
+- sales
+url: https://www.elmotorista.es/tiendas/
+phone: +34 956 141 873
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The chain's brand page (https://www.elmotorista.es/informacion/marcas/) names Moto
+    Guzzi among the marques it is an official dealer for. Its shop page (https://www.elmotorista.es/tiendas/)
+    lists the Jerez shop at the maker's address and a workshop in Calle Amianto, Jerez.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Av. de Europa 13, 11405 Jerez de la Frontera

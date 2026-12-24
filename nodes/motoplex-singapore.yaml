@@ -3,8 +3,8 @@ name: Motoplex Singapore
 city: Singapore
 state: Singapore
 country: SG
-lat: 1.273
-lon: 103.841
+lat: 1.275087
+lon: 103.8042693
 layer: franchise
 capability:
 - full-service
@@ -17,16 +17,25 @@ functions:
 - sales
 - service
 url: https://www.motoguzzi.com/sg_en/dealer-locator/singapore-/motoplex-singapore/
-phone: ''
+phone: +65 9698 8814
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'DuckDuckGo search confirms motoguzzi.com/sg_EN/dealer-locator/singapore-/motoplex-singapore/
     as an official Moto Guzzi dealer listing. Address: 47 Malan Road, Singapore (confirmed
-    via autoyas.com and findglocal.com listings). Moto Guzzi Singapore Facebook page
-    (502,292+ likes) also references this location. SGBikeMart lists new Moto Guzzi
-    motorcycles for sale from authorised dealers. Coordinates approximate, derived
-    from 47 Malan Road (one-north / Buona Vista area).'
-last_verified: 2026-08-22
-verified_by: claude-locator-xref
+    via autoyas.com and findglocal.com listings). Moto Guzzi Singapore Facebook page (502,292+
+    likes) also references this location. SGBikeMart lists new Moto Guzzi motorcycles for
+    sale from authorised dealers. Coordinates approximate, derived from 47 Malan Road (one-north
+    / Buona Vista area).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Singapore today (code DEALER-SG-5): Motoplex Singapore,
+    47 Malan Road, 109444, sales and service, +65 9698 8814, https://www.motoguzzi.com/sg_en/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer page on the maker''s site refused our reader (HTTP 403), so it could not
+    be read: https://www.motoguzzi.com/sg_en/dealer-locator/singapore-/motoplex-singapore/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 47 Malan Road, Singapore 109444

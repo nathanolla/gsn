@@ -7,7 +7,7 @@ lat: 33.9511
 lon: -84.5291
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - vespa
@@ -15,8 +15,9 @@ brands:
 - genuine
 - royal-enfield
 functions:
-- service booking
-- parts ordering (Piaggio portal)
+- sales
+- service
+- parts
 url: https://www.vespamarietta.com/
 phone: (770) 420-8787
 observations:
@@ -30,7 +31,20 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Moto Guzzi Marietta" (Marietta,
     GA); type=dealers; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US list (fetched 2026-12-24) twice at 793 Roswell St NE, telephone
+    (770) 420-8787: Moto Guzzi Marietta for sales (US0199MG) and Vespa Marietta for service
+    (US0199).'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page names Moto Guzzi among its brands, has a Guzzi model list, and shows
+    the same address and telephone. https://www.vespamarietta.com/
+- date: 2026-12-24
+  method: website
+  fact: The service page offers maintenance, diagnosis, engine and transmission work for motorcycles
+    and scooters. https://www.vespamarietta.com/Service/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 793 Roswell Street NE, Marietta, GA 30060

@@ -21,16 +21,25 @@ phone: 01 82 03 00 90
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'neubauer-piaggiogroup.fr live; title « votre concessionnaire PIAGGIO, VESPA,
-    APRILIA, MOTO GUZZI à CHAMBOURCY (78) et Saint-Denis (93) ». Address: 29 Route
-    De Mantes, 78240 Chambourcy. Sister site at 233 Boulevard Anatole France, 93200
-    Saint-Denis.'
+  fact: 'neubauer-piaggiogroup.fr live; title « votre concessionnaire PIAGGIO, VESPA, APRILIA,
+    MOTO GUZZI à CHAMBOURCY (78) et Saint-Denis (93) ». Address: 29 Route De Mantes, 78240
+    Chambourcy. Sister site at 233 Boulevard Anatole France, 93200 Saint-Denis.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): NEUBAUER MOTO PASSION, Route de
-    Mantes 29, 78240 Chambourcy, type=dealers,services, dealerCd FR7W80S1; separate
-    Saint-Denis (93) branch FR7W80.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): NEUBAUER MOTO PASSION, Route de Mantes
+    29, 78240 Chambourcy, type=dealers,services, dealerCd FR7W80S1; separate Saint-Denis (93)
+    branch FR7W80.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's list as FR7W80S1, sales and service, Route de Mantes 29, 78240 Chambourcy,
+    with the same telephone as ours (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fr/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site is live and names Piaggio, Vespa, Aprilia and Moto Guzzi for Chambourcy,
+    with workshop booking and after-sales hours. Address and telephone are the same as ours:
+    https://www.neubauer-piaggiogroup.fr/contact'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 29 Route De Mantes, 78240 Chambourcy

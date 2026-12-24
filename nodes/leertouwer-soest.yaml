@@ -10,21 +10,40 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
+- parts
 url: https://www.leertouwer.com
 phone: 035-6012106
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "FA. LEERTOUWER"
-    (Soest), type dealers/services, dealer code NL3350, address Zuidergracht 1, 3763
-    LS Soest. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/soest/fa-leertouwer-1/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
+  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "FA. LEERTOUWER" (Soest),
+    type dealers/services, dealer code NL3350, address Zuidergracht 1, 3763 LS Soest. Source:
+    https://www.motoguzzi.com/nl_NL/dealer-locator/soest/fa-leertouwer-1/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (NL, fetched 2026-12-24) as dealer code NL3350, dealer
+    and service: Zuidergracht 1, 3763 LS Soest, 035-6012106. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself an official Moto Guzzi dealer, with maintenance, warranty work
+    and original parts; it offers the V7, V85, V100 and Stelvio: https://www.leertouwer.com/nl/motoren-motorscooters/moto-guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'Holiday notice: closed 23 to 27 December and 30 December to 3 January; open again
+    on 4 January 2027: https://www.leertouwer.com/nl/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Zuidergracht 1, 3763 LS Soest
+eras:
+- small-block
+- v85
+- v100-pads

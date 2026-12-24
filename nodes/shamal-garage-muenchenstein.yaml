@@ -1,0 +1,34 @@
+id: shamal-garage-muenchenstein
+name: Shamal-Garage Gerhard Götte
+city: Münchenstein
+state: ''
+country: CH
+lat: 47.5252225
+lon: 7.6047626
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- mv-agusta
+- aprilia
+functions:
+- sales
+- service
+url: https://www.shamalgarage.ch/
+phone: +41 61 413 85 40
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live: official representative for Aprilia, Moto Guzzi and MV Agusta; Moto Guzzi
+    since 2016; gives the same address as the maker''s entry (https://www.shamalgarage.ch/).'
+- date: 2026-12-24
+  method: website
+  fact: Service page offers small and large services, tyres and general repairs (https://www.shamalgarage.ch/service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Reinacherstrasse 45, 4142 Münchenstein

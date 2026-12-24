@@ -21,6 +21,11 @@ observations:
   fact: Jim Barron's appointment-only BMW/Moto Guzzi specialist at 1250 N Rose Farm Rd; long
     described as Chicagoland's only exclusive Moto Guzzi shop. No own website found — listing
     data from directories, currency unconfirmed.
+- date: 2026-12-24
+  method: website
+  fact: No web page of this shop is known to us, so no page could be opened. It is not on
+    the maker's US dealer list today, which is normal for an independent shop. Nothing was
+    confirmed or disproved.
 last_verified: 2026-07-26
 verified_by: claude-mimo
 status: unverified

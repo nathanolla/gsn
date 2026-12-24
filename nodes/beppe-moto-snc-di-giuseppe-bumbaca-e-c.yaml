@@ -1,5 +1,5 @@
 id: beppe-moto-snc-di-giuseppe-bumbaca-e-c
-name: BEPPE MOTO SNC DI GIUSEPPE BUMBACA E C.
+name: Beppe Moto
 city: Moncalieri
 state: ''
 country: IT
@@ -8,20 +8,53 @@ lon: 7.6575397
 layer: independent
 capability:
 - full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
 functions:
+- sales
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/moncalieri/beppe-moto-snc-di-giuseppe-bumbaca-e-c/
+- parts
+url: https://beppemoto.it/
 phone: 011-6061253
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "BEPPE MOTO
-    SNC DI GIUSEPPE BUMBACA E C."; address: Via Sestriere 3, 10024 Moncalieri (TO);
-    type=services; dealerCd=IT284A; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "BEPPE MOTO SNC DI GIUSEPPE
+    BUMBACA E C."; address: Via Sestriere 3, 10024 Moncalieri (TO); type=services; dealerCd=IT284A;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-08-22
+  method: website
+  fact: 'beppemoto.it live 2026-08-22: ''Beppemoto Concessionaria Aprilia e Moto Guzzi'',
+    Via Sestriere 3/Bis, 10024 Moncalieri (TO), info@beppemoto.it; holiday-closure notice
+    with reopening 2026-09-01 proves trading'
+- date: 2026-08-22
+  method: community-endorsement
+  fact: 'Anima Guzzista thread 2021-11-04: Blueyes ''Hai provato da Beppe Moto a Moncalieri?
+    Sono i più storici a Torino''; marco58 (Rivoli dealer couldn''t fix his Stelvio) ''Nessun
+    problema a Moncalieri dove... hanno anche risolto il problema alla stelvio''; Blueyes
+    ''vendendo solo Guzzi e Aprilia da decenni sono molto più competenti'' — https://forum.animaguzzista.com/viewtopic.php?t=59691'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: BEPPE MOTO SNC, code IT284A,
+    Via Sestriere 3, 10024 Moncalieri, type services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site gives Via Sestriere 3, Moncalieri, and telephone 011 606 12
+    53: https://beppemoto.it/contatti/'
+- date: 2026-12-24
+  method: website
+  fact: 'The site calls the shop a dealer for Aprilia and Moto Guzzi, shows the 2026 V7, and
+    names sales, workshop, parts, scheduled services and restoration of motorcycles: https://beppemoto.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own contact page gives Via Sestriere 3, Moncalieri, and telephone 011
+    606 12 53, the same as our other entry and the maker''s entry IT284A: https://beppemoto.it/contatti/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Sestriere 3, 10024 Moncalieri (TO)
+eras:
+- small-block
+- carc

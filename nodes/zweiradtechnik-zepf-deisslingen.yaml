@@ -1,0 +1,37 @@
+id: zweiradtechnik-zepf-deisslingen
+name: Zweiradtechnik Zepf
+city: Deißlingen
+state: ''
+country: DE
+lat: 48.112404
+lon: 8.615442
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kawasaki
+- suzuki
+- triumph
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://zweiradtechnik-zepf.de/
+phone: +49 7420 9200860
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Germany in 2 entries at the same address and telephone:
+    1 for sales, 1 for service.'
+- date: 2026-12-24
+  method: website
+  fact: The location page (https://zweiradtechnik-zepf.de/pages/standort-rottweil) names Moto
+    Guzzi among the contract marques and a contract workshop for repairs and inspections.
+    Address and telephone match the maker's list. The page also uses the name Limbächer Rottweil.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bahnhofstraße 93, 78652 Deißlingen

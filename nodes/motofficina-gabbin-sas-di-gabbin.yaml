@@ -7,7 +7,7 @@ lat: 45.6652091
 lon: 12.2587397
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,11 +17,19 @@ phone: 0422 540873
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTOFFICINA
-    GABBIN S.A.S. di Gabbin"; address: VIALE IV NOVEMBRE 32/A, 31100 TREVISO (TV);
-    type=services; dealerCd=IT015556; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTOFFICINA GABBIN
+    S.A.S. di Gabbin"; address: VIALE IV NOVEMBRE 32/A, 31100 TREVISO (TV); type=services;
+    dealerCd=IT015556; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: MOTOFFICINA GABBIN S.A.S.
+    di Gabbin, code IT015556, VIALE IV NOVEMBRE 32/A, 31100 TREVISO (TV), telephone 0422 540873,
+    listed for service only (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s page for this shop answered HTTP 403 (bot wall) on 1 try; that says
+    nothing about the shop: https://www.motoguzzi.com/it_it/store-locator/treviso/motofficina-gabbin-s-a-s-di-gabbin/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Viale IV Novembre 32/A, 31100 Treviso (TV)

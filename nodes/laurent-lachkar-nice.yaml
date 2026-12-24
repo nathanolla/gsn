@@ -1,0 +1,42 @@
+id: laurent-lachkar-nice
+name: Laurent Lachkar Nice
+city: Nice
+state: ''
+country: FR
+lat: 43.708243
+lon: 7.268047
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://lachkar.com/concessions/motos-scooters-nice/
+phone: 04 93 53 01 01
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7H89).
+- date: 2026-12-24
+  method: website
+  fact: https://lachkar.com/concessions/motos-scooters-nice/ lists Moto Guzzi, Aprilia, Piaggio
+    and Vespa at 14 avenue Raymond Comboul, and mentions parts and accessories. The same page
+    puts the used-vehicle and after-sales centre at 4 rue Marceau, 06000 Nice.
+- date: 2026-12-24
+  method: website
+  fact: The web address on the maker's list, https://piaggionice.fr/, fails with a certificate
+    that does not match its name. We link the shop's page on the group's own site instead.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://lachkar.com/concessions/motos-scooters-nice/) places service,
+    parts and accessories at 4 rue Marceau, 06000 Nice, not at the showroom.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 14 avenue Raymond Comboul, 06000 Nice

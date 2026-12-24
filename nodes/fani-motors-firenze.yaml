@@ -1,0 +1,32 @@
+id: fani-motors-firenze
+name: Fani Motors
+city: Firenze
+state: ''
+country: IT
+lat: 43.7705487
+lon: 11.2040534
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.fanimotors.it/
+phone: 055 715661
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.fanimotors.it/moto/tutte-tipologie/moto-guzzi/ shows new and used Moto
+    Guzzi in stock. The home page describes its own workshop with original parts, and https://www.fanimotors.it/sedi/
+    lists the Via Empoli 31/C shop with this telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Empoli 31/C, 50142 Firenze (FI)

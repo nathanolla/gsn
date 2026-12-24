@@ -1,0 +1,34 @@
+id: sp-motorcycles-exeter
+name: SP Motorcycles
+city: Exeter
+state: ''
+country: GB
+lat: 50.7036306
+lon: -3.5295907
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- ktm
+functions:
+- sales
+- service
+- parts
+url: https://www.spmotorcycles.co.uk/
+phone: 01392 479400
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi page (https://www.spmotorcycles.co.uk/moto-guzzi/) says the shop is
+    the official Guzzi dealer for the South West and has sold and serviced the marque for
+    over 18 years. The shop also sells Guzzi accessories.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Unit 6, Alphinbrook Court, Exeter, Devon, EX2 8QR

@@ -10,6 +10,12 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- suzuki
+- kawasaki
+- ktm
+- husqvarna
+- cfmoto
 functions:
 - sales
 - service
@@ -18,13 +24,24 @@ phone: 0228-564000
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "NIWA MOTOREN
-    B.V." (Zwaagdijk), type dealers/services, dealer code NL8151, address Tulpenmarkt
-    1, 1681 PK Zwaagdijk. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/zwaagdijk/niwa-motoren-b-v/
+  fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "NIWA MOTOREN B.V."
+    (Zwaagdijk), type dealers/services, dealer code NL8151, address Tulpenmarkt 1, 1681 PK
+    Zwaagdijk. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/zwaagdijk/niwa-motoren-b-v/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (NL, fetched 2026-12-24) as dealer code NL8151, dealer
+    and service: Tulpenmarkt 1, 1681 PK Zwaagdijk, 0228-564000. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page shows Tulpenmarkt 1, Zwaagdijk and 0228 564000, and names Moto Guzzi
+    among the makes of which it is official dealer: https://www.niwa.nl/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page names Moto Guzzi as one of the house makes that it maintains: https://www.niwa.nl/onze-werkplaats/onderhoud-inplannen/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Tulpenmarkt 1, 1681 PK Zwaagdijk

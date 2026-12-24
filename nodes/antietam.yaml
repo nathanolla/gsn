@@ -47,6 +47,15 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: site unreachable after 2 attempts (connection reset by peer
     on both); domain remains down since at least 2026-08-18; status set to unverified'
+- date: 2026-12-24
+  method: website
+  fact: 'Own site could not be opened (2 tries). Public DNS says the domain''s 2 name servers
+    do not answer: https://dns.google/resolve?name=antietamclassiccycle.com&type=NS . The
+    domain is still registered, until 2027-05-14: https://rdap.verisign.com/com/v1/domain/antietamclassiccycle.com'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US list fetched today. The shop is an independent, so this says
+    nothing about closing.
 last_verified: 2026-07-26
 verified_by: claude-mimo
 status: unverified

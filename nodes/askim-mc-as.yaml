@@ -2,8 +2,8 @@ id: askim-mc-as
 name: Askim MC AS
 city: Askim
 country: 'NO'
-lat: 59.58611
-lon: 11.17
+lat: 59.57564547
+lon: 11.192221
 layer: franchise
 capability:
 - full-service
@@ -11,12 +11,13 @@ brands:
 - Moto Guzzi
 - Aprilia
 - Vespa
+- Piaggio
+- Voge
+- Beta
+- Sherco
 - BMW
 - Harley-Davidson
 - Energica
-- Beta
-- Sherco
-- Piaggio
 functions:
 - sales
 - service
@@ -46,6 +47,20 @@ observations:
   method: website
   fact: 'City-level coordinates for Askim taken from Wikipedia (https://en.wikipedia.org/wiki/Askim:
     59°35′10″N, 11°10′12″E).'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (NO, fetched 2026-12-24) as dealer code NO1300, dealer
+    and service: Vangsveien 10 E, Askim, +47 69 88 48 28. Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/no/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'News of 1 July 2026: the shop signed a new agreement with Piaggio Group and stays
+    authorised dealer of Moto Guzzi, Aprilia, Vespa and Piaggio. Address Vangsveien 10 E,
+    1814 Askim, telephone 69 88 48 28: https://www.askimmc.no/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it has specialised in repair of Italian motorcycles since 1995
+    and has an authorised workshop: https://www.askimmc.no/om-oss'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Vangsveien 10 E, 1814 Askim

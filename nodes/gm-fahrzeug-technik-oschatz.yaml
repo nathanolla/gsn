@@ -1,0 +1,30 @@
+id: gm-fahrzeug-technik-oschatz
+name: G&M Fahrzeug-Technik oHG
+city: Oschatz
+state: ''
+country: DE
+lat: 51.3044027
+lon: 13.0922603
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.gm-bikes.de/de
+phone: +49 3435 928613
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service, with Moto Guzzi (code
+    DE44NS).
+- date: 2026-12-24
+  method: website
+  fact: https://www.gm-bikes.de/de answered with a bot check (HTTP 403, 1 try). The page could
+    not be read. This is not proof of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Filderstädter Straße 2, 04758 Oschatz

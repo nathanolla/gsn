@@ -24,16 +24,30 @@ phone: '72300433'
 observations:
 - date: 2026-08-22
   method: website
-  fact: 123mc dealer profile lists Aalborg MC ApS, Hjørringvej 125, 9400 Nørresundby,
-    as 'Autoriseret forhandler af Aprilia, Ducati, Kawasaki, Moto Guzzi, Piaggio,
-    Triumph, Vespa', https://www.123mc.dk/find-mc-forhandler/aalborg-mc-aps/80816,
-    verified 2026-08-22. Contact page on just-ride.nu confirms same address and phone
-    72300433.
+  fact: 123mc dealer profile lists Aalborg MC ApS, Hjørringvej 125, 9400 Nørresundby, as 'Autoriseret
+    forhandler af Aprilia, Ducati, Kawasaki, Moto Guzzi, Piaggio, Triumph, Vespa', https://www.123mc.dk/find-mc-forhandler/aalborg-mc-aps/80816,
+    verified 2026-08-22. Contact page on just-ride.nu confirms same address and phone 72300433.
 - date: 2026-08-22
   method: website
   fact: Dealer website just-ride.nu offers 'Nye Moto Guzzi Motorcykler', https://just-ride.nu/,
     verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's dealer list for Denmark as Aalborg MC Aps, Hjørringvej 125, 9400 Nørresundby,
+    with sales and service (code DK1300).
+- date: 2026-12-24
+  method: website
+  fact: The shop presents itself as an official Moto Guzzi dealer and names the V7, V9, V85
+    TT and V100. https://just-ride.nu/shop/140-moto-guzzi-mc-forhandler/
+- date: 2026-12-24
+  method: website
+  fact: The service page takes workshop bookings for the Aalborg shop; address and telephone
+    match the maker's list. https://just-ride.nu/service-og-reparation/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Hjørringvej 125, 9400 Nørresundby
+eras:
+- small-block
+- v85
+- v100-pads

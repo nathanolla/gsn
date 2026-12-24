@@ -1,0 +1,39 @@
+id: vian-motomobile-zaragoza
+name: Vian Motomobile
+city: Zaragoza
+state: ''
+country: ES
+lat: 41.6437474
+lon: -0.8754396
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- tvs
+- moto-morini
+- cyclone
+- cfmoto
+functions:
+- sales
+- service
+- parts
+url: https://www.vianmotomobile.com/
+phone: +34 976 59 00 89
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales.
+- date: 2026-12-24
+  method: website
+  fact: 'Own page (https://www.vianmotomobile.com/) says it is an official Moto Guzzi dealer
+    and has the showroom for new motorcycles at Calle Lorenzo Pardo. Its workshop page (https://www.vianmotomobile.com/taller/)
+    names an official Moto Guzzi workshop in Zaragoza with original parts, at another address:
+    Polígono Molino del Pilar, Calle George Stephenson 24.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Lorenzo Pardo s/n, 50008 Zaragoza

@@ -41,6 +41,17 @@ observations:
   method: website
   fact: Site returns HTTP 403 on both attempts (Cloudflare challenge, cf-mitigated header
     present). Site is alive behind bot-protection but content cannot be programmatically verified.
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US dealer list (fetched 2026-12-24). It was also absent on 2026-07-26.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered HTTP 403 with a bot check, 2 tries, so nothing on it could
+    be read. That is not a sign of closing. https://www.lamotowashington.com/
+- date: 2026-12-24
+  method: website
+  fact: A MapQuest directory page still shows the shop at 3298 Wilson Boulevard, Arlington,
+    with the same telephone and weekday opening hours. The page has no date. https://startpage.mapquest.com/us/virginia/la-moto-washington-21764131
 last_verified: 2026-09-10
 verified_by: claude-mimo
-status: active
+status: unverified

@@ -1,0 +1,35 @@
+id: torrieri-moto-guardiagrele
+name: Torrieri Moto
+city: Guardiagrele
+state: ''
+country: IT
+lat: 42.1982143
+lon: 14.22280689
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- yamaha
+- beta
+- gasgas
+functions:
+- sales
+- service
+- parts
+url: https://www.torrierimoto.it/
+phone: 0871 83797
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The company page (https://www.torrierimoto.it/chi-siamo) names it a dealer for Moto
+    Guzzi, Yamaha, Aprilia and others, and says that it sells parts. The workshop page (https://www.torrierimoto.it/officina)
+    describes an own workshop with electronic diagnosis and roadworthiness tests.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Loc. Giardino 1, 66016 Guardiagrele (CH)

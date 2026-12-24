@@ -1,0 +1,36 @@
+id: dobek-racing-rzeszow
+name: Dobek Racing
+city: Rzeszów
+state: ''
+country: PL
+lat: 50.0848647
+lon: 21.9834643
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.dobekracing.pl/
+phone: +48 604 180 437
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Poland, for sales and service, with the address in
+    Rzeszów.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.dobekracing.pl/ is live: showroom for new and used motorcycles with a
+    workshop. It gives only an address in Tarnów (Glinianska 14, 33-100) and names neither
+    Rzeszów nor Moto Guzzi on the pages seen (home, contact, about). The firm''s parts shop
+    https://www.motosati.pl/kontakt has the same Tarnów address and shows telephone +48 604
+    180 437, which is also on the maker''s list.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ul. Łąkowa 2, 35-212 Rzeszów

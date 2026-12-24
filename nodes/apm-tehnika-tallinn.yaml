@@ -7,7 +7,7 @@ lat: 59.3683304
 lon: 24.6405734
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -19,14 +19,28 @@ phone: +372 508 3256
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'APM Tehnika OÜ identifies itself as Moto Guzzi "maaletooja" (importer) for
-    Estonia on its dedicated site motoguzzi.apmoto.ee: sales salon Liipri 3, 10917
-    Tallinn (+372 5083256); service & parts Liipri 1, 10917 Tallinn (+372 55537762);
-    info@apmoto.ee. CAVEAT: the site''s model menu shows a legacy lineup (V7 III,
-    V9, Audace, MGX-21, Eldorado, California — models discontinued years ago) and
-    no 2025–2026 activity references were found in search, so current importer status
-    is unconfirmed; Velt Motocenter and Motokeskus also actively sell Guzzi in Estonia.
-    Source: https://motoguzzi.apmoto.ee/kontakt/ (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'APM Tehnika OÜ identifies itself as Moto Guzzi "maaletooja" (importer) for Estonia
+    on its dedicated site motoguzzi.apmoto.ee: sales salon Liipri 3, 10917 Tallinn (+372 5083256);
+    service & parts Liipri 1, 10917 Tallinn (+372 55537762); info@apmoto.ee. CAVEAT: the site''s
+    model menu shows a legacy lineup (V7 III, V9, Audace, MGX-21, Eldorado, California — models
+    discontinued years ago) and no 2025–2026 activity references were found in search, so
+    current importer status is unconfirmed; Velt Motocenter and Motokeskus also actively sell
+    Guzzi in Estonia. Source: https://motoguzzi.apmoto.ee/kontakt/ (fetched 2026-08-22).'
+- date: 2026-12-24
+  method: website
+  fact: Velt Motocenter states that it has been the official Moto Guzzi importer for Estonia
+    since 2021, that its shops in Tallinn and Tartu are the only official points of sale,
+    and that APM Tehnika is not one. This is a competitor's statement. https://www.veltmotocenter.ee/motohooldus-hoiatus-ap-motost-ostes-aprilia--vespa--moto-guzzi
+- date: 2026-12-24
+  method: website
+  fact: APM Tehnika's own Guzzi site still calls the firm the importer, but its model menu
+    ends at the V7 III, V9 and first V85 TT. It lists a salesroom at Liipri 3 and service
+    and parts at Liipri 1. https://motoguzzi.apmoto.ee/kontakt/
+- date: 2026-12-24
+  method: website
+  fact: The Estonian business register shows APM Tehnika OÜ as registered, with its 2025 annual
+    report filed on 2026-06-30 and motorcycle retail as main activity. https://ariregister.rik.ee/est/company/10673125/APM-Tehnika-O%C3%9C
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+address: Liipri 3, 10917 Tallinn

@@ -6,13 +6,13 @@ lat: 36.85863
 lon: 28.27288
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://www.adamotormarmaris.com/
 phone: 0252 412 66 86
 observations:
 - date: 2026-09-10
@@ -24,6 +24,17 @@ observations:
     page store data. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi site for Türkiye names Ada Motor under Muğla in the dealer
+    list of its enquiry form. The map and address list on the same page is empty today, so
+    address and telephone could not be compared there: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page gives Tepe Mah. Yeniyol Cad. No:49, Marmaris and 0252 412 66 86,
+    the same as ours. It says that it sells motorcycles and does authorized service for its
+    7 brands, by appointment, and it links to the Moto Guzzi site of the importer: https://www.adamotormarmaris.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Tepe Mah. Yeniyol Cad. No:49, Marmaris/Muğla

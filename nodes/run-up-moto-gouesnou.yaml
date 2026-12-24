@@ -1,0 +1,38 @@
+id: run-up-moto-gouesnou
+name: Run Up Moto
+city: Gouesnou
+state: ''
+country: FR
+lat: 48.42817
+lon: -4.46206
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+- ktm
+- cfmoto
+- zontes
+functions:
+- sales
+- service
+url: https://www.runupmoto.com/
+phone: 02 98 02 10 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.runupmoto.com/) names Moto Guzzi among its dealer marques and
+    has a workshop for servicing and repair. It gives the address 12 rue Gaston Planté, 29850
+    Gouesnou, also on https://piaggiogroup.runupmoto.com/contact. The telephone matches the
+    maker's entry; the address does not.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 12 rue Gaston Planté, 29850 Gouesnou

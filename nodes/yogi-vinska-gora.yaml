@@ -1,0 +1,31 @@
+id: yogi-vinska-gora
+name: Yogi.si
+city: Vinska Gora
+state: ''
+country: SI
+lat: 46.34116119999999
+lon: 15.1733672
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.yogi.si/
+phone: +386 3 891 00 09
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.yogi.si/kontakt gives a shop in Vinska Gora at this address with this
+    telephone. The site sells rider clothing, helmets and accessories. Its company page (https://www.yogi.si/o-podjetju)
+    names a workshop for fitting accessories. The pages read do not name Moto Guzzi or motorcycle
+    repair.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Prelska 21B, 3320 Velenje

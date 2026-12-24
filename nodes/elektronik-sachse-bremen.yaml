@@ -3,8 +3,8 @@ name: Elektronik Sachse MHP
 city: Bremen
 state: ''
 country: DE
-lat: 53.0972
-lon: 8.844
+lat: 53.0967096
+lon: 8.8391916
 layer: independent
 capability:
 - depot
@@ -19,14 +19,25 @@ phone: +49 5409 9069826
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Elektronik Sachse MHP - Electronic ignition systems, digital
-    ignition systems'' with dedicated Moto Guzzi catalog (https://www.elektronik-sachse.de/shopsystem-3/de/Digitale-Zuendsysteme/Moto-Guzzi/);
-    site states Busestraße 26a, 28213 Bremen. Coordinates are a PLZ-level approximation
-    for 28213 Bremen (street not captured).'
+  fact: 'Site live: ''Elektronik Sachse MHP - Electronic ignition systems, digital ignition
+    systems'' with dedicated Moto Guzzi catalog (https://www.elektronik-sachse.de/shopsystem-3/de/Digitale-Zuendsysteme/Moto-Guzzi/);
+    site states Busestraße 26a, 28213 Bremen. Coordinates are a PLZ-level approximation for
+    28213 Bremen (street not captured).'
 - date: 2026-08-22
   method: website
   fact: Listed on the guzzi.at links page as 'Sachse Elektronic für Moto Guzzi' (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The online shop is live with its own section of ignition systems for Moto Guzzi (https://www.elektronik-sachse.de/shopsystem-3/en/Digital-Ignition-Systems/Moto-Guzzi/twin-74/).
+    The legal page confirms Busestraße 26a, 28213 Bremen and +49 5409 9069826 (https://www.elektronik-sachse.de/shopsystem-3/en/shop_content.php?coID=4).
+- date: 2026-12-24
+  method: website
+  fact: A notice says that the business is on holiday from 2026-12-23 to 2027-01-06; orders
+    are possible but ship later (https://www.elektronik-sachse.de/shopsystem-3/en/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Busestraße 26a, 28213 Bremen
+eras:
+- loop-frame
+- small-block

@@ -6,19 +6,30 @@ lat: 38.01146
 lon: 23.81251
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-phone: +30-210-6004050
+phone: +30-210-6010076
 observations:
 - date: '2026-09-10'
   method: official-locator
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ. ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', ΜΕΣΟΓΕΙΩΝ 362 Α,
     Αγια Παρασκευη 15342; active:true; type=dealers,services; phone 210-6004050.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR3193: Mesogeion 362
+    A, Agia Paraskevi, sales and service, telephone 210-6004050 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The firm's contact page lists this branch at Mesogeion 362, Agia Paraskevi, with telephone
+    210 6010076 (https://lyberopoulos.gr/index.php/contacts). Its home page names Moto Guzzi
+    and says it is an official dealer and authorised service of the Piaggio Group (https://lyberopoulos.gr/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Λεωφ. Μεσογείων 362, Αγία Παρασκευή 153 41
+url: https://lyberopoulos.gr/index.php/contacts

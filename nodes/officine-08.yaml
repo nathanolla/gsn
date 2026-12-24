@@ -17,14 +17,29 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'officine08.it live 2026-08-22: ''Shop Online di Ricambi e Accessori per Café
-    Racer, Moto d''Epoca e Moderne'', Via Aurelia Sud 14 Int.12, 55045 Pietrasanta
-    (LU)'
+  fact: 'officine08.it live 2026-08-22: ''Shop Online di Ricambi e Accessori per Café Racer,
+    Moto d''Epoca e Moderne'', Via Aurelia Sud 14 Int.12, 55045 Pietrasanta (LU)'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2026-06-24: saiot lists https://www.officine08.it among
-    his trusted sites ''di fiducia e che consegnino in tempi ragionevoli'' — https://forum.animaguzzista.com/viewtopic.php?t=61212'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2026-06-24: saiot lists https://www.officine08.it among his
+    trusted sites ''di fiducia e che consegnino in tempi ragionevoli'' — https://forum.animaguzzista.com/viewtopic.php?t=61212'
+- date: 2026-12-24
+  method: website
+  fact: 'The mail-order shop is live: parts and accessories for cafe racers, classic and modern
+    motorcycles, with Moto Guzzi among the makes. https://www.officine08.it/'
+- date: 2026-12-24
+  method: website
+  fact: It describes itself as an online shop since 2011 and names Moto Guzzi among the classic
+    makes it covers. https://www.officine08.it/info/officine08-chi-siamo.html
+- date: 2026-12-24
+  method: website
+  fact: 'There is no counter: Via Aurelia Sud 14 in Pietrasanta is only the registered office.
+    The store and offices are at Via Alcibiade Barsottelli 19A, 55041 Capezzano Pianore, and
+    orders are collected there by appointment only. https://www.officine08.it/info/dove-siamo-raggiungi-officine08.html'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on Moto Guzzi's list for Italy. That is normal for a parts shop that is no dealer.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Aurelia Sud, 14 Int.12, 55045 Pietrasanta (LU)

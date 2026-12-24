@@ -1,0 +1,32 @@
+id: xclusive-bike-torhout
+name: Xclusive Bike
+city: Torhout
+state: ''
+country: BE
+lat: 51.026079
+lon: 3.099325
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+url: https://www.xclusivebike.be/
+phone: 051 72 73 29
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://www.xclusivebike.be/) is live and confirms address and
+    telephone. It repairs motorcycles and scooters. Its visible text and catalogue do not
+    name Moto Guzzi; only the hidden page description does.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rijksweg 11, 8820 Torhout

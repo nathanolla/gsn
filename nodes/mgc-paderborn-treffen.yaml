@@ -1,0 +1,27 @@
+id: mgc-paderborn-treffen
+name: Moto Guzzi Treffen of the MGC Paderborn (34th)
+city: Bad Wünnenberg
+state: ''
+country: DE
+lat: 51.58335
+lon: 8.72929
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://mgc-paderborn.de/
+event_start: 2027-05-07
+event_end: 2027-05-09
+address: Taubengrund, 33181 Bad Wünnenberg-Haaren
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event data on the page of the Moto Guzzi Club Paderborn (https://mgc-paderborn.de/):
+    34th Moto Guzzi Treffen, 7 to 9 May 2027, Taubengrund, 33181 Bad Wünnenberg-Haaren. Coords
+    of the site from http://www.italotreff.de/.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

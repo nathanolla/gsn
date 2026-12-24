@@ -1,0 +1,39 @@
+id: clinica-della-moto-rossano
+name: Clinica della Moto
+city: Corigliano-Rossano
+state: ''
+country: IT
+lat: 39.6171356
+lon: 16.6389654
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- benelli
+- brixton
+- keeway
+- kymco
+- morbidelli
+- piaggio
+- royal-enfield
+- vespa
+functions:
+- service
+- parts
+url: https://www.clinicadellamoto.it/
+phone: 0983 514279
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.clinicadellamoto.it/) names Moto Guzzi among the marques
+    that it sells, and sells parts and accessories online. The workshop page (https://www.clinicadellamoto.it/servizi/officina/)
+    describes an own workshop for all marques, but does not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale Sant'Angelo 227/231, 87064 Rossano, Corigliano-Rossano (CS)

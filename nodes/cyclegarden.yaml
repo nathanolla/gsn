@@ -27,19 +27,31 @@ observations:
     25+ years in business.
 - date: 2026-07-26
   method: website
-  fact: Own site describes a Huntington Beach showroom, but a Yelp listing updated
-    Feb 2026 shows a Cycle Garden Moto Guzzi address in Indio, CA — location may have
-    moved; needs confirmation.
+  fact: Own site describes a Huntington Beach showroom, but a Yelp listing updated Feb 2026
+    shows a Cycle Garden Moto Guzzi address in Indio, CA — location may have moved; needs
+    confirmation.
 - date: 2026-07-26
   method: website
-  fact: 'Relocation confirmed: now at 83525 Date Ave, Indio CA (moved from Huntington
-    Beach); Yelp listing updated Feb 2026.'
+  fact: 'Relocation confirmed: now at 83525 Date Ave, Indio CA (moved from Huntington Beach);
+    Yelp listing updated Feb 2026.'
 - date: 2026-08-18
   method: website
   fact: 'Re-check: site live; full pre-1975 Guzzi restoration/service catalog on homepage;
-    contact page returns 406 to automated fetch (mod_security) so phone/address not
-    re-checked — Indio location per 2026-07-26 evidence stands.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+    contact page returns 406 to automated fetch (mod_security) so phone/address not re-checked
+    — Indio location per 2026-07-26 evidence stands.'
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live and offers service, restoration and parts for Guzzis from before
+    1975: Ambassador, Eldorado, V700 and V7 Sport. The pages read carry no date: https://www.cyclegarden.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page refused the automated request (HTTP 409), so address and telephone
+    were not confirmed: https://www.cyclegarden.com/contact.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The shipping page gives a different telephone for callers from Europe, +1 949 848-5955,
+    and speaks only of Southern California, not Indio: https://www.cyclegarden.com/shipping.php'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 83525 Date Ave, Indio, CA

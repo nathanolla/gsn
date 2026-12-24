@@ -17,11 +17,18 @@ phone: ''
 observations:
 - date: 2017-07-10
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2017-07-10: fabiolemans1 ''zona catania da saverio
-    mandrà (officina aquila d''oro)''; Akela 2017-07-11 ''A Catania c''è Saverio Mandrà''
-    (contacts via Facebook group link in thread) — https://forum.animaguzzista.com/viewtopic.php?t=57120;
-    lat/lon are Catania comune centroid (approx); 2017 endorsement, treat as faded
-    until reconfirmed'
+  fact: 'Anima Guzzista thread 2017-07-10: fabiolemans1 ''zona catania da saverio mandrà (officina
+    aquila d''oro)''; Akela 2017-07-11 ''A Catania c''è Saverio Mandrà'' (contacts via Facebook
+    group link in thread) — https://forum.animaguzzista.com/viewtopic.php?t=57120; lat/lon
+    are Catania comune centroid (approx); 2017 endorsement, treat as faded until reconfirmed'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Italy today (https://www.motoguzzi.com/it_IT/dealer-locator/).
+    An independent workshop would not be on it, so this says nothing about whether it is open.
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, posts of 2017-07-10 and 2017-07-11, read again today: 2 riders
+    recommend this Catania workshop for Guzzi. No address or telephone is given. https://forum.animaguzzista.com/viewtopic.php?t=57120'
 last_verified: 2017-07-10
 verified_by: italy-community-lane
 status: unverified

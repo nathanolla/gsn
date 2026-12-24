@@ -1,0 +1,41 @@
+id: moto-rumble-basadingen
+name: Moto Rumble GmbH
+city: Basadingen
+state: ''
+country: CH
+lat: 47.673832
+lon: 8.750172
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- yamaha
+functions:
+- sales
+- service
+- restoration
+url: https://motorumble.ch/
+phone: 052 657 23 97
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop offers new Moto Guzzi motorcycles, test rides and extended factory warranty
+    (https://motorumble.ch/motorraeder/moto-guzzi/).
+- date: 2026-12-24
+  method: website
+  fact: 'Its page of finished work shows Guzzi conversions: V7, V7 III, V9, Griso 1200, Le
+    Mans 2 and a California 3 with a sidecar, and a full restoration of a Guzzi Trial 125
+    (https://motorumble.ch/dienstleistungen/unsere-arbeiten/).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Diessenhoferstrasse 29a, 8254 Basadingen
+eras:
+- tonti
+- small-block
+- carc

@@ -1,0 +1,42 @@
+id: moto-furia-lausanne
+name: Moto Furia
+city: Lausanne
+state: ''
+country: CH
+lat: 46.523259
+lon: 6.616992
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- aprilia
+- piaggio
+- vespa
+- sym
+functions:
+- sales
+- service
+- parts
+url: https://www.motofuria.ch/
+phone: 021 647 51 71
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop sells the current Moto Guzzi models (https://www.motofuria.ch/moto-guzzi/)
+    and has a section for original Guzzi parts in its web shop (link on https://www.motofuria.ch/).
+- date: 2026-12-24
+  method: website
+  fact: Own workshop for service, preparation and custom work (https://www.motofuria.ch/nos-services/).
+- date: 2026-12-24
+  method: website
+  fact: The shop describes its own Le Mans project on the base of the V100, prepared in its
+    workshop and announced for a show in February 2024 (https://www.motofuria.ch/v100-le-mans/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue de Sébeillon 7, 1004 Lausanne

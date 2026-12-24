@@ -1,10 +1,10 @@
 id: riverbank-london
-name: Riverbank Motorcycles (Neil Freeman)
+name: Riverbank Motorcycles
 city: London
 state: ''
 country: GB
-lat: 51.5074
-lon: -0.1278
+lat: 51.534581
+lon: -0.021266
 layer: independent
 capability:
 - satellite
@@ -12,18 +12,28 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: ''
-phone: 0208 983 4896
+url: https://www.motorbikehirelondon.com/
+phone: 020 8983 4896
 observations:
 - date: 2020-07-08
   method: community-endorsement
-  fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': Richardj (2020-07-08)
-    — ''I take it to Neil Freeman at Riverbank in East London. He works on all types
-    of bikes but is a big Guzzi fan and owns several assorted Guzzis. He can be contacted
-    on 0208 983 4896'': https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528 ;
-    riverbankmotorcycles.co.uk no longer serving (connection refused, checked 2026-08-22)
-    — current contactability unverified'
-last_verified: 2020-07-08
-verified_by: claude-eu-social
+  fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': Richardj (2020-07-08) — ''I
+    take it to Neil Freeman at Riverbank in East London. He works on all types of bikes but
+    is a big Guzzi fan and owns several assorted Guzzis. He can be contacted on 0208 983 4896'':
+    https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528 ; riverbankmotorcycles.co.uk
+    no longer serving (connection refused, checked 2026-08-22) — current contactability unverified'
+- date: 2026-12-24
+  method: website
+  fact: 'The old address riverbankmotorcycles.co.uk now leads to a motorcycle hire firm with
+    the same telephone number, at Unit 12, Riverbank Business Park. That page offers a workshop
+    with servicing and MOT, but does not name Moto Guzzi, and its copyright line says 2021:
+    https://www.motorbikehirelondon.com/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
+    workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
 geocode: city-centroid
+address: Unit 12, Riverbank Business Park, Dye House Lane, London, E3 2TB

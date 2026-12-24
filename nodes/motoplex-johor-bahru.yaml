@@ -1,0 +1,34 @@
+id: motoplex-johor-bahru
+name: Motoplex Johor Bahru
+city: Johor Bahru
+state: ''
+country: MY
+lat: 1.4632419
+lon: 103.7741543
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+url: ''
+phone: +60 7-221 0023
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Malaysia, for sales and service (code DEALER-MY-30).
+- date: 2026-12-24
+  method: website
+  fact: 'News report of 13 July 2023: the showroom opened with Piaggio, Vespa, Aprilia and
+    Moto Guzzi, and has a service centre of 1,300 sq ft with diagnostic tools, mechanics and
+    spare parts: https://www.carsifu.my/news/didi-group-opens-motoplex-johor-bahru'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: No. 69, Jalan Ibrahim Sultan, Taman Stulang Laut, 80300 Johor Bahru, Johor

@@ -9,10 +9,15 @@ capability:
 - satellite
 brands:
 - moto-guzzi
+- vespa
+- piaggio
+- aprilia
+- suzuki
+- kymco
 functions:
 - sales
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
-phone: 0216 544 13 80
+url: https://smotor.com.tr/
+phone: 0536 597 0041
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -23,6 +28,14 @@ observations:
     by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has
     been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently
     shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: The quote form on the Turkish Moto Guzzi site https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    offers S Motor as a dealer in Istanbul. The dealer map on the same page is empty today.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site lists this branch (Kosuyolu) at Acibadem Mh. Alidede Sk. No:2/1,
+    Kadikoy, and has pages for the Moto Guzzi V7, V85, V100 and Stelvio: https://smotor.com.tr/subelerimiz/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

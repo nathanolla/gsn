@@ -1,0 +1,37 @@
+id: far-motor-wolfsburg
+name: FAR-Motor
+city: Wolfsburg
+state: ''
+country: DE
+lat: 52.419541
+lon: 10.711459
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- fantic
+- bsa
+- bmw
+functions:
+- sales
+- service
+- parts
+url: https://www.far-motor.de/
+phone: 05362 728009
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.far-motor.de/home/motorrad names the shop as a contract dealer for Moto
+    Guzzi, Aprilia, CFMOTO, Fantic and BSA, with test rides, full service and repairs for
+    these marques, and accessories. It also services other marques, BMW above all. https://www.far-motor.de/kontakt
+    confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viehtrift 17 & 17a, 38442 Wolfsburg-Fallersleben

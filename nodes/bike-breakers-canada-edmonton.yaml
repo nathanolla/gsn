@@ -18,6 +18,14 @@ observations:
   fact: 'Bike Breakers’ Moto Guzzi collection says it offers used Moto Guzzi parts: https://bikebreakers.ca/collections/moto-guzzi.
     Its public business listing identifies it as Edmonton, AB: https://www.facebook.com/bikebreakers.ca/.
     City-level coordinates are used.'
+- date: 2026-12-24
+  method: website
+  fact: https://bikebreakers.ca/ and its Moto Guzzi collection page answered 403 with a browser
+    check today (1 try each). Whether it still sells used Guzzi parts could not be confirmed.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official Canadian dealer list read today, which is normal for
+    a used-parts seller: https://www.motoguzzi.com/ca_EN/dealer-locator/'
 last_verified: 2026-09-10
 verified_by: claude-qoder
 status: unverified

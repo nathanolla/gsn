@@ -24,16 +24,22 @@ phone: +387 51 507 330
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'MARKETAUTO d.o.o., Svetosavska 221., Glamočani, 78252 Laktaši — authorized
-    seller and servicer for Piaggio, Vespa, Aprilia and Moto Guzzi (plus Fiat-group
-    cars, Honda, Zontes motorcycles); salon +387 51 507 349/344, servis +387 51 508
-    606, info@marketauto.ba; hours Mon-Fri 08-16, Sat 08-14. Source: https://marketauto.ba/
-    and https://marketauto.ba/?page_id=10 (fetched 2026-08-22).'
+  fact: 'MARKETAUTO d.o.o., Svetosavska 221., Glamočani, 78252 Laktaši — authorized seller
+    and servicer for Piaggio, Vespa, Aprilia and Moto Guzzi (plus Fiat-group cars, Honda,
+    Zontes motorcycles); salon +387 51 507 349/344, servis +387 51 508 606, info@marketauto.ba;
+    hours Mon-Fri 08-16, Sat 08-14. Source: https://marketauto.ba/ and https://marketauto.ba/?page_id=10
+    (fetched 2026-08-22).'
 - date: 2026-08-22
   method: official-locator
-  fact: Named by the official Piaggio Group BiH site (piaggiogroup.ba, search-indexed
-    2026-08-22; direct fetch 503) as one of the two "ovlaštene kuće" (authorized houses)
-    for BiH, alongside A.C.I. Sarajevo.
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: Named by the official Piaggio Group BiH site (piaggiogroup.ba, search-indexed 2026-08-22;
+    direct fetch 503) as one of the two "ovlaštene kuće" (authorized houses) for BiH, alongside
+    A.C.I. Sarajevo.
+- date: 2026-12-24
+  method: website
+  fact: The company's page lists Moto Guzzi among the motorcycles that it sells and maintains
+    (https://marketauto.ba/). The contact page gives Svetosavska 221, Glamočani, 78252 Laktaši
+    and telephone 051 507 330, as in our entry (https://marketauto.ba/?page_id=10).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Svetosavska 221, Glamočani, 78252 Laktaši

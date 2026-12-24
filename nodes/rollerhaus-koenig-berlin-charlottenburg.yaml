@@ -1,0 +1,43 @@
+id: rollerhaus-koenig-berlin-charlottenburg
+name: Rollerhaus König
+city: Berlin
+state: ''
+country: DE
+lat: 52.51998652
+lon: 13.28004299
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+- eschwalbe
+functions:
+- sales
+- service
+url: https://www.rollerhaus-koenig.de/standorte/berlin/charlottenburg-3/
+phone: +49 30 214534266
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The group's page lists the Berlin-Charlottenburg branch at Fürstenbrunner Weg 8 as
+    active, with Moto Guzzi among its brands (https://www.rollerhaus-koenig.de/neue-roller/moto-guzzi/).
+    The branch data say that it has a workshop.
+- date: 2026-12-24
+  method: website
+  fact: The König group is insolvent and runs a clearance sale (https://www.rollerhaus-koenig.de/aktionen/insolvenzabverkauf).
+    A law firm's article of 2026-12-04 reports that the court opened the proceedings, that
+    open sites go on trading, and that some branches are closed, mainly on the two-wheeler
+    side; it names none (https://www.mtrlegal.com/magazin/insolvenzverfahren-bei-autohaus-koenig-eroeffnet/).
+    The group marks some of its branches as temporarily closed (https://www.autohaus-koenig.de/standorte/);
+    this branch is not marked and shows normal hours. Call before you go.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fürstenbrunner Weg 8, 14059 Berlin

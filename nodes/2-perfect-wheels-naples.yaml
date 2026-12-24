@@ -1,0 +1,39 @@
+id: 2-perfect-wheels-naples
+name: 2 Perfect Wheels
+city: Naples
+state: FL
+country: US
+lat: 26.29475
+lon: -81.802
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.2perfectwheels.com/
+phone: (239) 688-7006
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service (code US0501).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is a dealer for Aprilia, Moto Guzzi, Piaggio and Vespa, and
+    has its own repair shop at this address with technicians and a parts department: https://www.2perfectwheels.com/Service-Parts/Service-Department'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page shows new Moto Guzzi Stelvio motorcycles of model year 2027 in stock,
+    and the same address and telephone as the maker: https://www.2perfectwheels.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 13560 Tamiami Trail N, Unit 5, Naples, FL 34110
+eras:
+- v100-pads

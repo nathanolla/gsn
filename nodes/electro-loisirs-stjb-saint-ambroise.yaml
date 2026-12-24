@@ -11,13 +11,25 @@ brands:
 - Moto Guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com/ca_EN/dealer-locator/saint-ambroise/%C3%A9lectro-loisirs-stjb/
+- service
+url: https://electroloisirs.ca/
 observations:
 - date: 2026-09-10
   method: official-locator
   fact: 'Moto Guzzi’s official Canadian locator identifies Électro-Loisirs STJB in Saint-Ambroise:
     https://www.motoguzzi.com/ca_EN/dealer-locator/saint-ambroise/%C3%A9lectro-loisirs-stjb/.
     City-level coordinates are used.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Électro-Loisirs STJB
+    (code CAN141), 120 B ROUTE 172, SAINT-AMBROISE, as a sales and service dealer: https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s site is live with the same address and telephone, and says that it opens
+    by appointment in winter. The home page shows electric vehicles and does not name Moto
+    Guzzi: https://electroloisirs.ca/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+phone: 418-550-6975
+address: 120-B route 172, Saint-Ambroise, QC G7P 2N6

@@ -1,5 +1,5 @@
 id: mg-ersatzteile-monheim
-name: Moto-Guzzi-Ersatzteile.de (Online GmbH)
+name: Moto-Guzzi-Ersatzteile.de (RWN Online GmbH)
 city: Monheim am Rhein
 state: ''
 country: DE
@@ -14,14 +14,23 @@ functions:
 - mail-order
 - parts
 url: https://www.moto-guzzi-ersatzteile.de/
-phone: ''
+phone: +49 2173 2027646
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Shopware online shop live: ''Moto Guzzi Ersatzteile & Zubehör für V9, V7
-    III, California, Norge'' (https://www.moto-guzzi-ersatzteile.de/); imprint states
-    ''Online GmbH, 40789 Monheim''. Operator''s full legal name not shown on fetched
-    page; coordinates are a PLZ-level approximation for 40789 Monheim am Rhein.'
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: 'Shopware online shop live: ''Moto Guzzi Ersatzteile & Zubehör für V9, V7 III, California,
+    Norge'' (https://www.moto-guzzi-ersatzteile.de/); imprint states ''Online GmbH, 40789
+    Monheim''. Operator''s full legal name not shown on fetched page; coordinates are a PLZ-level
+    approximation for 40789 Monheim am Rhein.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.moto-guzzi-ersatzteile.de/ is live and sells original Moto Guzzi parts
+    by mail. It is on company holiday from 2026-12-24 to 2027-01-03.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.moto-guzzi-ersatzteile.de/impressum names RWN Online GmbH, Am Knipprather
+    Busch 15, 40789 Monheim. This is an office: no counter sales and no pickup.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Am Knipprather Busch 15, 40789 Monheim

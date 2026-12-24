@@ -6,7 +6,7 @@ lat: 41.1095
 lon: 24.9232
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -19,6 +19,11 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΝΤΟΛΛΑΣ ΜΟΤΟ Ι.Κ.Ε'', 4οΧΛΜ.ΕΘΝ.Ο.ΞΑΝΘΗΣ-ΛΑΓΟΥΣ, Ξανθη
     67100; active:true; type=dealers,services; phone 25410-29430.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: On the Moto Guzzi dealer list for Greece today (code GR1107, type dealers,services),
+    with the same telephone number as our entry. https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 4ο χλμ Εθν. Οδού Ξάνθης-Λάγους, 67100 Ξάνθη

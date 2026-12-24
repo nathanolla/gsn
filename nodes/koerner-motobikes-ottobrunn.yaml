@@ -1,0 +1,36 @@
+id: koerner-motobikes-ottobrunn
+name: Körner Motobikes
+city: Ottobrunn
+state: ''
+country: DE
+lat: 48.064602
+lon: 11.649637
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- suzuki
+functions:
+- sales
+- service
+url: https://koerner-motobikes.de/
+phone: +49 89 6087890
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The workshop page (https://koerner-motobikes.de/werkstatt/) says it is an authorised
+    dealer and contract workshop for Moto Guzzi, Vespa, Piaggio and Aprilia, with small parts
+    in stock, and that it also repairs other marques. Address and telephone match the maker's
+    list. A notice says the shop is closed for holidays from 2026-12-18 to 2027-01-06.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Siemensstr. 24, 85521 Ottobrunn

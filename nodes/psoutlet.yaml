@@ -3,11 +3,12 @@ name: Powersports Outlet
 city: Prescott
 state: AZ
 country: US
-lat: 34.54
-lon: -112.4685
+lat: 34.54348
+lon: -112.4701
 layer: franchise
 capability:
-- satellite
+- full-service
+- depot
 brands:
 - moto-guzzi
 - genuine
@@ -40,7 +41,27 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); meta description confirms "Authorized Dealer
     and Service Center for Moto Guzzi" since 1996; nav includes dedicated Moto Guzzi Parts
     section and Moto Guzzi for-sale page; still serving Prescott AZ'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0269, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Powersports Outlet, 145 N. Montezuma St., Prescott, AZ 86301, sales and service, qualified
+    for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The about page shows the same address and telephone, open Tuesday to Saturday, with
+    certified technicians who service most European and Japanese motorcycles. https://powersportsoutlet.com/about-us
+- date: 2026-12-24
+  method: website
+  fact: The web shop sells Moto Guzzi parts sorted by model family, and says it is a Guzzi
+    dealer with older stock on request. https://powersportsoutlet.com/moto-guzzi-parts
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 145 N Montezuma St, Prescott, AZ 86301
+eras:
+- loop-frame
+- tonti
+- small-block
+- carc
+- v85
+- v100-pads

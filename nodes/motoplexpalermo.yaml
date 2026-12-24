@@ -22,10 +22,14 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: Listed on the official Moto Guzzi Argentina dealer page at motoguzzioficial.com.ar/concesionarios/
-    as a Moto Guzzi concessionnaire in Palermo, Buenos Aires CABA at Av. Federico
-    Lacroze 3335, Capital Federal. Verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+    as a Moto Guzzi concessionnaire in Palermo, Buenos Aires CABA at Av. Federico Lacroze
+    3335, Capital Federal. Verified 2026-08-22.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The official Moto Guzzi Argentina dealer page lists Motoplex Palermo at Av. Federico
+    Lacroze 3335 with sales, service and test rides: https://motoguzzioficial.com.ar/concesionarios/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: Av. Federico Lacroze 3335, Palermo, Capital Federal

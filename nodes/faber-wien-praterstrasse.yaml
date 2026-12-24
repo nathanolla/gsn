@@ -1,0 +1,35 @@
+id: faber-wien-praterstrasse
+name: Faber Roller & Bike - Wien 2
+city: Wien
+state: ''
+country: AT
+lat: 48.2165842
+lon: 16.3869547
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.faber.at/adressen-und-kontaktformular
+phone: +43 1 49159300
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service (DEALER-AT-129).
+- date: 2026-12-24
+  method: website
+  fact: The company's address page lists this store at Praterstraße 47, 1020 Wien, with its
+    own telephone and hours for repair intake (https://www.faber.at/adressen-und-kontaktformular).
+- date: 2026-12-24
+  method: website
+  fact: The company's page shows new Moto Guzzi models for sale; it does not say which of
+    its 3 stores has them (https://www.faber.at/roller-bikes/moto-guzzi/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Praterstraße 47, 1020 Wien

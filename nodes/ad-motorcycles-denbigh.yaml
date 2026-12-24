@@ -13,18 +13,26 @@ brands:
 functions:
 - sales
 - service
-url: http://www.admotorcycles.co.uk/
+url: https://www.admotorcycles.co.uk/
 phone: 01745 815105
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''A&D Motorcycles
-    Ltd'' (DENBIGH), type=dealers,services, dealer code GB50JB, address UNIT 1 SPENCER
-    TRADING ESTATE, LL16 5TQ DENBIGH; source: https://www.motoguzzi.com/gb_EN/dealer-locator/denbigh/ad-motorcycles-ltd/
+  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''A&D Motorcycles Ltd''
+    (DENBIGH), type=dealers,services, dealer code GB50JB, address UNIT 1 SPENCER TRADING ESTATE,
+    LL16 5TQ DENBIGH; source: https://www.motoguzzi.com/gb_EN/dealer-locator/denbigh/ad-motorcycles-ltd/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official GB dealer list, read today, has A&D Motorcycles Ltd (code
+    GB50JB), Unit 1, Spencer Trading Estate, Denbigh, for sales and service: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s service page offers workshop work by factory-trained technicians and
+    names Moto Guzzi among its makes. Telephone and postcode equal ours: https://www.admotorcycles.co.uk/our-services/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
-address: Spencer Trading Estate, Denbigh, North Wales, LL16 5TQ
+address: Unit 1, Spencer Trading Estate, Denbigh, LL16 5TQ

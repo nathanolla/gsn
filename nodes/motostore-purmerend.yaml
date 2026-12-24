@@ -3,24 +3,43 @@ name: Motostore Purmerend
 city: Purmerend
 state: ''
 country: NL
-lat: 52.5025
-lon: 4.9615
+lat: 52.51284
+lon: 5.00759
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://motostorepurmerend.nl/
+phone: 0299-820158
 observations:
 - date: 2025-12-14
   method: official-locator
-  fact: 'Official Moto Guzzi dealer-locator page for "motostore-purmerend" (snapshot
-    2025-12-14, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251214162322/https://www.motoguzzi.com/nl_NL/dealer-locator/purmerend/motostore-purmerend/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'Official Moto Guzzi dealer-locator page for "motostore-purmerend" (snapshot 2025-12-14,
+    accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251214162322/https://www.motoguzzi.com/nl_NL/dealer-locator/purmerend/motostore-purmerend/'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands as Motostore Purmerend, sales and service,
+    code NL3776, Netwerk 130, 1446 WR Purmerend (https://www.motoguzzi.com/nl_NL/dealer-locator/).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live with the same address and telephone and has Moto Guzzi V7,
+    V85, V100 and Stelvio in its range: https://motostorepurmerend.nl/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page offers maintenance, repair and fault finding for Moto Guzzi, as
+    an official dealer: https://motostorepurmerend.nl/motostore-purmerend-werkplaats/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Netwerk 130, 1446 WR Purmerend
+eras:
+- small-block
+- v85
+- v100-pads

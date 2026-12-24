@@ -1,0 +1,27 @@
+id: mgcn-nieuwjaarsborrel-zuid
+name: MGCN New Year Drinks, Region South
+city: Kelpen-Oler
+state: ''
+country: NL
+lat: 51.21817
+lon: 5.82602
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-01-10
+event_end: 2027-01-10
+address: Grand Cafe Bie de Tied, Grathemerweg 48, Kelpen-Oler
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): New Year
+    drinks of the region South on Sunday 10 January 2027, from 15:00, at Grand Cafe Bie de
+    Tied, Kelpen-Oler. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

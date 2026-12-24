@@ -21,17 +21,25 @@ phone: +48 514 351 269
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: Listed on the official Moto Guzzi dealer locator as "ItalyMoto, sprzedaż serwis
-    Moto Guzzi pod adresem Białystok". Archived snapshot 2026-06-11 at https://web.archive.org/web/20260611202756/https://www.motoguzzi.com/pl_PL/dealer-locator/bia%C5%82ystok/italymoto/
+  fact: Listed on the official Moto Guzzi dealer locator as "ItalyMoto, sprzedaż serwis Moto
+    Guzzi pod adresem Białystok". Archived snapshot 2026-06-11 at https://web.archive.org/web/20260611202756/https://www.motoguzzi.com/pl_PL/dealer-locator/bia%C5%82ystok/italymoto/
     (live motoguzzi.com returned 503 on 2026-08-22).
 - date: 2026-08-22
   method: website
-  fact: 'italymoto.pl is live (2026). The site describes ItalyMoto as "Autoryzowany
-    salon włoskich motocykli i skuterów w Białymstoku" offering sales, service, and
-    accessories for Vespa, Piaggio, Aprilia, and Moto Guzzi. Address: Generała Władysława
-    Andersa 56, 15-113 Białystok. Sales phone: +48 514 351 269, service: +48 501 267
-    734.'
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: 'italymoto.pl is live (2026). The site describes ItalyMoto as "Autoryzowany salon
+    włoskich motocykli i skuterów w Białymstoku" offering sales, service, and accessories
+    for Vespa, Piaggio, Aprilia, and Moto Guzzi. Address: Generała Władysława Andersa 56,
+    15-113 Białystok. Sales phone: +48 514 351 269, service: +48 501 267 734.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PL-33: Generała
+    Władysława Andersa 56, Białystok, same sales telephone, sales and service for the 4 Piaggio
+    Group brands.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live, names itself an authorized dealer and workshop for Moto
+    Guzzi, and shows the same address and telephones as our entry: https://italymoto.pl/kontakt/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Generała Władysława Andersa 56, 15-113 Białystok

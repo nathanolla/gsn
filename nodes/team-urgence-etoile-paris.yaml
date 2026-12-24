@@ -1,0 +1,33 @@
+id: team-urgence-etoile-paris
+name: Team Urgence Etoile
+city: Paris
+state: ''
+country: FR
+lat: 48.875018
+lon: 2.292679
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+url: https://team-urgence.fr/contact-etoile
+phone: 01 43 80 48 40
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The group's contact page for this shop (https://team-urgence.fr/contact-etoile) shows
+    Moto Guzzi, Piaggio, Vespa and Aprilia, with the same street and telephone as the maker's
+    entry. The group's home page describes its 7 locations as dealerships and workshops for
+    these 4 marques.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 10 bis Avenue de la Grande Armée, 75017 Paris

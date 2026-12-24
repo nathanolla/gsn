@@ -3,30 +3,46 @@ name: KMS Motorrad Service (Achim Kindermann)
 city: Warmsen
 state: ''
 country: DE
-lat: 52.4556
-lon: 8.8508
+lat: 52.4347
+lon: 8.8802
 layer: independent
 capability:
 - heritage
 - performance
 brands:
 - moto-guzzi
+- ducati
 functions:
 - service
 - restoration
+- engine-rebuild
+- gearbox-revision
 url: https://www.kms-motorrad.de/
-phone: ''
+phone: +49 5767 1915
 observations:
 - date: 2026-08-22
   method: website
   fact: 'Site live: ''KMS Motorrad Service - Meisterbetrieb Achim Kindermann'' (https://www.kms-motorrad.de/),
-    31606 Warmsen; site offers ''Moto Guzzi | Oldtimer & Youngtimer'' service and
-    notes the owner has raced Moto Guzzi sidecar outfits since 2005. Coordinates are
-    a town-level approximation for Warmsen (street not stated on fetched page).'
+    31606 Warmsen; site offers ''Moto Guzzi | Oldtimer & Youngtimer'' service and notes the
+    owner has raced Moto Guzzi sidecar outfits since 2005. Coordinates are a town-level approximation
+    for Warmsen (street not stated on fetched page).'
 - date: 2026-08-22
   method: website
   fact: Listed in guzzifan.ch dealer directory as 'KMS Motorrad Service Achim Kindermann,
     Warmsen' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: repair, service and complete restoration of motorcycles
+    of all makes, with a specialty in Moto Guzzi and Ducati (https://www.kms-motorrad.de/moto-guzzi).'
+- date: 2026-12-24
+  method: website
+  fact: The page gives Messwinkel 44, 31606 Warmsen, telephone 05767 1915, and lists engine
+    and gearbox overhaul and sidecar building (https://www.kms-motorrad.de/).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Messwinkel 44, 31606 Warmsen

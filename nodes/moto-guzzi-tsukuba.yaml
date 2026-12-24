@@ -1,0 +1,35 @@
+id: moto-guzzi-tsukuba
+name: Moto Guzzi Tsukuba (Fullnico Motorcycles)
+city: Tsukuba
+state: ''
+country: JP
+lat: 36.05439
+lon: 140.145749
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+functions:
+- sales
+- service
+url: https://fullnico-motorcycles.jp/
+phone: 029-886-9177
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://fullnico-motorcycles.jp/) says it is an official dealer for Aprilia,
+    Moto Guzzi and Vespa, and gives workshop hours. Its news of 2026-12-19 is about the year-end
+    holiday. Its maintenance page (https://fullnico-motorcycles.jp/maintenance/) says it does
+    not answer telephone or e-mail questions on parts, repair or warranty for motorcycles
+    that it did not sell, and does not take parallel imports. Address and telephone match
+    the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2012-1097 Sasagi, Tsukuba, Ibaraki 305-0043

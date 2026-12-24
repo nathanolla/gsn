@@ -1,0 +1,33 @@
+id: suttel-racing-nimes
+name: Suttel Racing Nîmes
+city: Nîmes
+state: ''
+country: FR
+lat: 43.808127
+lon: 4.327222
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+functions:
+- service
+url: https://suttel-racing.fr/contact-nimes
+phone: 04 66 64 79 40
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The group's page (https://suttel-racing.fr/) calls it a dealer for Moto Guzzi, Aprilia,
+    Piaggio, Vespa and Gilera. The Nîmes page (https://suttel-racing.fr/contact-nimes) lists
+    this shop with its own address, telephone and hours; they match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 27 bis rue du Pied Ferme, 30900 Nîmes

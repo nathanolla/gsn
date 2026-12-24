@@ -1,34 +1,58 @@
 id: dotoli-pozzuoli
-name: Dotoli
+name: Dotoli M2
 city: Pozzuoli (Agnano)
 state: ''
 country: IT
-lat: 40.8226
-lon: 14.1219
+lat: 40.831
+lon: 14.154
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
-- benelli
+- royal-enfield
+- moto-morini
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://dotolim2.com/
+phone: 081 5751190
 observations:
 - date: 2024-03-27
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-03-27: Pask73 "ad Agnano c''è Dotoli, concessionaria
-    storica Guzzi (ma anche Aprilia, Morini e Royal Enfield), ed è anche la sede del
-    Moto Guzzi Club Napoli... di sicuro è un punto di riferimento in città" — https://forum.animaguzzista.com/viewtopic.php?t=60376'
+  fact: 'Anima Guzzista thread 2024-03-27: Pask73 "ad Agnano c''è Dotoli, concessionaria storica
+    Guzzi (ma anche Aprilia, Morini e Royal Enfield), ed è anche la sede del Moto Guzzi Club
+    Napoli... di sicuro è un punto di riferimento in città" — https://forum.animaguzzista.com/viewtopic.php?t=60376'
 - date: 2013-01-01
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2013: Pask73 "l''unica concessionaria ufficiale a Napoli
-    e provincia è Dotoli, con due sedi una a Napoli centro (Largo Sermoneta, a Mergellina)
-    ed una ad Agnano" — https://forum.animaguzzista.com/viewtopic.php?t=50737; lat/lon
-    are Pozzuoli comune centroid (approx)'
-last_verified: 2024-03-27
-verified_by: italy-community-lane
-status: unverified
+  fact: 'Anima Guzzista thread 2013: Pask73 "l''unica concessionaria ufficiale a Napoli e
+    provincia è Dotoli, con due sedi una a Napoli centro (Largo Sermoneta, a Mergellina) ed
+    una ad Agnano" — https://forum.animaguzzista.com/viewtopic.php?t=50737; lat/lon are Pozzuoli
+    comune centroid (approx)'
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site, Dotoli M2, is live with current stock. It says it is an official
+    dealer and service centre for Moto Guzzi, Aprilia, Borile, Royal Enfield and Moto Morini.
+    https://dotolim2.com/
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives the operating site as Via Contrada Pisciarelli 8, Agnano, 80078
+    Pozzuoli, telephone 081 5751190, and a 2nd address at Via Pisciarelli 69 with its own
+    telephone. https://dotolim2.com/contatti-dotoli-m2-concessionaria-agnano-pozzuoli/
+- date: 2026-12-24
+  method: website
+  fact: Its dealer page on Moto.it also names it an official Moto Guzzi dealer, at Via Pisciarelli
+    69, Pozzuoli, with new and used motorcycles on offer. https://dealer.moto.it/dotolim2
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on Moto Guzzi's dealer list for Italy. The maker's dealer for Naples on that list
+    is another business.
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives Via Contrada Pisciarelli 8, telephone 081 5751190, for sales,
+    and Via Pisciarelli 69, Agnano, telephone 081 5706244, for the workshop. https://dotolim2.com/contatti-dotoli-m2-concessionaria-agnano-pozzuoli/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Contrada Pisciarelli 8, Agnano, 80078 Pozzuoli (NA)

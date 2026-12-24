@@ -1,0 +1,27 @@
+id: falcone-club-wintertreffen
+name: Falcone Club Winter Meet
+city: Much
+state: ''
+country: DE
+lat: 50.90383
+lon: 7.40306
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://falcone-club.de/event/wintertreffen-und-jahreshauptversammlung/
+event_start: 2027-02-20
+event_end: 2027-02-21
+address: Cafe Alte Schule, Niederbonrath 70, 53804 Much
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Falcone Club (https://falcone-club.de/event/wintertreffen-und-jahreshauptversammlung/):
+    winter meet on 20 and 21 February 2027 at Cafe Alte Schule, Niederbonrath 70, Much. Registration
+    is necessary; the general meeting on Saturday is for members only. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

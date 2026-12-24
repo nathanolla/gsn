@@ -7,9 +7,11 @@ lat: 44.43775207
 lon: 11.88054246
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/santagata-sul-santerno/moto-europa-s-r-l-1/
@@ -17,11 +19,19 @@ phone: 0545-45112
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTO EUROPA
-    S.R.L."; address: Via G. Ricci Curbastro 46, 48020 Sant''Agata Sul Santerno (RA);
-    type=services; dealerCd=IT129G; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTO EUROPA S.R.L.";
+    address: Via G. Ricci Curbastro 46, 48020 Sant''Agata Sul Santerno (RA); type=services;
+    dealerCd=IT129G; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: MOTO EUROPA S.R.L., code
+    IT129G, Via G. Ricci Curbastro 46, 48020 Sant''Agata Sul Santerno (RA), telephone 0545-45112,
+    listed for service only (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s page for this shop answered HTTP 403 (bot wall) on 1 try; that says
+    nothing about the shop: https://www.motoguzzi.com/it_it/store-locator/santagata-sul-santerno/moto-europa-s-r-l-1/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via G. Ricci Curbastro 46, 48020 Sant'Agata Sul Santerno (RA)

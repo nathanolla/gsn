@@ -42,7 +42,20 @@ observations:
     is alive and refusing robots; the 2026-07-26 official-locator listing stands. Policy (methodology
     ''Bot-walls''): active on standing locator evidence <24mo, with the 403 recorded. Applied
     uniformly across both 2026-09-10 reverify chunks.'
-last_verified: 2026-07-26
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Sun Powersports", code US0465,
+    dealer and service: 945 Motor City Drive, Colorado Springs, CO 80905, (719) 635-3004.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: Our link https://suncsp.com/ answers 403 with a bot check (home page and Moto Guzzi
+    page). That is no proof of closing.
+- date: 2026-12-24
+  method: website
+  fact: The web address on the maker's list, https://coloradospringspowersports.com/, shows
+    only a notice that the site is unavailable.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 945 Motor City Drive, Colorado Springs, CO 80905

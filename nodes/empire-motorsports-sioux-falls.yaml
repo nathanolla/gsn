@@ -1,0 +1,37 @@
+id: empire-motorsports-sioux-falls
+name: Empire Motorsports
+city: Sioux Falls
+state: SD
+country: US
+lat: 43.58420978
+lon: -96.71074604
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- cfmoto
+- suzuki
+- ktm
+functions:
+- sales
+- service
+- parts
+url: https://www.ems-sf.com/
+phone: (605) 977-5511
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Live. The home page has a Moto Guzzi logo that links to Moto Guzzi inventory; the
+    site has a service department for motorcycles and a parts department. Address and telephone
+    match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3500 N Cliff Ave Suite 100, Sioux Falls, SD 57104

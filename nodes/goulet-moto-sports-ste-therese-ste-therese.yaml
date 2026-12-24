@@ -7,7 +7,7 @@ lat: 45.6363
 lon: -73.83765
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -20,7 +20,24 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Goulet Moto Sports Ste-Therese'', 110 Turgeon, Ste-Therese
     J7E 3H9; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CA, fetched 2026-12-24, code CAN095: 110 Turgeon,
+    Ste-Therese; type dealers and services.'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page presents it as a dealer for Moto Guzzi, Aprilia, Honda, KTM, Vespa,
+    Piaggio and Ural (https://www.gouletmoto.ca/fr/).
+- date: 2026-12-24
+  method: website
+  fact: 'Contact page: 110 rue Turgeon, Sainte-Thérèse J7E 3H9, 450 435-2408, with separate
+    service hours (https://www.gouletmoto.ca/fr/contact/).'
+- date: 2026-12-24
+  method: website
+  fact: The web address in the maker's list, www.gouletmoto.com, now forwards to the sister
+    company for electric vehicles at the same address (https://www.gouletelektra.com/contact/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 110 Turgeon, Ste-Therese J7E 3H9
+url: https://www.gouletmoto.ca/

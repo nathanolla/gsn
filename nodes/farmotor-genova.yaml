@@ -1,0 +1,29 @@
+id: farmotor-genova
+name: Farmotor
+city: Genova
+state: ''
+country: IT
+lat: 44.4068057
+lon: 8.97969708
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: http://www.farmotor.it/
+phone: 010 7961330
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: http://www.farmotor.it/ answers, but shows only a server error message and no content.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Corso Europa 224-226B, 16132 Genova (GE)

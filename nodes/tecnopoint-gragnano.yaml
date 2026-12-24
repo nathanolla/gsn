@@ -1,0 +1,35 @@
+id: tecnopoint-gragnano
+name: Tecnopoint
+city: Gragnano
+state: ''
+country: IT
+lat: 40.68092218
+lon: 14.53878664
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.tecnopointsrl.eu/
+phone: 081 8013704
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.tecnopointsrl.eu/) shows the Moto Guzzi logo with a link to
+    the maker, next to Aprilia, Piaggio and Vespa. It offers sales, service and parts; the
+    text itself speaks of Piaggio scooters and vehicles. The telephone matches; the page gives
+    house number 10, the maker gives none.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Lamma 10, 80054 Gragnano (NA)

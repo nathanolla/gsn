@@ -1,0 +1,25 @@
+id: moltamoto-manacor
+name: Moltamoto Manacor
+city: Manacor
+state: ''
+country: ES
+lat: 39.56499
+lon: 3.2191
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: 971 843 747
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS337), at C/Ronda del
+    Port, 84, 07500 Manacor.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C/ Ronda del Port 84, 07500 Manacor

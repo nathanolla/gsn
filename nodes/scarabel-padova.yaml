@@ -1,0 +1,32 @@
+id: scarabel-padova
+name: Scarabel
+city: Padova
+state: ''
+country: IT
+lat: 45.4085679
+lon: 11.93244935
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://www.scarabel.it/
+phone: 049 8060900
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.scarabel.it/) names Moto Guzzi and Aprilia among its marques
+    and lists the site at Viale della Navigazione Interna 60, 69, 71, 75 with the same telephone
+    as the maker's entry. Its stock page (https://www.scarabel.it/moto-nuove) offers new Moto
+    Guzzi V85 motorcycles.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale della Navigazione Interna 69, 35129 Padova (PD)

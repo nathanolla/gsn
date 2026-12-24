@@ -1,0 +1,29 @@
+id: motomania-ariano-irpino
+name: Motomania Srl
+city: Ariano Irpino
+state: ''
+country: IT
+lat: 41.1426894
+lon: 15.077897
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: http://www.motomaniasrl.it/
+phone: 0825 871409
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: http://www.motomaniasrl.it/ gave no answer; the https address answered with a bot
+    check. The content could not be read. This is not a sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Viggiano 33, 83031 Ariano Irpino (AV)

@@ -1,0 +1,29 @@
+id: facella-moto-palermo-via-diaz
+name: Facella Moto (Via Diaz)
+city: Palermo
+state: ''
+country: IT
+lat: 38.103248
+lon: 13.377746
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: http://www.facellamoto.it/
+phone: 091 7372363
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: http://www.facellamoto.it/ and its https address answered 403 on 2026-12-24. This
+    does not prove closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Diaz 23 A/B/C/D, 90123 Palermo (PA)

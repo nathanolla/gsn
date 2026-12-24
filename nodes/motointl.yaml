@@ -32,6 +32,19 @@ observations:
   fact: 'Re-verification pass: site returns HTTP 200; meta description confirms ''Moto Guzzi
     and Aprilia motorcycle & scooter sales, parts, service, and accessories''; website remains
     online but prior Yelp closure (Dec 2025) still stands.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US dealer list (fetched 2026-12-24). It was also absent on 2026-07-26.
+- date: 2026-12-24
+  method: website
+  fact: 'The old website still answers and reads as if the shop were open, but it is stale:
+    the copyright is of 2013 and the bikes on the home page are of model years 2009 to 2014.
+    It has no closing notice on the home or contact page. https://motointernational.com/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: A wildguzzi.com post of 2020-01-14, by a volunteer for Optimum Performance Motorsports,
+    reports that Moto International closed in 2019 and that Optimum took over as dealer and
+    bought its old parts stock. https://wildguzzi.com/forum/index.php?topic=104139.0
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: defunct

@@ -1,0 +1,36 @@
+id: vian-motomobile-pamplona
+name: Vian Motomobile Pamplona
+city: Pamplona
+state: ''
+country: ES
+lat: 42.782464
+lon: -1.62087
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+- tvs
+- cf-moto
+functions:
+- sales
+- service
+- parts
+url: https://www.vianmotomobile.com/concesionarios/pamplona/
+phone: 948 38 21 73
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.vianmotomobile.com/concesionarios/pamplona/ names this site as official
+    dealer for Moto Guzzi, with showroom, workshop and original parts. The workshop page (https://www.vianmotomobile.com/taller/)
+    lists Moto Guzzi service in Pamplona. Address and telephone agree with the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Pol. Ind. Mutilva Baja, Calle U 15-17, 31192 Pamplona

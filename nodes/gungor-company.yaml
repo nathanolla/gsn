@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html
+url: https://www.gungorcompany.com/markalar/moto-guzzi
 phone: 444 99 54
 observations:
 - date: 2026-09-10
@@ -23,6 +23,14 @@ observations:
     by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has
     been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently
     shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site has a Moto Guzzi brand page that offers the brand together with
+    its service know-how: https://www.gungorcompany.com/markalar/moto-guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'Its contact page gives Abdulhalik Renda Cad. 32, Pendik, telephone 444 99 54, the
+    same as our entry: https://www.gungorcompany.com/bize-ulasin/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

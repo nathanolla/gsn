@@ -1,0 +1,36 @@
+id: motauto-bologna
+name: Motauto Bologna
+city: Bologna
+state: ''
+country: IT
+lat: 44.478491
+lon: 11.3863141
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+- voge
+functions:
+- sales
+- service
+- parts
+url: https://motoguzzi.motautobologna.com/
+phone: 051 545406
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://motoguzzi.motautobologna.com/ describes an official Moto Guzzi dealer with
+    showroom, workshop and original parts. https://www.motautobologna.com/officina.php says
+    it is an authorised Piaggio group workshop. The main site gives the same address and telephone
+    as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Lombardia 3/A, 40139 Bologna (BO)

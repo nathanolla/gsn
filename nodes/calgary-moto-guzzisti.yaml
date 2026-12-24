@@ -18,6 +18,10 @@ observations:
   fact: 'The public page identifies “Calgary Moto Guzzisti” as a Calgary, Alberta Moto Guzzi
     community: https://www.facebook.com/calgaryguzzisti/. No coordinates are assigned to this
     knowledge group.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
-status: unverified
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page opens, names Calgary, and says it announces Guzzi community events
+    and helps local riders meet. A post dated 2026-11-19 is on it: https://www.facebook.com/calgaryguzzisti/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

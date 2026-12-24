@@ -1,0 +1,30 @@
+id: roller-paradies-koeln
+name: Bernardini Motors Köln-Rath
+city: Köln
+state: ''
+country: DE
+lat: 50.927795
+lon: 7.060029
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- yamaha
+functions:
+- service
+url: https://www.bernardini-motors.de/
+phone: 0221 837190
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.roller-paradies-shop.de/kontakt/ gives this address in Köln-Rath and telephone
+    0221 837190, and a second branch at Hansaring 123. The home page names Piaggio, Vespa,
+    Aprilia and Gilera; it does not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Pauline-Christmann-Str. 6, 51107 Köln

@@ -19,20 +19,29 @@ brands:
 functions:
 - sales
 - service
-url: https://www.xrossmoto.rs/
-phone: 063/266-832
+url: https://xrossmoto.rs/
+phone: +381 32 320 350
 observations:
 - date: 2026-08-22
   method: website
-  fact: dealer homepage states 'Ovlasceni distributeri za KTM, Piaggio, Vespa, Aprilia,
-    Moto Guzzi, Voge, Loncin, Segway' plus moto service, https://www.xrossmoto.rs/,
-    verified 2026-08-22
+  fact: dealer homepage states 'Ovlasceni distributeri za KTM, Piaggio, Vespa, Aprilia, Moto
+    Guzzi, Voge, Loncin, Segway' plus moto service, https://www.xrossmoto.rs/, verified 2026-08-22
 - date: 2026-08-22
   method: website
-  fact: XROSS MOTO Cacak, Bulevar Oslobodilaca Cacak 28, listed as authorized Piaggio
-    group dealer and servicer on importer site https://www.piaggio.rs/ovlasceni-dileri/,
-    verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: XROSS MOTO Cacak, Bulevar Oslobodilaca Cacak 28, listed as authorized Piaggio group
+    dealer and servicer on importer site https://www.piaggio.rs/ovlasceni-dileri/, verified
+    2026-08-22
+- date: 2026-12-24
+  method: website
+  fact: Its home page names Moto Guzzi among the brands it is an authorized distributor for,
+    and offers repair of all motorcycle brands. https://xrossmoto.rs/
+- date: 2026-12-24
+  method: website
+  fact: Its contact page gives Bulevar Oslobodilaca Čačka 86, 32000 Čačak, telephone +381
+    32 320 350. https://xrossmoto.rs/kontakt The importer still lists it, but at number 28
+    and with telephone 063/266-832. https://www.piaggio.rs/ovlasceni-dileri/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Bulevar Oslobodilaca Čačka 86, 32000 Čačak

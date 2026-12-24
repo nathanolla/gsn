@@ -8,6 +8,7 @@ lon: -117.9323611
 layer: franchise
 capability:
 - full-service
+- performance
 brands:
 - moto-guzzi
 - vespa
@@ -32,6 +33,20 @@ observations:
   method: website
   fact: 'Re-verification: site alive (HTTP 200); title confirms Piaggio Motoplex; og:description
     lists Vespa, Moto Guzzi, and Aprilia; still serving Orange County'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0405MG, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Moto Guzzi OC, 1805 Placentia Ave, Costa Mesa, CA 92627, sales and service, qualified
+    for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The home page is live with the same address and telephone, open Tuesday to Saturday.
+    It says the shop is closed from 2026-12-20 to 2027-01-04 for the holidays. https://www.motobello-oc.com/
+- date: 2026-12-24
+  method: website
+  fact: The service page offers factory-authorized Moto Guzzi service and race tuning, and
+    announces a merger with LAP Motorsports USA. https://www.motobello-oc.com/service-repairs-request-1
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 1805 Placentia Ave, Costa Mesa, CA 92627

@@ -1,0 +1,25 @@
+id: nv-motorcycles-morrinsville
+name: NV Motorcycles
+city: Morrinsville
+state: ''
+country: NZ
+lat: -37.662306
+lon: 175.51773
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 07 889 1007
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for New Zealand, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 85 Avenue Road South, Morrinsville 3372

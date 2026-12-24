@@ -1,0 +1,37 @@
+id: garage-smeyers-schaffen
+name: Garage Chris Smeyers
+city: Schaffen
+state: ''
+country: BE
+lat: 50.999007
+lon: 5.081961
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- ycf
+- bastos
+functions:
+- sales
+- service
+url: https://www.garagechrissmeyers.be/
+phone: +32 13 31 17 23
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://www.garagechrissmeyers.be/) says it is an official dealer
+    for Moto Guzzi, Aprilia, Vespa and Piaggio, among others. Its service page (https://www.garagechrissmeyers.be/service/)
+    describes general repairs of motorcycles and scooters. Address and telephone match the
+    maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Diestsebaan 17, 3290 Schaffen (Diest)

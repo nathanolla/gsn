@@ -1,0 +1,38 @@
+id: mountain-valley-motorsports-sheridan
+name: Mountain Valley Motorsports
+city: Sheridan
+state: WY
+country: US
+lat: 44.78381
+lon: -106.94159
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- yamaha
+functions:
+- sales
+- service
+- parts
+url: https://www.mountainvalleymotorsports.com/
+phone: (307) 288-6218
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page shows an open Sheridan store at the maker''s street address, with
+    service for motorcycles and a parts desk. The home, service and parts pages do not name
+    Moto Guzzi or Aprilia; the menu names CFMOTO and Yamaha. [source: https://www.mountainvalleymotorsports.com/]'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop gives (307) 288-6218 for Sheridan. The number on the maker''s list, (307)
+    587-6218, is the shop''s Cody store. [source: https://www.mountainvalleymotorsports.com/services]'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1402 Sugarland Drive, Suite 111, Sheridan, WY 82801

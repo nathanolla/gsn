@@ -3,8 +3,8 @@ name: Motorcycle Mall
 city: Belleville
 state: NJ
 country: US
-lat: 40.7937
-lon: -74.1502
+lat: 40.8025837
+lon: -74.1466967
 layer: franchise
 capability:
 - full-service
@@ -38,7 +38,16 @@ observations:
     Moto Guzzi, Aprilia, Vespa, or Piaggio in featured brand roster. /shop-moto-guzzi URL
     still returns HTTP 200. Brand lineup appears to have changed significantly since July
     2026.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list fetched today as "Motorcycle Mall" (Belleville, NJ),
+    code US0101, type dealers and services.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; address and telephone match, and it promotes Aprilia, Piaggio and Vespa
+    offers. Moto Guzzi is not named on the home or service page, and the old Guzzi shop link
+    now leads to the home page: https://www.motorcyclemall.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 655 Washington Ave., Belleville, NJ 07109

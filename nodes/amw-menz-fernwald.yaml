@@ -1,0 +1,34 @@
+id: amw-menz-fernwald
+name: AMW Autohaus Menz e.K.
+city: Fernwald
+state: ''
+country: DE
+lat: 50.549186
+lon: 8.770435
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://amw-giessen.de/
+phone: 06404 695880
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://amw-giessen.de/ is live: a car and motorcycle dealer with sales, inspections,
+    warranty work and repairs. The page carries offer banners for Moto Guzzi, Aprilia, Piaggio
+    and Vespa for December 2026; its text does not name the marque. Telephone matches the
+    maker''s list. The shop is closed from 2026-12-23 to 2027-01-04 for the holidays.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ruhberg 13, 35463 Fernwald

@@ -6,14 +6,14 @@ lat: 37.91354
 lon: 40.11081
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
-phone: 0412 502 60 97
+url: https://www.motorange.com.tr/
+phone: 0412 606 04 15
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -25,6 +25,22 @@ observations:
     Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has been served
     in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently shows the
     Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The Turkish Moto Guzzi site (copyright 2026) still names Motorange as a dealer for
+    Diyarbakır in the dealer choice of its request form: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own service page says that its workshop maintains and repairs all models
+    of the brands it represents; Moto Guzzi is among the brands in its service form: https://www.motorange.com.tr/servis'
+- date: 2026-12-24
+  method: website
+  fact: 'Its contact page gives Barış, 500 Evler 1. Sk. No:3, Kayapınar, Diyarbakır, and telephone
+    0412 606 04 15: https://www.motorange.com.tr/iletisim'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -1,0 +1,35 @@
+id: moto-giussani-erba
+name: Moto Giussani
+city: Erba
+state: ''
+country: IT
+lat: 45.8048536
+lon: 9.227528
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+functions:
+- sales
+- service
+- parts
+url: https://www.motogiussani.com/
+phone: 031 641510
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The marques page (https://www.motogiussani.com/le-nostre-marche/) names it an official
+    Moto Guzzi dealer, next to Aprilia, Piaggio, Vespa and Yamaha. The service page (https://www.motogiussani.com/chi-siamo/assistenza-moto/)
+    describes repairs, services and parts in stock. Address and telephone agree.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Turati 4, 22036 Erba (CO)

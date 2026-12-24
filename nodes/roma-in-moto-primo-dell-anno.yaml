@@ -1,0 +1,27 @@
+id: roma-in-moto-primo-dell-anno
+name: New Year's Day Ride (Moto Guzzi Club Roma)
+city: Rome
+state: ''
+country: IT
+lat: 41.89193
+lon: 12.51133
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- ride-out
+url: https://www.motoguzziclubroma.it/eventi/in-moto-il-primo-dellanno-2027/
+event_start: 2027-01-01
+event_end: 2027-01-01
+address: Esso, Via Flaminia km 14.200, 00188 Roma
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Page of the Moto Guzzi Club Roma (https://www.motoguzziclubroma.it/eventi/in-moto-il-primo-dellanno-2027/):
+    ride on 1 January 2027, meeting at 10:30 at the Esso station, Via Flaminia km 14.2, back
+    at 12:30. Booking on the page. Coords city-level, not the start point.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

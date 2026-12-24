@@ -1,0 +1,37 @@
+id: motore-3000-saint-laurent-du-var
+name: Motore 3000
+city: Saint-Laurent-du-Var
+state: ''
+country: FR
+lat: 43.66048
+lon: 7.194605
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://www.motore3000.com/
+phone: 04 93 14 25 25
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FRDALD).
+- date: 2026-12-24
+  method: website
+  fact: https://www.motore3000.com/ presents the shop as a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi, with a Moto Guzzi range page and a link to book the workshop. https://motore3000.com/contact
+    gives the same address and telephone as the maker's list.
+- date: 2026-12-24
+  method: website
+  fact: https://lachkar.com/concessions/motos-scooters-nice/ names Motore 3000 at this address
+    as a shop of the Laurent Lachkar group.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 120 avenue Eugène Donadeï, Espace Commercial Cap3000, 06700 Saint-Laurent-du-Var

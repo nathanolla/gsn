@@ -1,0 +1,32 @@
+id: delahaye-motors-albi
+name: Delahaye Motors Albi
+city: Lescure-d'Albigeois
+state: ''
+country: FR
+lat: 43.960268
+lon: 2.165076
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+functions:
+- sales
+- service
+url: https://www.delahayemotors.fr/
+phone: 05 31 51 11 15
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The group's page (https://www.delahayemotors.fr/) places Moto Guzzi, Aprilia and Ducati
+    at its Albi shop, and says the group sells and maintains its marques in Toulouse, Labège
+    and Albi. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 230 Chemin des Deux Voies, 81380 Lescure-d'Albigeois

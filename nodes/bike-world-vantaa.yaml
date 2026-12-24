@@ -7,7 +7,7 @@ lat: 60.29596
 lon: 24.88993
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - piaggio
@@ -16,7 +16,7 @@ brands:
 functions:
 - sales
 - service
-url: null
+url: https://www.bikeworld.fi/myymalat/bike-world-vantaa
 phone: +358-20-7757-300
 observations:
 - date: '2026-09-10'
@@ -36,7 +36,24 @@ observations:
   method: community-endorsement
   fact: 'guzziclub.fi forum (https://foorumi.guzziclub.fi/index.php?topic=8215.0, 2021-08-04):
     Bike World Vantaa quoted an 8-week service queue and redirected Guzzi owners to Star-Service.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's list as DEALER-FI-5, sales and service, Tuupakantie 7, 01740 Vantaa,
+    with the same telephone as ours (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fi/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The page of the Vantaa shop advertises new models of Moto Guzzi, Zero, Aprilia and
+    Vespa: https://www.bikeworld.fi/myymalat/bike-world-vantaa'
+- date: 2026-12-24
+  method: website
+  fact: 'The Vantaa shop''s page of brands it services names Moto Guzzi motorcycles, next
+    to Aprilia, Piaggio, Vespa, Honda, Indian and Zero: https://www.bikeworld.fi/myymalat/bike-world-vantaa/merkkikohtainen-huolto'
+- date: 2026-12-24
+  method: website
+  fact: 'The Vantaa workshop page describes its own workshop with trained staff and diagnostic
+    tools, for maintenance, warranty work and damage repair: https://www.bikeworld.fi/myymalat/bike-world-vantaa/huoltopalvelut'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Tuupakantie 7, 01740 Vantaa

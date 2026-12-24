@@ -1,0 +1,25 @@
+id: piaggio-center-ljubljana-btc
+name: Piaggio Center Ljubljana - BTC
+city: Ljubljana
+state: ''
+country: SI
+lat: 46.0620573
+lon: 14.5379045
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +386 1 439 69 02
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kajuhova 32d, 1000 Ljubljana

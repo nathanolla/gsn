@@ -3,24 +3,35 @@ name: Moto World SMR
 city: Aprilia
 state: ''
 country: IT
-lat: 41.5942
-lon: 12.6486
+lat: 41.58376589
+lon: 12.63799535
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
-- sales
 - service
 url: ''
-phone: ''
+phone: +39-06-92850003
 observations:
 - date: 2025-12-14
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''moto-world-smr'', Aprilia (snapshot
     2025-12-14, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251214172515/https://www.motoguzzi.com/it_IT/dealer-locator/aprilia/moto-world-smr/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has MOTO WORLD SMR (IT5511), Via della Tecnica 9, 04011
+    Aprilia (LT), telephone 06-92850003, as service only: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'A dealer directory lists Moto World Store at Via della Tecnica 5/7 with the same
+    telephone, as official dealer for Moto Guzzi, Aprilia, Piaggio, Vespa, Ducati and others:
+    https://www.moto.it/concessionari/moto-guzzi/pagina-3'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Via della Tecnica 9, 04011 Aprilia (LT)

@@ -1,0 +1,33 @@
+id: che-moto-roma-pio-xi
+name: Che Moto! Roma Pio XI
+city: Roma
+state: ''
+country: IT
+lat: 41.894604
+lon: 12.437215
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.chemoto.net/contatti
+phone: 06 55266863
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's page (https://www.chemoto.net/contatti) lists this branch with a showroom
+    and a workshop, on the same telephone as the maker's entry. The site says it is an official
+    dealer for Piaggio, Vespa, Aprilia and Moto Guzzi (https://www.chemoto.net/chi-siamo).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Piazza Pio XI 59/60, 00165 Roma (RM)

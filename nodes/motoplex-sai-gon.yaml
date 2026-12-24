@@ -37,6 +37,20 @@ observations:
     Vespa Sapa stores in HCMC listed on the site. Opening covered by Piaggio Vietnam Motoplex
     launch coverage (YouTube, 2021-12-31) and thanhnien.vn (https://thanhnien.vn/moto-guzzi-aprilia-gia-nhap-thi-truong-viet-nam-gia-ban-ngang-o-to-hang-a-1851417059.htm):
     Moto Guzzi/Aprilia entered Vietnam via Motoplex in late 2021.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Vietnamese dealer list of today (code VN020E): Motoplex Sai Gon,
+    223-233 Cong Hoa, Tan Binh, Ho Chi Minh City.'
+- date: 2026-12-24
+  method: website
+  fact: The shop sells the Moto Guzzi V7, V9, V85 and V100. Its maintenance page names this
+    address as the service and warranty centre for Aprilia and Moto Guzzi. https://motoplexsaigon.com/
+    and https://motoplexsaigon.com/bao-duong/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 223-233 Cộng Hòa, Tân Bình, Ho Chi Minh City
+eras:
+- small-block
+- v85
+- v100-pads

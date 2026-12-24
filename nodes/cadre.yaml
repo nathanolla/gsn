@@ -3,8 +3,8 @@ name: Cadre Cycle
 city: Cincinnati
 state: OH
 country: US
-lat: 39.257
-lon: -84.381
+lat: 39.265949
+lon: -84.361721
 layer: franchise
 capability:
 - full-service
@@ -46,7 +46,15 @@ observations:
     Cincinnati"; nav links to New Moto Guzzi Motorcycles, New Piaggio & Vespa Scooters, Moto
     Guzzi Owners/Service Manuals; schema dateModified 2026-09-02; phone 513-522-7300 matches
     node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Cadre Cycle" (US0306), Cincinnati,
+    OH, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: 'Page did not answer with content: HTTP 502 Bad Gateway, 3 tries today (with and without
+    www). This is not a sign of closing. https://cadrecycle.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 11121 Deerfield Rd Ste D, Blue Ash, OH 45242

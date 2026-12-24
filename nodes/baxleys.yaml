@@ -3,11 +3,11 @@ name: Baxleys Motorcycle + ATV
 city: Benton
 state: AR
 country: US
-lat: 34.56422
-lon: -92.58684
+lat: 34.6011
+lon: -92.58944
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - ktm
@@ -19,7 +19,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.baxleysmcatv.com/
+url: https://www.baxleyspowersports.com/
 phone: (501) 794-5852
 observations:
 - date: 2026-07-26
@@ -38,6 +38,20 @@ observations:
   fact: 'Re-check: site live (HTTP 200); nav links KTM, GasGas, Beta, Husqvarna, Aprilia,
     and Moto Guzzi (dedicated /Brands/Manufacturer-Models/Model-List/Moto-Guzzi page); still
     an active motorcycle/ATV dealership.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0517, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Baxleys Motorcycle + ATV, 200 W Longhills Road, Benton, AR 72019, sales and service, qualified
+    for Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The old address baxleysmcatv.com now redirects (301) to https://www.baxleyspowersports.com/.
+    Same shop name, address and telephone; Moto Guzzi stands in the brand menu.
+- date: 2026-12-24
+  method: website
+  fact: Its service page describes an own repair shop at 200 West Longhills Rd. The dealer
+    sentence there names KTM, GASGAS and Beta, not Moto Guzzi. https://www.baxleyspowersports.com/Service/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 200 West Longhills Rd, Benton, AR 72019

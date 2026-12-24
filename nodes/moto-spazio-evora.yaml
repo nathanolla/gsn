@@ -17,12 +17,23 @@ phone: '266098426'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO
-    ÉVORA" (Évora), type dealers/services, dealer code DEALER-PT-44, address R. Armando
-    Antunes da Silva, nº 2, 7005-145 Évora. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/évora/moto-spazio-évora/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO ÉVORA"
+    (Évora), type dealers/services, dealer code DEALER-PT-44, address R. Armando Antunes da
+    Silva, nº 2, 7005-145 Évora. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/évora/moto-spazio-évora/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-44, sales and service.
+    Telephone and position agree with our entry. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The company''s page is live today (200): dealer for Vespa, Piaggio, Aprilia and Moto
+    Guzzi with shops in Aveiro, Évora, Lisboa and Porto, and workshops for servicing and repair:
+    https://motospazio.pt/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+url: https://motospazio.pt/
+address: R. Armando Antunes da Silva, nº 2, 7005-145 Évora

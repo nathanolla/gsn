@@ -30,7 +30,19 @@ observations:
   fact: 'Re-verification pass: site returns HTTP 200; meta description confirms ''Los Angeles
     motorcycle dealer for Aprilia, Moto Guzzi, service, parts, accessories, and inventory'';
     page last modified 2026-08-18. Confirmed active and Guzzi-related.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list today (code US0466): MotoClub Los Angeles, 3770 Motor
+    Ave, Los Angeles, listed for sales and service. https://www.motoguzzi.com/us_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Guzzi page lists new 2027 stock (V7 Sport, V7 Stone, V85 Strada, V85 TT), with
+    the same address and telephone: https://motoclubla.com/motorcycle/moto-guzzi/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says the shop is an authorized warranty centre for Moto Guzzi, Aprilia
+    and Stark Future, with repairs done in house: https://motoclubla.com/service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3770 Motor Ave, Los Angeles, CA 90034

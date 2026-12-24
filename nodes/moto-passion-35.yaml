@@ -7,27 +7,39 @@ lat: 48.1007
 lon: -1.7332
 layer: independent
 capability:
-- full-service
-- heritage
+- satellite
 brands:
 - moto-guzzi
 functions:
 - service
-url: http://motopassion35.free.fr
+url: https://www.motopassion35.com/
 phone: 02 99 14 01 00
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'motopassion35.com live. Address: 37 bis rue du Manoir de Servigne, ZI route
-    de Lorient, 35000 Rennes. Former Moto Guzzi franchise, now multi-brand (ZX Moto,
-    Royal Enfield, Benelli, Kove, Macbor, E Ride Pro, Hyosung).'
+  fact: 'motopassion35.com live. Address: 37 bis rue du Manoir de Servigne, ZI route de Lorient,
+    35000 Rennes. Former Moto Guzzi franchise, now multi-brand (ZX Moto, Royal Enfield, Benelli,
+    Kove, Macbor, E Ride Pro, Hyosung).'
 - date: 2026-07-16
   method: community-endorsement
-  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour
-    16/07/2026), dept 35: « MOTO PASSION 35, 37 bis rue du Manoir de Servigné ZI route
-    de Lorient 35000 Rennes — Ex-concess'' Guzzi ! »; lat/lon geocoded from stated
-    address (Nominatim).'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour 16/07/2026),
+    dept 35: « MOTO PASSION 35, 37 bis rue du Manoir de Servigné ZI route de Lorient 35000
+    Rennes — Ex-concess'' Guzzi ! »; lat/lon geocoded from stated address (Nominatim).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site is now https://www.motopassion35.com/ : 37 bis rue du Manoir
+    de Servigné, 35000 Rennes, 02 99 14 01 00. Its workshop page offers maintenance, repair
+    and diagnosis for motorcycles and scooters; the makes shown do not include Moto Guzzi:
+    https://www.motopassion35.com/atelier'
+- date: 2026-12-24
+  method: website
+  fact: Our old link http://motopassion35.free.fr/ still opens, but it is only an old start
+    page that points to motopassion35.com.
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'forumGUZZI.fr list of mechanics outside the Moto Guzzi network, version of 16 October
+    2026 (read 2026-12-24), has it under Ille-et-Vilaine (35) as a former Guzzi dealer: https://www.forumguzzi.fr/viewtopic.php?t=508'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 37 bis rue du Manoir de Servigne, ZI route de Lorient, 35000 Rennes

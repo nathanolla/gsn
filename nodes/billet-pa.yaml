@@ -13,6 +13,7 @@ brands:
 - beta
 - aprilia
 - bsa
+- fantic
 functions:
 - sales
 - service
@@ -36,7 +37,19 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title references Beta USA; nav links to Beta Motorcycles,
     Aprilia, Moto Guzzi, BSA; meta keywords include "Beta USA, GPX Moto, Aprilia, Moto Guzzi";
     address 4762 Rippling Run Rd matches node; phone (717) 501-0028 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Billet Motorsports (US0499), 4762 Rippling Run Rd,
+    Red Lion, PA, tel. (717) 501-0028, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi stock page lists new 2025 to 2027 models, among them V7 Sport, V7
+    Special, V85 TT and Stelvio: https://www.billetmotorsportsinc.com/moto-guzzi-inventory/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has a service department, open Monday to Saturday. Address and telephone
+    match ours: https://www.billetmotorsportsinc.com/service=department/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 4762 Rippling Run Rd, Red Lion, PA 17356

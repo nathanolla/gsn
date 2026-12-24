@@ -1,0 +1,34 @@
+id: crestanevada-riders-peligros
+name: Crestanevada Riders
+city: Peligros
+state: ''
+country: ES
+lat: 37.22098
+lon: -3.629221
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://motos.crestanevada.es/motos-piaggio
+phone: 676 085 038
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (dealer code ES8H60S1).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://motos.crestanevada.es/motos-piaggio) says it is an official
+    dealer and service point for the Piaggio group at this address. It has new Moto Guzzi
+    V7 motorcycles in stock, and offers original parts and a workshop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carretera Madrid, km 426, A-44, 18210 Peligros, Granada

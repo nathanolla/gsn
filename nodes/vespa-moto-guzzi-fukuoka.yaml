@@ -1,0 +1,32 @@
+id: vespa-moto-guzzi-fukuoka
+name: Vespa Moto Guzzi Fukuoka
+city: Fukuoka
+state: ''
+country: JP
+lat: 33.5680032
+lon: 130.3284622
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- aprilia
+- piaggio
+functions:
+- sales
+- service
+url: https://vespa-motoguzzi-fukuoka.jp/
+phone: 092-833-2220
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-105).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself an authorised dealer for Vespa, Moto Guzzi and Aprilia; news
+    of December 2026; same address and telephone as the maker: https://vespa-motoguzzi-fukuoka.jp/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 4-5-1 Kotabe, Sawara-ku, Fukuoka 814-0032

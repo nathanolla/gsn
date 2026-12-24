@@ -10,21 +10,37 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
-url: https://www.auto-rujo.com
-phone: 273 325 441
+url: http://auto-rujo.com/
+phone: 273 322 610
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "AUTO RUJO"
-    (Bragança), type dealers/services, dealer code DEALER-PT-50, address Estrada de
-    Donai, Edifício Rujo nº 1200, 5300-511 Bragança. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/bragança-/auto-rujo/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "AUTO RUJO" (Bragança),
+    type dealers/services, dealer code DEALER-PT-50, address Estrada de Donai, Edifício Rujo
+    nº 1200, 5300-511 Bragança. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/bragança-/auto-rujo/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PT-50: Estrada
+    de Donai 1200, 5300-511 Bragança, sales and service for the 4 Piaggio Group brands.'
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.auto-rujo.com did not answer (timeout, 2 tries). The same site answers
+    over plain http and shows the Moto Guzzi logo among its brands, a workshop and a motorcycle
+    showroom: http://auto-rujo.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives the same address, general telephone 273 322 610, and a separate
+    motorcycle showroom at Avenida das Cantarias 2: http://auto-rujo.com/contactos'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Estrada de Donai, Edif. Auto Rujo, nº 1200, 5300-511 Bragança

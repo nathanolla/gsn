@@ -1,10 +1,10 @@
 id: il-moto-parndorf
-name: Il Moto
+name: IL Moto - Parndorf
 city: Parndorf
 state: ''
 country: AT
-lat: 47.9974
-lon: 16.8608
+lat: 47.9869506
+lon: 16.8546098
 layer: franchise
 capability:
 - full-service
@@ -13,16 +13,25 @@ brands:
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://ilmoto-parndorf.at/de
+phone: +43 2166 21620
 observations:
 - date: 2025-06-24
   method: official-locator
-  fact: 'Official Moto Guzzi dealer-locator page for ''il-moto-parndorf'' (snapshot
-    2025-06-24, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250624194930/https://www.motoguzzi.com/at_DE/dealer-locator/parndorf/il-moto-parndorf/
+  fact: 'Official Moto Guzzi dealer-locator page for ''il-moto-parndorf'' (snapshot 2025-06-24,
+    accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250624194930/https://www.motoguzzi.com/at_DE/dealer-locator/parndorf/il-moto-parndorf/
     . The site ilmoto.at exists but returns 403 (Cloudflare bot-walled) as of 2026-08-22,
     so identity could not be confirmed on-site.'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Austria, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/at/G/stores),
+    has IL Moto - Parndorf, Industriezentrum Kälberweide 13c, 7111 Parndorf, for sales and
+    service (DEALER-AT-295).
+- date: 2026-12-24
+  method: website
+  fact: The address on the maker's list, https://ilmoto-parndorf.at/de, answers with a bot
+    check (403), so the page itself was not read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Industriezentrum Kälberweide 13c, 7111 Parndorf

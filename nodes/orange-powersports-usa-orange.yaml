@@ -1,0 +1,39 @@
+id: orange-powersports-usa-orange
+name: Orange Powersports USA
+city: Orange
+state: TX
+country: US
+lat: 30.12169
+lon: -93.77514
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- honda
+- kawasaki
+- segway
+- kayo
+functions:
+- sales
+- service
+- parts
+url: https://www.orangepowersportsusa.com/
+phone: (409) 886-1995
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page names Moto Guzzi in its brand menu and shows a Moto Guzzi promotion.
+    Address and telephone agree with the maker''s list. [source: https://www.orangepowersportsusa.com/]'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own service department for motorcycles, with maintenance, tires
+    and parts installation. The page does not name Guzzi work in particular. [source: https://www.orangepowersportsusa.com/Service/Service-Department]'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3500 Interstate 10 West, Orange, TX 77632

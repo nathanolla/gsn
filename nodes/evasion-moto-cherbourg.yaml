@@ -10,24 +10,37 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+- kymco
+- rieju
 functions:
 - sales
 - service
-url: https://evasion-moto.com/
+url: https://evasion-moto.com/concession/cherbourg/
 phone: 02 33 57 03 35
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'evasion-moto.com live; title « Evasion Moto – L''univers moto : neuf, occasion
-    et réparation ». Site shows multiple locations including Cherbourg. Moto Guzzi
-    listed among brands. Address from official locator: Rue du Grand Pré 475, 50110
-    Tourlaville.'
+  fact: 'evasion-moto.com live; title « Evasion Moto – L''univers moto : neuf, occasion et
+    réparation ». Site shows multiple locations including Cherbourg. Moto Guzzi listed among
+    brands. Address from official locator: Rue du Grand Pré 475, 50110 Tourlaville.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): EVASION MOTO, Rue du Grand Pré
-    475, 50110 Tourlaville (Cherbourg-en-Cotentin), type=dealers,services, dealerCd
-    FR7W64.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): EVASION MOTO, Rue du Grand Pré 475, 50110
+    Tourlaville (Cherbourg-en-Cotentin), type=dealers,services, dealerCd FR7W64.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for FR (fetched 2026-12-24): EVASION MOTO, Rue du Grand
+    Pré 475, 50110 Tourlaville, dealers and services, code FR7W64, same telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The group''s Cherbourg page is live and names this shop as dealer for Yamaha, Aprilia,
+    Moto Guzzi, Vespa, Piaggio, Kymco and Rieju, with maintenance, repair and parts, at 475
+    Rue du Grand Pré, same telephone: https://evasion-moto.com/concession/cherbourg/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Rue du Grand Pré 475, 50110 Tourlaville
+address: 475 Rue du Grand Pré, 50110 Cherbourg-en-Cotentin (Tourlaville)

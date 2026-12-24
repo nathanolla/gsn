@@ -1,0 +1,29 @@
+id: motor-huetter-dobl
+name: Motor Hütter
+city: Dobl
+state: ''
+country: AT
+lat: 46.957846
+lon: 15.359079
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.motor-huetter.at
+phone: +43 3136 93036
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motor-huetter.at answers HTTP 403 with a bot check on 2026-12-24. The
+    page content could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Liebochstraße 31, 8143 Dobl

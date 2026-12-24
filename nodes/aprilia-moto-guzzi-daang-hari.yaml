@@ -6,15 +6,16 @@ lat: 14.4004333
 lon: 121.0117786
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
 functions:
 - sales
+- service
 - parts
 url: https://www.aprilia.com/ph_EN/dealer-locator/bacoor/motorace-daang-hari/
-phone: '639276090331'
+phone: +63 927 609 0331
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -30,6 +31,15 @@ observations:
     @apriliadaanghari, with a Sept 2024 RS457 showroom post. Zigwheels lists "Motorace - Daang
     Hari, Daang Hari Road, Molino IV, Bacoor" as a Moto Guzzi dealer. Service depth unverified
     — satellite pending review.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list has Aprilia Moto Guzzi Daang Hari, 0008 Daang Hari Road, Molino IV,
+    Bacoor, Cavite, telephone +63 927 609 0331, for sales and service (DEALER-PH-45, fetched
+    2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: The dealer page on the maker's site answered HTTP 403 (1 try). https://www.aprilia.com/ph_EN/dealer-locator/bacoor/motorace-daang-hari/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 0008 Daang Hari Road, Molino IV, Bacoor, Cavite

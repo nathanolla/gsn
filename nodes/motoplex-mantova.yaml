@@ -19,10 +19,19 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTOPLEX Mantova";
-    address: Piazza Vilfredo Pareto, 1, 46100 Mantova (MN); type=dealers,services;
-    dealerCd=ITCS01; website: http://www.motoplexpiaggio.com/mantova/; verified via
-    official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    address: Piazza Vilfredo Pareto, 1, 46100 Mantova (MN); type=dealers,services; dealerCd=ITCS01;
+    website: http://www.motoplexpiaggio.com/mantova/; verified via official Piaggio Group
+    dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: MOTOPLEX Mantova, code
+    ITCS01, Piazza Vilfredo Pareto 1, 46100 Mantova, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page http://www.motoplexpiaggio.com/mantova/ answered 403 (access denied
+    for robots). No content could be read. This is not a sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Piazza Vilfredo Pareto, 1, 46100 Mantova (MN)

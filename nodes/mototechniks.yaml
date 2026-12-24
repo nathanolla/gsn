@@ -10,21 +10,37 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
 functions:
 - sales
 - service
+- parts
 url: https://www.mototechniks.com/
 phone: 01449-775775
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Mototechniks
-    Limited'' (Stowmarket), type=dealers,services, dealer code GB5435, address Tothill,
-    Bury Road, IP14 3QQ Stowmarket; source: https://www.motoguzzi.com/gb_EN/dealer-locator/stowmarket/mototechniks-limited/
+  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Mototechniks Limited''
+    (Stowmarket), type=dealers,services, dealer code GB5435, address Tothill, Bury Road, IP14
+    3QQ Stowmarket; source: https://www.motoguzzi.com/gb_EN/dealer-locator/stowmarket/mototechniks-limited/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's GB list fetched today as Mototechniks Limited, code GB5435, dealers
+    and services, Tothill, Bury Road, IP14 3QQ, 01449-775775.
+- date: 2026-12-24
+  method: website
+  fact: 'The about page is live, names the shop main dealer for Moto Guzzi, describes a workshop
+    with 4 technicians, and gives the same address and telephone: https://www.mototechniks.com/pages/about-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The Moto Guzzi page lists new V7, V100 and Stelvio models for sale: https://www.mototechniks.com/collections/moto-guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Tothill, Bury Road, Stowmarket, Suffolk, IP14 3QQ

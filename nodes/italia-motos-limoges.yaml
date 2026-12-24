@@ -1,0 +1,33 @@
+id: italia-motos-limoges
+name: Italia Motos
+city: Limoges
+state: ''
+country: FR
+lat: 45.891012
+lon: 1.293452
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.italia-motos.fr/
+phone: 05 55 31 07 07
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.italia-motos.fr/) presents the shop as a dealer for Piaggio,
+    Vespa, Aprilia and Moto Guzzi and offers workshop appointments. Its street and telephone
+    match the maker's entry; it adds the street number 21.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 21 Rue Guy Moquet, 87280 Limoges

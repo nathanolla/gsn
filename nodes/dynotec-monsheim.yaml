@@ -19,14 +19,26 @@ phone: 06243-5882
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''Dynotec GmbH – dynamisch optimierte Fahrzeugtechnik GmbH – Die
-    Topadresse für Guzzi...'' (https://dynotec.de/); site states Carl-Benz-Strasse
-    11, D-67590 Monsheim, Telefon 06243-5882, Telefax 06243-7029; coordinates geocoded
-    from that stated address.'
+  fact: 'Site live: ''Dynotec GmbH – dynamisch optimierte Fahrzeugtechnik GmbH – Die Topadresse
+    für Guzzi...'' (https://dynotec.de/); site states Carl-Benz-Strasse 11, D-67590 Monsheim,
+    Telefon 06243-5882, Telefax 06243-7029; coordinates geocoded from that stated address.'
 - date: 2026-08-22
   method: website
   fact: Listed on the guzzi.at links page as 'Dynotec Motoroptimierung' (http://www.guzzi.at/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows Moto Guzzi engine and chassis tuning with its own roller dyno,
+    news dated 2026-11-03, and the address Carl-Benz-Strasse 11, 67590 Monsheim, telephone
+    06243 5882 (https://dynotec.de/about/).
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Germany (94 entries, fetched today) has no entry
+    for this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Carl-Benz-Strasse 11, 67590 Monsheim
+eras:
+- tonti
+- spine-frame
+- carc

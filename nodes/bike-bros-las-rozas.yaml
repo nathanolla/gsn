@@ -1,0 +1,40 @@
+id: bike-bros-las-rozas
+name: Bike Bros
+city: Las Rozas de Madrid
+state: ''
+country: ES
+lat: 40.5015787
+lon: -3.8925555
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- kawasaki
+- honda
+- kymco
+- suzuki
+- ducati
+- yamaha
+- bmw
+- triumph
+functions:
+- service
+url: https://bikebros.es/
+phone: 916 37 47 27
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: 'https://bikebros.es/ is live: a motorcycle workshop with brand diagnosis tools. The
+    Moto Guzzi logo stands in its row of marques for official technical service; the text
+    itself names Aprilia and Piaggio but not Guzzi. Address and telephone agree with the maker''s
+    entry.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Bristol 7, P.I. Európolis, 28232 Las Rozas de Madrid

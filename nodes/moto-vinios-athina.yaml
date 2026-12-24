@@ -2,8 +2,8 @@ id: moto-vinios-athina
 name: BYNIOS GEWRGIOS AE (Moto Vinios)
 city: Athens
 country: GR
-lat: 37.9838
-lon: 23.7843
+lat: 37.985227
+lon: 23.764562
 layer: franchise
 capability:
 - satellite
@@ -15,7 +15,7 @@ functions:
 - sales
 - parts
 url: https://www.motovinios.gr/b/Moto-Guzzi
-phone: +30 210 777 4131
+phone: +30 210 7716985
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -36,6 +36,15 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΒΥΝΙΟΣ ΓΕΩΡΓΙΟΣ ΑΕ'', ΑΘΗΝΑ, active:true, type=dealers — lane evidence confirmed
     against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR3212): ΒΥΝΙΟΣ ΓΕΩΡΓΙΟΣ ΑΕ, Michalakopoulou
+    182, 11527 Athens, 210-7716985, sales, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page answered with a browser check (HTTP 403) on the Guzzi page and on
+    the home page, so it could not be read: https://www.motovinios.gr/b/Moto-Guzzi'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Μιχαλακοπούλου 182, 11527 Αθήνα

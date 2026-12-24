@@ -3,8 +3,8 @@ name: Motoespinha
 city: Guimarães
 region: Braga
 country: PT
-lat: 41.459554
-lon: -8.354619
+lat: 41.4483
+lon: -8.3523
 layer: franchise
 capability:
 - full-service
@@ -17,12 +17,26 @@ phone: 253 533 227
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''MOTOESPINHA''
-    (GUIMARÃES), type=dealers,services, dealer code DEALER-PT-47, address Rua 25 de
-    Abril, Brito, 4805-026 Guimarães; source: https://www.motoguzzi.com/pt_PT/dealer-locator/guimarães/motoespinha/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''MOTOESPINHA'' (GUIMARÃES),
+    type=dealers,services, dealer code DEALER-PT-47, address Rua 25 de Abril, Brito, 4805-026
+    Guimarães; source: https://www.motoguzzi.com/pt_PT/dealer-locator/guimarães/motoespinha/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-47, sales and service.
+    The list gives the address Rua 25 de Abril, Brito. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live and shows new Moto Guzzi V9 Bobber and V85 TT for sale; the
+    shop sells and repairs motorcycles: https://www.motoespinha.pt/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Estrada Nacional 206 nº 118, Brito, 4805-026 Guimarães, and
+    the same telephone 253 533 227: https://www.motoespinha.pt/contatos'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: Estrada Nacional 206 nº 118, Brito, 4805-026 Guimarães
+url: https://www.motoespinha.pt/

@@ -51,6 +51,15 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: the central Piaggio locator API (jhgateway) returns
     ZERO records for PE, UY and VE — these markets run importer-side, so website evidence
     is the only official trail.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: The importer's site is live, but its brand menu has Royal Enfield, Vespa, Aprilia,
+    Piaggio, Can-Am and Sea-Doo, not Moto Guzzi. https://motocontinental.com.pe/
+- date: 2026-12-24
+  method: website
+  fact: A news item of 2026-07-30 on its site reports the arrival of Moto Morini, own stores
+    in Surquillo and Barranco, and dealers in San Isidro and Arequipa; Moto Guzzi is not named.
+    https://motocontinental.com.pe/moto-morini-llega-al-mercado-peruano-las-expectativas-de-la-marca-italiana-de-90-anos/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

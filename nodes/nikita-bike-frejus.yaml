@@ -1,0 +1,33 @@
+id: nikita-bike-frejus
+name: Nikita Bike
+city: Fréjus
+state: ''
+country: FR
+lat: 43.432808
+lon: 6.731426
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://nikitabike.com/
+phone: 04 94 53 52 89
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://nikitabike.com/magasin) presents the shop as a dealer for Piaggio,
+    Vespa, Aprilia and Moto Guzzi, and names the V7, V85, V100 and Stelvio in its range. The
+    home page offers workshop appointments. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 72 Avenue de Verdun, 83600 Fréjus

@@ -3,8 +3,8 @@ name: IMOC Rally (41st Annual)
 city: Sturbridge
 state: MA
 country: US
-lat: 42.108
-lon: -72.078
+lat: 42.1368
+lon: -72.0883
 layer: event
 capability:
 - event
@@ -18,11 +18,20 @@ url: https://www.imoc.website
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html,
-    checked 2026-09-10): 41st Annual IMOC (Italian Motorcycle Owners Club) Rally,
-    September 20 2026, Hamilton Rod & Gun Club, 24 Hamilton Road, Sturbridge MA.
-    Coords venue-approximate.'
-last_verified: 2026-09-10
-verified_by: claude
+  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html, checked 2026-09-10):
+    41st Annual IMOC (Italian Motorcycle Owners Club) Rally, September 20 2026, Hamilton Rod
+    & Gun Club, 24 Hamilton Road, Sturbridge MA. Coords venue-approximate.'
+- date: 2026-12-24
+  method: website
+  fact: 'The organizer''s 2026 calendar lists the 41st annual rally: Sunday September 20 2026,
+    10:00-14:00, Hamilton Rod & Gun Club, 24 Hamilton Road, Sturbridge, admission 15 USD.
+    It has no 2027 calendar: https://www.imoc.website/calendar2'
+- date: 2026-12-24
+  method: website
+  fact: 'The organizer''s rally page still shows the report on the 2025 rally and announces
+    only the 2026 date. The home page says the rally is held every September at the same club:
+    https://www.imoc.website/rally'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Hamilton Rod & Gun Club, 24 Hamilton Road, Sturbridge, MA

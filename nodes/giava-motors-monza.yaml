@@ -1,0 +1,29 @@
+id: giava-motors-monza
+name: Giava Motors
+city: Monza
+state: ''
+country: IT
+lat: 45.58038
+lon: 9.31494
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 039 2624624
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The maker gives http://www.giavamotors.net/. On 2026-12-24 it answered 404 with an
+    empty page, and https did not connect. This does not prove closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale Sicilia 102, 20900 Monza (MB)

@@ -7,7 +7,7 @@ lat: 35.1595
 lon: -84.8766
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -16,6 +16,7 @@ brands:
 - can-am
 - sea-doo
 - segway
+- kayo
 functions:
 - sales
 - service
@@ -31,7 +32,19 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "HBR Powersports" (Cleveland,
     TN); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has HBR Powersports (US0448), 165 1st St SW, Cleveland,
+    TN, tel. (423) 790-0510, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The stock page shows new 2027 Moto Guzzi models, among them V100 Mandello and V7
+    Sport, at Cleveland: https://www.hbrpowersports.com/default.asp?page=inventory&make=moto%20guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the makes its technicians service. Address
+    and telephone match ours: https://www.hbrpowersports.com/service-repair-atvs-utvs-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 165 1st St SW, Cleveland, TN 37311

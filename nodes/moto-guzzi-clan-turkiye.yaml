@@ -17,6 +17,10 @@ observations:
     "MotoGuzzi Clan Türkiye, Türkiye de bulunan Moto Guzzi sahipleri ve hayranları için açılmıştır"
     — open national group for Moto Guzzi owners and fans in Türkiye. Knowledge layer — no
     coordinates. Facebook-only evidence, status capped unverified.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook group sent us to the login page and gave HTTP 400 (1 try), so neither
+    its name nor its activity could be checked: https://www.facebook.com/groups/1418873795081962/'
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: unverified

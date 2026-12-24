@@ -1,0 +1,24 @@
+id: bbc-frechen
+name: BBC GmbH
+city: Frechen
+state: ''
+country: DE
+lat: 50.91826
+lon: 6.82512
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: 02234 9999978
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Alfred-Nobel-Str. 1-3, 50226 Frechen

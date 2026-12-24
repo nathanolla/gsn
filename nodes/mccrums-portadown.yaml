@@ -1,20 +1,21 @@
 id: mccrums-portadown
-name: McCrums Motorcycles Ltd
-city: Portadown
+name: McCrums Motorcycles
+city: Magheralin
 state: ''
 country: GB
-lat: 54.4251
-lon: -6.4454
-layer: franchise
+lat: 54.464653
+lon: -6.252662
+layer: independent
 capability:
 - satellite
 brands:
-- moto-guzzi
 - suzuki
 - voge
+- zontes
 functions:
 - new-bike sales
 - used sales
+- service
 url: http://www.mccrums.co.uk/
 phone: 028 3886 8004
 observations:
@@ -48,6 +49,21 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: NOT present in the current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GB/motoguzzi/stores,
     32 records) — the 2020-era franchise listing has lapsed, consistent with the Guzzi logos
     commented out of the shop''s own homepage HTML. Kept as unverified.'
-last_verified: 2026-09-10
-verified_by: claude-zai
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's GB list fetched today.
+- date: 2026-12-24
+  method: website
+  fact: 'The visible text of the shop''s about page names Suzuki, Voge and Zontes as its official
+    brands and offers a workshop for motorcycles of all brands. It does not show Moto Guzzi.
+    The page''s hidden description tag still calls the shop an official Piaggio-group dealer
+    and names Moto Guzzi; this contradicts the visible text and looks like an old remnant:
+    http://www.mccrums.co.uk/about-us'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 34 Steps Road, Magheralin, BT67 0QZ, the same telephone as
+    ours, and hours Tue-Fri 9:00-17:00, Sat 9:00-14:00: http://www.mccrums.co.uk/contact-us'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 34 Steps Road, Magheralin, Co. Armagh BT67 0QZ

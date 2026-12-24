@@ -1,0 +1,35 @@
+id: motori-pisek
+name: MotoRi Písek
+city: Písek
+state: ''
+country: CZ
+lat: 49.317111
+lon: 14.150192
+layer: franchise
+capability:
+- full-service
+- depot
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motori.cz/
+phone: +420 777 668 674
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.motori.cz/) presents a shop for Aprilia, Vespa and Moto Guzzi,
+    with new Moto Guzzi models. Its online shop has a Moto Guzzi parts section with 143 items
+    (https://www.motori.cz/nahradni-dily/). Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Jiráskovo nábřeží 2430, 397 01 Písek

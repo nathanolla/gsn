@@ -1,5 +1,5 @@
 id: moto-servis-ab-sarajevo
-name: Moto Servis AB d.o.o.
+name: MOTO AB d.o.o.
 city: Sarajevo
 state: Kanton Sarajevo
 country: BA
@@ -12,19 +12,38 @@ brands:
 - moto-guzzi
 - piaggio
 functions:
-- service
-url: https://olx.ba/artikal/40403183/moto-servis-ab-d-o-o-sarajevo-piaggio-group/
-phone: ''
+- parts
+url: https://motoab.ba/
+phone: +387 62 205 055
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'PIK.ba/OLX.ba classifieds listing "Moto Servis AB d.o.o Sarajevo Piaggio
-    Group" — moto service in Sarajevo (Stari Grad area) branded around Piaggio Group
-    products; shop account MotoAB_Shop holds a 10+ years-on-PIK badge with verified
-    phone, email and postal address (contacts gated behind login). Listing renewed
-    2023-05-20 — CURRENT ACTIVITY UNCONFIRMED; no street address stated in the listing,
-    so lat/lon are 0.0 by rule (city-level only: Sarajevo, Stari Grad).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'PIK.ba/OLX.ba classifieds listing "Moto Servis AB d.o.o Sarajevo Piaggio Group" —
+    moto service in Sarajevo (Stari Grad area) branded around Piaggio Group products; shop
+    account MotoAB_Shop holds a 10+ years-on-PIK badge with verified phone, email and postal
+    address (contacts gated behind login). Listing renewed 2023-05-20 — CURRENT ACTIVITY UNCONFIRMED;
+    no street address stated in the listing, so lat/lon are 0.0 by rule (city-level only:
+    Sarajevo, Stari Grad).'
+- date: 2026-12-24
+  method: website
+  fact: 'The classified advert that we link to has ended. Its text still claims authorised
+    service for Piaggio Group brands with Moto Guzzi, at Bistrik Medresa 5: https://olx.ba/servisi-i-usluge/moto-servis-ab-doo-sarajevo-piaggio-group-40403183'
+- date: 2026-12-24
+  method: website
+  fact: The same seller now trades as MOTO AB d.o.o. with 2 shops in Sarajevo and sells riding
+    gear and spare parts (https://motoab.ba/kontakt/). The pages that we read name neither
+    a workshop nor Moto Guzzi.
+- date: 2026-12-24
+  method: website
+  fact: 'The seller''s shop profile offers Piaggio Group spare parts and had adverts only
+    5 days old: https://olx.ba/shops/MotoAB_Shop/onama'
+- date: 2026-12-24
+  method: website
+  fact: 'The web shop has 2 accessories for Moto Guzzi: a side-case carrier for the V85 TT
+    and a tank-bag mount (https://motoab.ba/?s=guzzi&post_type=product). It is a parts and
+    gear shop; no workshop is named on the pages read.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
 geocode: city-centroid
+address: Bistrik Medresa 5, 71000 Sarajevo

@@ -10,21 +10,31 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- honda
 functions:
 - sales
 - service
-url: https://www.motoporthillegom.nl
+url: https://www.motoport.nl/hillegom
 phone: 0252-515229
 observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on the official Moto Guzzi dealer locator (NL feed) as "MOTOPORT HILLEGOM
-    BV" (Hillegom), type dealers/services, dealer code NL5356, address Arnoudstraat
-    2, 2182 DZ Hillegom. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/hillegom/motoport-hillegom-bv/
+    BV" (Hillegom), type dealers/services, dealer code NL5356, address Arnoudstraat 2, 2182
+    DZ Hillegom. Source: https://www.motoguzzi.com/nl_NL/dealer-locator/hillegom/motoport-hillegom-bv/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/nl/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, sales and service, code NL5356, Arnoudstraat
+    2, 2182 DZ Hillegom (https://www.motoguzzi.com/nl_NL/dealer-locator/).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live with the same address and telephone. It says it is an official
+    dealer of Aprilia, Honda and Moto Guzzi and does repair and maintenance: https://www.motoport.nl/hillegom'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Arnoudstraat 2, 2182 DZ Hillegom

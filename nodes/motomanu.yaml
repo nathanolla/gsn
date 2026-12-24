@@ -1,5 +1,5 @@
 id: motomanu
-name: MOTOMANU
+name: Motomanù
 city: SALZANO
 state: ''
 country: IT
@@ -7,20 +7,37 @@ lat: 45.5235621
 lon: 12.0904521
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/salzano/motomanu/
+- parts
+url: https://www.motomanu.it/
 phone: 041-5746345
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTOMANU";
-    address: Via Roma 161, 30030 Salzano (VE); type=services; dealerCd=IT479Z; verified
-    via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTOMANU"; address:
+    Via Roma 161, 30030 Salzano (VE); type=services; dealerCd=IT479Z; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: MOTOMANU, VIA ROMA
+    161, 30030 SALZANO, code IT479Z, listed for service only, same telephone as ours (https://www.motoguzzi.com/
+    dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live, with the same address and telephone: seller of new
+    and used motorcycles with its own workshop for all makes: https://www.motomanu.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'Its workshop page offers maintenance, fault finding, tyres and parts for all makes,
+    also sent by courier: https://www.motomanu.it/service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Roma 161, 30030 Salzano (VE)

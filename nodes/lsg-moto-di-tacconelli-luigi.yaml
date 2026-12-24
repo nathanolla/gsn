@@ -7,7 +7,7 @@ lat: 42.45970335
 lon: 14.22753803
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,10 +17,18 @@ phone: 08568508
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LSG MOTO di
-    Tacconelli Luigi"; address: Via Bardet 15, 65126 Pescara (PE); type=services;
-    dealerCd=IT093M; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LSG MOTO di Tacconelli
+    Luigi"; address: Via Bardet 15, 65126 Pescara (PE); type=services; dealerCd=IT093M; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's list for Italy at Via Bardet 15, 65126 Pescara, for service only (code
+    IT093M). Address, telephone and position match ours.
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop answered 403 (bot wall) to our reader, so nothing was
+    read there. That is no sign of closing. https://www.motoguzzi.com/it_it/store-locator/pescara/lsg-moto-di-tacconelli-luigi/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Bardet 15, 65126 Pescara (PE)

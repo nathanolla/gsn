@@ -3,11 +3,12 @@ name: RPM Bikes Ltd
 city: Ashton, Northampton
 state: ''
 country: GB
-lat: 52.1432
-lon: -0.8829
+lat: 52.1288
+lon: -0.881
 layer: independent
 capability:
 - satellite
+- performance
 brands:
 - moto-guzzi
 functions:
@@ -17,16 +18,30 @@ phone: 07979 153900
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'rpmbikes.co.uk live; contact details on site: RPM Bikes Ltd, Unit 6 Bozenham
-    Mill Farm, Bozenham Mill Lane, Ashton, Northampton NN7 2JW; no Moto Guzzi mention
-    found on pages checked — Guzzi link rests on forum endorsement'
+  fact: 'rpmbikes.co.uk live; contact details on site: RPM Bikes Ltd, Unit 6 Bozenham Mill
+    Farm, Bozenham Mill Lane, Ashton, Northampton NN7 2JW; no Moto Guzzi mention found on
+    pages checked — Guzzi link rests on forum endorsement'
 - date: 2018-04-16
   method: community-endorsement
   fact: 'Moto Guzzi Club GB forum, thread ''Moto Guzzi servicing'': Don-Spada (2018-04-16)
-    — ''a place in Northampton for servicing, set up by Ian Rhodes, formerly of Forza
-    Italia at Silverstone. https://www.rpmbikes.co.uk/about-us'': https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+    — ''a place in Northampton for servicing, set up by Ian Rhodes, formerly of Forza Italia
+    at Silverstone. https://www.rpmbikes.co.uk/about-us'': https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop''s page is live with the same address and telephone and opening hours
+    Monday to Saturday. It offers servicing and repair of any make, restoration and tuning,
+    and is a Dynojet garage: https://www.rpmbikes.co.uk/workshop'
+- date: 2026-12-24
+  method: website
+  fact: 'Its about page names long experience with Italian motorcycles, Ducati in particular,
+    and dyno testing. Moto Guzzi is not named on the 3 pages read: https://www.rpmbikes.co.uk/about-us'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'The Moto Guzzi Club GB forum post of 2018-04-16 is still online: a member reports
+    that a Griso rider has his motorcycle serviced here: https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: Unit 6 Bozenham Mill Farm, Bozenham Mill Lane, Ashton, Northampton, NN7 2JW
+eras:
+- carc

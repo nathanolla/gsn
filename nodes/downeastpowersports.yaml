@@ -3,8 +3,8 @@ name: Down East Powersports
 city: Saint John
 state: ''
 country: CA
-lat: 45.2788
-lon: -66.0585
+lat: 45.243763
+lon: -66.11316
 layer: franchise
 capability:
 - full-service
@@ -41,8 +41,17 @@ observations:
   fact: 'The shop lists a Moto Guzzi V85 Strada in its current inventory and publishes a service
     department, but does not state Moto Guzzi-specific service depth: https://www.downeastpowersports.ca/en/new-inventory/
     and https://www.downeastpowersports.ca/en/.'
-last_verified: '2026-09-10'
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official Canadian dealer list, read today, has Down East Powersports
+    (code CAN134), 1230 Fairville Blvd, Saint John, as a sales dealer (no service flag): https://www.motoguzzi.com/ca_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s service page names Moto Guzzi among the makes its technicians maintain,
+    with original parts; new Guzzis are in its inventory: https://www.downeastpowersports.ca/en/service/
+    and https://www.downeastpowersports.ca/en/new-inventory/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: 1230 Fairville Blvd, Saint John, NB E2M 5T7

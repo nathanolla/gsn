@@ -1,0 +1,28 @@
+id: guzzifest-gb
+name: Guzzifest (Moto Guzzi Club GB annual rally)
+city: Bridgnorth
+state: ''
+country: GB
+lat: 52.53664
+lon: -2.41515
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/guzzi-fest
+event_start: 2027-08-12
+event_end: 2027-08-15
+address: Bridgnorth Rugby Club, Bridgnorth, WV15 5AD
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): Guzzifest
+    2027, 12 to 15 August 2027, at Bridgnorth Rugby Club, WV15 5AD. Camping only with a ticket
+    bought before the event, 250 places; day visitors get in free. Coords: postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

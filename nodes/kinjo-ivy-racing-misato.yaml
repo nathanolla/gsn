@@ -1,0 +1,42 @@
+id: kinjo-ivy-racing-misato
+name: Kinjo IVY Racing
+city: Misato
+state: ''
+country: JP
+lat: 35.799872
+lon: 139.860884
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- mv-agusta
+- magni
+- italjet
+- swm
+- aprilia
+- vespa
+- leonart
+- honda
+- yamaha
+- suzuki
+functions:
+- sales
+- service
+url: https://ivyracing.jp/
+phone: 048-956-2780
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The title of its own page (https://ivyracing.jp/) names Moto Guzzi among the marques
+    it is an official dealer for. Its maintenance page (https://ivyracing.jp/maintenance/)
+    offers repair, servicing and the periodic vehicle inspection by appointment, and says
+    that it at present takes no motorcycles bought at other shops for checks. News of 2026-12-08
+    gives the year-end closing days. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2100-3 Togasaki, Misato, Saitama 341-0044

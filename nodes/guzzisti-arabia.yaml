@@ -2,7 +2,7 @@ id: guzzisti-arabia
 name: Guzzisti Arabia — The Clan Moto Guzzi Middle East
 city: ''
 state: ''
-country: KW
+country: AE
 lat: 25.2048
 lon: 55.2708
 layer: knowledge
@@ -15,7 +15,7 @@ functions:
 - touring
 - community
 - safe-riding
-url: https://www.facebook.com/groups/339473656253470/
+url: https://www.instagram.com/guzzisti_arabia.the_clan/
 phone: ''
 observations:
 - date: 2026-09-10
@@ -29,6 +29,18 @@ observations:
     with the AE lane.
 
     '
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook group could not be read without a login: https://www.facebook.com/groups/339473656253470/'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s Instagram page is up, for Moto Guzzi owners in the Middle East, with
+    a newest post of 2026-05-23: https://www.instagram.com/guzzisti_arabia.the_clan/'
+- date: 2026-12-24
+  method: website
+  fact: 'A 2017 magazine profile is still online: it places the club''s organisers in the
+    United Arab Emirates and says that the Moto Guzzi World Club approved the club in February
+    2016: https://bikenationmag.com/guzzisti-arabia/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

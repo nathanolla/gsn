@@ -17,12 +17,22 @@ phone: '211370209'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''OFFICINA
-    MOTO'' (Lisboa), type=dealers,services, dealer code DEALER-PT-38, address Rua
-    Fernando Palha, nº 29 C, 1950-130 Lisboa; source: https://www.motoguzzi.com/pt_PT/dealer-locator/lisboa/officina-moto/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as ''OFFICINA MOTO'' (Lisboa),
+    type=dealers,services, dealer code DEALER-PT-38, address Rua Fernando Palha, nº 29 C,
+    1950-130 Lisboa; source: https://www.motoguzzi.com/pt_PT/dealer-locator/lisboa/officina-moto/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s PT dealer list of 2026-12-24 as DEALER-PT-38, sales and service.
+    Address and telephone agree with the shop''s page. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: Moto Guzzi among its brands, a workshop and parts department
+    with booking, Rua Fernando Palha 29 C, telephone 211 370 209: http://www.officinamoto.pt/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: Rua Fernando Palha, nº 29 C, 1950-130 Lisboa
+url: http://www.officinamoto.pt/

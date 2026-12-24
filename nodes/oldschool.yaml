@@ -7,7 +7,7 @@ lat: 36.0654
 lon: -79.4302
 layer: independent
 capability:
-- full-service
+- satellite
 brands: []
 functions:
 - vintage & modern motorcycle repair
@@ -33,6 +33,14 @@ observations:
   fact: 'Re-verification: Facebook page accessible (HTTP 200); og:title confirms "Old school
     cycles | Burlington NC"; og:description shows 730 likes, 71 check-ins, listed as Motorcycle
     Dealership; page still active'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page, the only link we have, answered HTTP 400 with an error page (2
+    tries), so nothing could be confirmed: https://www.facebook.com/p/old-school-cycles-100054321799370/'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US list fetched today. The shop is an independent, so this says
+    nothing about closing.
 last_verified: 2026-09-10
 verified_by: claude-mimo
-status: active
+status: unverified

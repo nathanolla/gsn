@@ -1,0 +1,29 @@
+id: bernards-motorrad-service-juehnsdorf
+name: Bernard's Motorrad Service GmbH
+city: Jühnsdorf
+state: ''
+country: DE
+lat: 52.3027953
+lon: 13.38185745
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: https://www.bernards-motorrad-service.de/
+phone: +49 3379 321600
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The maker's web address bmsberlin.de leads to https://www.bernards-motorrad-service.de/,
+    which answers with a bot check (403) on 2026-12-24; the page could not be read. That is
+    no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dorfstraße 26, 15831 Jühnsdorf

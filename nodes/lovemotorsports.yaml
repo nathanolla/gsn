@@ -3,11 +3,11 @@ name: Love Motorsports of Ocoee
 city: Ocoee
 state: FL
 country: US
-lat: 28.5692
-lon: -81.544
+lat: 28.5521104343
+lon: -81.5570299761
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -37,7 +37,15 @@ observations:
   fact: 'Re-verified live. Site title: ''Powersports Dealership in Ocoee, FL | Love Motorsports
     of Ocoee''. Moto Guzzi confirmed in brand keywords alongside Aprilia, CFMOTO, Harley-Davidson,
     Polaris, Yamaha, and others.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US list (fetched 2026-12-24) as Love Motorsports of Ocoee, 11953 W.
+    Colonial Dr., telephone (407)787-9595, sales and service (US0436).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows the same address and telephone and has a Moto Guzzi model page
+    with Stelvio, V100, V85 and V7. https://www.lmsocoee.com/inventory/v1/Current/Moto-Guzzi
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 11953 W Colonial Dr, Ocoee, FL 34761

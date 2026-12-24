@@ -18,6 +18,10 @@ observations:
     show Atlantic-region owner discussions and a 2024 Atlantic Canada meet: https://www.facebook.com/groups/435632367760133/
     and https://www.instagram.com/p/C8iZS6SPd-a/. No coordinates are assigned to this regional
     knowledge group.'
+- date: 2026-12-24
+  method: website
+  fact: 'The group page could not be read: the first try gave HTTP 400, the second went to
+    the Facebook login page. Nothing about the group could be confirmed: https://www.facebook.com/groups/435632367760133/'
 last_verified: 2026-09-10
 verified_by: claude-qoder
 status: unverified

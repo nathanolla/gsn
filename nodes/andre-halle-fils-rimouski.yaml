@@ -7,7 +7,7 @@ lat: 48.46189
 lon: -68.50828
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -20,7 +20,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''André Hallé & Fils'', 178 Leonidas Sud, Rimouski G5L
     2T5; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for CA, fetched 2026-12-24, code CAN119: 178 Leonidas
+    Sud, Rimouski; type dealers and services.'
+- date: 2026-12-24
+  method: website
+  fact: The shop's new-stock page names Moto Guzzi among its brands and counts 15 new ones
+    (https://www.andrehalle.com/fr/inventaire-neuf/?make=Moto+Guzzi).
+- date: 2026-12-24
+  method: website
+  fact: 'Contact page: 178 Av. Léonidas S, Rimouski G5L 2T2, 418 723-5132; the service page
+    offers maintenance and repairs (https://www.andrehalle.com/fr/contact/, https://www.andrehalle.com/fr/service-entretien/).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: 178 Leonidas Sud, Rimouski G5L 2T5
+address: 178 Av. Léonidas S, Rimouski G5L 2T2
+url: https://www.andrehalle.com/

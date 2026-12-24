@@ -1,6 +1,6 @@
 id: guzzidiag
 name: GuzziDiag
-country: US
+country: DE
 layer: knowledge
 capability:
 - knowledge
@@ -8,7 +8,7 @@ brands:
 - moto-guzzi
 functions:
 - free community ECU read/diagnostic tooling
-url: https://www.von-der-salierburg.de/download/guzzidiag/
+url: https://www.von-der-salierburg.de/download/GuzziDiag/
 phone: ''
 observations:
 - date: 2026-07-26
@@ -22,6 +22,11 @@ observations:
   fact: 'Re-check 2026-09-10: download page still returns HTTP 404 on both attempts; root
     domain von-der-salierburg.de is alive (HTTP 200) but the GuzziDiag download path has been
     gone since at least 2026-08-22; status remains unverified'
-last_verified: 2026-07-26
-verified_by: claude-mimo
-status: unverified
+- date: 2026-12-24
+  method: website
+  fact: The download page is live at https://www.von-der-salierburg.de/download/GuzziDiag/
+    (last change 7 June 2026). It offers GuzziDiag V0.61 for Windows and V0.60 for Linux and
+    macOS, plus reader and writer tools for older ECUs.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

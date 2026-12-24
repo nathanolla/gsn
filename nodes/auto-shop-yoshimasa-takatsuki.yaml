@@ -1,0 +1,37 @@
+id: auto-shop-yoshimasa-takatsuki
+name: Auto Shop Yoshimasa
+city: Takatsuki
+state: ''
+country: JP
+lat: 34.852338
+lon: 135.632762
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- fantic
+- beta
+- tm-racing
+- lambretta
+functions:
+- sales
+- service
+url: https://www.autoshop-yoshimasa.com/
+phone: 072-676-9050
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.autoshop-yoshimasa.com/motoguzzi/) presents the Moto Guzzi models.
+    Its maintenance page (https://www.autoshop-yoshimasa.com/maintenance.php) offers servicing
+    by appointment in a certified workshop. It takes a Moto Guzzi bought elsewhere only if
+    the owner gives it all the regular work, and it does not accept jobs that start with fault-finding.
+    Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3-4 Tenno-cho, Takatsuki, Osaka 569-0088

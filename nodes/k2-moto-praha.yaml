@@ -1,0 +1,38 @@
+id: k2-moto-praha
+name: K2 Moto Praha
+city: Praha
+state: ''
+country: CZ
+lat: 50.03216
+lon: 14.427506
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- honda
+- kawasaki
+- qj-motor
+- horwin
+functions:
+- sales
+- service
+- parts
+url: https://www.k2moto.cz/prodejny/praha-piaggio
+phone: +420 739 437 791
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own branch page (https://www.k2moto.cz/prodejny/praha-piaggio) says authorised dealer
+    and workshop for Moto Guzzi at Vrbova 19 in Prague. The contact page gives the telephone
+    of the Prague workshop, which matches 1 of the 2 numbers of the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Vrbova 1427/19, 147 00 Praha 4

@@ -1,0 +1,33 @@
+id: che-moto-roma-clodia
+name: Che Moto! Roma Clodia
+city: Roma
+state: ''
+country: IT
+lat: 41.92013672
+lon: 12.45741597
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.chemoto.net/contatti
+phone: 06 3243556
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's page (https://www.chemoto.net/contatti) lists this branch with a showroom
+    on the same telephone as the maker's entry, and a workshop (06 45200395). The site says
+    it is an official dealer for Piaggio, Vespa, Aprilia and Moto Guzzi (https://www.chemoto.net/chi-siamo).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Circonvallazione Clodia 78-80/c, 00195 Roma (RM)

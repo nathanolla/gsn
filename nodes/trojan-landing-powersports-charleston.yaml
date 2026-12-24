@@ -1,0 +1,32 @@
+id: trojan-landing-powersports-charleston
+name: Trojan Landing Powersports
+city: Charleston
+state: WV
+country: US
+lat: 38.36209676
+lon: -81.66382973
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.trojanlanding.com/
+phone: (304) 744-8300
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'The page answered HTTP 403 (bot challenge). The server is alive, but the content
+    could not be read. [source: https://www.trojanlanding.com/]'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1414 MacCorkle Ave SW, Charleston, WV 25303

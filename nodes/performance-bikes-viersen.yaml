@@ -1,0 +1,43 @@
+id: performance-bikes-viersen
+name: Performance Bikes
+city: Viersen
+state: ''
+country: DE
+lat: 51.25464
+lon: 6.33444
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- cfmoto
+- fantic
+- vespa
+- piaggio
+- ducati
+- triumph
+functions:
+- sales
+- service
+- used-sales
+- rental
+url: https://www.performance-bikes.de/
+phone: 02162 2660498
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.performance-bikes.de/ names the shop as a contract dealer for Moto Guzzi,
+    Aprilia, CFMOTO, Vespa, Piaggio and Fantic. It does maintenance, inspections and repairs
+    for all marques that it represents in its own master workshop. Its Moto Guzzi range names
+    V7, V85, V100 Mandello and Stelvio. It confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Tilburger Str. 4, 41751 Viersen-Dülken
+eras:
+- v85
+- v100-pads

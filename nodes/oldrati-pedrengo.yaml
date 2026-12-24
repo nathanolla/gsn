@@ -1,0 +1,33 @@
+id: oldrati-pedrengo
+name: Oldrati Moto
+city: Pedrengo
+state: ''
+country: IT
+lat: 45.6976618
+lon: 9.7389929
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://oldratimoto.it/
+phone: 035 662977
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://oldratimoto.it/contatti/ gives the Pedrengo showroom and workshop, with the
+    same address and telephone as the maker's list. The home page shows the Moto Guzzi range
+    in the Bergamo showroom.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale Kennedy 25, 24066 Pedrengo (BG)

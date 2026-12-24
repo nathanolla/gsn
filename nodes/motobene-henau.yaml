@@ -15,17 +15,32 @@ functions:
 - service
 - restoration
 url: https://www.motobene.ch/
-phone: ''
+phone: +41 71 951 13 13
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Site live: ''MOTOBENE — Ihre unabhängige Motorradwerkstatt'', 9247 Henau,
-    with KLASSIKER/UMBAUTEN section including Moto Guzzi (https://www.motobene.ch/);
-    address Felseggstrasse 33a, 9247 Henau; coordinates geocoded from that stated
-    address (OSM POI ''Motobene'').'
+  fact: 'Site live: ''MOTOBENE — Ihre unabhängige Motorradwerkstatt'', 9247 Henau, with KLASSIKER/UMBAUTEN
+    section including Moto Guzzi (https://www.motobene.ch/); address Felseggstrasse 33a, 9247
+    Henau; coordinates geocoded from that stated address (OSM POI ''Motobene'').'
 - date: 2026-08-22
   method: website
   fact: Listed in the guzzifan.ch Swiss dealer directory as 'Motobene, SG' (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live: an independent motorcycle workshop at Felseggstrasse 33a, 9247
+    Henau, 071 951 13 13, with weekday opening hours (https://www.motobene.ch/).'
+- date: 2026-12-24
+  method: website
+  fact: Its Moto Guzzi page shows its own conversions of an SP1000, a Griso, a V9 and several
+    V7 (https://www.motobene.ch/umbauten/motoguzzi).
+- date: 2026-12-24
+  method: website
+  fact: The shop states that it represents no brand officially (https://www.motobene.ch/impressum-agb).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Felseggstrasse 33a, 9247 Henau
+eras:
+- tonti
+- small-block
+- carc

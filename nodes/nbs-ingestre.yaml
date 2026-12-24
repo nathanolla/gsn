@@ -18,17 +18,31 @@ observations:
 - date: 2026-08-22
   method: website
   fact: 'motorcycleservicing.co.uk live: ''NBS Motorcycle Servicing (Moto Guzzi Specialists).
-    Ingestre, Staffordshire'' — ''Moto Guzzi specialists for rebuilds, restoration,
-    repairs and servicing''; address Ingestre Garage, Trent Drive, Ingestre near Stafford
-    ST18 0RE; tel 01889 271818 / 07958 584889'
+    Ingestre, Staffordshire'' — ''Moto Guzzi specialists for rebuilds, restoration, repairs
+    and servicing''; address Ingestre Garage, Trent Drive, Ingestre near Stafford ST18 0RE;
+    tel 01889 271818 / 07958 584889'
 - date: 2020-08-16
   method: community-endorsement
   fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': rapheal_glynn (2020-08-16)
-    ''Nigel at N.B.S. is superb''; opening post by Don-Spada (2020-06-30) lists NBS
-    as ''the obvious ones'' with full contact details: https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+    ''Nigel at N.B.S. is superb''; opening post by Don-Spada (2020-06-30) lists NBS as ''the
+    obvious ones'' with full contact details: https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528'
+- date: 2026-12-24
+  method: website
+  fact: 'The page is live: a Moto Guzzi specialist for rebuilds, restoration, repair and servicing.
+    Address and telephone equal ours: http://www.motorcycleservicing.co.uk/'
+- date: 2026-06-19
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2026-06-19: a member brought the bevel drive of a 1994
+    California to the workshop the day before, and says it is hard to find, down a dirt lane:
+    https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528?page=2'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
+    workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
-address: Ingestre Garage, Trent Drive, Ingestre near Stafford, Staffordshire ST18
-  0RE
+address: Ingestre Garage, Trent Drive, Ingestre near Stafford, Staffordshire ST18 0RE
+eras:
+- tonti

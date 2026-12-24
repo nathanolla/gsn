@@ -1,0 +1,33 @@
+id: gatti-hmt-kolliken
+name: Gatti HMT
+city: Kölliken
+state: ''
+country: CH
+lat: 47.325139
+lon: 8.017743
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.gattihmt.ch/
+phone: +41 62 726 25 26
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://www.gattihmt.ch/) names Moto Guzzi, Aprilia, Piaggio
+    and Vespa as its vehicles and has a page to book the workshop (https://www.gattihmt.ch/service-anmeldung).
+    The contact page confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Safenwilerstrasse 5, 5742 Kölliken

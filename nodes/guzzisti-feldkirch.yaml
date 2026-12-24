@@ -1,5 +1,5 @@
 id: guzzisti-feldkirch
-name: Moto Guzzi Motorrad Club Feldkirch
+name: Guzzisti Montfort (Moto Guzzi Club Feldkirch)
 city: Feldkirch
 state: ''
 country: AT
@@ -18,15 +18,22 @@ observations:
 - date: 2026-08-22
   method: website
   fact: 'Club site live: ''Moto Guzzi Motorrad Club Feldkirch | Vorarlberg | Österreich''
-    (https://guzzisti.at/home) with 2026 Sommerfest and club events through July 2026,
-    plus archived events from 2010-2025 — an active club. No coordinates per knowledge-node
-    doctrine.'
+    (https://guzzisti.at/home) with 2026 Sommerfest and club events through July 2026, plus
+    archived events from 2010-2025 — an active club. No coordinates per knowledge-node doctrine.'
 - date: 2026-08-22
   method: website
-  fact: Listed in guzzisti.de clubs directory as 'Guzzisti Feldkirch, 6800 Feldkirch,
-    Österreich' (https://www.guzzisti.de/clubs/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: Listed in guzzisti.de clubs directory as 'Guzzisti Feldkirch, 6800 Feldkirch, Österreich'
+    (https://www.guzzisti.de/clubs/).
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is live and active: it reports a club evening on 2026-12-04 and an
+    excursion on 2026-11-20: https://guzzisti.at/club-events'
+- date: 2026-12-24
+  method: website
+  fact: 'The imprint names the club Guzzisti Montfort, Moto Guzzi Club Feldkirch, with the
+    address and telephone that we have: https://guzzisti.at/impressum'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
 address: Kreuzgasse 7a, 6832 Sulz

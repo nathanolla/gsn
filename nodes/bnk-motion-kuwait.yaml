@@ -8,6 +8,7 @@ lon: 47.9333
 layer: franchise
 capability:
 - satellite
+- knowledge
 brands:
 - moto-guzzi
 - aprilia
@@ -17,8 +18,11 @@ functions:
 - sales
 - service
 - parts
+- rides
+- community
+- events
 url: https://bnkmotion.com/
-phone: ''
+phone: +965 9700 0777
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -35,6 +39,28 @@ observations:
     E Trade interview names Achraf Tamin as General Manager.
 
     '
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-09-10
+  method: community-endorsement
+  fact: 'Instagram account @motoguzzi_kuwait shows posts from 2023 through late 2024 about
+    group rides, events, and community gatherings. Posts include "Moto Guzzi, a group of..."
+    (instagram.com/p/C8G0McHs4Pj/), "An unforgettable ride coming..." (instagram.com/p/DAf4bW2KSnL/),
+    and networking event reels. Distinct from BNK Motion (the authorized dealer). Appears
+    to be the most recently active Guzzi club in the region.
+
+    '
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page says it is the authorized local dealer of the Piaggio Group
+    for Moto Guzzi, Aprilia, Vespa and Piaggio, with sales, spare parts and a service center
+    in one place: https://bnkmotion.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives a telephone number and opening hours (Saturday to Thursday,
+    9 to 19 h), but instead of an address it says that the address is coming soon: https://bnkmotion.com/contact/'
+- date: 2026-12-24
+  method: website
+  fact: 'The Instagram page is up, with a newest post of 2026-11-27. Its own text says that
+    it is the Moto Guzzi agency page for Kuwait, run by the dealer BNK Motion: https://www.instagram.com/motoguzzi_kuwait/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

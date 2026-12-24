@@ -1,0 +1,41 @@
+id: von-arb-bike-neuendorf
+name: von Arb Bike AG
+city: Neuendorf
+state: ''
+country: CH
+lat: 47.298701
+lon: 7.79022
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- sym
+- voge
+- zontes
+- swm
+- fb-mondial
+- kove
+- zxmoto
+functions:
+- sales
+- service
+url: https://www.vonarb-bike.ch/
+phone: 062 398 15 87
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The title and description of the site name Moto Guzzi for sales, service, repairs
+    and conversions (http://www.vonarb-bike.ch/).
+- date: 2026-12-24
+  method: website
+  fact: The home page names Moto Guzzi among the marques on offer and describes an own workshop
+    (https://www.vonarb-bike.ch/de/index.html).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Wolfwilerstrasse 16, 4623 Neuendorf

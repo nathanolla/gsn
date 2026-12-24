@@ -3,8 +3,8 @@ name: Montgomeryville Cycle Center
 city: Hatfield
 state: PA
 country: US
-lat: 40.2798
-lon: -75.2996
+lat: 40.2769
+lon: -75.29525
 layer: franchise
 capability:
 - full-service
@@ -14,6 +14,12 @@ brands:
 - suzuki
 - kawasaki
 - yamaha
+- bmw
+- honda
+- aprilia
+- piaggio
+- vespa
+- mv-agusta
 functions:
 - sales
 - service
@@ -34,7 +40,19 @@ observations:
   method: website
   fact: Re-verified live. Moto Guzzi brand logo and inventory link present on homepage. Hatfield,
     PA location confirmed.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Montgomeryville Cycle Center (US0495), 2901 Bethlehem
+    Pike, Hatfield, PA, tel. (215) 712-7433, for sales and service: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live with a December Moto Guzzi offer and brand links for Moto Guzzi,
+    BMW, Honda, Ducati, MV Agusta, Aprilia, Piaggio and Vespa. Address and telephone match
+    ours: https://www.montgomeryvillecc.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has its own service department, open Tuesday to Saturday: https://www.montgomeryvillecc.com/we-repair-your-atv-dirt-bike-motorcycle-utv-and-more--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2901 Bethlehem Pike, Hatfield, PA 19440

@@ -7,20 +7,35 @@ lat: 41.94155549
 lon: 12.55350914
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
+- sales
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/roma/garage-75/
+url: https://www.garage75.it/
 phone: 06-823612
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GARAGE 75";
-    address: Via Nomentana 871, 00137 Roma (RM); type=services; dealerCd=IT222F; verified
-    via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GARAGE 75"; address:
+    Via Nomentana 871, 00137 Roma (RM); type=services; dealerCd=IT222F; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24, as service
+    point only (code IT222F): Via Nomentana 871, 00137 Roma, telephone 06-823612. Same as
+    our entry.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live, with the same address and telephone and a workshop with
+    its own opening hours: https://www.garage75.it/servizio/officina/'
+- date: 2026-12-24
+  method: website
+  fact: 'The page of new motorcycles names Moto Morini, QJ Motor, Fantic, Mondial, Kove, Zontes
+    and Peugeot as its dealer brands. Moto Guzzi is not in that sentence, but the same page
+    has a Moto Guzzi tile among its brands of new motorcycles: https://www.garage75.it/moto-nuove/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Nomentana 871, 00137 Roma (RM)

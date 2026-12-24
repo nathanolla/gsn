@@ -1,0 +1,35 @@
+id: atlantic-motos-campbon
+name: Atlantic Motos
+city: Campbon
+state: ''
+country: FR
+lat: 47.377801903774
+lon: -1.93750394083
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- mv-agusta
+- yamaha
+- benelli
+functions:
+- sales
+- service
+url: https://aprilia.atlanticmotos.fr/
+phone: 02 40 56 93 84
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://aprilia.atlanticmotos.fr/) calls it a dealer for Aprilia and Moto
+    Guzzi. Its shop page (https://aprilia.atlanticmotos.fr/concession) describes an own workshop
+    for servicing and repair, with mechanics trained each year on its marques, Moto Guzzi
+    included. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3 rue de la Lee, ZA Porte Estuaire, 44750 Campbon

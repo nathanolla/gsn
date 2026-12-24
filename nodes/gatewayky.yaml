@@ -3,8 +3,8 @@ name: Gateway Cycles
 city: Mount Sterling
 state: KY
 country: US
-lat: 38.0565
-lon: -83.9433
+lat: 38.061182
+lon: -83.952854
 layer: franchise
 capability:
 - satellite
@@ -35,7 +35,16 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: gatewaycycles.com responds HTTP 403 (bot-challenge perimeter,
     server alive); locator listing stands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0453, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Gateway Cycles, 620 Maysville St., Mt. Sterling, KY 40353, sales only (no service in the
+    entry), qualified for Moto Guzzi, telephone (859) 497-2100.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.gatewaycycles.com/ answered with a bot check (HTTP 403, 1 try). The page
+    could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 620 N Maysville, Mt. Sterling, KY 40353

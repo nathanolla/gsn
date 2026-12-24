@@ -1,0 +1,31 @@
+id: lcf-motos-foix
+name: LCF Motos
+city: Foix
+state: ''
+country: FR
+lat: 42.97238
+lon: 1.608154
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://factory-lcfmotos.fr/
+phone: 05 61 05 29 98
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR0181).
+- date: 2026-12-24
+  method: website
+  fact: https://factory-lcfmotos.fr/ presents the shop as a dealer for Aprilia and Moto Guzzi,
+    with a Moto Guzzi range page and a link to book Moto Guzzi workshop time. Its contact
+    page gives the same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 10 bis avenue du Général Leclerc, 09000 Foix

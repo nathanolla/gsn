@@ -1,0 +1,32 @@
+id: st-louis-powersports-chesterfield
+name: St. Louis Powersports Chesterfield
+city: Chesterfield
+state: MO
+country: US
+lat: 38.6714
+lon: -90.60505
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+url: https://www.stlouispowersports.com/
+phone: (636) 449-1500
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: stlouispowersports.com answers HTTP 403 with a bot check; content not read. Not evidence
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 17501 N Outer 40, Chesterfield, MO 63005

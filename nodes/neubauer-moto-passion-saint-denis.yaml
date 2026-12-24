@@ -1,0 +1,33 @@
+id: neubauer-moto-passion-saint-denis
+name: Neubauer Moto Passion St-Denis
+city: Saint-Denis
+state: ''
+country: FR
+lat: 48.91612
+lon: 2.33891
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://neubauer-piaggiogroup.fr/contact-st-denis
+phone: 01 49 22 12 72
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://neubauer-piaggiogroup.fr/contact-st-denis) shows this branch
+    with the Moto Guzzi mark, its own address, telephone and opening hours. The home page
+    names Moto Guzzi for both Chambourcy and Saint-Denis and links to workshop booking.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 233 Boulevard Anatole France, 93200 Saint-Denis

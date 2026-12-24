@@ -42,6 +42,25 @@ observations:
   fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
     not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
     same bar applied across the whole 2026-09 sweep.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PH-48: Motoplex
+    Brixton, 11 Brixton St., Pasig, sales and service for Aprilia and Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: 'Conflict with the maker''s list: a trade-press notice of 2025-07-29, written in the
+    shop''s voice, says that this store closes on 2025-07-31 and that sales and service move
+    to the Sucat facility in Parañaque (https://insideracing.com.ph/aprilia-moto-guzzi-brixton-store-consolidates-operations-with-paranaque-facility/).
+    Read again on 2026-12-24.'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s own page for this shop refused the request (HTTP 403, 1 try): https://www.motoguzzi.com/ph_EN/dealer-locator/pasig-city/biker-box-brixton/'
+- date: 2026-12-24
+  method: website
+  fact: The former operator and distributor, MSI, announced on 2025-10-21 that its distribution
+    of Aprilia and Moto Guzzi in the Philippines ends on 2025-12-31 (https://insideracing.com.ph/motociclista-scatola-inc-announces-conclusion-of-partnership-with-piaggio-asia-pacific/).
+    The earlier notice of this store's closing on 2025-07-31 also came from MSI. Whether the
+    store trades again under another operator is not confirmed.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -1,0 +1,29 @@
+id: goos-langenzenn
+name: Goos Sportiv
+city: Langenzenn
+state: ''
+country: DE
+lat: 49.46744297
+lon: 10.77497383
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.goos-sportiv.de/de
+phone: +49 9101 9020980
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.goos-sportiv.de/de answers HTTP 403 with a bot check on 2026-12-24. The
+    page content could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Hubertusstraße 4, 90579 Langenzenn

@@ -17,17 +17,29 @@ phone: +52 800 742 4446
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Google Maps listing "Moto Guzzi" (rating 4.7, category Motorcycle dealer):
-    "C. 9 685, Alce Blanco, 53370 Naucalpan de Juárez, Méx., Mexico", phone +52 800
-    742 4446 — a Piaggio México toll-free number (7424446 spells PIAGGIO on a keypad).
-    Listing is UNCLAIMED ("Claim this business" shown), has no website and no visible
-    reviews/recent activity. Lat/lon from the listing''s stated address.'
+  fact: 'Google Maps listing "Moto Guzzi" (rating 4.7, category Motorcycle dealer): "C. 9
+    685, Alce Blanco, 53370 Naucalpan de Juárez, Méx., Mexico", phone +52 800 742 4446 — a
+    Piaggio México toll-free number (7424446 spells PIAGGIO on a keypad). Listing is UNCLAIMED
+    ("Claim this business" shown), has no website and no visible reviews/recent activity.
+    Lat/lon from the listing''s stated address.'
 - date: 2026-08-22
   method: official-locator
   fact: 'Cross-check: this location is NOT on the official motoguzzimx.com/distribuidores/
     locator (2026-08-22), whose CDMX-area Moto Guzzi dealer is Motoplex Polanco. Possibly
-    a stale/vestigial listing from a prior importer era. Storefront operations not
-    independently verified — review before publishing.'
+    a stale/vestigial listing from a prior importer era. Storefront operations not independently
+    verified — review before publishing.'
+- date: 2026-12-24
+  method: website
+  fact: The Google Maps link of this entry returned only a script shell, so the listing could
+    not be read today.
+- date: 2026-12-24
+  method: website
+  fact: No page of its own is known for this address, and the importer's dealer page that
+    could be compared in August now redirects to an unrelated gambling page (https://motoguzzimx.com/distribuidores/).
+- date: 2026-12-24
+  method: website
+  fact: The importer's company site (https://motocontinental.com.mx/) is up; its home page
+    links only Royal Enfield as a brand and does not name Moto Guzzi or Piaggio.
 last_verified: 2026-08-22
 verified_by: claude-zai-mx-lane
 status: unverified

@@ -1,0 +1,38 @@
+id: zweirad-gill-linz
+name: Italmoto Zweirad Gill
+city: Linz
+state: ''
+country: AT
+lat: 48.268019
+lon: 14.293249
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- vespa
+- piaggio
+- aprilia
+- fantic
+- qj-motor
+- mash
+- swm
+functions:
+- sales
+- service
+- rental
+url: http://www.italmoto-gill.eu/
+phone: +43 732 348238
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page shows the 2026 Moto Guzzi range, offers on new Guzzis, Guzzis for rent
+    and the yearly vehicle inspection for all makes. The contact page confirms address and
+    telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Am Bindermichl 68, 4020 Linz

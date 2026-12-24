@@ -1,0 +1,30 @@
+id: moto-guzzi-hokuriku-imizu
+name: Moto Guzzi Hokuriku (Nishimoto Jidosha)
+city: Imizu
+state: ''
+country: JP
+lat: 36.736447
+lon: 137.063163
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: http://nishimoto-auto.com/motoguzzi/index.html
+phone: 0766-52-7577
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's site (http://nishimoto-auto.com/motoguzzi/index.html and its home page)
+    answered with a 403 to this check, so nothing on it could be read. This is no evidence
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3791-1 Kojima, Imizu, Toyama 939-0274

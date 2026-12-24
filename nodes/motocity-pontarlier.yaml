@@ -1,0 +1,31 @@
+id: motocity-pontarlier
+name: Motocity
+city: Pontarlier
+state: ''
+country: FR
+lat: 46.902176
+lon: 6.332719
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://piaggiogroup.motocity.fr/
+phone: 03 81 39 80 30
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR0539).
+- date: 2026-12-24
+  method: website
+  fact: https://piaggiogroup.motocity.fr/ presents Motocity 25 as a dealer for Moto Guzzi
+    and Aprilia, with a Moto Guzzi range page and a link to book Moto Guzzi workshop time.
+    Its contact page gives 9 rue Dechanet and the same telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 9 rue Dechanet, 25300 Pontarlier

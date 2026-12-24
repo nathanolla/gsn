@@ -1,0 +1,24 @@
+id: nord-performance-amiens
+name: Nord Performance
+city: Dury
+state: ''
+country: FR
+lat: 49.875247
+lon: 2.280135
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: 03 22 91 66 66
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1 ter Avenue Paul Claudel, 80480 Dury

@@ -7,14 +7,16 @@ lat: 40.83655
 lon: -73.3951
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
-- suzuki
 - aprilia
-- cfmoto
-- kawasaki
 - vespa
+- piaggio
+- suzuki
+- cfmoto
+- polaris
+- sea-doo
 functions:
 - sales
 - service
@@ -33,6 +35,15 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: habberstadpowersports.com live (HTTP 200); confirms Moto Guzzi,
     Suzuki, Vespa, Aprilia, CFMoto dealer; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0481): sales and service,
+    390 E Jericho Turnpike, telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: Service page says that its workshop services Moto Guzzi; address and telephone match
+    the maker's list. https://www.habberstadpowersports.com/service-repair-atvs-utvs-motorcycles-dealership--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 390 E. Jericho Turnpike, Huntington Station, NY 11746

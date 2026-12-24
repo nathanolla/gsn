@@ -1,0 +1,34 @@
+id: motostore-aach-graf-hardenberg
+name: MotoStore Aach (Graf Hardenberg)
+city: Aach
+state: ''
+country: DE
+lat: 47.838908
+lon: 8.860054
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.grafhardenberg.de/standorte/aach/betriebe/graf-hardenberg-gmbh-co-kg-motostore-aach
+phone: +49 7774 501542
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.grafhardenberg.de/standorte/aach/betriebe/graf-hardenberg-gmbh-co-kg-motostore-aach)
+    names Moto Guzzi, Vespa, Piaggio and Aprilia at this address and telephone. The group's
+    Moto Guzzi page (https://www.grafhardenberg.de/marken/moto-guzzi) offers service booking
+    for Moto Guzzi at Aach and lists no other Moto Guzzi location.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Singener Straße 17, 78267 Aach

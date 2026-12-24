@@ -1,0 +1,35 @@
+id: vierzigmann-leutenbach
+name: Auto-Motorrad Vierzigmann
+city: Leutenbach
+state: ''
+country: DE
+lat: 49.70151574
+lon: 11.15990668
+layer: franchise
+capability:
+- full-service
+- performance
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+- parts
+- tuning
+url: https://vierzigmann.de/
+phone: +49 9199 226
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an authorised dealer for Aprilia and Moto Guzzi (https://vierzigmann.de/).
+    It offers Moto Guzzi service to the maker's specifications (https://vierzigmann.de/service-kundendienst/),
+    dyno tuning for Moto Guzzi and a parts shop. Address and telephone are the same as the
+    maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dietzhof 132, 91359 Leutenbach

@@ -1,5 +1,5 @@
 id: jason-sutcliffe-guiseley
-name: Jason Sutcliffe (ex-Moto Strada)
+name: 1921 Moto (ex-Moto Strada)
 city: Guiseley, Leeds
 state: ''
 country: GB
@@ -12,16 +12,34 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: ''
+url: https://www.facebook.com/people/1921-Moto/100063725252898/
 phone: 07977 504215
 observations:
 - date: 2020-07-01
   method: community-endorsement
-  fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': Horton916 (2020-07-01)
-    — ''Jason Sutcliffe Guiseley, Leeds 07977504215. Jason used to own Motostrada
-    in Shipley, but operates from his workshop at Home. Ring for an appointment'':
-    https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528'
+  fact: 'Moto Guzzi Club GB forum, thread ''Guzzi mechanics'': Horton916 (2020-07-01) — ''Jason
+    Sutcliffe Guiseley, Leeds 07977504215. Jason used to own Motostrada in Shipley, but operates
+    from his workshop at Home. Ring for an appointment'': https://forum.motoguzziclub.co.uk/t/guzzi-mechanics/3528'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2026-06-26: a member links the workshop''s Facebook page,
+    1921 Moto, says it has had no update since 2020, and has heard that the workshop is still
+    in business. The page did not open for our robot (HTTP 400): https://forum.motoguzziclub.co.uk/t/24201'
+- date: 2026-06-26
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2026-06-26: a member suggests this Guiseley mechanic and
+    has heard that the mechanic is still in business: https://forum.motoguzziclub.co.uk/t/24201'
+- date: 2026-01-25
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2026-01-25: a member reports that this Guiseley specialist
+    fitted a clutch to a Guzzi: https://forum.motoguzziclub.co.uk/t/23004'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
+    workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
 last_verified: 2020-07-01
 verified_by: claude-eu-social
 status: unverified
 geocode: city-centroid
+eras:
+- carc

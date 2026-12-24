@@ -7,7 +7,7 @@ lat: 43.5405297
 lon: 13.2698612
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,10 +17,18 @@ phone: 0731-242329
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "OCRA S.r.l.";
-    address: Via G. Brodolini, 33, 60035 Jesi (AN); type=services; dealerCd=ITC075;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "OCRA S.r.l."; address:
+    Via G. Brodolini, 33, 60035 Jesi (AN); type=services; dealerCd=ITC075; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi list for Italy today as ITC075: Via G. Brodolini 33, 60035
+    Jesi, service only, telephone 0731-242329 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores).'
+- date: 2026-12-24
+  method: website
+  fact: A company directory lists OCRA SRL at Via Giacomo Brodolini 33, Jesi, in vehicle and
+    motorcycle trade and repair, with accounts up to 2024 (https://topaziende.quotidiano.net/marche/ancona/fatturato-ocra-srl/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via G. Brodolini, 33, 60035 Jesi (AN)

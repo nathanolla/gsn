@@ -1,0 +1,37 @@
+id: langus-motocenter-podnart
+name: Langus Motocenter
+city: Podnart
+state: ''
+country: SI
+lat: 46.3132372
+lon: 14.2463799
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- gilera
+- vespa
+- sym
+- husqvarna
+functions:
+- sales
+- service
+- parts
+url: https://langus-motocenter.com/
+phone: +386 41 341 303
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://langus-motocenter.com/ describes sales and service of motorcycles since 1995,
+    original parts, and authorised service for Aprilia, Piaggio, Gilera, Vespa, Sym and Husqvarna.
+    The home page does not name Moto Guzzi. Address and telephone match the list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ljubno 27, 4244 Podnart

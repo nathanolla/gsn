@@ -1,0 +1,33 @@
+id: guzzi-friends-aland
+name: Moto Guzzi Friends Meeting Åland
+city: Vårdö
+state: ''
+country: FI
+lat: 60.26915
+lon: 20.39326
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/moto-guzzi-friends-meeting-aland-2027
+event_start: 2027-07-15
+event_end: 2027-07-18
+address: Sandösunds Camping, Trollvägen 40, 22550 Vårdö
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): 15
+    to 18 July 2027 at the Sandösund campsite, Vårdö, Åland, fourth edition. The calendar
+    of the Moto Guzzi Club of Sweden has the same dates and Trollvägen 40, 22550 Vårdö.'
+- date: 2026-12-24
+  method: website
+  fact: The Finnish club (https://www.guzziclub.fi/hscms/tapahtumakalenteri.html) and Guzzi4You
+    (https://www.guzzi4you.at/guzzi-treffen-termine/) give 16 to 18 July. The first day is
+    thus not certain. Coords of the campsite from http://www.italotreff.de/.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

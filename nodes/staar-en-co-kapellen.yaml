@@ -1,0 +1,34 @@
+id: staar-en-co-kapellen
+name: Staar & Co
+city: Kapellen
+state: ''
+country: BE
+lat: 51.319369
+lon: 4.425079
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://staarenco.be/
+phone: 03 664 91 87
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://staarenco.be/) says it is an official service centre
+    for Moto Guzzi, Vespa, Piaggio and Aprilia, and has its own large workshop. It offers
+    new Moto Guzzi from stock and test rides; its Moto Guzzi page (https://staarenco.be/moto-guzzi/)
+    says it is an official dealer. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kapelsestraat 9-11-13, 2950 Kapellen

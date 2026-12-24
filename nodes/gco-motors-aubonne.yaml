@@ -1,0 +1,34 @@
+id: gco-motors-aubonne
+name: GCO Motors
+city: Aubonne
+state: ''
+country: CH
+lat: 46.487892
+lon: 6.400173
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- benelli
+- sym
+functions:
+- sales
+- service
+url: https://gcomotors.ch/
+phone: 021 808 52 40
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop says that it is a dealer for Aprilia, Moto Guzzi, Benelli and SYM (https://gcomotors.ch/).
+- date: 2026-12-24
+  method: website
+  fact: Own workshop for motorcycles and scooters of all marques, and race preparation (https://gcomotors.ch/services/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Route de l'Ouriette 142, 1170 Aubonne

@@ -1,10 +1,10 @@
 id: exclusive-wpb
-name: Exclusive Cycles
+name: Exclusive Cycles of West Palm
 city: West Palm Beach
 state: FL
 country: US
-lat: 26.71439
-lon: -80.05319
+lat: 26.70768
+lon: -80.10426
 layer: franchise
 capability:
 - full-service
@@ -18,7 +18,7 @@ functions:
 - service
 - parts
 url: https://www.exclusivecycleswp.com/
-phone: (561) 758-0569
+phone: 561-660-7694
 observations:
 - date: 2026-07-26
   method: official-locator
@@ -32,7 +32,15 @@ observations:
   method: website
   fact: 'Re-verification: site alive (HTTP 200); title confirms powersports dealer in West
     Palm Beach FL; phone (561) 758-0569 current; still carries Moto Guzzi'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US list (fetched 2026-12-24) as Exclusive Cycles of West Palm, 2040
+    Indian Rd, sales and service, without a telephone (US0507).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows 2040 Indian Rd., telephone 561-660-7694, new Moto Guzzi stock
+    (Stelvio, V85 Strada, V100, V7) and a service page that names it as a Guzzi dealer. https://www.exclusivecycleswp.com/Service/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2040 Indian Rd., West Palm Beach, FL 33409

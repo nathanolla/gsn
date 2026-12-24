@@ -1,0 +1,29 @@
+id: kaplan-cycles-vernon
+name: Kaplan Cycles
+city: Vernon
+state: CT
+country: US
+lat: 41.86552144
+lon: -72.46073808
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://kaplancycles.com/
+phone: (860) 454-7024
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service (code US0528).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page answered with a browser check (HTTP 403), so it could not be read.
+    This is no sign of closing: https://kaplancycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 200 W Main St, Vernon, CT 06066

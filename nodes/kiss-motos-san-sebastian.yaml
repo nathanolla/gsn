@@ -1,0 +1,34 @@
+id: kiss-motos-san-sebastian
+name: Kiss Motos
+city: San Sebastián
+state: ''
+country: ES
+lat: 43.32569
+lon: -1.9735
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://kissmotos.com/
+phone: '943930092'
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (dealer code ESX688S1).
+- date: 2026-12-24
+  method: website
+  fact: The company's page (https://kissmotos.com/) says it is an official sales point and
+    workshop for Moto Guzzi, Aprilia, Piaggio and Vespa, and names San Sebastián, Santander
+    and Bilbao. Its shop list (https://kissmotos.com/tiendas) gives addresses only for Santander
+    and Bilbao.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Paseo de Colón 54-56, 20002 San Sebastián

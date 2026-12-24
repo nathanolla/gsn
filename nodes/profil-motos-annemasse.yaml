@@ -1,0 +1,32 @@
+id: profil-motos-annemasse
+name: Profil Motos Annemasse
+city: Vétraz-Monthoux
+state: ''
+country: FR
+lat: 46.176746
+lon: 6.243996
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- kymco
+functions:
+- sales
+- service
+url: https://annemasse.profilmotos.fr/
+phone: 04 50 87 23 03
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://annemasse.profilmotos.fr/) does not name Moto Guzzi. It presents
+    Aprilia and Kymco, and its workshop page (https://annemasse.profilmotos.fr/atelier) asks
+    for work on those 2 marques. Telephone matches the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 16 Chemin des Cèdres, 74100 Vétraz-Monthoux

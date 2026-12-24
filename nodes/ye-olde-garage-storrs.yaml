@@ -3,8 +3,8 @@ name: New England Christmas-time at Ye-Olde Garage
 city: Storrs
 state: CT
 country: US
-lat: 41.808
-lon: -72.249
+lat: 41.7909
+lon: -72.2304
 layer: event
 capability:
 - event
@@ -18,11 +18,17 @@ url: https://www.mgnoc.com/rally_calendar.html
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html,
-    checked 2026-09-10): New England Christmas-time at Ye-Olde Garage,
-    December 12 2026, Stix & Stones, 1029 Storrs Road, Storrs CT.
-    Coords city-level.'
-last_verified: 2026-09-10
-verified_by: claude
+  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html, checked 2026-09-10):
+    New England Christmas-time at Ye-Olde Garage, December 12 2026, Stix & Stones, 1029 Storrs
+    Road, Storrs CT. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: The club calendar lists the dinner for 12 December 2026 at Stix & Stones, 1029 Storrs
+    Road, Storrs. It lists no 2027 date yet. https://www.mgnoc.com/rally_calendar.html
+- date: 2026-12-24
+  method: website
+  fact: The restaurant's page is live and gives the same address. https://www.stixnstoneskitchen.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Stix & Stones, 1029 Storrs Road, Storrs, CT
+address: Stix & Stones, 1029 Storrs Road, Storrs, CT 06268

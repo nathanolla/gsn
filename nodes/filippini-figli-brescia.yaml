@@ -1,0 +1,34 @@
+id: filippini-figli-brescia
+name: Filippini & Figli
+city: Brescia
+state: ''
+country: IT
+lat: 45.545362
+lon: 10.22191
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://www.filippinibike.it/
+phone: +39 030 392637
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.filippinibike.it/) says that it is the official dealer
+    for Piaggio, Vespa, Aprilia and Moto Guzzi, at this address and telephone. The service
+    page (https://www.filippinibike.it/servizi-after-sales/) offers scheduled maintenance
+    and service booking.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Pusterla 9, 25128 Brescia (BS)

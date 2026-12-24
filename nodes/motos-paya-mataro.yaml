@@ -1,0 +1,32 @@
+id: motos-paya-mataro
+name: Motos Payà
+city: Mataró
+state: ''
+country: ES
+lat: 41.53409
+lon: 2.42713
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- kawasaki
+- qj-motor
+- kove
+functions:
+- service
+url: https://motospaya.com/
+phone: +34 937 41 59 30
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's home page (https://motospaya.com/) shows sales, a workshop and parts at
+    the maker's address. It does not name Moto Guzzi. It presents the shop as an official
+    dealer and links to pages for Kawasaki, QJ Motor and Kove.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer Batista i Roca 21, 08302 Mataró

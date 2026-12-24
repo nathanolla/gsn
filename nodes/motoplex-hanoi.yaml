@@ -7,16 +7,22 @@ lon: 105.895983
 layer: franchise
 capability:
 - full-service
+- depot
+- satellite
 brands:
 - Aprilia
 - Moto Guzzi
 - Piaggio
 - Vespa
+- Ducati
+- Royal Enfield
 functions:
 - sales
 - service
 - parts
 - warranty
+- accessories
+- mail-order
 url: https://motoplexhanoi.com/
 phone: (+84) 86 899 1946
 observations:
@@ -35,6 +41,53 @@ observations:
     a service workshop (Xưởng Dịch Vụ: sửa chữa & bảo dưỡng / repair and maintenance, bảo
     hành / warranty, cứu hộ xe 24/7 / 24-7 roadside rescue); contact page gives head office
     99 Đàm Quang Trung, Long Biên, Hanoi, phone (+84) 86 899 1946, operated by FMG Mobility.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-09-10
+  method: website
+  fact: https://fmg.com.vn/collections/phu-kien-xe-moto-guzzi (fetched 2026-09-10) sells "Phụ
+    Kiện Xe Moto Guzzi Chính Hãng Piaggio Việt Nam" (genuine Piaggio Vietnam Moto Guzzi accessories)
+    with 1-year warranty; company is Công ty Cổ phần FMG Mobility (JSC), tax ID 0109706474,
+    registered 2021-07-14 in Hanoi; also sells Ducati, Royal Enfield, Piaggio, Vespa, Aprilia.
+    Same company operates Motoplex Hanoi (motoplex.hanoi@fmg.asia per official locator).
+- date: 2026-09-10
+  method: website
+  fact: 'Contact page https://fmg.com.vn/pages/lien-he (fetched 2026-09-10): Hanoi store and
+    service area at Diện tích dịch vụ 1, tầng 1, toà D1, Northern Diamond, 99 Đàm Quang Trung,
+    Long Biên, Hanoi, hotline (+84) 86 899 1946 (co-located with Motoplex Hanoi — coordinates
+    are the store location); HCMC branch at Lô DVTM-1A, Đường số 7, KCX Tân Thuận, Quận 7,
+    TP.HCM, hotline (+84) 899 508 211; services include repair & maintenance (Xưởng Dịch Vụ:
+    Sửa Chữa & Bảo Dưỡng), warranty, 24/7 rescue.'
+- date: '2026-09-10'
+  method: website
+  fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
+    not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
+    same bar applied across the whole 2026-09 sweep.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Vietnamese dealer list of today (code VN113A): Motoplex Ha Noi, 99
+    Dam Quang Trung, Long Bien, Hanoi, telephone 0868991946.'
+- date: 2026-12-24
+  method: website
+  fact: The shop sells the Moto Guzzi V7, V9 Bobber, V85 TT and V100 Mandello, and its own
+    workshop does repair and warranty work on Moto Guzzi. https://motoplexhanoi.com/pages/moto-guzzi
+    and https://motoplexhanoi.com/pages/xuong-dich-vu-motoplex-hanoi
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives 99 Dam Quang Trung, Long Bien, Hanoi, and hotline +84 86 899
+    1946: the same address and number as Motoplex Hanoi. It also names a branch in Ho Chi
+    Minh City (Lot DVTM-1A, Road 7, Tan Thuan zone, District 7). https://fmg.com.vn/pages/lien-he'
+- date: 2026-12-24
+  method: website
+  fact: The workshop page of FMG Mobility describes the Motoplex Hanoi workshop, which repairs
+    Piaggio, Vespa, Aprilia and Moto Guzzi. https://fmg.com.vn/pages/xuong-dich-vu
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's Vietnamese list of today has this address once, as Motoplex Ha Noi (code
+    VN113A). It has no separate entry for FMG Mobility.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 99 Đàm Quang Trung, Long Biên, Hanoi
+eras:
+- small-block
+- v85
+- v100-pads

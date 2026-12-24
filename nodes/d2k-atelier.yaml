@@ -17,16 +17,30 @@ phone: 06 62 12 68 73
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'd2k.fr live; title « D2K Atelier moto à Salasc (34 Hérault) ». Address on
-    site: 7 Rue Des Fontaines, 34800 Salasc. Owner: Tierino Canale. Workshop specializes
-    in maintenance, repair, and restoration of motorcycles from 1980 onward.'
+  fact: 'd2k.fr live; title « D2K Atelier moto à Salasc (34 Hérault) ». Address on site: 7
+    Rue Des Fontaines, 34800 Salasc. Owner: Tierino Canale. Workshop specializes in maintenance,
+    repair, and restoration of motorcycles from 1980 onward.'
 - date: 2026-07-16
   method: community-endorsement
-  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour
-    16/07/2026), dept 34: « ATELIER 2DK, 7 Rue des Fontaines 34800 Salasc — Un bouclard
-    sympa qui fait les Guzzi, découvert par notre Lolo national ! »; lat/lon geocoded
-    from stated address (Nominatim)'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour 16/07/2026),
+    dept 34: « ATELIER 2DK, 7 Rue des Fontaines 34800 Salasc — Un bouclard sympa qui fait
+    les Guzzi, découvert par notre Lolo national ! »; lat/lon geocoded from stated address
+    (Nominatim)'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop''s page is live: maintenance, repair, recommissioning and restoration
+    of all makes from 1980 on, with some motorcycles refused (call first). Same address and
+    telephone as ours, open Tuesday to Saturday: https://d2k.fr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The first page of its gallery of finished work shows BMW, Honda, Harley-Davidson,
+    Kawasaki and others, but no Moto Guzzi; the newest entry is of January 2023: https://d2k.fr/motos-realisations/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'The forumGUZZI.fr list of mechanics outside the Guzzi network (list marked as updated
+    2026-10-16) still names it, under the name Atelier 2DK, with the same address and telephone,
+    as a shop that works on Guzzis: https://www.forumguzzi.fr/viewtopic.php?t=508'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 7 Rue Des Fontaines, 34800 Salasc

@@ -1,0 +1,35 @@
+id: brighton-moto-brighton
+name: Brighton Moto
+city: Brighton
+state: ''
+country: GB
+lat: 50.835805
+lon: -0.125597
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.brightonmoto.co.uk/
+phone: +44 1273 680900
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://www.brightonmoto.co.uk/) says it is a Moto Guzzi main dealer.
+    The workshop page (https://www.brightonmoto.co.uk/workshop-mot-repairs/) names technicians
+    trained on Moto Guzzi, a parts department and an MOT test centre. Address and telephone
+    match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 85 Lewes Road, Brighton, East Sussex, BN2 3HZ

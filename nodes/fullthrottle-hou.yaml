@@ -3,11 +3,11 @@ name: Full Throttle
 city: Houston
 state: TX
 country: US
-lat: 29.76058
-lon: -95.36968
+lat: 29.70542
+lon: -95.51257
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -37,7 +37,16 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: fullthrottlehouston.com live (HTTP 200); confirms Moto Guzzi
     (12 mentions), Aprilia, Vespa, Piaggio dealer; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0390, Full Throttle, 7090 Southwest
+    Fwy, Houston, sales and service, telephone (877) 551-9538 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The home page calls the shop an authorized Moto Guzzi dealer, and the service page
+    describes an own workshop and names Moto Guzzi in its page description. Address 7090 SW
+    Freeway and telephone (877) 551-9538 match ours (https://www.fullthrottlehouston.com/Service-Department).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 7090 SW Freeway, Houston, TX 77074

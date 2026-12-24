@@ -1,0 +1,34 @@
+id: motos-norte-madrid
+name: Motos Norte
+city: Madrid
+state: ''
+country: ES
+lat: 40.4273896
+lon: -3.7073763
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+- gilera
+functions:
+- service
+- parts
+url: https://www.motosnorte.es/
+phone: 915 22 86 61
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (not sales).
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.motosnorte.es/ is live: official service for Piaggio, Vespa, Aprilia
+    and Gilera, with a parts shop. Address and telephone agree with the maker''s entry. The
+    home, service and contact pages do not name Moto Guzzi.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Calle Quiñones 9, 28015 Madrid

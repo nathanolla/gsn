@@ -17,10 +17,18 @@ phone: 049 5809273
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GOBBI MOTO";
-    address: VIA VILLA N.235, 30010 BOJON DI CAMPOLONGO MAGGI (VE); type=services;
-    dealerCd=IT670F; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "GOBBI MOTO"; address:
+    VIA VILLA N.235, 30010 BOJON DI CAMPOLONGO MAGGI (VE); type=services; dealerCd=IT670F;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: Service point IT670F on the maker's public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24), with the same name, address and telephone as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop, https://www.motoguzzi.com/it_it/store-locator/bojon-di-campolongo-maggi/gobbi-moto/,
+    answered 403 to our check. That is a bot wall, not a sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Villa N.235, 30010 Bojon Di Campolongo Maggi (VE)

@@ -1,0 +1,33 @@
+id: curt-motos-sport-ceyzeriat
+name: Curt Motos Sport
+city: Ceyzériat
+state: ''
+country: FR
+lat: 46.187749
+lon: 5.303159
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://curtmotosport.fr/
+phone: 04 74 47 97 32
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR0554).
+- date: 2026-12-24
+  method: website
+  fact: https://curtmotosport.fr/ presents the shop as a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi, with a Moto Guzzi range page and a link to book the workshop. https://www.curtmotosport.fr/contact
+    gives the same address and telephone as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ZA La Teppe, rue Albert Metras, 01250 Ceyzériat

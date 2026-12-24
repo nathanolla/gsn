@@ -1,0 +1,34 @@
+id: motoplex-petaling-jaya
+name: Motoplex Petaling Jaya
+city: Petaling Jaya
+state: ''
+country: MY
+lat: 3.1170885
+lon: 101.6376661
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+url: ''
+phone: +60 3-7660 0976
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Malaysia, for sales and service (code DEALER-MY-4).
+- date: 2026-12-24
+  method: website
+  fact: 'News report of 29 April 2022: the showroom opened with Piaggio, Vespa, Aprilia and
+    Moto Guzzi, and has a service centre of 255 sq m with diagnostic tools and mechanics:
+    https://www.carsifu.my/news/motoplex-petaling-jaya-officially-opened'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ground Floor, P-G-2, Pacific Towers Business Hub, Lot 141, Seksyen 13, 46200 Petaling
+  Jaya, Selangor

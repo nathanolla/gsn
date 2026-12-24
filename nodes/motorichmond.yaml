@@ -12,6 +12,7 @@ brands:
 - moto-guzzi
 - triumph
 - ktm
+- aprilia
 - vespa
 - piaggio
 - genuine
@@ -34,7 +35,20 @@ observations:
     Guzzi among franchised brands; active slideshow promotes ''LAST Moto Guzzi V85s from 2025''
     (5/1/2026–9/30/2026); ''Shop Moto Guzzi'' inventory link present. Confirmed active and
     Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list (fetched 2026-12-24) twice: US0191MG for Moto Guzzi
+    sales, and US0191 for service of the group''s brands. Address and telephone are the same
+    as ours.'
+- date: 2026-12-24
+  method: website
+  fact: The service page names Moto Guzzi and Aprilia among the brands that its own technicians
+    service. https://www.motorichmond.com/service-repair-motorcycles-dealership--service
+- date: 2026-12-24
+  method: website
+  fact: The inventory page shows new Moto Guzzi motorcycles of model years 2026 and 2027,
+    among them V7, V85, V100 and Stelvio. https://www.motorichmond.com/default.asp?page=xAllInventory&make=moto%20guzzi
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 6000 Midlothian Turnpike, Richmond, VA 23225-5920

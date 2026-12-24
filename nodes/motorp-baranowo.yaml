@@ -1,0 +1,44 @@
+id: motorp-baranowo
+name: MotoRP
+city: Baranowo
+state: ''
+country: PL
+lat: 52.4256275032061
+lon: 16.79762415164824
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- benelli
+- kymco
+- qj-motor
+- voge
+functions:
+- sales
+- service
+- parts
+url: https://www.motorp.pl/
+phone: +48 884 887 975
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Poland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.motorp.pl/kontakt/ and https://www.motorp.pl/moto-guzzi-2/ : the Moto
+    Guzzi, Aprilia, Piaggio and Vespa showroom is at Rzemieślnicza 81, Baranowo. The shop
+    says it is an authorised Moto Guzzi sales and service point with original parts. The workshop
+    is at another address, Krańcowa 57, Przeźmierowo, telephone +48 601 722 595. Its home
+    page offers test rides on the V7 Sport, V85 TT, Stelvio and V100.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: ul. Rzemieślnicza 81, 62-081 Baranowo
+eras:
+- small-block
+- v85
+- v100-pads

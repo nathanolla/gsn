@@ -2,8 +2,8 @@ id: piaggio-lyberopoulos-volos
 name: Piaggio Lyberopoulos — Volos branch
 city: Volos
 country: GR
-lat: 39.3643
-lon: 22.9474
+lat: 39.361275785039
+lon: 22.943913300811
 layer: franchise
 capability:
 - satellite
@@ -11,8 +11,11 @@ brands:
 - moto-guzzi
 - aprilia
 - piaggio
+- vespa
 functions:
 - sales
+- service
+- parts
 url: https://lyberopoulos.gr/
 observations:
 - date: 2026-09-10
@@ -31,6 +34,25 @@ observations:
   fact: 'Cross-check by claude 2026-09-10: current live locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores)
     lists ''ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ. ΜΟΝΟΠΡΟΣΩΠΗ ΕΠΕ'', ΒΟΛΟΣ, active:true, type=dealers — lane evidence
     confirmed against the live official list.'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Greece today (code GR3247): ΛΥΜΠΕΡΟΠΟΥΛΟΣ Κ. ΜΟΝΟΠΡΟΣΩΠΗ
+    ΕΠΕ, Iasonos 31, 38333 Volos, 2421020440, sales, https://www.motoguzzi.com/gr_EL/dealer-locator/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Greek magazine Motomag, article of 2026-02-26, read today: the company has a full
+    unit in Volos besides its Athens stores: https://www.motomag.gr/news/epikairotita/neo-katastima-aprilia-moto-guzzi-lyberopoulos'
+- date: 2026-12-24
+  method: website
+  fact: 'Motomag''s report on the opening (no date seen on the page) gives Iasonos 31, Volos,
+    2421020440, the brands Piaggio, Vespa, Aprilia and Moto Guzzi, and sales, service and
+    genuine parts: https://www.motomag.gr/market-news/egkainia-gia-neo-katastima-piaggio-lymperopoylos-ston-bolo'
+- date: 2026-12-24
+  method: website
+  fact: 'The company''s site is live and names itself a Piaggio Group dealer with service,
+    but its contact page lists only Athens stores, not Volos: https://lyberopoulos.gr/index.php/contacts'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Ιάσονος 31, 38333 Βόλος
+phone: +30 2421 020440

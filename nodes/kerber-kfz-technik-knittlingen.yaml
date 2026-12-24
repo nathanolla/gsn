@@ -1,0 +1,35 @@
+id: kerber-kfz-technik-knittlingen
+name: Kerber Kfz-Technik
+city: Knittlingen
+state: ''
+country: DE
+lat: 49.018336
+lon: 8.749458
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+- goes
+functions:
+- service
+- parts
+url: https://www.kerber-kfz-technik.de/
+phone: +49 7043 1239476
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The home page calls the workshop an official service partner of the Piaggio group
+    and names Moto Guzzi for maintenance, repair and inspection with original parts. It confirms
+    address and telephone (https://www.kerber-kfz-technik.de/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Im Gröner 1, 75438 Knittlingen

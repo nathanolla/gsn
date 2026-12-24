@@ -1,0 +1,32 @@
+id: haro-garagen-pfaeffikon
+name: Haro Garagen GmbH (Haro Klassik Werkstatt)
+city: Pfäffikon
+state: ''
+country: CH
+lat: 47.382246
+lon: 8.797606
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://harogaragen.ch/
+phone: +41 44 950 07 90
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The page of Haro Klassik Werkstatt has no content of its own and points to Haro Garagen
+    GmbH. That page (https://harogaragen.ch/) says official service point for Moto Guzzi and
+    Aprilia, with repairs of all marques and sales of new Moto Guzzi models. Same street and
+    telephone as the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Höhenstrasse 36, 8330 Pfäffikon ZH

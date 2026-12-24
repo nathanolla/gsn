@@ -1,0 +1,36 @@
+id: rosenthal-rustemeier-soest
+name: Rosenthal & Rustemeier GmbH & Co. KG
+city: Soest
+state: ''
+country: DE
+lat: 51.56442558
+lon: 8.08894651
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+- rental
+url: https://rosenthal-rustemeier.de/
+phone: 02921 6860
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+- date: 2026-12-24
+  method: website
+  fact: https://rosenthal-rustemeier.de/ says it is a dealer of the Piaggio group, Moto Guzzi
+    included, and rents out Moto Guzzi motorcycles. https://rosenthal-rustemeier.de/Service/Werkstatt-Service
+    names motorcycles in its workshop service, and original parts. Same address and telephone
+    as the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Werler Landstraße 6-8, 59494 Soest

@@ -1,0 +1,36 @@
+id: cs-okuno-ebetsu
+name: CS Okuno (Moto Guzzi Hokkaido Ebetsu)
+city: Ebetsu
+state: ''
+country: JP
+lat: 43.068485
+lon: 141.492111
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- honda
+- yamaha
+- suzuki
+functions:
+- sales
+- service
+url: http://www.cs-okuno.com/
+phone: 011-386-0077
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (http://www.cs-okuno.com/, which forwards to https://csokuno.wixsite.com/cs-okuno)
+    says it is an official dealer for Aprilia, Moto Guzzi, Vespa, Honda, Yamaha and Suzuki,
+    and does repairs and the periodic vehicle inspection. It shows new V7 and V85 TT models
+    and the December 2026 closing days. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1-13 Bunkyodai Higashimachi, Ebetsu, Hokkaido 069-0834

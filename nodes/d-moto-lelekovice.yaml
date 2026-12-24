@@ -1,0 +1,36 @@
+id: d-moto-lelekovice
+name: D MOTO
+city: Lelekovice
+state: ''
+country: CZ
+lat: 49.284855
+lon: 16.568179
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- ducati
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.dmoto.cz/
+phone: +420 603 877 089
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Czech Republic, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own service page (https://www.dmoto.cz/servis/) says authorised workshop, specialised
+    in Italian marques, Moto Guzzi included, with warranty and later service. The shop sells
+    new Moto Guzzi models. The contact page (https://www.dmoto.cz/kontakty/) gives the address
+    and a line for service and parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: A1 Park, hala A, box A4, Hlavní 685/108, 664 31 Lelekovice

@@ -1,0 +1,25 @@
+id: motoplex-phuket
+name: Motoplex Phuket
+city: Phuket
+state: ''
+country: TH
+lat: 7.982755099999999
+lon: 98.2992017
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +66 87 469 5886
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Thailand, for sales and service (code DEALER-TH-4).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 132/2 M.3, Srisoonthorn, Thalang, Phuket 83110

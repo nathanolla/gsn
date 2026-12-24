@@ -1,0 +1,30 @@
+id: moto-in-pruhonice
+name: MOTO IN
+city: Průhonice
+state: ''
+country: CZ
+lat: 50.0052226
+lon: 14.5680485
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://motoin.cz/
+phone: +420 608 841 305
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Czechia, for sales and service, with Moto Guzzi (code
+    DEALER-CZ-33).
+- date: 2026-12-24
+  method: website
+  fact: 'https://motoin.cz/ did not answer: 2 tries, the second one timed out after 15 seconds.
+    The page could not be read. This is not proof of closing.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: V Oblouku 731, 252 43 Průhonice

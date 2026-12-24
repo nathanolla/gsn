@@ -3,24 +3,28 @@ name: Fratelli Varrone di Sorzana Alessio
 city: Cuneo
 state: ''
 country: IT
-lat: 44.4581
-lon: 7.5581
+lat: 44.392509
+lon: 7.553298
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
-- sales
 - service
 url: ''
-phone: ''
+phone: 0171 692764
 observations:
 - date: 2025-04-19
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''fratelli-varrone-di-sorzana-alessio'',
     Cuneo (snapshot 2025-04-19, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250419080816/https://www.motoguzzi.com/it_IT/dealer-locator/cuneo/fratelli-varrone-di-sorzana-alessio/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list for Italy today (code IT001351, https://www.motoguzzi.com/it_IT/dealer-locator/):
+    FRATELLI VARRONE DI SORZANA ALESSIO, Vicolo Beinette 1, 12100 Cuneo, telephone 0171 692764,
+    service only, Moto Guzzi only.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Vicolo Beinette 1, 12100 Cuneo (CN)

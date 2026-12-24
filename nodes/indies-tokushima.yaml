@@ -1,0 +1,41 @@
+id: indies-tokushima
+name: Indies
+city: Tokushima
+state: ''
+country: JP
+lat: 34.107701
+lon: 134.575849
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- ducati
+- kawasaki
+- yamaha
+- suzuki
+- vespa
+- piaggio
+- aprilia
+- malaguti
+- peugeot
+- royal-enfield
+functions:
+- sales
+- service
+- rental
+url: https://www.indies-mc.com/
+phone: 088-676-2400
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.indies-mc.com/?page_id=19 names Moto Guzzi among the makes it is an authorised
+    dealer for, and says that it has a government-certified workshop. Address and telephone
+    agree with the maker's list. The home page has a notice for the 2026-27 winter holiday.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 160-1 Takesuka, Kawauchi-cho, Tokushima 771-0141

@@ -1,0 +1,25 @@
+id: xiaomi-moto-kaohsiung
+name: Xiaomi Moto
+city: Kaohsiung
+state: ''
+country: TW
+lat: 22.5958522
+lon: 120.3384781
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +886 932 842 258
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Taiwan, for sales and service (code DEALER-TW-114).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: No. 5-1, Sanshang St., Fengshan Dist., Kaohsiung City 830059

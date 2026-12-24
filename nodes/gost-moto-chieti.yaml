@@ -1,0 +1,43 @@
+id: gost-moto-chieti
+name: Gost Moto
+city: Chieti
+state: ''
+country: IT
+lat: 42.332376
+lon: 14.119088
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- kawasaki
+- bimota
+- benelli
+- ktm
+- moto-morini
+- mv-agusta
+- husqvarna
+- royal-enfield
+- cf-moto
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://gostmoto.com/
+phone: 0871 574368
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://gostmoto.com/) says that it is an official dealer and workshop
+    for Moto Guzzi and other marques. The workshop page (https://gostmoto.com/officina-2/)
+    names it an authorised Moto Guzzi workshop with original parts and diagnostic tools, at
+    this address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Riccio 2, 66100 Chieti (CH)

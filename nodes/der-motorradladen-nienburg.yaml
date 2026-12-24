@@ -1,0 +1,45 @@
+id: der-motorradladen-nienburg
+name: Der Motorradladen
+city: Nienburg (Saale)
+state: ''
+country: DE
+lat: 51.84815074
+lon: 11.71650345
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+functions:
+- sales
+- service
+- parts
+url: https://dermotorradladen.de/
+phone: +49 34721 301919
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service, with Moto Guzzi (code
+    DE45DE).
+- date: 2026-12-24
+  method: website
+  fact: The home page names the shop as a contract partner of Moto Guzzi, Yamaha, Aprilia,
+    Piaggio and Vespa, with a workshop that concentrates on these marques and uses original
+    parts. It also ships spare parts, and its range names the V7, V9, V85 TT, V100 Mandello
+    and Stelvio (https://dermotorradladen.de/).
+- date: 2026-12-24
+  method: website
+  fact: The legal page gives the same street and town as the maker, and +49 34721 301919 as
+    the motorcycle line (https://dermotorradladen.de/impressum/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Nienburger Str. 12, 06429 Nienburg (Saale), OT Neugattersleben
+eras:
+- small-block
+- v85
+- v100-pads

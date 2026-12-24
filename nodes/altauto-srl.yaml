@@ -11,16 +11,38 @@ capability:
 brands:
 - moto-guzzi
 functions:
+- sales
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/pavia/altauto-srl/
-phone: 0382 569602
+- parts
+url: https://www.altauto.it/altauto/moto/
+phone: 0382 569600
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Altauto srl";
-    address: Via Bramante 4, 27100 Pavia (PV); type=services; dealerCd=IT181D; verified
-    via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Altauto srl"; address:
+    Via Bramante 4, 27100 Pavia (PV); type=services; dealerCd=IT181D; verified via official
+    Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's list for Italy as Altauto srl, Via Bramante 4, 27100 Pavia, for service
+    only (code IT181D).
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site offers new Moto Guzzi, Aprilia, Piaggio and Vespa next to its
+    cars, and says it also became a two-wheel dealer in 2014. https://www.altauto.it/altauto/moto/
+- date: 2026-12-24
+  method: website
+  fact: The workshop does regular and extraordinary maintenance of cars and motorcycles and
+    supplies original parts. https://www.altauto.it/altauto_assistenza/
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives Via Bramante 4, 27100 Pavia, telephone 0382 569600; the maker's
+    list has 0382 569602. https://www.altauto.it/altauto_dove_siamo/
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop answered 403 (bot wall) to our reader, so nothing was
+    read there. That is no sign of closing. https://www.motoguzzi.com/it_it/store-locator/pavia/altauto-srl/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Bramante 4, 27100 Pavia (PV)

@@ -1,0 +1,38 @@
+id: kawashima-motors-hamamatsu
+name: Kawashima Motors
+city: Hamamatsu
+state: ''
+country: JP
+lat: 34.7182755
+lon: 137.7232871
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- honda
+- yamaha
+- kawasaki
+- suzuki
+functions:
+- sales
+- service
+url: https://kawashima-motors.co.jp/
+phone: 053-471-2543
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-71).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live and shows sales and a certified workshop, but its list of
+    authorised marques has only Honda, Yamaha, Kawasaki and Suzuki. It does not name Moto
+    Guzzi: https://kawashima-motors.co.jp/'
+- date: 2026-12-24
+  method: website
+  fact: 'The price page has inspection prices for imported motorcycles; same address and telephone
+    as the maker: https://kawashima-motors.co.jp/service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1-10-8 Johoku, Chuo-ku, Hamamatsu, Shizuoka 432-8011

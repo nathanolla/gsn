@@ -1,0 +1,35 @@
+id: moto-7-cham
+name: Moto 7 AG
+city: Cham
+state: ''
+country: CH
+lat: 47.1815
+lon: 8.463434
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- suzuki
+- aprilia
+- piaggio
+- vespa
+- sym
+functions:
+- sales
+- service
+url: https://moto7.ch/
+phone: +41 41 780 88 48
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://moto7.ch/) names Moto Guzzi among the marques that it sells and
+    maintains, with its own workshop for repairs and maintenance. Address and telephone match
+    the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Zugerstrasse 36, 6330 Cham

@@ -14,18 +14,28 @@ functions:
 - sales
 - service
 url: https://www.motokaiser.com/
-phone: 080-510841
+phone: +32 80 51 90 90
 observations:
 - date: 2026-08-22
   method: website
-  fact: motokaiser.com is live. The site title reads "Motokaiser | Le + grand choix
-    de Motos, Quads, SSV en Belgique | Limerlé - Gouvy". Moto Guzzi is listed among
-    the motorcycle brands.
+  fact: motokaiser.com is live. The site title reads "Motokaiser | Le + grand choix de Motos,
+    Quads, SSV en Belgique | Limerlé - Gouvy". Moto Guzzi is listed among the motorcycle brands.
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi BE locator (API be/G): PHILIPPE KAISER SPRL, Rue du Roy
-    2, 6670 Limerlé, type=dealers,services, info@motokaiser.com'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi BE locator (API be/G): PHILIPPE KAISER SPRL, Rue du Roy 2, 6670
+    Limerlé, type=dealers,services, info@motokaiser.com'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE0302): Philippe Kaiser SPRL,
+    Rue du Roy 2, 6670 Limerlé, sales and service. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The page lives, lists Moto Guzzi among its motorcycle brands, and offers maintenance
+    and repair by appointment. https://motokaiser.com/fr/ and https://motokaiser.com/fr/services/
+- date: 2026-12-24
+  method: website
+  fact: The shop announces a winter closure from 13 December to 4 January. https://motokaiser.com/fr/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Rue du Roy 2, 6670 Limerlé

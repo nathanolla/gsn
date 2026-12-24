@@ -7,9 +7,10 @@ lat: 34.6948
 lon: -84.4822
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
+- aprilia
 - cfmoto
 - segway
 - beta
@@ -43,6 +44,15 @@ observations:
   method: website
   fact: 'Re-verification pass: site returns HTTP 403 bot-protection block on all attempts
     including browser User-Agent strings. Unreachable; status unchanged.'
-last_verified: 2026-07-26
-verified_by: claude-mimo
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US list (fetched 2026-12-24) as Mountain Powersports, 6116 Hwy 515N,
+    Ellijay, GA 30536, telephone (706) 636-5222, sales and service (US0529).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered HTTP 403 with a browser check (2 tries), so its content was
+    not read. https://www.mountainpowersports.net/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 6116 Hwy 515N, Ellijay, GA 30536

@@ -1,0 +1,34 @@
+id: factory-italia-merignac
+name: Factory Italia
+city: Mérignac
+state: ''
+country: FR
+lat: 44.826078
+lon: -0.671855
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+functions:
+- sales
+- service
+url: https://factory-italia.com/
+phone: 05 56 46 10 20
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://factory-italia.com/) calls it a dealer for Piaggio, Vespa, Gilera,
+    Aprilia and Moto Guzzi, with a Moto Guzzi range page and workshop booking. Address and
+    telephone match the maker's entry (https://factory-italia.com/contact).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 8 rue Johannes Gutenberg, 33700 Mérignac

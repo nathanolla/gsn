@@ -1,36 +1,63 @@
 id: mgc-lamparth-bad-boll
-name: Moto Guzzi Center Lamparth (Peter Lamparth)
+name: MGC-Lamparth
 city: Bad Boll
 state: ''
 country: DE
-lat: 48.6387
-lon: 9.6168
+lat: 48.64797
+lon: 9.61322
 layer: independent
 capability:
 - full-service
+- performance
+- heritage
 brands:
 - moto-guzzi
+- aprilia
+- mv-agusta
 functions:
 - service
 - parts
+- tuning
 url: https://mgc-lamparth.de/
 phone: 07164 14037
 observations:
 - date: 2026-08-22
   method: website
-  fact: Site live (https://mgc-lamparth.de/), phone 07164 14037 (Bad Boll prefix).
-    Street address not stated on site; coordinates are a town-level approximation
-    for Bad Boll.
+  fact: Site live (https://mgc-lamparth.de/), phone 07164 14037 (Bad Boll prefix). Street
+    address not stated on site; coordinates are a town-level approximation for Bad Boll.
 - date: 2026-08-22
   method: community-endorsement
   fact: 'guzzisti.de forum, 2026-03-05 (https://www.guzzisti.de/forum/topic/19433-werkstatt-gesucht-raum-75xxx/):
-    ''wenn ich da wohnen würde, würde ich nach Bad Boll zu Peter Lamparth gehen. Für
-    mich eine der Top-Guzzi-Werkstätten.'''
+    ''wenn ich da wohnen würde, würde ich nach Bad Boll zu Peter Lamparth gehen. Für mich
+    eine der Top-Guzzi-Werkstätten.'''
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Same thread, 2026-03-06: ''Lamparth kenne ich persönlich. War immer super
-    bedient dort! Der macht aber über kurz oder lang altershalber zu.'' — flagged:
-    possible future closure due to owner age.'
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: 'Same thread, 2026-03-06: ''Lamparth kenne ich persönlich. War immer super bedient
+    dort! Der macht aber über kurz oder lang altershalber zu.'' — flagged: possible future
+    closure due to owner age.'
+- date: 2026-12-24
+  method: website
+  fact: The home page, with a status date of 2026-12-17, says that the workshop still repairs
+    Moto Guzzi, that its dealer contract ran until 2024, and that it sells no new motorcycles
+    (https://mgc-lamparth.de/). It contradicts rumours of closing. Open Monday to Friday 14:00
+    to 18:00; closed from 2026-12-21 to 2027-01-12.
+- date: 2026-12-24
+  method: website
+  fact: The workshop page lists engine, gearbox and shaft-drive overhaul, restoration and
+    parts from stock for Moto Guzzi, Aprilia and MV Agusta (https://mgc-lamparth.de/werkstatt.htm).
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Germany of 2026-12-24. This agrees with the shop's own
+    statement that the contract ended in 2024.
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives the address Fangostr. 1, 73087 Bad Boll, and the telephone
+    07164 14037 (https://mgc-lamparth.de/kontakt.htm).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Fangostr. 1, 73087 Bad Boll
+eras:
+- tonti
+- spine-frame
+- carc

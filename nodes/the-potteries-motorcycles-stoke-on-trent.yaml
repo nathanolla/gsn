@@ -1,0 +1,41 @@
+id: the-potteries-motorcycles-stoke-on-trent
+name: The Potteries Motorcycles & Scooters
+city: Stoke-on-Trent
+state: ''
+country: GB
+lat: 53.037209
+lon: -2.18914
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- benelli
+- kawasaki
+- keeway
+- ktm
+- qjmotor
+- royal-enfield
+- suzuki
+- sym
+- voge
+functions:
+- sales
+- service
+url: https://thepotteries.co.uk/
+phone: +44 1782 900100
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://thepotteries.co.uk/) lists Moto Guzzi among its new marques
+    and shows new models. The about page (https://thepotteries.co.uk/p/about-us) names a workshop
+    with service, repairs and MOT tests; its list of main marques there leaves Moto Guzzi
+    out. Telephone and street match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Waterloo Road, Burslem, Stoke-on-Trent, ST6 2EL

@@ -22,6 +22,14 @@ observations:
   fact: Greek business directory ix.gr/directory/7/68/moto_motion (corroborated by vrisko.gr)
     lists "MOTO MOTION - ΠΛΟΣΚΑΣ Α ΚΑΙ ΣΙΑ ΟΕ", motorcycle dealer/accessories, Vasilos Georgiou
     18, Thessaloniki 54640, tel 2310848481. No own website verified.
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for Greece today (checked by name in the whole country list),
+    https://www.motoguzzi.com/gr_EL/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: 'No own page of the shop was found. The directory page that our entry relied on now
+    answers 404: https://ix.gr/directory/7/68/moto_motion'
 last_verified: 2026-09-10
 verified_by: claude-zai
-status: active
+status: unverified

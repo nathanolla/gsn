@@ -10,14 +10,12 @@ capability:
 - satellite
 brands:
 - moto-guzzi
-- piaggio
 - vespa
-- aprilia
 functions:
 - sales
 - service
-url: null
-phone: null
+url: https://www.bikeworld.fi/myymalat/boat-world-helsinki
+phone: +358-20-7756-530
 observations:
 - date: '2026-09-10'
   method: official-locator
@@ -33,7 +31,20 @@ observations:
   fact: Present on the official jhgateway locator but NOT on the SPG Nordic Google-My-Maps
     dealer map — the two official sources disagree; kept on the stronger (live API) with the
     discrepancy recorded.
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's FI dealer list fetched 2026-12-24 as 'Boat World', code DEALER-FI-9,
+    Veneentekijäntie 5, 00210 Helsinki, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own list of serviced brands names only outboard motors (Honda, Suzuki,
+    Mercury), no Moto Guzzi and no motorcycle: https://www.bikeworld.fi/myymalat/boat-world-helsinki/merkkikohtainen-huolto'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page gives Veneentekijäntie 5, 00210 Helsinki, telephone 020 7756 530 for
+    service and parts: https://www.bikeworld.fi/myymalat/boat-world-helsinki/merkkikohtainen-huolto'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Helsinki
+address: Veneentekijäntie 5, 00210 Helsinki

@@ -8,12 +8,17 @@ lon: -77.9487
 layer: independent
 capability:
 - full-service
+- heritage
 brands:
 - moto-guzzi
 - bmw
+- triumph
+- ural
 functions:
 - independent European service
 - restoration
+- Guzzi engine, gearbox and rear drive rebuilds
+- cylinder and head machine work
 url: https://www.bombarsbeemers.com/
 phone: (919) 491-4875
 observations:
@@ -33,7 +38,19 @@ observations:
     European Motorcycle Service. 919-491-4875"; brand logos for BMW, Triumph, Guzzi, KTM,
     Kawasaki, Suzuki, Honda, Yamaha, Norton, Ural; body text: "offer BMW, Moto Guzzi, and
     European owners the finest services available"; phone (919) 491-4875 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; offers service for all Moto Guzzi models, from 1970 to current, with diagnostic
+    tools for the marque. Address and (919) 491-4875 match; by appointment, Monday to Friday:
+    https://www.bombarsbeemers.com/service'
+- date: 2026-12-24
+  method: website
+  fact: 'Its Moto Guzzi machine shop page offers engine, cylinder, gearbox and rear drive
+    rebuilds, including 4- and 5-speed gearboxes: https://www.bombarsbeemers.com/copy-of-bmw'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 6427 Windmill Way UNIT C, Wilmington, NC 28405
+eras:
+- loop-frame
+- tonti

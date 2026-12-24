@@ -8,12 +8,16 @@ layer: franchise
 capability:
 - satellite
 brands:
+- Aprilia
 - Moto Guzzi
+- Piaggio
+- Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
-phone: '624113984066'
+phone: +62 411 3984066
 observations:
 - date: 2026-09-10
   method: official-locator
@@ -22,6 +26,16 @@ observations:
     Kel. Maricaya Selatan, Kec. Mamajang, Makassar, phone +624113984066, coords -5.1548/119.4243
     (city-level). NOTE: this outlet is absent from the global Piaggio locator API dataset
     fetched the same day — cross-source discrepancy flagged for review.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s international list for Indonesia of today, but the importer''s
+    Moto Guzzi dealer page lists it at Jl. Veteran Selatan 195-196, Makassar, telephone +62
+    411 3984066: https://motoguzzi.co.id/dealer'
+- date: 2026-12-24
+  method: website
+  fact: 'Piaggio Indonesia reported on 30 March 2026 the opening of this 4-brand Motoplex
+    (Piaggio, Vespa, Aprilia, Moto Guzzi) at the same address, with sales, service and spare
+    parts: https://vespa.co.id/en/magazine/read/further-expansion-in-sulawesi-pt-piaggio-indonesia-opens-motople'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

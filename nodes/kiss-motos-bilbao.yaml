@@ -15,15 +15,38 @@ functions:
 - service
 phone: '944771124'
 observations:
+- date: 2025-12-07
+  method: official-locator
+  fact: 'Official Moto Guzzi dealer-locator page for ''kiss-moto'', Bilbao (snapshot 2025-12-07,
+    accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251207102938/https://www.motoguzzi.com/es_ES/dealer-locator/bilbao/kiss-moto/
+    ; kissmoto.es resolves to a private IP (10.0.10.200) and is not publicly accessible as
+    of 2026-08-22.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''KISS MOTOS''
-    (Bilbao), type=dealers,services, dealer code ESX688S5, address Jon Arrospide 17,
-    48014 Bilbao; source: https://www.motoguzzi.com/es_ES/dealer-locator/bilbao/kiss-motos/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''KISS MOTOS'' (Bilbao),
+    type=dealers,services, dealer code ESX688S5, address Jon Arrospide 17, 48014 Bilbao; source:
+    https://www.motoguzzi.com/es_ES/dealer-locator/bilbao/kiss-motos/ (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as KISS MOTOS, Jon Arrospide 17, 48014 Bilbao,
+    listed for sales and service, dealer code ESX688S5. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The shops page puts the workshop at Calle Jon Arrospide 17 (telephone 944 77 11 23)
+    and the showroom at Calle Morgan 17, 48014 Bilbao (telephone 944 77 11 24). The home page
+    says official sales and workshop for Moto Guzzi in Bilbao. https://kissmotos.com/tiendas
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Spanish list has 1 Kiss Motos in Bilbao: Jon Arrospide 17, dealer code
+    ESX688S5. https://www.motoguzzi.com/es_ES/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The company's shops page shows 1 Bilbao business, with a showroom and a workshop in
+    the same district. https://kissmotos.com/tiendas
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Jon Arrospide 17, 48014 Bilbao
+url: https://kissmotos.com/

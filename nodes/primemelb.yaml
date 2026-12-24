@@ -10,15 +10,14 @@ capability:
 - satellite
 brands:
 - moto-guzzi
-- cfmoto
-- moto-morini
-- segway
 - aprilia
-- benelli
 - piaggio
 - vespa
-- denago
 - benda
+- benelli
+- cfmoto
+- denago
+- mv-agusta
 functions:
 - sales
 - service
@@ -40,6 +39,20 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms Prime Motorcycles Melbourne
     powersports dealer; homepage nav links Aprilia, Benda, Benelli inventory pages; DX1 platform
     active'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Prime Motorcycles Melbourne",
+    code US0470, dealer and service: 1124 West New Haven Ave, Melbourne, FL 32904, (321) 587-4697.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself a dealer for Moto Guzzi, offers service, repairs and parts,
+    and gives 1124 W New Haven Ave, Melbourne, FL 32904 and 321-587-4697: https://www.primemotorcyclesmelbourne.com/About/Our-Dealership'
+- date: 2026-12-24
+  method: website
+  fact: The service department link leads to https://www.primemotorcyclesservice.com/, which
+    shows 'site not found' today.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 1124 W New Haven Ave, Melbourne, FL 32904

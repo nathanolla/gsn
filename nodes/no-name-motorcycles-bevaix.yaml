@@ -1,0 +1,32 @@
+id: no-name-motorcycles-bevaix
+name: No Name Motorcycles
+city: Bevaix
+state: ''
+country: CH
+lat: 46.936169
+lon: 6.822288
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- suzuki
+functions:
+- sales
+- service
+url: https://www.no-name-motorcycles.com/
+phone: +41 79 488 34 55
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own page (https://www.no-name-motorcycles.com/) says it is an agent for
+    Moto Guzzi, Aprilia and Suzuki, sells new and used motorcycles, and has a workshop by
+    appointment. The contact page confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue de Neuchâtel 32, 2022 Bevaix

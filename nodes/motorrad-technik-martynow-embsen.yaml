@@ -1,0 +1,30 @@
+id: motorrad-technik-martynow-embsen
+name: Motorrad Technik Martynow
+city: Embsen
+state: ''
+country: DE
+lat: 53.17929
+lon: 10.34637
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +49 4134 909090
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motorrad-technik-martynow.de/ exists and answers with a bot check (403)
+    on 2026-12-24; the page could not be read, so it is not confirmed that it is this shop's
+    page.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bahnhofstraße 27, 21409 Embsen

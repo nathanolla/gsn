@@ -12,6 +12,7 @@ brands:
 - Moto Guzzi
 functions:
 - sales
+- service
 - parts
 url: https://www.facebook.com/ApriliaMotoGuzziPampanga/
 phone: '639190894572'
@@ -29,6 +30,15 @@ observations:
     exists; a public visit video "Ready to ride with these motorcycles? Come with me to visit
     Aprilia Moto Guzzi [Pampanga]" dated 2026-07-11 appears in search results, indicating
     recent activity. Service depth unverified — satellite pending review.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PH-15: Laus
+    Group Complex, Jose Abad Santos Ave., San Fernando, same telephone as ours, sales and
+    service for Aprilia and Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Facebook page gave an error without login (HTTP 400, 1 try), which says
+    nothing about the shop: https://www.facebook.com/ApriliaMotoGuzziPampanga/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

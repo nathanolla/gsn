@@ -1,0 +1,25 @@
+id: zweirad-naegele-geislingen
+name: Zweirad Nägele
+city: Geislingen an der Steige
+state: ''
+country: DE
+lat: 48.60738652
+lon: 9.84285157
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: +49 7331 66393
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales; the list does not name service
+    for this address.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Schillerstraße 48, 73312 Geislingen an der Steige

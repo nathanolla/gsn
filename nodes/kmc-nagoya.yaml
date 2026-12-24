@@ -1,0 +1,36 @@
+id: kmc-nagoya
+name: K.M.C. Nagoya (Kosuga Motorcycle)
+city: Nagoya
+state: ''
+country: JP
+lat: 35.1175032
+lon: 136.9471577
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- yamaha
+- suzuki
+- honda-motorcycles
+functions:
+- sales
+- service
+- parts
+url: https://kmc-b.jp/
+phone: 052-834-3117
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://kmc-b.jp/ says that the shop is an authorised dealer for Aprilia and Moto
+    Guzzi. https://kmc-b.jp/shop/ gives motorcycle sales and repair, a certified workshop,
+    and original parts. Address and telephone agree with the maker's list. The newest notice
+    seen is of August 2026.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2-18 Yatomi-dori, Mizuho-ku, Nagoya, Aichi 467-0064

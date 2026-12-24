@@ -1,0 +1,40 @@
+id: advantage-powersports-kansas-city
+name: Advantage Powersports
+city: Kansas City
+state: MO
+country: US
+lat: 39.24677
+lon: -94.65335
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- can-am
+- polaris
+- kawasaki
+- honda
+- suzuki
+- yamaha
+- sea-doo
+functions:
+- sales
+- service
+- parts
+url: https://www.advantagepowersports.com/
+phone: (816) 421-1515
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Live. Names Moto Guzzi among its marques and has a Moto Guzzi inventory link; offers
+    service, repair and parts in general. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 6401 NW Barry Rd, Kansas City, MO 64154

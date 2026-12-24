@@ -1,0 +1,40 @@
+id: pmr-moto-siena
+name: PMR Moto
+city: Siena
+state: ''
+country: IT
+lat: 43.2890631
+lon: 11.3377043
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- yamaha
+- kawasaki
+- fantic
+- italjet
+- mash
+functions:
+- sales
+- service
+- parts
+url: https://www.pmrmoto.it/
+phone: 0577 48139
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.pmrmoto.it/servizi/) says its workshop is authorised for Moto
+    Guzzi and other marques, parts included. It sells new and used motorcycles and dates from
+    1979. Address and telephone (https://www.pmrmoto.it/contatti/) match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Strada di Cerchiaia 51, 53100 Siena (SI)

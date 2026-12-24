@@ -10,6 +10,9 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
@@ -17,12 +20,18 @@ phone: '234910720'
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO
-    AVEIRO" (Aveiro), type dealers/services, dealer code DEALER-PT-40, address Estrada
-    Nacional 109 - Quinta do Simão nº102 A/B, 3800-042 Aveiro. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/aveiro/moto-spazio-aveiro/
+  fact: 'Listed on the official Moto Guzzi dealer locator (PT feed) as "MOTO SPAZIO AVEIRO"
+    (Aveiro), type dealers/services, dealer code DEALER-PT-40, address Estrada Nacional 109
+    - Quinta do Simão nº102 A/B, 3800-042 Aveiro. Source: https://www.motoguzzi.com/pt_PT/dealer-locator/aveiro/moto-spazio-aveiro/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/pt/G/stores).
     Verified 2026-08-22.'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s dealer list (fetched 2026-12-24) has this shop as DEALER-PT-40: Estrada
+    Nacional 109, Quinta do Simão 102 A/B, 3800-042 Aveiro, same telephone and position as
+    ours, sales and service for the 4 Piaggio Group brands.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: Estrada Nacional 109, Quinta do Simão nº 102 A/B, 3800-042 Aveiro

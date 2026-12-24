@@ -1,0 +1,40 @@
+id: imperia-moto-sanremo
+name: Imperia Moto (Sanremo)
+city: Sanremo
+state: ''
+country: IT
+lat: 43.82103912
+lon: 7.78305422
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ducati
+- kawasaki
+- cfmoto
+- benelli
+- keeway
+- kymco
+- zontes
+functions:
+- sales
+- service
+url: https://imperiamoto.it/
+phone: 0184 543362
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://imperiamoto.it/ names Moto Guzzi among its official marques and lists this
+    address as showroom and workshop. https://imperiamoto.it/service-officina/ gives this
+    telephone for Sanremo.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Corso Cavallotti 13, 18038 Sanremo (IM)

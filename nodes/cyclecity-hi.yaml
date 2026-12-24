@@ -1,5 +1,5 @@
 id: cyclecity-hi
-name: Moto Guzzi Honolulu
+name: Moto Guzzi Honolulu (Cycle City Hawaii)
 city: Honolulu
 state: HI
 country: US
@@ -7,7 +7,7 @@ lat: 21.3358997
 lon: -157.9019336
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - vespa
@@ -43,7 +43,15 @@ observations:
     link; also shows Harley-Davidson, Kawasaki, Triumph, Aprilia, Vespa, Piaggio brand links;
     parts request form references Guzzi; franchise per official locator 2026-07-26 — satellite
     retained (stock levels may vary by cycle).'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US list (fetched 2026-12-24) twice at 600 Puuloa Road, telephone
+    (808) 831-2600: Moto Guzzi Honolulu for sales (US0028MG) and Cycle City for service (US0028).'
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself Cycle City Hawaii. Its service page names Moto Guzzi among the
+    brands it works on, with factory-trained technicians, warranty work and a dyno. https://www.cyclecityltd.com/we-repair-your-motorcycle-scooter-utv--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 600 Puuloa Road, Honolulu, HI 96819

@@ -2,16 +2,17 @@ id: studio-cycle-toronto
 name: Studio Cycle
 city: Toronto
 country: CA
-lat: 43.6532
-lon: -79.3832
+lat: 43.66531
+lon: -79.46681
 layer: franchise
 capability:
-- satellite
+- full-service
 - depot
 brands:
 - Moto Guzzi
 functions:
 - sales
+- service
 - parts
 url: https://studiocycle.ca/collections/moto-guzzi-parts
 phone: 416-766-5300
@@ -25,6 +26,23 @@ observations:
   method: website
   fact: 'Studio Cycle calls itself “Canada’s #1 Aprilia & Moto Guzzi dealer” and maintains
     a Moto Guzzi parts collection: https://studiocycle.ca/collections/moto-guzzi-parts.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Studio Cycle Group Inc., 2923 Dundas Street
+    West, Toronto M6P 1Z1 (code CAN114, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page calls it an Aprilia and Moto Guzzi dealer, shows the same address
+    and telephone, and lists 54 products under Moto Guzzi parts: https://studiocycle.ca/collections/moto-guzzi-parts'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes an own workshop with licensed mechanics. It takes motorcycles
+    of model year 2005 or newer only: https://studiocycle.ca/pages/service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 2923 Dundas Street West, Toronto M6P 1Z1
+eras:
+- small-block
+- v85
+- v100-pads

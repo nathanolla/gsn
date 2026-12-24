@@ -7,21 +7,31 @@ lat: 44.5020181
 lon: 11.3236673
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
 - service
-url: http://www.motorfelsinea.it/piaggio/
+url: https://www.motorfelsinea.it/
 phone: 051-525751
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorfelsinea
-    S.r.l."; address: Via Malvasia, 26/a, 40131 Bologna (BO); type=services; dealerCd=ITB902;
-    website: http://www.motorfelsinea.it/piaggio/; verified via official Piaggio Group
-    dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
-status: active
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorfelsinea S.r.l.";
+    address: Via Malvasia, 26/a, 40131 Bologna (BO); type=services; dealerCd=ITB902; website:
+    http://www.motorfelsinea.it/piaggio/; verified via official Piaggio Group dealerlocator
+    API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24). Code ITB902, listed on 2026-08-22, is gone, and no other entry
+    matches name or address.
+- date: 2026-12-24
+  method: website
+  fact: The Piaggio page that we linked, http://www.motorfelsinea.it/piaggio/, answers 404.
+    The home page https://www.motorfelsinea.it/ shows only BMW and links to its BMW Motorrad
+    site.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
 address: Via Malvasia, 26, 40131 Bologna (BO)

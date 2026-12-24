@@ -11,14 +11,21 @@ brands:
 - moto-guzzi
 functions:
 - sales
+- service
 url: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Official distributor site store page "Rider Room – Medellín distribuidor
-    en Medellín" lists address Calle 37 # 46-13 San Diego, Medellín, Antioquia. Coordinates
-    geocoded from that address (San Diego barrio, Medellín). That store page returned
-    HTTP 404 on 2026-12-24; link removed and marked unverified.'
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
+  fact: 'Official distributor site store page "Rider Room – Medellín distribuidor en Medellín"
+    lists address Calle 37 # 46-13 San Diego, Medellín, Antioquia. Coordinates geocoded from
+    that address (San Diego barrio, Medellín). That store page returned HTTP 404 on 2026-12-24;
+    link removed and marked unverified.'
+- date: 2026-12-24
+  method: website
+  fact: 'The importer''s aftersales page https://motoguzzi-colombia.com/postventa/ lists Rider
+    Room in Medellin at Carrera 65 # 28-52. The quote form on https://motoguzzi-colombia.com/
+    still holds Rider Room (Av 33 # 46-13) in its code, but Medellin is not in the city menu,
+    so it cannot be chosen.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

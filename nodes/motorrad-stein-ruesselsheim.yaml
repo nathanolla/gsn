@@ -1,0 +1,34 @@
+id: motorrad-stein-ruesselsheim
+name: Motorrad Stein
+city: Rüsselsheim am Main
+state: ''
+country: DE
+lat: 49.97632
+lon: 8.42535
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- suzuki
+- kymco
+functions:
+- sales
+- service
+- parts
+url: https://motorradstein.com/
+phone: +49 6142 796300
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page calls the shop a contract dealer for Suzuki, Aprilia, Moto Guzzi and
+    Kymco, with posts of December 2026 (https://motorradstein.com/). The services page names
+    maintenance, accident repair and spare parts (https://motorradstein.com/leistungen/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kupferstraße 4, 65428 Rüsselsheim am Main

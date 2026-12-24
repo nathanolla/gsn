@@ -1,0 +1,24 @@
+id: wuethrich-courrendlin
+name: Wüthrich Motos
+city: Courrendlin
+state: ''
+country: CH
+lat: 47.338806
+lon: 7.373891
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: 032 435 61 28
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for service only.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rue du 23 Juin 17, 2830 Courrendlin

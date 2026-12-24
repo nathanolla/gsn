@@ -3,8 +3,8 @@ name: Europa Macchina
 city: Lewisberry
 state: PA
 country: US
-lat: 40.1351
-lon: -76.8594
+lat: 40.1662508
+lon: -76.8310567
 layer: independent
 capability:
 - heritage
@@ -12,7 +12,6 @@ brands:
 - moto-guzzi
 functions:
 - restoration
-- service
 url: https://www.europamacchina.com/
 phone: (717) 932-6600
 observations:
@@ -24,7 +23,15 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: europamacchina.com live (HTTP 200); site still presents as European
     motorcycle restoration; no closure indicators'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live and presents the shop as a restorer of classic cars and motorcycles,
+    at 501 Industrial Drive, Lewisberry, tel. 717-932-6600. The footer year is 2023: https://www.europamacchina.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says that the shop held a Moto Guzzi franchise until 2017 and has
+    won awards for motorcycle and car restoration: https://www.europamacchina.com/about'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 501 Industrial Drive, Lewisberry, PA 17339

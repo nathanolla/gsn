@@ -6,12 +6,12 @@ lat: 40.94403
 lon: 29.12786
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html
+url: https://mototriple.com/
 phone: 0216 388 57 88
 observations:
 - date: 2026-09-10
@@ -23,6 +23,15 @@ observations:
     by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has
     been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently
     shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own site calls itself an authorized service for Aprilia, Vespa, Moto
+    Guzzi, Kawasaki and Polaris, and describes repair, periodic maintenance and parts supply:
+    https://mototriple.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page gives Tayfur Sokak 1, Idealtepe, Maltepe and telephone 0216 388 57
+    88, the same as our entry: https://mototriple.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

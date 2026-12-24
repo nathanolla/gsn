@@ -1,0 +1,35 @@
+id: kaneban-moto-kodaira
+name: Kaneban-Moto (Moto Guzzi Tokyo Kodaira)
+city: Kodaira
+state: ''
+country: JP
+lat: 35.7392504
+lon: 139.5077584
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+url: http://kaneban-moto.jp/
+phone: 042-452-8593
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'http://kaneban-moto.jp/information gives the dealer name Moto Guzzi Tokyo Kodaira
+    and says that the shop specialises in the Piaggio Group makes and advises on motorcycles,
+    parts and custom work. Address and telephone agree with the maker''s list. Newest notice:
+    2026-12-18.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 4-10-1 Hanakoganei, Kodaira, Tokyo 187-0002

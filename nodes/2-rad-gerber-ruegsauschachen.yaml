@@ -1,0 +1,33 @@
+id: 2-rad-gerber-ruegsauschachen
+name: 2-Rad Gerber AG
+city: Rüegsauschachen
+state: ''
+country: CH
+lat: 47.0181692
+lon: 7.6599954
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- kawasaki
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.2-rad-gerber.ch/
+phone: +41 34 461 42 20
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live: announces Moto Guzzi as new in its range, with a page for the marque still
+    to come; address and telephone match the maker''s entry (https://www.2-rad-gerber.ch/).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Rüegsaustrasse 25, 3415 Rüegsauschachen

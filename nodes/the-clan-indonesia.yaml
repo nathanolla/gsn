@@ -30,6 +30,14 @@ observations:
     Clan bonds stronger with every mile" dated 2026-05-29, indicating the community remains
     active; the community''s own group presence is behind Facebook''s login wall and could
     not be inspected. No coordinates: national community.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page gave no readable content (HTTP 400, 2 tries), so its latest posts
+    could not be checked: https://www.facebook.com/MotoGuzziIndonesia'
+- date: 2026-12-24
+  method: website
+  fact: 'The importer''s article of 2023-09-18 is still online; it reports a 5-day ride over
+    Flores by the Moto Guzzi club The Clan Indonesia in August 2023: https://motoguzzi.co.id/en/news/komunitas-pecinta-moto-guzzi-di-indonesia-the-clan-tegaskan-rasa-cinta-tanah-air-dengan-jelajahi-salah-satu-keindahan-timur-indo'
 last_verified: 2026-09-10
 verified_by: claude-qoder
 status: unverified

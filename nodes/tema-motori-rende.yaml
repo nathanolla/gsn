@@ -1,0 +1,33 @@
+id: tema-motori-rende
+name: Tema Motori
+city: Rende
+state: ''
+country: IT
+lat: 39.3534988
+lon: 16.24751039
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://temamotori.it/
+phone: 0984 837901
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: https://temamotori.it/tema-motori-gruppo-piaggio/moto-guzzi/ is the dealer's own Moto
+    Guzzi page and offers the marque for sale. Address and telephone are the same as on the
+    maker's list. https://temamotori.it/sedi/tema-motori-cosenza/ names a workshop and parts
+    store, but only for its car marques.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Contrada Lecco, 87036 Rende (CS)

@@ -1,0 +1,33 @@
+id: motorrad-duerr-noerdlingen
+name: Motorrad Dürr
+city: Nördlingen
+state: ''
+country: DE
+lat: 48.8386
+lon: 10.47906
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- fantic
+functions:
+- sales
+- service
+url: https://www.motorrad-duerr.de/
+phone: +49 9081 8050181
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.motorrad-duerr.de/) has its own Moto Guzzi section with
+    2027 models and current offers. Address and telephone are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Erninger Straße 1, 86720 Nördlingen

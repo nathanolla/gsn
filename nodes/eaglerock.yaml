@@ -3,11 +3,11 @@ name: Eagle Rock Indian Motorcycle (Idaho Motorcycle Co.)
 city: Idaho Falls
 state: ID
 country: US
-lat: 43.488
-lon: -112.056
+lat: 43.490317
+lon: -112.0502755
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -42,6 +42,16 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: idahomotorcyclecompany.com responds HTTP 403 (bot-challenge
     perimeter, server alive); consistent with prior checks; locator listing stands'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US today (code US0412, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    Motoplex Idaho, 845 Milligan Road, Idaho Falls, ID 83402, sales and service, qualified
+    for Moto Guzzi, telephone (208) 525-1901.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.idahomotorcyclecompany.com/ and the Motoplex page that the maker links
+    both answered with a bot check (HTTP 403). The pages could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 845 Milligan Road, Idaho Falls, ID 83402

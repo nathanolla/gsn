@@ -1,0 +1,24 @@
+id: schielmann-bokel
+name: Zweirad-Technik Schielmann GmbH
+city: Bokel
+state: ''
+country: DE
+lat: 53.86475322
+lon: 9.7361371
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: +49 4127 7943508
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only (code DE44VO).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bergstraße 1, 25364 Bokel

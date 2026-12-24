@@ -1,0 +1,42 @@
+id: moto-freak-welea-naha
+name: Moto Freak WeLea Naha
+city: Naha
+state: ''
+country: JP
+lat: 26.191009
+lon: 127.6600938
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- honda-motorcycles
+- yamaha
+- suzuki
+- kawasaki
+- can-am
+- benelli
+- kymco
+- benda
+- morbidelli
+functions:
+- sales
+- rental
+url: https://www.welea.jp/
+phone: 098-851-8982
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.welea.jp/ links Moto Guzzi among its makes with a stock list, and gives
+    the same telephone for the Naha shop. https://www.welea.jp/shaken says that inspection,
+    maintenance and repair are done only at its other shop, Toyomi (131-3 Madanbashi, Tomigusuku,
+    telephone 098-851-1555).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 3-2-9 Takara, Naha, Okinawa 901-0145

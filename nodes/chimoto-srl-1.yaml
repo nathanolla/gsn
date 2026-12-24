@@ -17,11 +17,24 @@ phone: 02 91082956
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "CHIMOTO S.R.L.";
-    address: VIA NIGRA, 2/L, 20037 PADERNO DUGNANO (MI); type=dealers; dealerCd=ITAD118401;
-    website: https://chimoto.it/; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "CHIMOTO S.R.L."; address:
+    VIA NIGRA, 2/L, 20037 PADERNO DUGNANO (MI); type=dealers; dealerCd=ITAD118401; website:
+    https://chimoto.it/; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Italy, fetched 2026-12-24: CHIMOTO S.R.L., code ITAD118401,
+    Via Nigra 2/L, 20037 Paderno Dugnano, type dealers (https://www.motoguzzi.com/ dealer
+    locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page gives sales at Via Nigra 2L, Paderno Dugnano, telephone
+    02 9108 2956, and workshop and parts at Via 1 Maggio 8/10, Limbiate, telephone 02 9905
+    5533: https://chimoto.it/contatti/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop says that it is an official Moto Guzzi dealer and authorised workshop, with
+    servicing, warranty work and original parts at Limbiate: https://chimoto.it/marchi/moto-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Via Nigra 2, 20037 Paderno Dugnano
+address: Via Nigra 2/L, 20037 Paderno Dugnano (MI)

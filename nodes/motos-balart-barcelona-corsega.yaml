@@ -1,0 +1,34 @@
+id: motos-balart-barcelona-corsega
+name: Motos Balart Barcelona Còrsega
+city: Barcelona
+state: ''
+country: ES
+lat: 41.3905906
+lon: 2.1512979
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.motosbalart.com/concesionarios/motos-balart-barcelona/
+phone: +34 934 19 26 11
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The dealer's services page (https://www.motosbalart.com/servicios/) names Moto Guzzi
+    for its workshop and offers original parts. It lists this shop with workshop hours, and
+    the same address and telephone as the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer de Còrsega 201, 08036 Barcelona

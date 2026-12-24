@@ -1,0 +1,33 @@
+id: prestige-2-roues-lieutaud-marseille
+name: Prestige 2 Roues Lieutaud
+city: Marseille
+state: ''
+country: FR
+lat: 43.28958
+lon: 5.38386
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+url: https://prestige2roues.fr/contact-lieutaud
+phone: 04 91 04 00 40
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only (not for service) (dealer code
+    FR7W88S1).
+- date: 2026-12-24
+  method: website
+  fact: https://prestige2roues.fr/contact-lieutaud gives 88 cours Lieutaud and the same telephone
+    as the maker's list; the home page says 88-90. The site names Piaggio, Vespa and Aprilia;
+    the home page and the 2 contact pages do not name Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 88-90 cours Lieutaud, 13006 Marseille

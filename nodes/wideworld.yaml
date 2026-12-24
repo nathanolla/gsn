@@ -3,8 +3,8 @@ name: Wide World Motors
 city: West Chester
 state: PA
 country: US
-lat: 39.9601
-lon: -75.6066
+lat: 39.96351
+lon: -75.59848
 layer: franchise
 capability:
 - full-service
@@ -33,7 +33,20 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Moto Guzzi West Chester" (West
     Chester, PA); type=dealers; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Moto Guzzi West Chester (US0362MG, sales) and Vespa
+    West Chester (US0362, service, also for Moto Guzzi), both at 315 Westtown Rd, West Chester,
+    PA, tel. (610) 344-0945: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live and has Moto Guzzi motorcycles on offer. The web address in
+    the maker''s list (motoplexwestchester.com) leads to this same site: https://www.wideworldmotors.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the shop is a Moto Guzzi dealer and has its repair shop
+    at 315 Westtown Road: https://www.wideworldmotors.com/Services/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 315 Westtown Road, West Chester, PA 19382

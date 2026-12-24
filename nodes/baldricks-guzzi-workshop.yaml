@@ -1,10 +1,10 @@
 id: baldricks-guzzi-workshop
 name: Baldricks Guzzi Workshop
-city: London
+city: Leatherhead
 state: ''
 country: GB
-lat: 51.5074
-lon: -0.1278
+lat: 51.313262
+lon: -0.331709
 layer: independent
 capability:
 - satellite
@@ -17,17 +17,37 @@ phone: +44 7536 116176
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'public Facebook page renders without login: ''Baldricks Guzzi Workshop —
-    Motorcycles serviced and repaired. Moto Guzzi a speciality. MOT''s by appointment'';
-    +44 7536 116176; baldricks@hotmail.co.uk; ''100% recommend (15 Reviews)'': https://www.facebook.com/BaldricksWorkshop
+  fact: 'public Facebook page renders without login: ''Baldricks Guzzi Workshop — Motorcycles
+    serviced and repaired. Moto Guzzi a speciality. MOT''s by appointment''; +44 7536 116176;
+    baldricks@hotmail.co.uk; ''100% recommend (15 Reviews)'': https://www.facebook.com/BaldricksWorkshop
     ; former site baldricksworkshop.co.uk no longer resolves in DNS (checked 2026-08-22)'
 - date: 2026-05-18
   method: community-endorsement
-  fact: 'Moto Guzzi Club GB forum, thread ''California 1400 independent servicing'':
-    Chris950s (2026-05-18) ''Baldrick gets my vote, look for contact details in the
-    back of Gambalunga'': https://forum.motoguzziclub.co.uk/t/california-1400-independent-servicing/23882
-    ; address Unit 20, rear of 282 Court Road, London SE9 4TU per forum post: https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'Moto Guzzi Club GB forum, thread ''California 1400 independent servicing'': Chris950s
+    (2026-05-18) ''Baldrick gets my vote, look for contact details in the back of Gambalunga'':
+    https://forum.motoguzziclub.co.uk/t/california-1400-independent-servicing/23882 ; address
+    Unit 20, rear of 282 Court Road, London SE9 4TU per forum post: https://forum.motoguzziclub.co.uk/t/moto-guzzi-servicing/2686'
+- date: 2026-12-24
+  method: website
+  fact: 'The public Facebook page answered with an error to our robot (HTTP 400, 2 tries),
+    and the old site baldricksworkshop.co.uk is down. That is no proof of closing: https://www.facebook.com/baldricksworkshop'
+- date: 2025-12-08
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2025-12-08: a member recommends the workshop and gives
+    its address as Ryebridge Close, Leatherhead KT22 7QH, with the telephone number we have:
+    https://forum.motoguzziclub.co.uk/t/22667'
+- date: 2026-06-04
+  method: community-endorsement
+  fact: 'Moto Guzzi Club GB forum, 2026-06-04: a member says the workshop is in Leatherhead
+    and knows old Guzzis well: https://forum.motoguzziclub.co.uk/t/23974'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on Moto Guzzi''s official GB dealer list, read today. Expected for an independent
+    workshop: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Ryebridge Close, Leatherhead, KT22 7QH
+eras:
+- tonti

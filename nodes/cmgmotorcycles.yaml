@@ -3,8 +3,8 @@ name: CMG Motorcycles
 city: Christchurch
 state: ''
 country: NZ
-lat: -43.531
-lon: 172.6364
+lat: -43.5366459
+lon: 172.6322802
 layer: franchise
 capability:
 - full-service
@@ -14,20 +14,29 @@ functions:
 - sales
 - service
 url: https://www.cmgmotorcycles.co.nz/moto-guzzi
-phone: ''
+phone: 03 353 6383
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: Moto Guzzi New Zealand official site motoguzzi.com/nz_EN/ lists CMG Motorcycles
-    as the Moto Guzzi dealer in Christchurch. Verified 2026-08-22.
+  fact: Moto Guzzi New Zealand official site motoguzzi.com/nz_EN/ lists CMG Motorcycles as
+    the Moto Guzzi dealer in Christchurch. Verified 2026-08-22.
 - date: 2026-08-22
   method: website
   fact: cmgmotorcycles.co.nz/moto-guzzi page live. Verified 2026-08-22.
 - date: 2026-08-22
   method: website
-  fact: 'pass-2 check: site unreachable (HTTP 403 Forbidden on both /moto-guzzi and
-    root / — server blocks automated requests)'
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
-status: unverified
+  fact: 'pass-2 check: site unreachable (HTTP 403 Forbidden on both /moto-guzzi and root /
+    — server blocks automated requests)'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list has CMG Motorcycles, 122 St Asaph St, Christchurch 8011, telephone
+    03 353 6383, for sales and service (DEALER-NZ-18, fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered HTTP 403 with a browser check, so its content was not read
+    (1 try). https://www.cmgmotorcycles.co.nz/moto-guzzi
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
 geocode: city-centroid
+address: 122 St Asaph St, Christchurch, 8011

@@ -1,0 +1,33 @@
+id: hot-bikes-toulouse
+name: Hot Bikes
+city: Toulouse
+state: ''
+country: FR
+lat: 43.631938
+lon: 1.409325
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://piaggio.hotbikes.fr/
+phone: 05 61 12 60 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://piaggio.hotbikes.fr/) calls it a dealer for Piaggio, Vespa, Aprilia
+    and Moto Guzzi, with a Moto Guzzi range page and workshop booking. Its contact page (https://piaggio.hotbikes.fr/contact)
+    gives 2 rue des Norias and the same telephone as the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 2 rue des Norias, 31200 Toulouse

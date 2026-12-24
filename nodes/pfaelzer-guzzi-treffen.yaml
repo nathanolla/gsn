@@ -1,0 +1,31 @@
+id: pfaelzer-guzzi-treffen
+name: International Moto Guzzi Treffen Palatinate (Pfalz)
+city: Vorderweidenthal
+state: ''
+country: DE
+lat: 49.13333
+lon: 7.88333
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: http://www.guzzi-treffen-pfalz.de/
+event_start: 2027-07-16
+event_end: 2027-07-18
+address: Sports ground of SV Vorderweidenthal, 76889 Vorderweidenthal
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page (http://www.guzzi-treffen-pfalz.de/): 16 to 18 July 2027 on the
+    sports ground of SV Vorderweidenthal, 76889 Vorderweidenthal, with room for tents. Riders
+    of other makes pay 5 euros for charity. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the Falcone Club has the same dates and place (https://falcone-club.de/event/internationales-pfaelzer-moto-guzzi-treffen/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

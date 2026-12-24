@@ -1,0 +1,29 @@
+id: clocks-forward-upton
+name: Clocks Forward (Moto Guzzi Club GB)
+city: Upton-upon-Severn
+state: ''
+country: GB
+lat: 52.05063
+lon: -2.22655
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/clocks-forward-2026-1
+event_start: 2027-03-26
+event_end: 2027-03-28
+address: The Drum & Monkey, Newbridge Green, Upton-upon-Severn, WR8 0QP
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): Clocks
+    Forward 2027, 26 to 28 March 2027, at the Drum & Monkey pub, Newbridge Green, Upton-upon-Severn
+    WR8 0QP, run by the Three Counties branch, with camping. The ticket price is not set yet.
+    Coords: postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

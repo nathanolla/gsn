@@ -1,0 +1,26 @@
+id: mgcn-regiorit-noord-holland
+name: MGCN Regional Ride North Holland
+city: Midwoud
+state: ''
+country: NL
+lat: 52.71667
+lon: 5.075
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- ride-out
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-05-09
+event_end: 2027-05-09
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): regional
+    ride in North Holland on Sunday 9 May 2027, Midwoud. No start time or start address yet.
+    Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

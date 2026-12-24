@@ -3,8 +3,8 @@ name: Downend Bikes & Scooters Ltd
 city: Bristol
 state: ''
 country: GB
-lat: 51.443
-lon: -2.5817
+lat: 51.49335
+lon: -2.510438
 layer: franchise
 capability:
 - full-service
@@ -14,7 +14,6 @@ brands:
 - vespa
 - aprilia
 functions:
-- sales
 - service
 url: https://www.downendbikesandscooters.co.uk/
 phone: 0117 956 7899
@@ -22,15 +21,27 @@ observations:
 - date: 2026-08-22
   method: website
   fact: 'downendbikesandscooters.co.uk live: ''Official Piaggio Group Dealer in Bristol''
-    — ''Vespa, Piaggio, Moto Guzzi & Aprilia''; site footer address 15 Cleevewood
-    Road, Downend, Bristol (BS16); tel 0117 956 7899; socials facebook.com/people/Downend-Bikes-Scooters-Ltd/61574138009350
+    — ''Vespa, Piaggio, Moto Guzzi & Aprilia''; site footer address 15 Cleevewood Road, Downend,
+    Bristol (BS16); tel 0117 956 7899; socials facebook.com/people/Downend-Bikes-Scooters-Ltd/61574138009350
     and instagram.com/downendbikes'
 - date: 2025-01-25
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''downend-bikes-and-scooters'',
-    Bristol (snapshot 2025-01-25, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250125040510/https://www.motoguzzi.com/gb_EN/dealer-locator/bristol/downend-bikes-and-scooters/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''downend-bikes-and-scooters'', Bristol
+    (snapshot 2025-01-25, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250125040510/https://www.motoguzzi.com/gb_EN/dealer-locator/bristol/downend-bikes-and-scooters/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for GB (fetched 2026-12-24): Downend Bikes and Scooters,
+    Clevewood Road 15, Downend, Bristol BS16 2SF, services only (not a sales dealer), code
+    GB5331, same telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: official dealer for Piaggio, Vespa and Aprilia scooters
+    and Moto Guzzi service centre, at 15 Cleevewood Road, same telephone: https://www.downendbikesandscooters.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names a workshop certified by Piaggio, open Monday to Saturday:
+    https://www.downendbikesandscooters.co.uk/service-repairs/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: 15 Cleevewood Road, Downend, Bristol, Avon, BS16 2SF

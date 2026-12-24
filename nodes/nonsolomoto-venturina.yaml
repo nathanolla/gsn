@@ -20,21 +20,42 @@ phone: 320-1529468
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'nonsolomoto.it live 2026-08-22: ''NONSOLOMOTO - Officina Moto Venturina Terme
-    | Centro Assistenza Piaggio, Aprilia, Moto Guzzi'', Via della Monaca 16 D/E, 57021
-    Venturina Terme (LI), tel 0565.852754, mobile 320.1529468'
+  fact: 'nonsolomoto.it live 2026-08-22: ''NONSOLOMOTO - Officina Moto Venturina Terme | Centro
+    Assistenza Piaggio, Aprilia, Moto Guzzi'', Via della Monaca 16 D/E, 57021 Venturina Terme
+    (LI), tel 0565.852754, mobile 320.1529468'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-07-25: TODD ''Sulla costa sicuramente il nome
-    di riferimento è nonsolomoto a venturina''; Pask73 ''Paparo di Venturina è molto
-    affidabile... da feedback anche qui su AG''; Ticcio93 ''Rosanna, Antonio e Giovanni
-    di Nonsolomoto, son conosciuti (e premiati) in Associazione da molto tempo...
-    sei a casa''; Calidreaming ''conce storico e persone molto belle'' — https://forum.animaguzzista.com/viewtopic.php?t=60468'
+  fact: 'Anima Guzzista thread 2024-07-25: TODD ''Sulla costa sicuramente il nome di riferimento
+    è nonsolomoto a venturina''; Pask73 ''Paparo di Venturina è molto affidabile... da feedback
+    anche qui su AG''; Ticcio93 ''Rosanna, Antonio e Giovanni di Nonsolomoto, son conosciuti
+    (e premiati) in Associazione da molto tempo... sei a casa''; Calidreaming ''conce storico
+    e persone molto belle'' — https://forum.animaguzzista.com/viewtopic.php?t=60468'
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-08-22: MAUGUZZI ''Nonsolomoto Paparo a Venturina
-    (Li)'' listed for Tuscany service — https://forum.animaguzzista.com/viewtopic.php?t=60892'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2025-08-22: MAUGUZZI ''Nonsolomoto Paparo a Venturina (Li)''
+    listed for Tuscany service — https://forum.animaguzzista.com/viewtopic.php?t=60892'
+- date: 2026-08-22
+  method: official-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Nonsolomoto di Paparo
+    Antonio & c."; address: Via della Monaca 16 D/E, 57021 Campiglia Marittima (LI); type=services;
+    dealerCd=IT009071; verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: Service point IT009071 on the maker's public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24), with the same name, address and telephone as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop, https://www.motoguzzi.com/it_it/store-locator/campiglia-marittima/nonsolomoto-di-paparo-antonio-c/,
+    answered 403 to our check. That is a bot wall, not a sign of closing.
+- date: 2026-12-24
+  method: official-locator
+  fact: Service point IT009071 on the maker's public Moto Guzzi dealer list for Italy (https://www.motoguzzi.com/it_it/store-locator/,
+    list fetched 2026-12-24), with the same name, address and telephone as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The maker's page for this shop, https://www.motoguzzi.com/it_it/store-locator/campiglia-marittima/nonsolomoto-di-paparo-antonio-c/,
+    answered 403 to our check. That is a bot wall, not a sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via della Monaca, 16 D/E, 57021 Venturina Terme (LI)

@@ -1,0 +1,32 @@
+id: team-urgence-coignieres
+name: Team Urgence Coignières
+city: Coignières
+state: ''
+country: FR
+lat: 48.74361
+lon: 1.91583
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+url: https://team-urgence.fr/contact-coignieres
+phone: 01 56 55 55 33
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The group's home page (https://team-urgence.fr/) lists this shop with Moto Guzzi,
+    Piaggio, Vespa and Aprilia, and the same telephone as the maker's entry. It describes
+    the group's 7 locations as dealerships and workshops for these marques.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 165 bis Route Nationale 10, 78310 Coignières

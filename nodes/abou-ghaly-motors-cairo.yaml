@@ -16,7 +16,7 @@ brands:
 functions:
 - sales
 - distribution
-url: https://leads.vespa-egypt.com/
+url: https://aboughalymotors.com/
 phone: '19570'
 observations:
 - date: 2026-09-10
@@ -35,6 +35,18 @@ observations:
     Eco Trade For Motorcycles (Agouza, Giza) may be superseded.
 
     '
-last_verified: 2026-09-10
-verified_by: qgsn-me-eg
+- date: 2026-12-24
+  method: website
+  fact: The group's own site lists Vespa, Piaggio and Aprilia among its brands today, but
+    not Moto Guzzi. https://aboughalymotors.com/
+- date: 2026-12-24
+  method: website
+  fact: Enterprise reported on 2026-02-05 that the firm became official importer and distributor
+    of Vespa, Piaggio, Aprilia and Moto Guzzi for Egypt. https://enterpriseam.com/egypt/2026/02/05/piaggio-taps-abou-ghaly-motors-to-distribute-and-one-day-manufacture-the-iconic-italian-brands-two-wheelers/
+- date: 2026-12-24
+  method: website
+  fact: The address that we had as website is only a form that asks for a mobile number for
+    Vespa. https://leads.vespa-egypt.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

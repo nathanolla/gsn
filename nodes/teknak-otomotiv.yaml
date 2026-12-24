@@ -1,6 +1,6 @@
 id: teknak-otomotiv
 name: Teknak Otomotiv
-city: Balıkesir
+city: Havran
 country: TR
 lat: 39.55581
 lon: 27.08435
@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://www.teknak.com.tr/
 phone: 0266 283 03 70
 observations:
 - date: 2026-09-10
@@ -23,6 +23,22 @@ observations:
     Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The Turkish Moto Guzzi site (copyright 2026) still names Teknak Otomotiv as a dealer
+    for Balıkesir in the dealer choice of its request form: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own motorcycle page presents Moto Guzzi as 1 of its brands and claims
+    official dealer and service support for all of them: https://www.teknak.com.tr/motosiklet-markalarimiz.php'
+- date: 2026-12-24
+  method: website
+  fact: 'Its contact page gives the Edremit showroom at Tekke Mah. Edremit-Balıkesir Yolu
+    Cad. No: 107/2L, Havran, telephone 0266 283 03 70: https://www.teknak.com.tr/iletisim.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer map and the service map on the Turkish Moto Guzzi site came without any
+    entry today, so address, telephone and service status could not be confirmed there: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

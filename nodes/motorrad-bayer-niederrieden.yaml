@@ -1,0 +1,39 @@
+id: motorrad-bayer-niederrieden
+name: Motorrad Bayer
+city: Niederrieden
+state: ''
+country: DE
+lat: 48.057449
+lon: 10.191791
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+- royal-enfield
+- cfmoto
+- kymco
+functions:
+- sales
+- service
+- parts
+url: https://www.motorrad-bayer.de/
+phone: +49 8335 985800
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://www.motorrad-bayer.de/) links Moto Guzzi among its makers
+    and has a 2023 article on the V100 Mandello. It offers maintenance, repair and original
+    parts in general (https://www.motorrad-bayer.de/ueber-uns/). Address and telephone are
+    the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Otterwaldstraße 12, 87767 Niederrieden

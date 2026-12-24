@@ -1,0 +1,40 @@
+id: imperia-moto-imperia
+name: Imperia Moto
+city: Imperia
+state: ''
+country: IT
+lat: 43.9020981
+lon: 8.0279842
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ducati
+- kawasaki
+- cfmoto
+- benelli
+- keeway
+- kymco
+- zontes
+functions:
+- sales
+- service
+url: https://imperiamoto.it/
+phone: 0183 295999
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://imperiamoto.it/ names Moto Guzzi among its official marques and lists this
+    address as showroom and workshop. https://imperiamoto.it/service-officina/ says its technicians
+    take the maker's courses for Moto Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Argine Sinistro 198, 18100 Imperia (IM)

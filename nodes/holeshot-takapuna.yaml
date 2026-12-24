@@ -1,0 +1,25 @@
+id: holeshot-takapuna
+name: Holeshot
+city: Auckland
+state: ''
+country: NZ
+lat: -36.794042
+lon: 174.764351
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 09 486 5187
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for New Zealand, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 65 Barrys Point Road, Takapuna, Auckland 0622

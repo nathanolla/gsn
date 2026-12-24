@@ -1,0 +1,42 @@
+id: moto-center-west-st-gallen
+name: Moto-Center WEST AG
+city: St. Gallen
+state: ''
+country: CH
+lat: 47.407076
+lon: 9.297124
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- indian
+- yamaha
+- kawasaki
+- aprilia
+- ktm
+- suzuki
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+url: https://moto-center-west.ch/
+phone: 071 310 00 30
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop says that it sells new Moto Guzzi motorcycles, holds original spare parts
+    and services Guzzis in its own workshop, warranty work included (https://moto-center-west.ch/moto-guzzi-st-gallen).
+- date: 2026-12-24
+  method: website
+  fact: 'Own workshop with 3 lifts: annual service, valves, tyres, brakes, chassis and accident
+    repair (https://moto-center-west.ch/werkstatt-service-st-gallen).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Zürcherstrasse 499, 9015 St. Gallen

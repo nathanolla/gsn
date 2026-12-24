@@ -1,0 +1,31 @@
+id: guzziclassic-oldtimerbeurs
+name: GuzziClassic Fair for Classic Italian Motorcycles (1st)
+city: Steenokkerzeel
+state: ''
+country: BE
+lat: 50.90162
+lon: 4.51682
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- swap meet
+url: https://webg.guzziclassic.be/2026/12/20/1e-guzziclassic-oldtimerbeurs/
+event_start: 2027-02-21
+event_end: 2027-02-21
+address: Parochiezaal Sint-Katarina, Billaststraat 37, 1820 Steenokkerzeel
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Page of the club GuzziClassic (https://webg.guzziclassic.be/2026/12/20/1e-guzziclassic-oldtimerbeurs/):
+    first fair for classic Italian motorcycles, 21 February 2027. The text gives no address;
+    the flyer is a picture that was not read.'
+- date: 2026-12-24
+  method: website
+  fact: 'Address from the list of Italian meets http://www.italotreff.de/, which links to
+    the club: Parochiezaal Sint-Katarina, Billaststraat 37, 1820 Steenokkerzeel.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

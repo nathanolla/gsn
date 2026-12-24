@@ -2,32 +2,42 @@ id: omega-moto-dubrovnik
 name: Omega Moto
 city: Dubrovnik
 country: HR
-lat: 42.6491
-lon: 18.094
+lat: 42.6574198
+lon: 18.0899149
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
 - piaggio
+- vespa
 functions:
 - sales
 - service
-phone: '020 694 603'
+phone: +385-20-694-603
 observations:
 - date: 2021-06-24
   method: official-locator
-  fact: 'listed on official Moto Guzzi dealer locator for Croatia; live page returned
-    HTTP 503 on 2026-08-22, verified via Wayback snapshot 2021-06-24: https://web.archive.org/web/20210624000848/https://www.motoguzzi.com/hr_HR/dealer-locator/dubrovnik/omega-moto/'
+  fact: 'listed on official Moto Guzzi dealer locator for Croatia; live page returned HTTP
+    503 on 2026-08-22, verified via Wayback snapshot 2021-06-24: https://web.archive.org/web/20210624000848/https://www.motoguzzi.com/hr_HR/dealer-locator/dubrovnik/omega-moto/'
 - date: 2024-04-24
   method: official-locator
-  fact: 'Omega Moto also present (Makarska and Seget Donji branches) on official Piaggio
-    dealer locator for Croatia, Wayback snapshot 2024-04-24: https://web.archive.org/web/20240424092640/https://www.piaggio.com/hr_HR/dealer-locator/makarska/omega-moto/'
+  fact: 'Omega Moto also present (Makarska and Seget Donji branches) on official Piaggio dealer
+    locator for Croatia, Wayback snapshot 2024-04-24: https://web.archive.org/web/20240424092640/https://www.piaggio.com/hr_HR/dealer-locator/makarska/omega-moto/'
 - date: 2026-12-24
   method: official-locator
-  fact: Confirmed active dealer and service as DEALER-HR-46, phone 020 694 603, on
-    official Piaggio/Moto Guzzi HR dealer locator API (2026-12-24).
+  fact: Confirmed active dealer and service as DEALER-HR-46, phone 020 694 603, on official
+    Piaggio/Moto Guzzi HR dealer locator API (2026-12-24).
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Croatia has Omega Moto (DEALER-HR-46), sales and service, Andrije
+    Hebranga 106, 20000 Dubrovnik, telephone 020 694 603: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/HR/motoguzzi/stores'
+- date: 2026-12-24
+  method: website
+  fact: 2 web searches found no page of the shop itself, so the maker's list is the only source
+    today.
 last_verified: 2026-12-24
-verified_by: gsn-scandi-balkans-lane
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Andrije Hebranga 106, 20000 Dubrovnik

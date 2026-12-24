@@ -7,7 +7,7 @@ lat: 43.0896
 lon: -88.0703
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - vespa
@@ -35,7 +35,16 @@ observations:
     Facebook link references Vespa-Piaggio-Aprilia-Moto-Guzzi-Milwaukee; address still 12730
     West Capitol Drive, Brookfield WI; service hours listed for second location at 4050 North
     128 Street'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0026 'Reina International',
+    sales and service, with the same address and telephone as ours.
+- date: 2026-12-24
+  method: website
+  fact: The home page is live and shows Moto Guzzi motorcycles in stock (a 2024 V9 Bobber
+    and a 2025 V85 Strada). It gives a separate workshop for cars and motorcycles at 4050
+    North 128 Street, telephone 262-781-4077. https://www.reinaintlauto.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 12730 West Capitol Drive, Brookfield, WI 53005

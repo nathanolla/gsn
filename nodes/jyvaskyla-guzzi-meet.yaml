@@ -1,0 +1,28 @@
+id: jyvaskyla-guzzi-meet
+name: Guzzi Meet at the Jyväskylä Swap Meet
+city: Jyväskylä
+state: ''
+country: FI
+lat: 62.24147
+lon: 25.72088
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+- swap meet
+url: https://www.guzziclub.fi/hscms/tapahtumakalenteri.html
+event_start: 2027-01-09
+event_end: 2027-01-09
+address: JMK clubhouse, Jyväskylä
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event calendar 2027 of Gruppo Moto Guzzi Finlandia (PDF of 23 Nov 2026, https://www.guzziclub.fi/hscms/tapahtumakalenteri.html):
+    meet of the Guzzi riders on 9 January 2027 from 15:00 at the clubhouse of JMK in Jyväskylä,
+    after the swap meet. The club''s home page has the same date. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

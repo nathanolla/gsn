@@ -1,0 +1,31 @@
+id: guzziclassic-oldtimer-weekend-perk
+name: GuzziClassic Oldtimer & Classic Weekend (26th)
+city: Perk
+state: ''
+country: BE
+lat: 50.93039
+lon: 4.50446
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://webg.guzziclassic.be/2026/10/30/26e-oldtimer-classic-weekend/
+event_start: 2027-05-14
+event_end: 2027-05-16
+address: Kasteel Domein van Perk, Kasteelhoekstraat 1, 1820 Perk
+observations:
+- date: 2026-12-24
+  method: website
+  fact: Page of the club GuzziClassic announces the 26th Oldtimer & Classic Weekend, but dates
+    and place are only in a picture that was not read (https://webg.guzziclassic.be/2026/10/30/26e-oldtimer-classic-weekend/).
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the German Falcone Club gives 14 to 16 May 2027 at Kasteel Domein
+    van Perk, Kasteelhoekstraat 1, 1820 Perk (https://falcone-club.de/event/oldtimer-classic-weekend-perkbe/).
+    http://www.italotreff.de/ has the same.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

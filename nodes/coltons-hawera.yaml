@@ -1,0 +1,37 @@
+id: coltons-hawera
+name: Colton's Motor Vehicle Company
+city: Hawera
+state: ''
+country: NZ
+lat: -39.562782
+lon: 174.272348
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- moto-morini
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+- repair
+url: https://www.coltons.co.nz/
+phone: +64 6 278 6676
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for New Zealand, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own pages (https://www.coltons.co.nz/ and https://www.coltons.co.nz/about-page/motorcycle-workshop/)
+    say it is an official dealer and authorised service agent for Moto Guzzi, Aprilia, Moto
+    Morini, Vespa and Piaggio, with its own motorcycle workshop, warranty work and parts orders.
+    The address matches the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1 Kerry Lane, Hawera 4673

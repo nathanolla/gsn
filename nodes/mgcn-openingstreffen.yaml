@@ -1,0 +1,25 @@
+id: mgcn-openingstreffen
+name: MGCN Season Opening Meet (Openingstreffen)
+city: Scherpenisse
+state: ''
+country: NL
+lat: 51.54667
+lon: 4.10556
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-04-02
+event_end: 2027-04-04
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): Openingstreffen,
+    2 to 4 April 2027, Scherpenisse. The exact site is not given yet. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

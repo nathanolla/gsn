@@ -3,28 +3,20 @@ name: Lucky U Cycles Fort Myers
 city: Fort Myers
 state: FL
 country: US
-lat: 26.6406
-lon: -81.8723
+lat: 26.5951774
+lon: -81.8640776
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
 - vespa
 - piaggio
-- royal-enfield
 - cfmoto
-- bmw
-- ducati
-- harley-davidson
-- honda
-- kawasaki
-- suzuki
-- triumph
-- yamaha
-- polaris
-- can-am
+- royal-enfield
+- boss-hoss
+- kayo
 functions:
 - sales
 - service
@@ -45,7 +37,24 @@ observations:
   fact: 'Re-verified live. Moto Guzzi confirmed in manufacturer filter list with dedicated
     inventory pages. Site title: ''Lucky U Cycles Fort Myers | Powersports Dealer in Fort
     Myers FL''. Large multi-brand dealership.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Lucky U Cycles of Ft Myers",
+    code US0505, dealer and service: 4607 Fowler Street, Fort Myers, FL 33907, 239 415- 3271.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop names Moto Guzzi among the brands that it is an authorized dealer for, and
+    gives 4607 Fowler Street, Fort Myers, FL 33907 and (239) 415-3271: https://www.luckyuftmyers.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page says that the same team worked here before under the name Haus of Trikes
+    & Bikes: https://www.luckyuftmyers.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page offers maintenance and repairs at the same address and names Moto
+    Guzzi as a brand of the shop: https://www.luckyuftmyers.com/Service/Service-Department'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 4607 Fowler Street, Fort Myers, FL 33907

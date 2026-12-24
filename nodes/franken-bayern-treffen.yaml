@@ -1,0 +1,27 @@
+id: franken-bayern-treffen
+name: Franken-Bayern-Treffen, Season Opening
+city: Pappenheim
+state: ''
+country: DE
+lat: 48.92583
+lon: 10.98601
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.v2-nbg.de/?event_id=121&lang=de&page_id=2
+event_start: 2027-04-11
+event_end: 2027-04-11
+address: Gasthof Zum Hollerstein, Zimmern 32, 91788 Pappenheim
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Page of the Nuremberg Guzzi group (https://www.v2-nbg.de/?event_id=121&lang=de&page_id=2):
+    season opening for Moto Guzzi fans and regulars'' tables on 11 April 2027, 10:00 to 17:00,
+    Gasthof Zum Hollerstein, Zimmern 32, Pappenheim. Coords of the inn from http://www.italotreff.de/.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

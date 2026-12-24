@@ -16,6 +16,10 @@ observations:
   fact: 'The public Moto Guzzi Manitoba page identifies a Manitoba-focused Moto Guzzi owner
     community: https://www.facebook.com/motoguzzimb/. No coordinates are assigned to this
     knowledge group.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The Facebook page opens and describes itself as a page for Moto Guzzi enthusiasts
+    in Manitoba. I did not find out how recent its last post is: https://www.facebook.com/motoguzzimb/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified

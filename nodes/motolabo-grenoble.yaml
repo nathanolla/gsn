@@ -19,13 +19,21 @@ phone: 04 76 09 31 83
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'aprilia-motoguzzi-grenoble.fr live; title « MOTO LABO votre concessionnaire
-    APRILIA, MOTO GUZZI à ECHIROLLES (38) ». Address: 2 Rue De Bretagne, 38130 Échirolles.'
+  fact: 'aprilia-motoguzzi-grenoble.fr live; title « MOTO LABO votre concessionnaire APRILIA,
+    MOTO GUZZI à ECHIROLLES (38) ». Address: 2 Rue De Bretagne, 38130 Échirolles.'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): MOTOLABO, 2 Rue de Bretagne, 38130
-    Échirolles, type=dealers,services, dealerCd FR7U23.'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): MOTOLABO, 2 Rue de Bretagne, 38130 Échirolles,
+    type=dealers,services, dealerCd FR7U23.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Maker''s public dealer list for FR (fetched 2026-12-24): MOTOLABO, 2 Rue de Bretagne,
+    38130 Échirolles, dealers and services, code FR7U23, same telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: Aprilia and Moto Guzzi dealer with workshop booking for
+    both brands, at 2 Rue de Bretagne, same telephone, open Tuesday to Saturday: https://aprilia-motoguzzi-grenoble.fr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2 Rue De Bretagne, 38130 Échirolles

@@ -25,6 +25,15 @@ observations:
   fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
     not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
     same bar applied across the whole 2026-09 sweep.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: website
+  fact: 'The services page still names Moto Guzzi among the makes that the workshop repairs,
+    and mentions performance tuning and custom work: https://ateliermotosport.com/pages/services'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page shows 1150 ch. Knowlton, West Brome, the same telephone, and opening
+    hours Tuesday to Saturday: https://ateliermotosport.com/pages/contact-us'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+address: 1150 ch. Knowlton, West Brome

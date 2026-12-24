@@ -12,7 +12,7 @@ brands:
 functions:
 - sales
 - service
-phone: +357-00357-22106070
+phone: +357 22 106070
 observations:
 - date: '2026-09-10'
   method: official-locator
@@ -20,6 +20,16 @@ observations:
     fetched 2026-09-10 by claude): ''TMM MOTORS LTD'', ΝΕΑΣ ΕΓΚΩΜΗΣ 33, Εγκωμη 2409; active:true;
     type=dealers,services; phone 00357-22106070. Filed under the GR locator but located in
     Engomi, Nicosia — Cyprus; country recorded as CY.'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Cyprus is empty, and TMM Motors is not in the maker's list for
+    Greece as fetched on 2026-12-24 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gr/G/stores).
+    On 2026-09-10 a Greek list with a different address (URL) had it.
+- date: 2026-12-24
+  method: website
+  fact: No web page of the shop found in 2 web searches. An advertisement for a Moto Guzzi
+    V7 Stone that the search tied to this seller (https://www.bazaraki.com/adv/6624325_v7-stone/)
+    refused our request (HTTP 403), so it is not confirmed.
 last_verified: '2026-09-10'
 verified_by: claude
-status: active
+status: unverified

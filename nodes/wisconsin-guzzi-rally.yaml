@@ -1,0 +1,29 @@
+id: wisconsin-guzzi-rally
+name: Wisconsin Moto Guzzi Rally (43rd)
+city: Wonewoc
+state: WI
+country: US
+lat: 43.65275
+lon: -90.22346
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.wmgr.org/
+event_start: 2027-08-06
+event_end: 2027-08-08
+address: Legion Park, Wonewoc, WI
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Page of the Wisconsin Moto Guzzi Riders (https://www.wmgr.org/): 43rd annual rally,
+    6 to 8 August 2027, Legion Park, Wonewoc. All makes are welcome; the fee includes camping
+    and is not set yet. The MGNOC calendar (https://www.mgnoc.com/rally_calendar.html) still
+    shows the 42nd rally of 2026 at the same park. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

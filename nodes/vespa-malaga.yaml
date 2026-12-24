@@ -17,13 +17,22 @@ phone: 952 341 404
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''VESPA MALAGA
-    S.A.'' (Málaga), type=dealers,services, dealer code ES8A10S5, address Avda. José
-    Ortega y Gasset, 296, 29006 Málaga; source: https://www.motoguzzi.com/es_ES/dealer-locator/málaga/vespa-malaga-s-a/
+  fact: 'Listed on the official Moto Guzzi dealer locator (ES feed) as ''VESPA MALAGA S.A.''
+    (Málaga), type=dealers,services, dealer code ES8A10S5, address Avda. José Ortega y Gasset,
+    296, 29006 Málaga; source: https://www.motoguzzi.com/es_ES/dealer-locator/málaga/vespa-malaga-s-a/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/es/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Spanish dealer list as VESPA MALAGA S.A., Avda. José Ortega y Gasset
+    296, 29006 Málaga, listed for sales and service, dealer code ES8A10S5. https://www.motoguzzi.com/es_ES/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: The shop's page confirms Avda. Ortega y Gasset 296, 29006 Málaga and telephone 952
+    341 404, gives workshop hours, and names official sales and repair of Moto Guzzi. https://www.vespamalaga.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Avda. José Ortega y Gasset, 296, 29006 Málaga
+url: https://www.vespamalaga.com/

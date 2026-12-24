@@ -4,17 +4,14 @@ city: Horsens
 country: DK
 lat: 55.8531
 lon: 9.8478
-layer: franchise
+layer: independent
 capability:
-- full-service
+- satellite
 brands:
-- moto-guzzi
-- aprilia
 - kawasaki
 - suzuki
-- vespa
-- peugeot
-- pgo
+- sym
+- voge
 functions:
 - sales
 - service
@@ -25,15 +22,27 @@ observations:
 - date: 2026-08-22
   method: website
   fact: 123mc dealer profile lists CVP Horsens MC-Service A/S, Spedalsø 69, 8700 Horsens,
-    as 'Autoriseret forhandler af Aprilia, Arctic Cat, Kawasaki, Moto Guzzi, Peugeot,
-    PGO, Suzuki, TGB, Vespa', https://www.123mc.dk/find-mc-forhandler/cvp-horsens-mc-service-as/451,
-    verified 2026-08-22. Own site (https://www.cvp-mc.dk/) confirms address Spedalsø
-    69, 8700 Horsens and phone 75 61 81 11.
+    as 'Autoriseret forhandler af Aprilia, Arctic Cat, Kawasaki, Moto Guzzi, Peugeot, PGO,
+    Suzuki, TGB, Vespa', https://www.123mc.dk/find-mc-forhandler/cvp-horsens-mc-service-as/451,
+    verified 2026-08-22. Own site (https://www.cvp-mc.dk/) confirms address Spedalsø 69, 8700
+    Horsens and phone 75 61 81 11.
 - date: 2026-08-22
   method: website
   fact: Own website confirms MC workshop (MC-værksted) in Horsens, https://www.cvp-mc.dk/,
     verified 2026-08-22.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site names Kawasaki, Suzuki, SYM and VOGE as its new motorcycles, and
+    no longer names Moto Guzzi on the home, workshop or contact page. https://www.cvp-mc.dk/
+- date: 2026-12-24
+  method: website
+  fact: The workshop page offers service and repair of motorcycles and scooters, engine and
+    gearbox replacement, frame measurement and a test bench. Address (Spedalsø 69, 8700 Horsens)
+    and telephone are unchanged. https://www.cvp-mc.dk/mc-vaerksted.aspx
+- date: 2026-12-24
+  method: official-locator
+  fact: Moto Guzzi's dealer list for Denmark (3 shops) does not have this shop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Spedalsø 69, 8700 Horsens

@@ -10,6 +10,10 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- cfmoto
+- suzuki
+- sym
 functions:
 - sales
 - service
@@ -18,13 +22,21 @@ phone: 085-845012
 observations:
 - date: 2026-08-22
   method: website
-  fact: motozenith.be is live. Multiple Moto Guzzi models are featured on the homepage
-    including the Stelvio Duecento Tributo.
+  fact: motozenith.be is live. Multiple Moto Guzzi models are featured on the homepage including
+    the Stelvio Duecento Tributo.
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi BE locator (API be/G): MOTO ZENITH SRL, Chaussée d''Andenne
-    8, 4500 Ben-Ahin (Huy), type=dealers,services'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi BE locator (API be/G): MOTO ZENITH SRL, Chaussée d''Andenne 8,
+    4500 Ben-Ahin (Huy), type=dealers,services'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Belgium has MOTO ZENITH SRL, Chaussée d'Andenne 8, 4500 Ben-Ahin
+    (Huy), for sales and service (BE0394).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page shows Moto Guzzi among its brands; address and telephone match our
+    entry. It announces a holiday closure from 25 December 2026 to 4 January 2027: https://www.motozenith.be/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Chaussée d'Andenne 8, 4500 Ben-Ahin

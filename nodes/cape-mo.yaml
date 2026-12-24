@@ -7,7 +7,7 @@ lat: 37.30133718
 lon: -89.55097154
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - suzuki
@@ -40,7 +40,19 @@ observations:
     for Vespa (Military & First Responders, Super Summer), Aprilia (Military & First Responders,
     Super Summer), and Moto Guzzi (Super Summer); nav links Suzuki and CFMOTO; phone (573)
     334-7300 matches node.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: 'Site live under the name Cape Suzuki CFMOTO Powersports, address and telephone as
+    ours. The service page describes a repair shop at this address and names Moto Guzzi among
+    the makes it is a dealer for: https://www.capesuzukicfmoto.com/Service/Service-Department'
+- date: 2026-12-24
+  method: website
+  fact: 'The promotions page shows 2 Moto Guzzi offers that end on 2026-12-31: https://www.capesuzukicfmoto.com/Brands/OEM-Promotions'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0523: Cape Powersports, 338
+    Christine Street, Cape Girardeau MO, dealers and services.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 338 Christine Street, Cape Girardeau, MO 63703

@@ -1,0 +1,30 @@
+id: rhd-classic-townsville
+name: R.H.D. Classic Supplies & Services
+city: Townsville
+state: QLD
+country: AU
+lat: -19.2967489
+lon: 146.7731339
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- harley-davidson
+functions:
+- service
+- parts
+url: https://www.rhdclassic.com.au/
+phone: +61 7 4779 1340
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for service only (DEALER-AU-305).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page shows service, spares, repairs and engine rebuilds for Harley, European,
+    British and metric motorcycles. It does not name Moto Guzzi (https://www.rhdclassic.com.au/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 220 Ross River Road, Aitkenvale QLD 4814

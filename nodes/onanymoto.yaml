@@ -3,8 +3,8 @@ name: On Any Moto
 city: Tucson
 state: AZ
 country: US
-lat: 32.2529
-lon: -111.007
+lat: 32.2500948
+lon: -110.9991833
 layer: franchise
 capability:
 - full-service
@@ -41,7 +41,19 @@ observations:
     ducati, piaggio, aprilia; ''Moto Guzzi Motorcycles for sale in Tucson, AZ'' nav link and
     ''Moto Guzzi® for sale in Tucson, AZ'' brand section present; slideshow links to Aprilia/Moto
     Guzzi/Piaggio/Vespa inventory. Confirmed active and Guzzi-carrying.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for the US, fetched 2026-12-24 (code US0355, https://www.motoguzzi.com/us_EN/dealer-locator/):
+    On Any Moto, 2535 N Jackrabbit Ave, Tucson, AZ 85745, sales and service, qualified for
+    Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: The home page is live, links to its Moto Guzzi stock, and says the shop sells and
+    services motorcycles and scooters. https://www.onanymoto.com/
+- date: 2026-12-24
+  method: website
+  fact: The hours page shows the same address and telephone, open Tuesday to Saturday. https://www.onanymoto.com/map-hours-directions-motorcycles-dealership--hours
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2535 N. Jackrabbit Ave., Tucson, AZ 85745

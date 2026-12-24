@@ -1,0 +1,36 @@
+id: settele-neu-ulm
+name: Settele Auto- & Motorradhaus
+city: Neu-Ulm
+state: ''
+country: DE
+lat: 48.385607
+lon: 10.019066
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- honda
+- kawasaki
+functions:
+- sales
+- service
+- parts
+url: https://www.settele-kfz.de/
+phone: +49 731 20559950
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's motorcycle page (https://www.settele-kfz.de/motorrader) shows the Moto
+    Guzzi logo among its motorcycle makers. It has a workshop and parts service for cars and
+    motorcycles. Address and telephone are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Reuttier Straße 105, 89231 Neu-Ulm

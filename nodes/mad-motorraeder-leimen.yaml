@@ -11,11 +11,15 @@ capability:
 brands:
 - moto-guzzi
 - vespa
+- aprilia
+- piaggio
+- ducati
+- yamaha
 functions:
 - sales
 - service
 url: https://www.mad-motorrad.de/
-phone: ''
+phone: +49 6224 9687000
 observations:
 - date: 2026-08-22
   method: website
@@ -24,9 +28,24 @@ observations:
 - date: 2026-08-22
   method: community-endorsement
   fact: 'guzzisti.de forum, 2026-01-19 (https://www.guzzisti.de/forum/topic/19249-werkstattempfehlung-werkstatterfahrung-im-raum-mannheim-heidelberg/):
-    thread OP lists ''M.A.D. MOTORRÄDER, Olpenitzer Str. 6, 69181 Leimen'' as Guzzi
-    workshop near Heidelberg (address geocoded from this stated posting); reply: ''MAD
-    - sind ok, da kann man schon hin.'''
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+    thread OP lists ''M.A.D. MOTORRÄDER, Olpenitzer Str. 6, 69181 Leimen'' as Guzzi workshop
+    near Heidelberg (address geocoded from this stated posting); reply: ''MAD - sind ok, da
+    kann man schon hin.'''
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Germany today (code DE44C8, https://www.motoguzzi.com/de_DE/dealer-locator/):
+    M.A.D. Motorräder, Olpenitzer Straße 6, 69181 Leimen, sales and service, qualified for
+    Moto Guzzi.'
+- date: 2026-12-24
+  method: website
+  fact: https://mad-motorrad.de/werkstatt says the workshop is an official service partner
+    for Moto Guzzi, Ducati, Yamaha, Piaggio, Vespa and Aprilia. Address and telephone match
+    the maker's.
+- date: 2026-12-24
+  method: website
+  fact: https://mad-motorrad.de/willkommen-bei-mad shows a winter break from 21 December to
+    11 January. The notice gives no year.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Olpenitzer Str. 6, 69181 Leimen

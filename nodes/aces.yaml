@@ -11,7 +11,8 @@ capability:
 brands:
 - moto-guzzi
 - aprilia
-- ducati
+- vespa
+- piaggio
 functions:
 - sales
 - service
@@ -36,7 +37,26 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "ACES Motorcycles in Frederick, CO"; meta keywords
     include Aprilia, Ducati, Moto-Guzzi; phone 970-223-1203 matches node. Still an active
     powersports dealer.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Aces Motorcycles", code
+    US0391, dealer and service: 3761 Monarch Street, Frederick, CO 80516, (303) 833-6777.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page says that the shop sells new Aprilia, Moto Guzzi and Vespa, and gives
+    3761 Monarch St, Frederick, CO 80516 and 970.223.1203: https://www.acesmotorcycles.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The stock page shows 2027 Moto Guzzi models: https://www.acesmotorcycles.com/inventory/?make=Moto+Guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes its own workshop with factory-trained technicians: https://www.acesmotorcycles.com/service-repair-atvs-utvs-motorcycles-dealership-service/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3761 Monarch St, Frederick, CO 80516
+eras:
+- small-block
+- v85
+- v100-pads

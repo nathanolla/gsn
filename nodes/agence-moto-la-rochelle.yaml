@@ -1,0 +1,25 @@
+id: agence-moto-la-rochelle
+name: Agence Moto
+city: La Rochelle
+state: ''
+country: FR
+lat: 46.15454
+lon: -1.118065
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 05 46 37 91 35
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR7Y13).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 12 rue Abbé Grégoire, 17000 La Rochelle

@@ -10,21 +10,39 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- ktm
+- mv-agusta
+- aprilia
+- royal-enfield
+- vespa
+- piaggio
 functions:
 - sales
 - service
 url: https://www.jarno-motors.be/
-phone: 0032-(0)3-535127
+phone: +32 3 535 12 71
 observations:
 - date: 2026-08-22
   method: website
-  fact: jarno-motors.be is live. Moto Guzzi is listed among the official brands on
-    the homepage.
+  fact: jarno-motors.be is live. Moto Guzzi is listed among the official brands on the homepage.
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi BE locator (API be/G): Jarno Motors, Industrielaan 5/1,
-    2950 Kapellen, type=dealers,services, info@jarno-motors.be'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi BE locator (API be/G): Jarno Motors, Industrielaan 5/1, 2950
+    Kapellen, type=dealers,services, info@jarno-motors.be'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Belgian dealer list of today (code BE0286): Jarno Motors, Industrielaan
+    5/1, 2950 Kapellen, sales and service. https://www.motoguzzi.com/be_FR/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: The shop calls itself an official Moto Guzzi dealer and names Moto Guzzi among the
+    brands its own workshop services. https://jarno-motors.be/motorfiets-merk/moto-guzzi/
+    and https://jarno-motors.be/werkplaats/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Industrielaan 5 Unit 1, 2950 Kapellen
+eras:
+- small-block
+- v85
+- v100-pads

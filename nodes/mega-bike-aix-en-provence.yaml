@@ -1,0 +1,42 @@
+id: mega-bike-aix-en-provence
+name: Mega Bike
+city: Aix-en-Provence
+state: ''
+country: FR
+lat: 43.51664
+lon: 5.429255
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- peugeot
+- voge
+functions:
+- sales
+- service
+url: https://megabike.fr/
+phone: 04 42 94 39 43
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales and service (dealer code FR0556).
+- date: 2026-12-24
+  method: website
+  fact: https://megabike.fr/ is live and gives the same address and telephone as the maker's
+    list. It presents the shop as a dealer for Peugeot Motocycles and Voge; the home page
+    and the workshop page do not name Moto Guzzi. https://megabike.fr/atelier takes requests
+    for service and repair of motorcycles and scooters.
+- date: 2026-12-24
+  method: website
+  fact: The partners page (https://megabike.fr/partenaires) says that the shop's motorcycle
+    complex also houses the Piaggio group, the parent of Moto Guzzi. It does not name Moto
+    Guzzi itself.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://megabike.fr/) announces a holiday closure from 2026-12-25 to
+    2027-01-10.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 300 chemin Roger Martin, 13090 Aix-en-Provence

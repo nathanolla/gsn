@@ -1,0 +1,29 @@
+id: mgcn-sleuteldag
+name: MGCN Workshop Day (Sleuteldag)
+city: Nederhemert
+state: ''
+country: NL
+lat: 51.76518
+lon: 5.16817
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- workshop
+url: https://www.mgcnonline.nl/agenda
+event_start: 2027-04-24
+event_end: 2027-04-24
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Agenda of the Moto Guzzi Club Nederland (https://www.mgcnonline.nl/agenda): workshop
+    day of the classics committee on Saturday 24 April 2027, 10:00 to 15:00, Nederhemert.
+    Registration before the event is necessary. Coords city-level.'
+- date: 2026-12-24
+  method: website
+  fact: The calendar of the German Falcone Club has the same date and town (https://falcone-club.de/event/sleuteldag-nederhemert/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

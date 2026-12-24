@@ -21,11 +21,22 @@ phone: +39-0331-234544
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'magni.it live 2026-08-22: ''Magni di Magni Giovanni - Via Leonardo da Vinci
-    331 - 21017 Samarate (VA) - tel +390331234544''; site lists Guzzi V11 fairing
-    kit, V11 exhaust kit, parallelogrammo kit, dry-clutch kit, frame kits, Restauri
-    (restorations) section — historic Guzzi special-builder active'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'magni.it live 2026-08-22: ''Magni di Magni Giovanni - Via Leonardo da Vinci 331 -
+    21017 Samarate (VA) - tel +390331234544''; site lists Guzzi V11 fairing kit, V11 exhaust
+    kit, parallelogrammo kit, dry-clutch kit, frame kits, Restauri (restorations) section
+    — historic Guzzi special-builder active'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s list for Italy has no entry for it; it is a special builder and not
+    a dealer. Its own page is live, with the same address and telephone as ours: https://www.magni.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'It shows parts kits for the Moto Guzzi V11 and a special built on a Le Mans II: https://www.magni.it/v11_fairing.htm
+    and https://www.magni.it/lemans_01.htm'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Leonardo da Vinci 331, 21017 Samarate (VA)
+eras:
+- tonti
+- spine-frame

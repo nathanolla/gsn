@@ -1,0 +1,29 @@
+id: pennine-guzzisti-rally
+name: Pennine Guzzisti Rally
+city: Skipton
+state: ''
+country: GB
+lat: 53.95573
+lon: -2.02668
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://www.motoguzziclub.co.uk/events/pennine-guzzisti-camp
+event_start: 2027-06-10
+event_end: 2027-06-13
+address: Skipton RFC, Sandylands Sports Centre, Carleton New Road, Skipton, BD23 2AZ
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Event list of the Moto Guzzi Club GB (https://www.motoguzziclub.co.uk/events): 10
+    to 13 June 2027 at Skipton RFC, Sandylands Sports Centre, BD23 2AZ; Thursday 10 June is
+    an optional extra day. Tickets only in advance, details from 15 February 2027. Coords:
+    postcode.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

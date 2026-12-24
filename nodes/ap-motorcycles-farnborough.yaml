@@ -3,8 +3,8 @@ name: AP Motorcycles
 city: Farnborough
 state: ''
 country: GB
-lat: 51.2919
-lon: -0.754
+lat: 51.275695
+lon: -0.747832
 layer: franchise
 capability:
 - full-service
@@ -13,15 +13,25 @@ brands:
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://ap-motorcycles.com/
+phone: 07850 936184
 observations:
 - date: 2026-04-15
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''ap-motorcycles'', Farnborough
-    (snapshot 2026-04-15, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260415103641/https://www.motoguzzi.com/gb_EN/dealer-locator/farnborough/ap-motorcycles/
+  fact: 'official Moto Guzzi dealer-locator page for ''ap-motorcycles'', Farnborough (snapshot
+    2026-04-15, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260415103641/https://www.motoguzzi.com/gb_EN/dealer-locator/farnborough/ap-motorcycles/
     ; apmotorcycles.com/.co.uk not found in DNS on 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official GB dealer list, read today, has AP Motorcycles (code GB5470S1),
+    Camp Road 11-15, Farnborough GU14 6EN, for sales and service: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live, and its Moto Guzzi page shows 2026 models of the V7,
+    V85 and Stelvio. It mainly buys and sells motorcycles, and visits are by appointment.
+    Asked about servicing, its FAQ only offers advice: https://ap-motorcycles.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: 11-15 Camp Road, Farnborough, GU14 6EN

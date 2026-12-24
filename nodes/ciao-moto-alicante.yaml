@@ -1,0 +1,36 @@
+id: ciao-moto-alicante
+name: Ciao Moto Alicante
+city: Alicante
+state: ''
+country: ES
+lat: 38.34524
+lon: -0.51607
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.ciaomoto.es/concesionarios/ciao-moto-alicante/
+phone: 966 188 992
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service (code ES8F79S1), at Avda.
+    de Orihuela 99, 03007 Alicante.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page lists the Alicante branch as an official dealer for Moto Guzzi,
+    with sales and workshop hours; the service page names mechanical and electrical work on
+    Moto Guzzi and original parts: https://www.ciaomoto.es/concesionarios/ciao-moto-alicante/
+    and https://www.ciaomoto.es/servicios/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida de Orihuela 99, 03007 Alicante

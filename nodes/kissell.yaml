@@ -3,8 +3,8 @@ name: Kissell Motorsports
 city: Tyrone
 state: PA
 country: US
-lat: 40.6706
-lon: -78.2386
+lat: 40.659326
+lon: -78.259179
 layer: franchise
 capability:
 - full-service
@@ -15,6 +15,8 @@ brands:
 - beta
 - zero
 - ural
+- vespa
+- piaggio
 functions:
 - sales
 - service
@@ -35,7 +37,20 @@ observations:
   fact: Re-verified live. Content still reads 'Your Moto Guzzi Dealer' with V7/V9/V85TT/Mandello/Stelvio
     inventory. Also carries BMW, Beta, Aprilia, Zero, Ural, Intimidator, LandMaster. Hosts
     PA Moto Guzzi Rally annually.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Adventure Motorsports, LLC (US0413), 5165 E. Pleasant
+    Valley Blvd, Tyrone, PA, tel. 814-861-7890, for sales and service, with this shop''s web
+    address: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live with holiday hours for December 2026. It calls the shop a Moto
+    Guzzi dealer and also names Vespa and Piaggio: https://www.kissellmotorsports.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the makes it services, with factory-trained
+    technicians and warranty work: https://www.kissellmotorsports.com/service-department/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 5165 E Pleasant Valley Boulevard, Tyrone, PA 16686

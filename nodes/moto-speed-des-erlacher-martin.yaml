@@ -8,23 +8,46 @@ lon: 11.64738054
 layer: independent
 capability:
 - full-service
+- performance
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
+- sales
 - service
-url: http://www.motospeed.info/kontakt-i.php
+url: https://www.motospeed.info/
 phone: 0472-835397
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTO SPEED
-    DES ERLACHER MARTIN"; address: Via della Pusteria 4, 39040 Varna (BZ); type=services;
-    dealerCd=ITA117; website: http://www.motospeed.info/kontakt-i.php; verified via
-    official Piaggio Group dealerlocator API 2026-08-22'
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "MOTO SPEED DES ERLACHER
+    MARTIN"; address: Via della Pusteria 4, 39040 Varna (BZ); type=services; dealerCd=ITA117;
+    website: http://www.motospeed.info/kontakt-i.php; verified via official Piaggio Group
+    dealerlocator API 2026-08-22'
 - date: 2026-08-22
   method: website
   fact: 'pass-2 check: site unreachable (HTTP 400)'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has MOTO SPEED (ITA117), Via della Pusteria 4, 39040
+    Varna (BZ), tel. 0472-835397, as service only, for Aprilia, Moto Guzzi, Piaggio and Vespa:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live: workshop, sale of new and used motorcycles, parts. It shows
+    Moto Guzzi among the makes it is an authorized workshop for; address and telephone are
+    the same as ours: https://www.motospeed.info/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page describes a Dynojet test bench, engine overhaul, suspension work,
+    repairs with diagnostic tools and periodic service: https://www.motospeed.info/werkstatt'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact address that we and the maker link answers 404; the site was rebuilt:
+    http://www.motospeed.info/kontakt-i.php'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
 address: Via della Pusteria 4, 39040 Varna (BZ)

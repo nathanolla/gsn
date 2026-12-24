@@ -1,0 +1,32 @@
+id: leconte-cesson-sevigne
+name: Leconte Cesson
+city: Cesson-Sévigné
+state: ''
+country: FR
+lat: 48.113949
+lon: -1.629873
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- service
+url: https://www.lecontecesson.fr/
+phone: 02 23 45 09 99
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.lecontecesson.fr/) is live, calls it a dealer for Piaggio, Vespa
+    and Aprilia, and offers workshop booking. Neither the home page nor the contact page names
+    Moto Guzzi. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 77 rue de Rennes, 35510 Cesson-Sévigné

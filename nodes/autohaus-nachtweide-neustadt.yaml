@@ -1,0 +1,37 @@
+id: autohaus-nachtweide-neustadt
+name: Autohaus Nachtweide
+city: Neustadt an der Weinstraße
+state: ''
+country: DE
+lat: 49.34780932
+lon: 8.17575065
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- can-am
+- cfmoto
+- royal-enfield
+functions:
+- sales
+- service
+url: https://autohaus-fischer-nw.de/motorraeder/
+phone: +49 6321 491740
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The marques page names Moto Guzzi (https://autohaus-fischer-nw.de/marken/). The motorcycle
+    page offers sales and workshop service (https://autohaus-fischer-nw.de/motorraeder/).
+    The contact page confirms address and telephone, and has opening hours for two-wheelers
+    (https://autohaus-fischer-nw.de/kontakt/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Nachtweide 24, 67433 Neustadt an der Weinstraße

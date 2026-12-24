@@ -12,7 +12,7 @@ brands:
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://www.otomobilite.com/tr/otomobilite-noktalari.html
 phone: 0212 401 55 00
 observations:
 - date: 2026-09-10
@@ -26,6 +26,15 @@ observations:
     Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has been served
     in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently shows the
     Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own location page lists Basin Ekspres for sales and for service, with
+    Moto Guzzi at both, at Basin Ekspres Yan Yol 37, telephone 0212 401 5500: https://www.otomobilite.com/tr/otomobilite-noktalari.html'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The quote form of the importer''s site no longer offers a Dogan Trend dealer. It
+    names ''Çelik Motor - Basın Ekspres'' in Istanbul, without address: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+    . The dealer map there is empty today.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

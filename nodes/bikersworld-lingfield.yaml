@@ -1,0 +1,32 @@
+id: bikersworld-lingfield
+name: Bikersworld
+city: Lingfield
+state: ''
+country: GB
+lat: 51.191394
+lon: -0.010127
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- service
+- parts
+url: http://www.apriliabikes.co.uk
+phone: +44 1342 325955
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The about page (https://bikersworldonlinestore.myshopify.com/pages/about-us) says
+    it is an authorised service and warranty centre for Aprilia and Moto Guzzi, with factory-trained
+    technicians, factory diagnostics, a dyno and MOT tests by appointment. It also sells performance
+    parts for both marques. Address and telephone match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Unit 2, Crop Drier Works, Bowerland Lane, Lingfield, Surrey, RH7 6DF

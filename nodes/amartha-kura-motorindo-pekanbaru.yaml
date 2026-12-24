@@ -38,6 +38,16 @@ observations:
   fact: 'Grading review (claude): evidence shows sales/booking or generic multi-brand service,
     not Guzzi-specific wrenching depth — full-service downgraded to satellite per methodology,
     same bar applied across the whole 2026-09 sweep.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s international list for Indonesia of today, but the importer''s
+    Moto Guzzi dealer page lists it as its Pekanbaru outlet. The address and telephone shown
+    there are those of the Ampera dealer in Jakarta, so they are not usable: https://motoguzzi.co.id/dealer'
+- date: 2026-12-24
+  method: website
+  fact: 'Piaggio Indonesia''s report of the opening on 22 November 2025 still stands: 4-brand
+    Motoplex with sales, service and spare parts at Sudirman City Square E-12-14, Jl. Jend.
+    Sudirman, Pekanbaru: https://vespa.co.id/id/magazine/read/perluas-eksistensi-ke-sumatera-pt-piaggio-indonesia-membuka-deal'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

@@ -17,11 +17,24 @@ phone: 02-55188289
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Oldrati Milano";
-    address: Via Tito Livio, 8, 20137 Milano (MI); type=dealers; dealerCd=ITA3BNS8;
-    website: https://oldratimoto.it/; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
-status: active
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Oldrati Milano"; address:
+    Via Tito Livio, 8, 20137 Milano (MI); type=dealers; dealerCd=ITA3BNS8; website: https://oldratimoto.it/;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Not on the maker''s Moto Guzzi list for Italy today: no entry at Via Tito Livio 8,
+    Milano, and no code ITA3BNS8. The firm''s site in Pedrengo (Bergamo) is on it as ITA3BNS1
+    (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The firm's own contact page gives only the showroom at Viale Kennedy 25, Pedrengo
+    (BG), and a registered office in Bergamo. It names no Milan site and gives no notice of
+    closing (https://oldratimoto.it/contatti/).
+- date: 2026-12-24
+  method: website
+  fact: The firm's locations page describes only the Pedrengo (Bergamo) site and names no
+    Milan site; the home page title still mentions Milan (https://oldratimoto.it/le-nostre-sedi/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
 address: Via Tito Livio, 8, 20137 Milano (MI)

@@ -1,0 +1,42 @@
+id: evolution-motos-ames
+name: Evolution Motos
+city: O Milladoiro (Ames)
+state: ''
+country: ES
+lat: 42.846603
+lon: -8.57516
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- honda
+- sym
+- zontes
+- benelli
+- voge
+- keeway
+- ktm
+- husqvarna
+- gas-gas
+functions:
+- service
+url: https://evolutionmotos.es/
+phone: 981 163 955
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ESS385).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://evolutionmotos.es/) shows a workshop at this address. It
+    names itself official service for Piaggio, Vespa, Aprilia and others. Moto Guzzi is not
+    in that list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avda. Rosalía de Castro 17, O Milladoiro, Ames

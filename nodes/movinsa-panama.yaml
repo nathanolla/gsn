@@ -19,16 +19,26 @@ phone: +507 375-7742
 observations:
 - date: 2026-08-22
   method: website
-  fact: MOVINSA (Movilidad Internacional S.A., a Grupo Posada company) runs a "Motos
-    & Scooters" division (movinsa.com.pa/projects/motos-scooters/) and homepage states
-    alliances with leading global manufacturers; contact +507 375-7742.
+  fact: MOVINSA (Movilidad Internacional S.A., a Grupo Posada company) runs a "Motos & Scooters"
+    division (movinsa.com.pa/projects/motos-scooters/) and homepage states alliances with
+    leading global manufacturers; contact +507 375-7742.
 - date: 2026-08-22
   method: website
-  fact: Cybo directory listing titled "Vespa Panama - VESPA APRILIA MOTO GUZZI, EDIFICIO
-    MOVINSA" ties the Vespa/Aprilia/Moto Guzzi storefront to the MOVINSA building;
-    a newer Vespapanama Facebook page (facebook.com/61558722722723) also exists. Street
-    address not retrievable (directory blocked fetch), so lat/lon 0.0.
-last_verified: 2026-08-22
-verified_by: claude-zai-latam-lane
+  fact: Cybo directory listing titled "Vespa Panama - VESPA APRILIA MOTO GUZZI, EDIFICIO MOVINSA"
+    ties the Vespa/Aprilia/Moto Guzzi storefront to the MOVINSA building; a newer Vespapanama
+    Facebook page (facebook.com/61558722722723) also exists. Street address not retrievable
+    (directory blocked fetch), so lat/lon 0.0.
+- date: 2026-12-24
+  method: website
+  fact: The Motos & Scooters page names Moto Guzzi among the brands that MOVINSA represents
+    in Panama, with Vespa, Aprilia, TVS and Alpha; address Edificio Movinsa, Via Porras, telephone
+    +507 375-7742. https://movinsa.com.pa/projects/motos-scooters/
+- date: 2026-12-24
+  method: website
+  fact: A direct request to movinsa.com.pa got no answer (connection closed, 3 tries); a second
+    fetch tool read the page.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid
+address: Edificio Movinsa, Vía Porras, Ciudad de Panamá

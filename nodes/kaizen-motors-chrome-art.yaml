@@ -6,13 +6,13 @@ lat: 36.51727
 lon: 36.16619
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
 - sales
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html
+url: https://kaizenmotors.com.tr/
 phone: 0531 936 74 34
 observations:
 - date: 2026-09-10
@@ -24,6 +24,21 @@ observations:
     from the page store data. Turkish network is operated by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html
     states Moto Guzzi has been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr
     currently shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi site for Türkiye names Kaizen Motors (Chrome Art) under
+    Hatay in the dealer list of its enquiry form. The map and address list on the same page
+    is empty today, so address and telephone could not be compared there: https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page gives the Belen branch at Derebahçe, Girne Cd. No:12, with
+    service telephone 0531 936 74 34 (the one we have) and shop telephone 0539 925 88 10:
+    https://kaizenmotors.com.tr/iletisim.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The home page calls the shop an authorized dealer of Moto Guzzi and an authorized
+    sales and service point, with parts: https://kaizenmotors.com.tr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Derebahçe Mah. Girne Cad. No:12, Belen/Hatay

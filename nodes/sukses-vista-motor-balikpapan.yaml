@@ -6,7 +6,7 @@ lat: -1.2486723
 lon: 116.8356608
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - Aprilia
 - Moto Guzzi
@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0821) 51005808
@@ -25,6 +26,15 @@ observations:
     Tengah, Balikpapan, phone (0821) 51005808, brand AGPV, dealer code DEALER-ID-64, flagged
     Motoplex. Also on https://motoguzzi.co.id/dealer (no phone listed there). Service depth
     unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's public dealer list for Indonesia (fetched 2026-12-24) has this shop as
+    DEALER-ID-64, for sales and service, with the same address and position as our entry.
+- date: 2026-12-24
+  method: website
+  fact: The dealer page of Moto Guzzi Indonesia lists this shop today at the same address.
+    It gives no telephone. https://motoguzzi.co.id/en/dealer
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Jl. Ahmad Yani, Karang Rejo, Balikpapan Tengah, Balikpapan 76122

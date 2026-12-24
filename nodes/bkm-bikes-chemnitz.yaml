@@ -3,29 +3,41 @@ name: BKM Bikes Handels GmbH
 city: Chemnitz
 state: ''
 country: DE
-lat: 50.8324
-lon: 12.9189
+lat: 50.80768005
+lon: 12.87705315
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
-url: ''
-phone: ''
+url: https://www.bkm-bikes.de/
+phone: +49 371 6461770
 observations:
 - date: 2026-02-11
   method: official-locator
   fact: 'official Moto Guzzi dealer-locator page for ''bkm-bikes-handels-gmbh'', Chemnitz
     (snapshot 2026-02-11, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260211130815/https://www.motoguzzi.com/de_DE/dealer-locator/chemnitz/bkm-bikes-handels-gmbh/
-    ; bkm-bikes.de exists but is Cloudflare bot-walled (403 on 2026-08-22), identity
-    not confirmed on-site'
+    ; bkm-bikes.de exists but is Cloudflare bot-walled (403 on 2026-08-22), identity not confirmed
+    on-site'
 - date: 2026-08-22
   method: website
   fact: 'pass-2 check: site unreachable (403 Cloudflare bot-wall on bkm-bikes.de)'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
-status: unverified
-geocode: city-centroid
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Germany today (code DE0803, https://www.motoguzzi.com/de_DE/dealer-locator/):
+    BKM Bikes Handels GmbH, Winklhofer Str. 4, 09116 Chemnitz, sales and service, qualified
+    for Moto Guzzi. It names bkm-bikes.de as the shop''s web address.'
+- date: 2026-12-24
+  method: website
+  fact: https://www.bkm-bikes.de/de answered with a bot check (HTTP 403, 1 try). The page
+    could not be read.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Winklhofer Str. 4, 09116 Chemnitz

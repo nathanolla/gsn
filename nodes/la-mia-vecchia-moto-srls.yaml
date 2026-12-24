@@ -7,7 +7,7 @@ lat: 38.19408
 lon: 15.35059
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,10 +17,17 @@ phone: 090-6019669
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LA MIA VECCHIA
-    MOTO s.r.l.s."; address: Via Manzoni, 16, 98040 Torregrotta (ME); type=services;
-    dealerCd=IT160W; verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "LA MIA VECCHIA MOTO
+    s.r.l.s."; address: Via Manzoni, 16, 98040 Torregrotta (ME); type=services; dealerCd=IT160W;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for Italy has LA MIA VECCHIA MOTO s.r.l.s. (IT160W), Via Manzoni
+    16, 98040 Torregrotta (ME), tel. 090-6019669, as service only, for Moto Guzzi: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/it/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s store page that we link answered 403 (Access Denied): https://www.motoguzzi.com/it_it/store-locator/torregrotta/la-mia-vecchia-moto-s-r-l-s/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Manzoni, 16, 98040 Torregrotta (ME)

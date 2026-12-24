@@ -1,0 +1,34 @@
+id: moto-mondo-zagreb
+name: Moto Mondo
+city: Zagreb
+state: ''
+country: HR
+lat: 45.8092608
+lon: 15.9559622
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+- parts
+url: https://www.moto-mondo.hr/
+phone: 01 3012 700
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.moto-mondo.hr/servis/ describes a sales and service centre for Aprilia,
+    Piaggio, Vespa and Moto Guzzi with original parts and accessories. Same address and telephone
+    as the maker's list. The menu shows the Stelvio, V100 Mandello, V85 and V7.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Josipa Hanuša 1, 10000 Zagreb

@@ -7,7 +7,7 @@ lat: 42.2814665
 lon: -73.9809282
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - cfmoto
@@ -28,7 +28,18 @@ observations:
   method: website
   fact: 'Site loads with promotions active July-Sept 2026 (Moto Guzzi Days, Aprilia Days,
     Vespa Days, 0.99% APR). [source: https://www.townlinemotorsports.com/]'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0459): sales and service,
+    same address and telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: Home page names Moto Guzzi for the Cairo store; address and telephone match. https://www.townlinemotorsports.com/
+- date: 2026-12-24
+  method: website
+  fact: 'Service page: tune-ups, electrical work, engine rebuilds and state inspections at
+    Westerlo and Cairo. https://www.townlinemotorsports.com/Services/Motorsports-Service-Repair'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 7186 Route 32, Cairo, NY 12413

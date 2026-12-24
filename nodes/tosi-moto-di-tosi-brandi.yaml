@@ -5,22 +5,37 @@ state: ''
 country: IT
 lat: 44.04238544
 lon: 12.56673606
-layer: independent
+layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
 functions:
+- sales
 - service
-url: http://www.tosimoto.com/
+- parts
+url: https://tosimoto.com/
 phone: 0541-375753
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TOSI MOTO DI
-    TOSI BRANDI"; address: VIA NUOVA CIRCONVALLAZIONE 67/71, 47924 RIMINI (RN); type=services;
-    dealerCd=ITA043; website: http://www.tosimoto.com/; verified via official Piaggio
-    Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "TOSI MOTO DI TOSI BRANDI";
+    address: VIA NUOVA CIRCONVALLAZIONE 67/71, 47924 RIMINI (RN); type=services; dealerCd=ITA043;
+    website: http://www.tosimoto.com/; verified via official Piaggio Group dealerlocator API
+    2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24, as dealer
+    and service point (code ITA043), with the same address and telephone as our entry.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page says that it is an official Moto Guzzi dealer in Rimini, shows a
+    new Guzzi Stelvio in stock and names its own authorised workshop and original parts: https://tosimoto.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Via Circonvallazione Nuova 71, 47924 Rimini and telephone
+    0541 375753: https://tosimoto.com/contattaci/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Circonvallazione Nuova 71, 47924 Rimini (RN)

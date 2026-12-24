@@ -1,0 +1,33 @@
+id: unicar-alba-moto
+name: Unicar Alba Moto
+city: Alba
+state: ''
+country: IT
+lat: 44.66440381
+lon: 7.98096398
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- aprilia
+functions:
+- sales
+- service
+url: https://www.unicarspa.it/concessionaria-auto/unicar-alba-moto/
+phone: +39 0173 262568
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The branch page (https://www.unicarspa.it/concessionaria-auto/unicar-alba-moto/) presents
+    a Piaggio, Aprilia and Moto Guzzi dealer at this address and telephone, with sales and
+    a workshop.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Guerrieri di Mirafiori 8, Fraz. Gallo, 12051 Alba (CN)

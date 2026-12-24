@@ -1,0 +1,31 @@
+id: rapley-motorsports-grants-pass
+name: Rapley Motorsports
+city: Grants Pass
+state: OR
+country: US
+lat: 42.43744
+lon: -123.32953
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- vespa
+- piaggio
+functions:
+- sales
+url: https://www.rapleymotorsports.com/
+phone: (541) 244-1422
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales only; service is not marked.
+- date: 2026-12-24
+  method: website
+  fact: Live. Presents itself as a Vespa and Piaggio dealer for scooters and electric bicycles,
+    with a repair shop at 428 SW 5th St. The home, models and service pages do not name Moto
+    Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 428 SW 5th St, Grants Pass, OR 97526

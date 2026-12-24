@@ -7,7 +7,7 @@ lat: 45.25123
 lon: -93.03732
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - vespa
@@ -28,17 +28,28 @@ phone: (612) 321-8867
 observations:
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator (Forest Lake, MN); verified
-    2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator (Forest Lake, MN); verified 2026-07-26.
 - date: 2026-07-26
   method: website
-  fact: 'Own site shows promotions dated through July 31 2026 and 2024-2026 model-year
-    inventory with financing offers. [source: https://www.ecofunmotorsports.com/]'
+  fact: 'Own site shows promotions dated through July 31 2026 and 2024-2026 model-year inventory
+    with financing offers. [source: https://www.ecofunmotorsports.com/]'
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Moto Guzzi inventory link and military/first-responders
-    promotion; heavy 2026 references; phone matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Moto Guzzi inventory link and military/first-responders promotion;
+    heavy 2026 references; phone matches node.'
+- date: 2026-12-24
+  method: website
+  fact: 'Site live. Address and telephone of the Forest Lake store match ours; Moto Guzzi
+    is among its brands: https://www.ecofunmotorsports.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page describes an own workshop and names Moto Guzzi among the makes it
+    services: https://www.ecofunmotorsports.com/Service/Service-Department'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched today, code US0419: Ecofun LLC, 9269 Lake
+    Dr NE, Forest Lake MN, dealers and services.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 9269 Lake Dr NE, Forest Lake, MN 55025

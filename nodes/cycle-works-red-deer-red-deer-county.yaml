@@ -7,7 +7,7 @@ lat: 52.28954
 lon: -113.87227
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 functions:
@@ -20,7 +20,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/CA/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''Cycle Works Red Deer'', 207 Burnt Ridge Road, Red Deer
     County T4S 0K6; active:true; type=dealers,services.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s Canadian dealer list has Cycle Works Red Deer, 207 Burnt Ridge Road,
+    Red Deer County T4S 0K6 (code CAN137, Moto Guzzi, sales and service): https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ca/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s home page shows the same address and telephone and names Moto Guzzi among
+    its brands: https://www.cycleworksreddeer.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names Moto Guzzi among the makes that its technicians maintain:
+    https://www.cycleworksreddeer.com/service-repair-atvs-utvs-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 207 Burnt Ridge Road, Red Deer County T4S 0K6
+url: https://www.cycleworksreddeer.com/

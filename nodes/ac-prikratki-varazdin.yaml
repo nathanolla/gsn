@@ -1,0 +1,32 @@
+id: ac-prikratki-varazdin
+name: AC Prikratki
+city: Varaždin
+state: ''
+country: HR
+lat: 46.2899535
+lon: 16.3455626
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- piaggio
+- aprilia
+functions:
+- service
+url: https://autoprikratki.hr/
+phone: 042 242 201
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Croatia, for service only.
+- date: 2026-12-24
+  method: website
+  fact: 'https://autoprikratki.hr/kontakt/ is live. A car dealer with a motorcycle section:
+    it gives 042 242 200 and 042 494 934 for Kia and Piaggio, a workshop and a parts desk.
+    The home page offers a new Aprilia. The 3 pages read (home, service, contact) do not name
+    Moto Guzzi.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Zagrebačka 110, 42000 Varaždin

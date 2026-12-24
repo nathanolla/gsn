@@ -1,5 +1,5 @@
 id: guzzipower
-name: GuzziPower (Ed Milich)
+name: GuzziPower
 city: Torrance
 state: CA
 country: US
@@ -30,6 +30,18 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: guzzipower.com live (HTTP 200); confirms Guzzi performance shop
     (Ed Milich, Torrance); no closure indicators; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
-status: active
+- date: 2026-12-24
+  method: website
+  fact: 'The store page offers Guzzi performance parts, cylinder head work, and custom race
+    and fabrication work: https://guzzipower.com/store/'
+- date: 2026-12-24
+  method: website
+  fact: 'The page is old: the server gives 3 December 2023 as the last change of the store
+    page, and the newest dated item on the news page is a race of April 2015: https://guzzipower.com/news/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
+eras:
+- tonti
+- small-block
+- carc

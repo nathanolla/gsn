@@ -12,14 +12,32 @@ brands:
 - moto-guzzi
 functions:
 - sales
-url: https://www.motoguzzi.com/it_it/store-locator/roma/zerocento-moto-srl-3/
+- service
+- parts
+url: https://www.zerocentomoto.it/
 phone: 06-66412306
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "ZEROCENTO MOTO
-    SRL"; address: Via Appia Nuova, 650 A/B/C/D, 00179 Roma (RM); type=dealers; dealerCd=ITA597S2;
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "ZEROCENTO MOTO SRL";
+    address: Via Appia Nuova, 650 A/B/C/D, 00179 Roma (RM); type=dealers; dealerCd=ITA597S2;
     verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24 with 3 places:
+    Via Appia Nuova 650 (sales, ITA597S2, our entry), Via Mondragone 13-15 (service, ITA597S3)
+    and Via delle Tre Fontane 170 (sales and service, ITA597S1).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page says that it is an official Piaggio Group dealer with Moto Guzzi.
+    It gives the showroom at Via Appia Nuova 650, the workshop at Via Mondragone 13/15 and
+    parts at Via Mondragone 17, all with telephone 06 66412306, and December 2026 offers:
+    https://www.zerocentomoto.it/'
+- date: 2026-12-24
+  method: website
+  fact: 'The same page announces open days on 11 and 12 December at its EUR branch, Via delle
+    Tre Fontane 170: https://www.zerocentomoto.it/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Appia Nuova 650, 00179 Roma (RM)

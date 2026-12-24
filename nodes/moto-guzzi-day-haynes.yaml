@@ -1,0 +1,32 @@
+id: moto-guzzi-day-haynes
+name: Buell & Moto Guzzi Day at Haynes Motor Museum
+city: Sparkford
+state: ''
+country: GB
+lat: 51.04561
+lon: -2.54933
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+- museum
+url: https://www.ukbuellgroup.co.uk/2027-buell-moto-guzzi-day
+event_start: 2027-05-23
+event_end: 2027-05-23
+address: Haynes Motor Museum, Sparkford, Yeovil, BA22 7LH
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page (https://www.ukbuellgroup.co.uk/2027-buell-moto-guzzi-day): Sunday
+    23 May 2027 from 10:00, free and informal, at the Haynes Motor Museum, Sparkford, Yeovil
+    BA22 7LH. Other makes are welcome. Coords: postcode.'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Event board of the Moto Guzzi Riders Forum: post of 21 Nov 2026 with the same date
+    and place (https://www.guzziriders.org/moto-guzzi-day-2027-haynes-museum-23rd-may_topic16139.html).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

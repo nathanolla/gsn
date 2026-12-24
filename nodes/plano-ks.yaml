@@ -36,7 +36,19 @@ observations:
   fact: 'Re-verification: site alive (HTTP 200); title confirms "Motorcycle, Scooter, ATV
     Dealer in Plano, TX | Plano Kawasaki Suzuki Aprilia Moto Guzzi Vespa Genuine"; LD+JSON
     schema type MotorcycleDealer; Moto Guzzi confirmed in description'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's Moto Guzzi list for the US today as US0395, Plano Fun Center, 3405
+    N Central Expressway, Plano, sales and service, telephone (972) 422-4111 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores).
+- date: 2026-12-24
+  method: website
+  fact: The home page names Moto Guzzi among its brands, with links to new models and stock.
+    Address 3405 N Central Expy and telephone 972-422-4111 match ours (https://www.planokawasakisuzuki.com/).
+- date: 2026-12-24
+  method: website
+  fact: The service page describes an own workshop with trained technicians, inspections and
+    quick repairs; its text names Kawasaki and Suzuki, not Moto Guzzi (https://www.planokawasakisuzuki.com/Service).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3405 N Central Expy, Plano, TX 75023

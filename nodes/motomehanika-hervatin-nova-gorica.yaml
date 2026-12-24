@@ -1,0 +1,42 @@
+id: motomehanika-hervatin-nova-gorica
+name: Motomehanika Hervatin
+city: Nova Gorica
+state: ''
+country: SI
+lat: 45.9540361
+lon: 13.6734952
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- suzuki
+functions:
+- sales
+- service
+- parts
+url: https://www.motomehanika.si/
+phone: +386 5 302 56 36
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Slovenia, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motomehanika.si/ says it has repaired motorcycles since 1993 and later
+    became an authorised service shop for Moto Guzzi, among other marques. It shows an offer
+    for a new Moto Guzzi V85 TT, dated 2025-05-22, and the same address.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motomehanika.si/servis_motornih_koles.php names Moto Guzzi among the marques
+    it services and supplies original parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Industrijska c. 9, Kromberk, 5000 Nova Gorica
+eras:
+- v85

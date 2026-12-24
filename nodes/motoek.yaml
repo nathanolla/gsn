@@ -23,6 +23,14 @@ observations:
     Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has been served
     in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently shows the
     Stelvio/V100/V85/V7 lineup, copyright 2026).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s service page loads, but its map holds no entries today, so the entry
+    could not be checked again: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+- date: 2026-12-24
+  method: website
+  fact: https://www.motoek.com/ answers 403 with a bot check. It could not be read, so it
+    is not known if it belongs to this shop.
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: active

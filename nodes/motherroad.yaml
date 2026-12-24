@@ -3,8 +3,8 @@ name: Mother Road Motorsports
 city: Tulsa
 state: OK
 country: US
-lat: 36.13
-lon: -96.01
+lat: 36.1313885
+lon: -96.0070267
 layer: franchise
 capability:
 - full-service
@@ -35,7 +35,19 @@ observations:
   fact: Re-verified live. Content confirms 'Piaggio - the parent company of renowned brands
     Aprilia®, Moto Guzzi and Vespa'. 'Shop Moto Guzzi' link present. Family-owned by Steve
     Lambert.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Mother Road Motor Sports" (US0393),
+    Tulsa, OK, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Service page says it is an authorised service and warranty centre for Moto Guzzi,
+    uses the Piaggio diagnostic system and has a Piaggio-certified mechanic. https://www.motherroadmotorsports.com/service-repair-motorcycles-dealership--service
+- date: 2026-12-24
+  method: website
+  fact: Home page gives 2208 Southwest Blvd, Tulsa, OK 74107, telephone 918.660.2883, and
+    shows a current Moto Guzzi holiday offer. https://www.motherroadmotorsports.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2208 Southwest Blvd, Tulsa, OK 74107

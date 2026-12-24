@@ -7,9 +7,12 @@ lat: 43.3874974
 lon: 10.4626512
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/rosignano-marittimo/motorpoint-snc-di-simone-donati/
@@ -17,11 +20,20 @@ phone: 0586/760123
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorpoint
-    snc di Simone Donati"; address: Via G. Rossa, 16, 57016 Rosignano Marittimo (LI);
-    type=services; dealerCd=IT306J; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motorpoint snc di Simone
+    Donati"; address: Via G. Rossa, 16, 57016 Rosignano Marittimo (LI); type=services; dealerCd=IT306J;
+    verified via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: Motorpoint snc
+    di Simone Donati, Via G. Rossa, 16, 57016 Rosignano Marittimo, code IT306J, listed for
+    service only, same telephone as ours (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The maker''s page of this shop, our present url, answered a script with 403 (1 try):
+    https://www.motoguzzi.com/it_it/store-locator/rosignano-marittimo/motorpoint-snc-di-simone-donati/
+    This is a bot wall and no sign of closing.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via G. Rossa, 16, 57016 Rosignano Marittimo (LI)

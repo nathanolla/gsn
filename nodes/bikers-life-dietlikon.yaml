@@ -1,0 +1,36 @@
+id: bikers-life-dietlikon
+name: Biker's Life (Motowelt 24 AG)
+city: Dietlikon
+state: ''
+country: CH
+lat: 47.414908
+lon: 8.622452
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- bmw
+functions:
+- sales
+- service
+- parts
+- warranty
+url: https://bikers-life.ch/
+phone: +41 44 434 87 00
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own workshop page (https://bikers-life.ch/werkstatt) names Moto Guzzi for service,
+    diagnosis and repair, and says that it does warranty work for Moto Guzzi as an authorised
+    shop. The contact page confirms the address.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Industriestrasse 14, 8305 Dietlikon

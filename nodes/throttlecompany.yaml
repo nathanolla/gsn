@@ -16,7 +16,7 @@ functions:
 - sales
 - service
 - parts
-url: https://www.throttlecompany.com
+url: https://throttlecompany.com/
 phone: (614) 600-2421
 observations:
 - date: 2026-07-26
@@ -27,7 +27,22 @@ observations:
   fact: 'Own site newsletters dated February, March and April 2026; ''NEW 2026 & 2027 Moto
     Guzzi Models incoming''; Royal Enfield Classic 650 pre-order through March 31, 2026. [source:
     https://www.throttlecompany.com]'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list of 2026-12-24 as "Throttle Company Vintage Motorcycles
+    LLC" (US0417), Columbus, OH, type sales and service, Moto Guzzi among its brands.
+- date: 2026-12-24
+  method: website
+  fact: Moto Guzzi page lists several 2027 models in stock (V7, V85, Stelvio). https://throttlecompany.com/moto-guzzi/
+- date: 2026-12-24
+  method: website
+  fact: 'Service page: the workshop now does routine maintenance and straightforward repairs
+    only, and takes no vintage restoration or long projects at present. https://throttlecompany.com/service/'
+- date: 2026-12-24
+  method: website
+  fact: Home page gives W Mound St, Columbus, OH 43223, telephone 614-600-2421, open Wednesday
+    to Saturday, closed Sundays for the winter. https://throttlecompany.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1130 West Mound Street, Columbus, OH 43223

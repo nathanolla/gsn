@@ -12,6 +12,7 @@ brands:
 - Moto Guzzi
 functions:
 - sales
+- service
 - parts
 url: https://www.facebook.com/APMG.Sucat/
 observations:
@@ -33,6 +34,19 @@ observations:
     fetched 2026-09-10 (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/ph/G/stores),
     despite being the consolidation flagship per the July 2025 trade press; distribution changed
     hands at end-2025 (MSI out, Piaggio PH subsidiary in) — current operation unconfirmed.'
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's list for the Philippines (4 shops, fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: A trade press notice of 2025-07-29, read again today, says that the Brixton store
+    closes on 2025-07-31 and that Aprilia and Moto Guzzi sales and service continue at Lot
+    8 B2 Dona Irenea St., Ireneville, Sucat. https://insideracing.com.ph/aprilia-moto-guzzi-brixton-store-consolidates-operations-with-paranaque-facility/
+- date: 2026-12-24
+  method: website
+  fact: The Facebook page answered with an error page (HTTP 400, 1 try), so current operation
+    is not confirmed. https://www.facebook.com/APMG.Sucat/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: unverified
+address: Lot 8 B2 Doña Irenea St., Ireneville, Sucat, Parañaque

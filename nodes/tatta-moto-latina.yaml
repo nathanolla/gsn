@@ -1,0 +1,35 @@
+id: tatta-moto-latina
+name: Tatta Moto
+city: Latina
+state: ''
+country: IT
+lat: 41.45887
+lon: 12.928588
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.tatta.it/
+phone: 0773 327688
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own workshop page (https://www.tatta.it/assistenza/assistenza.htm) offers official
+    service and original parts and shows Moto Guzzi with Aprilia, Piaggio and Vespa. The contact
+    page (https://www.tatta.it/contatti/contatti.htm) lists the Latina shop; address and telephone
+    match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via dei Piceni 10-12, 04100 Latina (LT)

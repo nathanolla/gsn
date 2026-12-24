@@ -1,0 +1,29 @@
+id: mvs-zweiradshop-wiener-neustadt
+name: MVS Zweiradshop
+city: Wiener Neustadt
+state: ''
+country: AT
+lat: 47.822042
+lon: 16.219939
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://zweiradshop-wienerneustadt.at/de
+phone: +43 2622 28306
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://zweiradshop-wienerneustadt.at/de answers HTTP 403 with a bot check on 2026-12-24.
+    The page content could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fischauergasse 207, 2700 Wiener Neustadt

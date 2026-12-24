@@ -1,0 +1,39 @@
+id: u-media-yokohama-shin-yamashita
+name: U-MEDIA Yokohama Shin-Yamashita
+city: Yokohama
+state: ''
+country: JP
+lat: 35.4410141
+lon: 139.6585215
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- benelli
+- honda-motorcycles
+- yamaha
+- suzuki
+- kawasaki
+functions:
+- sales
+- service
+url: https://u-media.ne.jp/shop/detail.php?shop=23
+phone: 045-628-0070
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://u-media.ne.jp/shop/detail.php?shop=23 says that this shop is an authorised
+    Piaggio Group Japan dealer that sells new Moto Guzzi. https://u-media.ne.jp/maker/?makercd=13
+    lists new V7 models in stock at this shop. The group also names a Yokohama Shin-Yamashita
+    workshop. Address and telephone agree with the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1-17-39 Shin-Yamashita 2F, Naka-ku, Yokohama, Kanagawa 231-0801

@@ -5,13 +5,12 @@ state: GA
 country: US
 lat: 33.7515
 lon: -84.7477
-layer: franchise
+layer: independent
 capability:
-- full-service
+- satellite
 brands:
-- moto-guzzi
 - aprilia
-- vespa
+- piaggio
 - cfmoto
 functions:
 - sales
@@ -29,7 +28,23 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Southeast Motorcycle" (Douglasville,
     GA); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's US list (fetched 2026-12-24); no entry in Douglasville or within
+    6 km.
+- date: 2026-12-24
+  method: website
+  fact: 'The visible menu no longer offers Moto Guzzi: the Guzzi links are switched off in
+    the page source, and the name is left only in the keywords. The shop is open at 6401 Spring
+    St. https://www.southeastmotorcycle.com/'
+- date: 2026-12-24
+  method: website
+  fact: The shop's own stock search for new Moto Guzzi gives 0 results. https://www.southeastmotorcycle.com/new-moto-guzzi-motorcycles-for-sale-blairsville-ga-jacksonville-fl-charleston-sc--inventory?make=moto%20guzzi
+- date: 2026-12-24
+  method: website
+  fact: The service page offers repair of CFMOTO, BMW, Harley-Davidson and pre-owned motorcycles
+    of other major brands; Guzzi is not named. https://www.southeastmotorcycle.com/repair-your-motorcycle-with-certified-technicians-blairsville-ga-jacksonville-fl-charleston-sc--service
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 6401 Spring St, Douglasville, GA 30134

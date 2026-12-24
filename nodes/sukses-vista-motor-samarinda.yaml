@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (0813) 99996334
@@ -24,6 +25,15 @@ observations:
     fetched 2026-09-10) lists "Sukses Vista Motor" at Jl. Arief Rahman Hakim No. 17, Samarinda,
     East Kalimantan, phone (0813) 99996334, brand AGPV, dealer code DEALER-ID-63, flagged
     Motoplex. Same listing on https://motoguzzi.co.id/dealer. Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: Sukses Vista Motor,
+    code DEALER-ID-63, Jl. Arief Rahman Hakim No. 17, Samarinda, Kalimantan Timur, type dealers
+    and services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists it at Jl. Arief Rahman Hakim 17, Samarinda,
+    but with another telephone, (0853) 47000506: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

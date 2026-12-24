@@ -1,0 +1,37 @@
+id: ceriani-moto-castellanza
+name: Ceriani Moto
+city: Castellanza
+state: ''
+country: IT
+lat: 45.6147396
+lon: 8.8811727
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- suzuki
+- benelli
+- keeway
+functions:
+- sales
+- service
+- parts
+url: https://cerianimoto.it/
+phone: 0331 679450
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site (https://cerianimoto.it/) says it is an official dealer for Suzuki,
+    Aprilia, Moto Guzzi, Benelli and Keeway. Its service page (https://cerianimoto.it/servizi/)
+    names scheduled services under the official Moto Guzzi warranty, repairs and original
+    parts. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Buon Gesù 33, 21053 Castellanza (VA)

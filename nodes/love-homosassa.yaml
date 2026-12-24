@@ -7,7 +7,7 @@ lat: 28.7813722
 lon: -82.6151001
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -39,6 +39,23 @@ observations:
   fact: 'Re-verified live. Site title: ''Powersports Dealer in Homosassa, FL | Love Motorsports''.
     Moto Guzzi confirmed in brand keywords alongside Aprilia, BMW, Honda, KTM, Piaggio, Polaris,
     Suzuki, Vespa, Yamaha, and others.'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Love Motorsports", code
+    US0435, dealer and service: 2021 S. Suncoast Blvd, Homosassa, FL 34448, (352)621-3678.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop has a page for the current Moto Guzzi models and gives 2021 S Suncoast Blvd,
+    Homosassa, FL 34448 and 352-621-3678: https://www.lovemotorsports.com/inventory/v1/Current/Moto-Guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that the workshop works on all makes and models: https://www.lovemotorsports.com/service-repair-atvs-utvs-motorcycles-dealership--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 2021 S Suncoast Blvd, Homosassa, FL 34448
+eras:
+- small-block
+- v85
+- v100-pads

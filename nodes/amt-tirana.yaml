@@ -7,7 +7,7 @@ lat: 41.3177856
 lon: 19.7979881
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 - piaggio
@@ -23,14 +23,23 @@ phone: +355 69 20 95 633
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Albania Moto Technic (AMT) — main office Rr. "Isuf Banka 02" / "Haxhi Isuf
-    Banka 1020", Tiranë; tel/fax +355 4 2244 009, mob +355 69 40 54 202, sales +355
-    69 20 95 633, info@amt.al. Self-described leader in auto/moto parts trading; site
-    menu offers Piaggio Group motorcycles (Piaggio, Vespa, Aprilia, Moto Guzzi) with
-    a dedicated Moto Guzzi category page (amt.al/?page_id=5391), plus motorcycle parts,
-    used bikes and Piaggio commercial vehicles. Official Piaggio distributor status
-    for Albania is claimed by site structure but not independently confirmed. Sources:
-    https://amt.al/ and https://amt.al/?page_id=5391 (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'Albania Moto Technic (AMT) — main office Rr. "Isuf Banka 02" / "Haxhi Isuf Banka
+    1020", Tiranë; tel/fax +355 4 2244 009, mob +355 69 40 54 202, sales +355 69 20 95 633,
+    info@amt.al. Self-described leader in auto/moto parts trading; site menu offers Piaggio
+    Group motorcycles (Piaggio, Vespa, Aprilia, Moto Guzzi) with a dedicated Moto Guzzi category
+    page (amt.al/?page_id=5391), plus motorcycle parts, used bikes and Piaggio commercial
+    vehicles. Official Piaggio distributor status for Albania is claimed by site structure
+    but not independently confirmed. Sources: https://amt.al/ and https://amt.al/?page_id=5391
+    (fetched 2026-08-22).'
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live. It calls AMT the first and only distributor of the Piaggio and
+    Vespa group in Albania, since 1992, and has a Moto Guzzi page with the V85 TT: https://amt.al/?page_id=5391'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page gives Rr. Isuf Banka 02, Tirana, and landline +355 4 2244 009; the
+    page header shows +355 69 20 95 633, the number we have: https://amt.al/?page_id=4220'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Rr. Isuf Banka 02, Tiranë

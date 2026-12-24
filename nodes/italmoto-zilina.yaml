@@ -23,14 +23,27 @@ phone: +421 41 700 1000
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'ITAL MOTO s.r.o., M.R. Štefánika 201, 010 01 Žilina (branch shop: Rebarborova
-    1c, 821 07 Bratislava) states "Stali sme sa novým importérom motocyklov Moto Guzzi
-    pre Slovenskú republiku" (we became the new importer of Moto Guzzi motorcycles
-    for the Slovak Republic) and is exclusive importer of Aprilia, Vespa, Piaggio,
-    Gilera for Slovakia, with spare-parts and service-support contacts (parts +421
-    905 229 433; service +421 905 351 296; Bratislava shop +421 918 323 233). Source:
-    https://www.italmoto.sk/motocykel/ (fetched 2026-08-22; Guzzi subpage was in maintenance
-    mode on same date — importer status should be re-checked when site is fully back).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'ITAL MOTO s.r.o., M.R. Štefánika 201, 010 01 Žilina (branch shop: Rebarborova 1c,
+    821 07 Bratislava) states "Stali sme sa novým importérom motocyklov Moto Guzzi pre Slovenskú
+    republiku" (we became the new importer of Moto Guzzi motorcycles for the Slovak Republic)
+    and is exclusive importer of Aprilia, Vespa, Piaggio, Gilera for Slovakia, with spare-parts
+    and service-support contacts (parts +421 905 229 433; service +421 905 351 296; Bratislava
+    shop +421 918 323 233). Source: https://www.italmoto.sk/motocykel/ (fetched 2026-08-22;
+    Guzzi subpage was in maintenance mode on same date — importer status should be re-checked
+    when site is fully back).'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Slovakia today has a sales and service dealer at this same address,
+    M.R. Štefánika 201, 010 01 Žilina (code DEALER-SK-11), under another name and telephone,
+    https://www.motoguzzi.com/sk_SK/dealer-locator/
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is locked and shows only a maintenance notice with the year 2025: https://www.italmoto.sk/'
+- date: 2026-12-24
+  method: website
+  fact: 'An old page, marked 2014, still opens. It gives this address and 041 7001000, and
+    says that the firm became the Moto Guzzi importer for Slovakia: https://www.italmoto.sk/motocykel/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: M.R. Štefánika 201, 010 01 Žilina

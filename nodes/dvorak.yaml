@@ -3,8 +3,8 @@ name: Dvorak Motorsports
 city: Bismarck
 state: ND
 country: US
-lat: 46.8083
-lon: -100.7837
+lat: 46.79468
+lon: -100.76438
 layer: franchise
 capability:
 - satellite
@@ -25,18 +25,25 @@ phone: (701) 751-7547
 observations:
 - date: 2026-07-26
   method: website
-  fact: Motorsports & RV center carrying Aprilia/Moto Guzzi/Vespa; own site lists
-    2026 Moto Guzzi V7 Sport and 2025 V85 TT Travel; one of the very few Guzzi points
-    in the Dakotas.
+  fact: Motorsports & RV center carrying Aprilia/Moto Guzzi/Vespa; own site lists 2026 Moto
+    Guzzi V7 Sport and 2025 V85 TT Travel; one of the very few Guzzi points in the Dakotas.
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator as "Dvorak Motorsports
-    & RV Center" (Bismarck, ND); type=dealers,services; verified 2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator as "Dvorak Motorsports & RV Center"
+    (Bismarck, ND); type=dealers,services; verified 2026-07-26.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Moto Guzzi inventory showroom link; 2027 model-year
-    references; phone matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Moto Guzzi inventory showroom link; 2027 model-year references;
+    phone matches node.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list fetched today as "Dvorak Motorsports & RV Center" (Bismarck,
+    ND), code US0475, type dealers and services.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live; Moto Guzzi has its own inventory link and a 2027 V85 TT is on the home
+    page; address and telephone match: https://www.dvorakmotorsports.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 1829 E Bismarck Expressway, Bismarck, ND 58504

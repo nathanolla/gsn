@@ -1,0 +1,28 @@
+id: van-den-burg-eindhoven
+name: Van den Burg
+city: Eindhoven
+state: ''
+country: NL
+lat: 51.476363
+lon: 5.48208
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: https://www.vandenburgeindhoven.nl
+phone: 040-2418627
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, for service only.
+- date: 2026-12-24
+  method: website
+  fact: The shop's site (https://www.vandenburgeindhoven.nl) answered 403 with a waiting page
+    on 2026-12-24, so nothing could be read. The server is alive; this is no proof of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Bisschop Bekkerslaan 8, 5628 RA Eindhoven

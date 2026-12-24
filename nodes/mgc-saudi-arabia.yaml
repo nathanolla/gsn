@@ -31,6 +31,13 @@ observations:
     No official Moto Guzzi dealer exists in Saudi Arabia as of this research date.
 
     '
+- date: 2026-12-24
+  method: website
+  fact: The Instagram address answers, but shows no profile content without a login, so neither
+    the account nor recent activity could be confirmed. https://www.instagram.com/motoguzzi.saudi/
+- date: 2026-12-24
+  method: website
+  fact: The club directory page that our older observation cites answers 404 today. https://www.moto-guzzi-club.com/country/saudi-arabia-47
 last_verified: 2026-09-10
 verified_by: qgsn-me-eg
 status: unverified

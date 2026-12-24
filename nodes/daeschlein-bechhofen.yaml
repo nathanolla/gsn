@@ -1,0 +1,37 @@
+id: daeschlein-bechhofen
+name: Auto und Zweirad Däschlein
+city: Bechhofen
+state: ''
+country: DE
+lat: 49.1629917
+lon: 10.5589566
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+- kreidler
+functions:
+- sales
+- service
+- restoration
+url: https://www.daeschlein.de/
+phone: +49 9822 7556
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page works, but the 4 pages read do not name Moto Guzzi. Its page on new
+    vehicles names Aprilia, Kreidler, Piaggio, Vespa and Yamaha as partners (https://www.daeschlein.de/neu-----gebrauchtfahrzeuge.html).
+    It offers workshop service for motorcycles of all makers (https://www.daeschlein.de/service---leistungen-1.html).
+    Address and telephone are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ansbacher Straße 57, 91572 Bechhofen

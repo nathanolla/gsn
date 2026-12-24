@@ -7,7 +7,7 @@ lat: 36.71064
 lon: -81.97496
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - cfmoto
@@ -22,8 +22,8 @@ functions:
 - service
 - parts
 url: https://motorsportsunlimitedabingdon.shop/
-phone: (304) 952-7096
-address: 18630 Lee Hwy, Abingdon, VA
+phone: 276-258-5848
+address: 18630 Lee Highway, Abingdon, VA 24210
 observations:
 - date: 2026-07-26
   method: official-locator
@@ -42,9 +42,22 @@ observations:
     VA''; keywords include moto guzzi, vespa, aprilia, cfmoto, kayo. Both sites operational.'
 - date: 2026-12-24
   method: official-locator
-  fact: Confirmed on official Moto Guzzi US dealer locator at 18630 Lee Hwy, Abingdon,
-    VA, phone (304) 952-7096; updated link from Wytheville site to motorsportsunlimitedabingdon.shop
+  fact: Confirmed on official Moto Guzzi US dealer locator at 18630 Lee Hwy, Abingdon, VA,
+    phone (304) 952-7096; updated link from Wytheville site to motorsportsunlimitedabingdon.shop
     (HTTP 200, Abingdon location).
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0491, sales and service, at
+    18630 Lee Hwy. The list gives telephone (304) 952-7096 and the web address of the Wytheville
+    branch.
+- date: 2026-12-24
+  method: website
+  fact: The Abingdon shop's page is live and gives 18630 Lee Highway, Abingdon, VA 24210 and
+    telephone 276-258-5848. https://www.motorsportsunlimitedabingdon.shop/
+- date: 2026-12-24
+  method: website
+  fact: 'The inventory page shows new Moto Guzzi motorcycles: a 2026 V7 Special, a 2025 Stelvio
+    and a 2025 V85 Strada. https://www.motorsportsunlimitedabingdon.shop/atvs-utvs-sxs-for-sale--inventory?make=moto%20guzzi'
 last_verified: 2026-12-24
-verified_by: claude-mimo
+verified_by: gsn-refresh-2026-12
 status: active

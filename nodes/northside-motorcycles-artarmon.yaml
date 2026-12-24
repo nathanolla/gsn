@@ -1,0 +1,39 @@
+id: northside-motorcycles-artarmon
+name: Northside Motorcycles
+city: Artarmon
+state: NSW
+country: AU
+lat: -33.8172436
+lon: 151.1811735
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- triumph
+- aprilia
+- suzuki
+- vespa
+- piaggio
+functions:
+- sales
+- service
+- parts
+url: https://northsidemotorcycles.com.au/
+phone: +61 2 9439 3549
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Australia, for sales and service (DEALER-AU-34).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page calls it an authorised Moto Guzzi dealer and shows new Moto Guzzi
+    models (https://northsidemotorcycles.com.au/moto-guzzi/).
+- date: 2026-12-24
+  method: website
+  fact: It has its own workshop in Artarmon, with factory training and genuine parts for the
+    makes it sells (https://northsidemotorcycles.com.au/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 335 Pacific Highway, Artarmon NSW 2064

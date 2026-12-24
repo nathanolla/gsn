@@ -1,0 +1,36 @@
+id: baymoto-reus
+name: Baymoto
+city: Reus
+state: ''
+country: ES
+lat: 41.15246
+lon: 1.10173
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+- qj-motor
+- wottan
+- kove
+functions:
+- sales
+- service
+url: https://www.baymoto.cat/
+phone: +34 977 33 34 62
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.baymoto.cat/) names Moto Guzzi among its new motorcycles and
+    lists the Reus site as shop and workshop. Street and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Carrer de Pau Font de Rubinat 10-12, 43202 Reus

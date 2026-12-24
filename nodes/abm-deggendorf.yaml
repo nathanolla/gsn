@@ -1,0 +1,39 @@
+id: abm-deggendorf
+name: ABMotorcycles
+city: Deggendorf
+state: ''
+country: DE
+lat: 48.80310308
+lon: 12.88189735
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- beta
+- aprilia
+- piaggio
+- vespa
+- kawasaki
+- benelli
+- voge
+- fantic
+functions:
+- sales
+- service
+- parts
+url: https://abmotorcycles.de/
+phone: +49 9931 890100
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://abmotorcycles.de/) names Moto Guzzi only in its rental list
+    (V7 and V85 TT of 2023). It states an authorised dealership for Beta only. It has a workshop
+    that repairs many makes, a showroom and a parts shop. The address is the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kreuzäcker 5, 94469 Deggendorf

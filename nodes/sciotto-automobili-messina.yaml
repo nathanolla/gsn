@@ -1,0 +1,25 @@
+id: sciotto-automobili-messina
+name: Sciotto Automobili
+city: Messina (Tremestieri)
+state: ''
+country: IT
+lat: 38.136462
+lon: 15.522479
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: 090 9384278
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: S.S. 114 Km 6, 98128 Messina (ME)

@@ -1,0 +1,35 @@
+id: motec-villach
+name: MOTEC Leber & Hahn
+city: Villach
+state: ''
+country: AT
+lat: 46.622287
+lon: 13.905343
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- fantic
+- vespa
+- piaggio
+- mv-agusta
+- qj-motor
+functions:
+- sales
+- service
+url: https://www.motec-villach.at/
+phone: +43 4252 24466
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop has its own Moto Guzzi page (https://www.motec-villach.at/moto-guzzi/), which
+    offers new Guzzis and maintenance in its own workshop. The contact page gives the same
+    address as the maker.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Ferdinand Wedenig Straße 12, 9500 Villach

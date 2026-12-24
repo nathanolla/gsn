@@ -1,0 +1,27 @@
+id: roma-polentata-guzzi
+name: La Polentata (Moto Guzzi Club Roma)
+city: Rome
+state: ''
+country: IT
+lat: 41.82446
+lon: 12.46303
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- ride-out
+url: https://www.motoguzziclubroma.it/eventi/la-polentata-gennaio-2027/
+event_start: 2027-01-10
+event_end: 2027-01-10
+address: Piazza Pakistan 1, 00144 Roma
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Page of the Moto Guzzi Club Roma (https://www.motoguzziclubroma.it/eventi/la-polentata-gennaio-2027/):
+    first club ride of the year with lunch, 10 January 2027, meeting at 09:45 in Piazza Pakistan
+    (Fungo EUR). Booking until 7 January. Coords of the square (OpenStreetMap).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

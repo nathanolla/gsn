@@ -1,0 +1,37 @@
+id: hunkeler-motos-huttwil
+name: Hunkeler Motos GmbH
+city: Huttwil
+state: ''
+country: CH
+lat: 47.1149486
+lon: 7.865070599999999
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+functions:
+- sales
+- service
+url: https://hunkeler-motos.ch/
+phone: +41 62 929 44 22
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Site live: official representative for Aprilia, Moto Guzzi, Piaggio, Vespa and Suzuki;
+    address and telephone match the maker''s entry (https://hunkeler-motos.ch/).'
+- date: 2026-12-24
+  method: website
+  fact: Workshop page offers service, repairs and tuning for motorcycles and scooters of all
+    marques (https://hunkeler-motos.ch/werkstatt/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Luzernstrasse 77, 4950 Huttwil

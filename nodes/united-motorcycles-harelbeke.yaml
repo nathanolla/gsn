@@ -1,0 +1,43 @@
+id: united-motorcycles-harelbeke
+name: United Motorcycles
+city: Harelbeke
+state: ''
+country: BE
+lat: 50.844101
+lon: 3.293493
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- suzuki
+- royal-enfield
+- qjmotor
+- hyosung
+- moto-morini
+- benelli
+- peugeot
+- kymco
+- sym
+functions:
+- sales
+- service
+- parts
+url: https://www.unitedmotorcycles.be/
+phone: +32 56 71 35 38
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Belgium, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's service page (https://www.unitedmotorcycles.be/nl/herstellingen-en-onderhoud)
+    names Moto Guzzi among the marques it is a dealer for, with maintenance, repair, diagnosis
+    and original parts in its own workshop. The contact page confirms address and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Kortrijksesteenweg 279a, 8530 Harelbeke

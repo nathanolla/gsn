@@ -3,28 +3,43 @@ name: Motociclo
 city: St Peters
 state: ''
 country: AU
-lat: -33.9111
-lon: 151.1761
-layer: independent
+lat: -33.9113602
+lon: 151.1796362
+layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- royal-enfield
 functions:
+- sales
 - service
 - parts
 url: https://motociclo.com.au/
-phone: ''
+phone: 02 9557 7234
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'v11lemans.com forum thread on Sydney Guzzi recommendations endorses Motociclo
-    (John) in St Peters for specialised V11 diagnostics using dealer-level tools;
-    source: https://www.v11lemans.com/forums/topic/11421-sydney-australia-looking-for-recomendations-or-warnings/'
+  fact: 'v11lemans.com forum thread on Sydney Guzzi recommendations endorses Motociclo (John)
+    in St Peters for specialised V11 diagnostics using dealer-level tools; source: https://www.v11lemans.com/forums/topic/11421-sydney-australia-looking-for-recomendations-or-warnings/'
 - date: 2026-08-22
   method: website
   fact: motociclo.com.au live selling Moto Guzzi bikes and parts; verified 2026-08-22
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's list for Australia has Motociclo, 95-97 Princes Highway, St Peters NSW
+    2044, for sales and service of Moto Guzzi (DEALER-AU-33).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page refused our robot (403, 2 tries), so its content is not checked:
+    https://motociclo.com.au/. This is no sign of closing.'
+- date: 2026-12-24
+  method: website
+  fact: 'Royal Enfield''s dealer page gives the same address and telephone, and opening hours
+    from Monday to Saturday: https://www.royalenfield.com/au/en/locate-us/dealers/motociclo/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 95-97 Princes Highway, St Peters NSW 2044
+eras:
+- spine-frame

@@ -1,0 +1,37 @@
+id: moto-performance-ragusa
+name: Moto Performance
+city: Ragusa
+state: ''
+country: IT
+lat: 36.9284616
+lon: 14.6972983
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- gilera
+- derbi
+- scarabeo
+functions:
+- sales
+- service
+- parts
+url: https://www.motoperformance.it/
+phone: 0932 641808
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.motoperformance.it/) says it is a dealer for Moto Guzzi, Aprilia,
+    Piaggio and Vespa in the province of Ragusa, in business since 1995, with its own workshop
+    with diagnostic equipment and a parts range. Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Viale delle Americhe 190, 97100 Ragusa (RG)

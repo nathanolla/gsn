@@ -12,14 +12,25 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com/it_it/store-locator/roma/rubei-3-s-r-l/
+url: https://www.rubei.it/
 phone: 06-55302096
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "RUBEI 3 S.R.L.";
-    address: Via Giuseppe Veronese 6/36, 00146 Roma (RM); type=services; dealerCd=ITA707;
-    verified via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+  fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "RUBEI 3 S.R.L."; address:
+    Via Giuseppe Veronese 6/36, 00146 Roma (RM); type=services; dealerCd=ITA707; verified
+    via official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24, as service
+    point only (code ITA707): Via Giuseppe Veronese 6/36, 00146 Roma, telephone 06-55302096.
+    Same as our entry.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Rubei page lists this workshop (Marconi) at Via G. Veronese 6 with telephone
+    06 55302096, and says that its workshops are authorised for Moto Guzzi, with servicing,
+    repairs and original parts: https://www.rubei.it/assistenza/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Via Giuseppe Veronese 6, 00146 Roma (RM)

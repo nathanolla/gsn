@@ -1,0 +1,29 @@
+id: mgkd-hyggeweekend-reerso
+name: Moto Guzzi Klub Danmark Weekend and General Meeting
+city: Reersø
+state: ''
+country: DK
+lat: 55.52472
+lon: 11.11027
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: http://www.motoguzzi.dk/kalender/
+event_start: 2027-05-28
+event_end: 2027-05-30
+address: Reersø Camping, Skansevej 2, 4281 Gørlev
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Calendar of the Moto Guzzi Klub Danmark (http://www.motoguzzi.dk/kalender/): weekend
+    at Reersø Camping, Skansevej 2, 4281 Gørlev, 28 to 30 May 2027, with the general meeting
+    of the club on Saturday 29 May. An event for members; the page does not say if guests
+    can come. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

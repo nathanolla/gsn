@@ -3,13 +3,16 @@ name: RoadParc 72
 city: Le Mans
 state: ''
 country: FR
-lat: 48.0074
-lon: 0.1968
+lat: 47.962285
+lon: 0.213972
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- piaggio
+- vespa
+- aprilia
 functions:
 - sales
 - service
@@ -18,14 +21,22 @@ phone: +33 2 52 38 00 38
 observations:
 - date: 2026-08-22
   method: website
-  fact: roadparc72.fr live ('Portail RoadParc 72'); Moto Guzzi referenced on site;
-    tel +33 2 52 38 00 38; socials facebook.com/p/RoadParc72-61578334134978 and instagram.com/roadparc.72
+  fact: roadparc72.fr live ('Portail RoadParc 72'); Moto Guzzi referenced on site; tel +33
+    2 52 38 00 38; socials facebook.com/p/RoadParc72-61578334134978 and instagram.com/roadparc.72
 - date: 2025-12-09
   method: official-locator
-  fact: 'official Moto Guzzi dealer-locator page for ''roadparc-72'', Le Mans (snapshot
-    2025-12-09, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251209101725/https://www.motoguzzi.com/fr_FR/dealer-locator/le-mans/roadparc-72/'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+  fact: 'official Moto Guzzi dealer-locator page for ''roadparc-72'', Le Mans (snapshot 2025-12-09,
+    accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20251209101725/https://www.motoguzzi.com/fr_FR/dealer-locator/le-mans/roadparc-72/'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for France (https://www.motoguzzi.com/fr_FR/dealer-locator/):
+    ROADPARC 72, Rue Etienne Falconet, 72100 Le Mans, code FR7Y05, listed for sales and service.'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page names Moto Guzzi, Aprilia, Vespa and Piaggio, with 145 rue
+    Etienne Falconet, 72100 Le Mans and 02 52 38 00 38: https://piaggiogroup.roadparc72.fr/contact
+    The home page offers sales and repair: https://www.roadparc72.fr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
 address: 145 rue Etienne Falconet, 72100 Le Mans

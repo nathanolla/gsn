@@ -1,0 +1,30 @@
+id: optimum-performance-motorsports-portland
+name: Optimum Performance Motorsports Portland
+city: Portland
+state: OR
+country: US
+lat: 45.53684
+lon: -122.6589
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+functions:
+- sales
+- service
+url: https://opmotorsports.com/
+phone: (971) 865-0054
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the United States, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: opmotorsports.com answers HTTP 403 with a bot check; content not read. Not evidence
+    of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1915 NE 7th Ave, Portland, OR 97212

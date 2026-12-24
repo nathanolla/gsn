@@ -1,0 +1,39 @@
+id: casa-capo-palma
+name: Casa Capó
+city: Palma de Mallorca
+state: ''
+country: ES
+lat: 39.5690099
+lon: 2.6615794
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- moto-morini
+- beta
+- derbi
+- gilera
+functions:
+- sales
+- service
+- parts
+url: https://casacapo.com/
+phone: 622 753 695
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ES8E67), at FONERS 33,
+    07006 Palma De Mallorca.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page says it sells and repairs Moto Guzzi officially, and names Moto
+    Guzzi for its mechanical, electrical, body and paint workshops and for original parts:
+    https://casacapo.com/nuestros-servicios/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C/ Foners 35, 07006 Palma de Mallorca

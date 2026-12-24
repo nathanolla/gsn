@@ -11,7 +11,7 @@ brands:
 - moto-guzzi
 functions:
 - service
-url: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html
+url: https://www.gokcayirmotor.com/iletisim.html
 phone: 0252 614 20 08
 observations:
 - date: 2026-09-10
@@ -23,6 +23,16 @@ observations:
     by distributor Dogan Trend (dogantrend.com/tr/marka/motoguzzi.html states Moto Guzzi has
     been served in Turkiye under Dogan Trend assurance since 2016; motoguzzi.com.tr currently
     shows the Stelvio/V100/V85/V7 lineup, copyright 2026).'
-last_verified: 2026-09-10
-verified_by: claude-zai
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own contact page gives the same address (Fethiye industrial estate, street
+    261, no. 8) and the same telephone 0252 614 20 08. It calls itself a Suzuki service and
+    does not name Moto Guzzi: https://www.gokcayirmotor.com/iletisim.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The service map on the Turkish Moto Guzzi site came without any entry today. Its
+    request form names sales dealers only and does not have this shop, which we list for service
+    only: https://www.motoguzzi.com.tr/tr/yetkili-servisler.html'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

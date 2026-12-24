@@ -1,0 +1,40 @@
+id: mo-vi-moto-torino
+name: Mo.Vi Moto Torino
+city: Torino
+state: ''
+country: IT
+lat: 45.07189041
+lon: 7.65392207
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- ktm
+- moto-morini
+- mv-agusta
+- phelon-and-moore
+- um-motorcycles
+functions:
+- sales
+- service
+- parts
+url: https://motoguzzi.movispa.it/
+phone: 011 0620865
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The business has its own Moto Guzzi page (https://motoguzzi.movispa.it/). It says
+    it is an official Moto Guzzi dealer, describes a specialised Moto Guzzi workshop, and
+    lists a showroom and a motorcycle workshop at Piazza Adriano 11. Address and telephone
+    match the maker's entry. The workshop site offers original parts (https://officina.movispa.it/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Piazza Adriano 11, 10138 Torino (TO)

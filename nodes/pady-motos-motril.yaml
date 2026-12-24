@@ -1,0 +1,24 @@
+id: pady-motos-motril
+name: Pady Motos
+city: Motril
+state: ''
+country: ES
+lat: 36.74096
+lon: -3.524349
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: '958609948'
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ESS332).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avda. Dr. Norman Bethune 14, 18600 Motril

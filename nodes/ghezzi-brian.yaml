@@ -19,17 +19,33 @@ phone: +39-348-3109784
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'ghezzi-brian.com live 2026-08-22: ''Benvenuti in Ghezzi-Brian | Ride your
-    Dreams'' — Tuning per Moto Guzzi, OZ/Kineo/Marvic wheels, models (Furia, V11 TROFEO...);
-    contacts page: gheb.info@ghezzi-brian.com, ''Per parlare con Brian'' +39 348 3109784;
-    NO street address published anywhere on site (lat/lon 0.0)'
+  fact: 'ghezzi-brian.com live 2026-08-22: ''Benvenuti in Ghezzi-Brian | Ride your Dreams''
+    — Tuning per Moto Guzzi, OZ/Kineo/Marvic wheels, models (Furia, V11 TROFEO...); contacts
+    page: gheb.info@ghezzi-brian.com, ''Per parlare con Brian'' +39 348 3109784; NO street
+    address published anywhere on site (lat/lon 0.0)'
 - date: 2026-08-22
   method: community-endorsement
   fact: 'Anima Guzzista thread 2020: ''Ghezzi & Brian in crisi, si vende'' — the company''s
-    ramo d''azienda was put to auction in June 2020 (gpone 2020-06-18 cited in thread),
-    and the auction went unsold at the October 2020 reserve per ilmitico; the site
-    is active again in 2026 — status history is relevant — https://forum.animaguzzista.com/viewtopic.php?t=59042'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
-status: active
+    ramo d''azienda was put to auction in June 2020 (gpone 2020-06-18 cited in thread), and
+    the auction went unsold at the October 2020 reserve per ilmitico; the site is active again
+    in 2026 — status history is relevant — https://forum.animaguzzista.com/viewtopic.php?t=59042'
+- date: 2026-12-24
+  method: website
+  fact: 'The site is live and offers Moto Guzzi tuning, wheels and own models; the contact
+    page gives the same telephone as ours and no street address: https://www.ghezzi-brian.com/contatti/'
+- date: 2026-12-24
+  method: website
+  fact: 'The newest entries on its news page are product notes numbered 20-18 and 20-19; no
+    entry shows a recent date: https://www.ghezzi-brian.com/category/news-ed-eventi/'
+- date: 2026-12-24
+  method: website
+  fact: 'A magazine article of 2021-04-22, read today, says that the company was put into
+    liquidation and the business offered at auction: https://www.inmoto.it/news/approfondimenti/indimenticabili/2021/04/22-4154116/scooter'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
 geocode: city-centroid
+eras:
+- small-block
+- spine-frame
+- carc

@@ -3,11 +3,13 @@ name: Thunderbike Motorcycles
 city: Bassendean
 state: ''
 country: AU
-lat: -31.9059
-lon: 115.9443
-layer: independent
+lat: -31.9049767
+lon: 115.9361748
+layer: franchise
 capability:
 - full-service
+- heritage
+- depot
 brands:
 - moto-guzzi
 functions:
@@ -19,15 +21,28 @@ phone: 08 9379 1991
 observations:
 - date: 2026-08-22
   method: website
-  fact: thunderbikes.com.au contact page confirms address 1/15 Dyer Road, Bassendean
-    WA 6054, phone 08 9379 1991; authorised Moto Guzzi seller; workshop-heavy operation
-    focused on Guzzi repairs/service and spare parts; verified 2026-08-22
+  fact: thunderbikes.com.au contact page confirms address 1/15 Dyer Road, Bassendean WA 6054,
+    phone 08 9379 1991; authorised Moto Guzzi seller; workshop-heavy operation focused on
+    Guzzi repairs/service and spare parts; verified 2026-08-22
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'bikeshedtimes.com article ''Thunderbikes'' Mario Poggioli, Perth''s Guzzi
-    guru'' profiles the proprietor as Perth''s dedicated Moto Guzzi specialist interested
-    in just one brand; source: https://bikeshedtimes.com/thunderbikes-mario-poggioli-perths-guzzi-guru/'
-last_verified: 2026-08-22
-verified_by: gsn-lane-beyond-europe
+  fact: 'bikeshedtimes.com article ''Thunderbikes'' Mario Poggioli, Perth''s Guzzi guru''
+    profiles the proprietor as Perth''s dedicated Moto Guzzi specialist interested in just
+    one brand; source: https://bikeshedtimes.com/thunderbikes-mario-poggioli-perths-guzzi-guru/'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker's dealer list for Australia, fetched today (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/au/G/stores),
+    has Thunder Bikes, 1/15 Dyer Rd, Bassendean WA 6054, for service only (DEALER-AU-306).
+- date: 2026-12-24
+  method: website
+  fact: The workshop does Moto Guzzi work from periodic service to engine, gearbox and final-drive
+    rebuilds (https://www.thunderbikes.com.au/shop/content/6-servicing-and-repairs). It also
+    restores older Guzzis (https://www.thunderbikes.com.au/shop/content/7-restorations).
+- date: 2026-12-24
+  method: website
+  fact: The online shop sells Guzzi parts and ships to Australia and New Zealand; address
+    and telephone 08 9379 1991 agree with the maker's list (https://www.thunderbikes.com.au/shop/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: 1/15 Dyer Road, Bassendean WA 6054

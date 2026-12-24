@@ -8,17 +8,32 @@ lon: 22.73278
 layer: franchise
 capability:
 - satellite
+- full-service
 brands:
 - moto-guzzi
 - piaggio
 - vespa
 - aprilia
+- ktm
+- husqvarna
+- mv-agusta
+- kawasaki
 functions:
 - sales
 - service
-url: null
+- parts
+url: https://remotors.fi/
 phone: +358-6-781-19-02
 observations:
+- date: 2026-08-22
+  method: website
+  fact: remotors.fi states RE Motors is authorized dealer ('valtuutettuna jälleenmyyjänä')
+    for KTM, Husqvarna, MV Agusta, Kawasaki, Aprilia and Moto Guzzi; address Pännäistentie
+    141, 68600 Pietarsaari, https://remotors.fi/, verified 2026-08-22
+- date: 2026-08-22
+  method: website
+  fact: RE Motors Oy Ab sells Moto Guzzi (California Stone listings, Pietarsaari) on Nettimoto,
+    https://www.nettimoto.com/en/moto-guzzi/california/3101420, verified 2026-08-22
 - date: '2026-09-10'
   method: official-locator
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/FI/motoguzzi/stores,
@@ -37,7 +52,34 @@ observations:
   fact: 'guzziclub.fi forum (https://foorumi.guzziclub.fi/index.php?topic=8215.0, 2021-08-05):
     ''yksi sellainen ja tuttu firma on RE Motors Pietarsaaressa'' — named as official Guzzi
     service.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's FI dealer list fetched 2026-12-24 as 'RE Motors Oy Ab', code DEALER-FI-67,
+    Pännäistentie 141, 68600 Pietarsaari, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s contact page confirms Pännäistentie 141, 68600 Pietarsaari; service and
+    parts 06 781 1902, vehicle sales 06 781 1901: https://remotors.fi/fin/sivu/yhteystiedot'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page names its official brands (KTM, Husqvarna, MV Agusta, Honda, Kawasaki
+    and others) without Moto Guzzi, and says it also services other brands, with its own brands
+    first in season: https://remotors.fi/fin/sivu/huolto'
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi is named as an authorized brand only in the hidden page description of
+    the home page, not in its visible text or menu: https://remotors.fi/'
+- date: 2026-12-24
+  method: website
+  fact: 'Same business as our entry re-motors-pietarsaari: same name and same address, Pännäistentie
+    141, 68600 Pietarsaari; 06 781 1901 is its sales line: https://remotors.fi/fin/sivu/yhteystiedot'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's FI dealer list fetched 2026-12-24 as 'RE Motors Oy Ab', code DEALER-FI-67,
+    Pännäistentie 141, 68600 Pietarsaari, 1 entry only, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Pännäistentie 141, 68600 Pietarsaari

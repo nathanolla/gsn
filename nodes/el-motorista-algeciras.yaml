@@ -3,26 +3,38 @@ name: El Motorista (Algeciras)
 city: Algeciras
 state: ''
 country: ES
-lat: 36.1312
-lon: -5.4474
+lat: 36.15677
+lon: -5.456346
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
-- sales
 - service
-url: ''
-phone: ''
+- parts
+url: https://www.elmotorista.es/tiendas
+phone: +34 956 663 002
 observations:
 - date: 2026-05-20
   method: official-locator
   fact: 'Official Moto Guzzi dealer-locator page for ''el-motorista-algeciras'' (snapshot
     2026-05-20, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20260520065848/https://www.motoguzzi.com/es_ES/dealer-locator/algeciras/el-motorista-algeciras/
-    ; elmotorista.es is a chain site (live as of 2026-08-22) but Algeciras-specific
-    address not extractable from available pages.'
-last_verified: 2026-08-22
-verified_by: claude-eu-social
+    ; elmotorista.es is a chain site (live as of 2026-08-22) but Algeciras-specific address
+    not extractable from available pages.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On Moto Guzzi's dealer list for Spain as El Motorista Algeciras, Carretera de Málaga
+    km 108, 11205 Algeciras, as a service point only, not for sales (code ESS398).
+- date: 2026-12-24
+  method: website
+  fact: The chain's shop page lists the Algeciras shop at Carretera de Málaga km 108 with
+    telephone 956 663 002 and its own workshop (956 042 662). https://www.elmotorista.es/tiendas
+- date: 2026-12-24
+  method: website
+  fact: The chain's home page offers original spare parts for Moto Guzzi among other makes.
+    https://www.elmotorista.es/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-geocode: city-centroid
+address: Carretera de Málaga km 108, 11205 Algeciras

@@ -1,0 +1,28 @@
+id: magasin-patrick-salles-boe
+name: Magasin Patrick Salles (Boé)
+city: Boé
+state: ''
+country: FR
+lat: 44.177733
+lon: 0.6226
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- sales
+url: ''
+phone: 05 53 66 84 86
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for France, for sales only (dealer code FRMG0273S1).
+- date: 2026-12-24
+  method: website
+  fact: The business's Lectoure site (https://www.moto-guzzi-32.fr/) is live and names Moto
+    Guzzi, but its home and contact pages give only the Lectoure address, not Boé.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 20 Allée Larroumet et Lagarde, ZAC Lamothe Magnac, 47550 Boé

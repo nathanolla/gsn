@@ -1,0 +1,44 @@
+id: limbaecher-filderstadt
+name: Limbächer & Limbächer
+city: Filderstadt
+state: ''
+country: DE
+lat: 48.6766897
+lon: 9.2045387
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- gasgas
+- honda
+- husqvarna
+- kawasaki
+- ktm
+- mv-agusta
+- piaggio
+- stark-future
+- suzuki
+- triumph
+- vespa
+- yamaha
+functions:
+- sales
+- service
+url: https://www.limbaecher.de/
+phone: +49 711 79730311
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The home page lists new Moto Guzzi motorcycles and names a team for Moto Guzzi, Harley-Davidson
+    and BMW that does advice and service (https://www.limbaecher.de/). The locations page
+    confirms the address and gives the telephone (https://www.limbaecher.de/pages/standorte).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Echterdinger Straße 85, 70794 Filderstadt

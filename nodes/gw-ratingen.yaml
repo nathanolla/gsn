@@ -1,0 +1,33 @@
+id: gw-ratingen
+name: G&W e.K.
+city: Ratingen
+state: ''
+country: DE
+lat: 51.296005
+lon: 6.85711
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- vespa
+- aprilia
+- piaggio
+functions:
+- service
+url: https://vespa-ratingen.de/
+phone: 02102 22360
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service only; the list does not name sales.
+- date: 2026-12-24
+  method: website
+  fact: https://www.aprilia-gw.de/ now leads to https://vespa-ratingen.de/. The shop has its
+    own workshop and says it is a service partner of the Piaggio Group for Vespa, Aprilia
+    and Piaggio. The 4 pages read do not name Moto Guzzi. The legal notice confirms address
+    and telephone.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Poststr. 33, 40878 Ratingen

@@ -1,0 +1,35 @@
+id: on-yer-bike-westcott
+name: On Yer Bike
+city: Westcott
+state: ''
+country: GB
+lat: 51.854932
+lon: -0.966462
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- kawasaki
+functions:
+- sales
+- service
+- parts
+url: https://onyerbike.net/
+phone: 01296 655999
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://onyerbike.net/) says it is a main dealer for Aprilia, Ducati,
+    Kawasaki and Moto Guzzi. Its workshop page (https://onyerbike.net/workshop-services) says
+    it is an approved service centre for the same 4 marques and lists valve clearance checks,
+    MOT tests and parts.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: A41 Bicester Road, Westcott, Aylesbury, HP18 0JX

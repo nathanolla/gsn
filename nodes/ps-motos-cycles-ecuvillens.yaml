@@ -1,0 +1,36 @@
+id: ps-motos-cycles-ecuvillens
+name: PS Motos & Cycles SA
+city: Ecuvillens
+state: ''
+country: CH
+lat: 46.7577398
+lon: 7.0827721
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- piaggio
+- ducati
+functions:
+- sales
+- service
+url: https://www.psmotos-cycles.ch/
+phone: +41 26 477 31 62
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Switzerland, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'Moto Guzzi page: official dealer for the marque at Ecuvillens (https://www.psmotos-cycles.ch/moto-guzzi/).'
+- date: 2026-12-24
+  method: website
+  fact: Services page names Moto Guzzi among the marques it knows and describes its own workshop
+    with trained mechanics (https://www.psmotos-cycles.ch/services/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Route de l'Aérodrome 17A, 1730 Ecuvillens

@@ -1,0 +1,36 @@
+id: vespa-turia-valencia
+name: Vespa Turia
+city: Valencia
+state: ''
+country: ES
+lat: 39.46418
+lon: -0.39104
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://www.vespaturia.es/
+phone: +34 963 80 43 75
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service at Avenida Tres Forques 13; a second
+    entry (ES8A23S1) has the sales at number 27 of the same street, with the same telephone.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.vespaturia.es/) says it has been a dealer for Moto Guzzi and
+    Aprilia since 2010, next to Piaggio and Vespa. Its contact page (https://www.vespaturia.es/contacto.html)
+    puts Moto Guzzi sales at number 27 of the street, the workshop at number 9 (same telephone)
+    and Moto Guzzi parts at number 7, telephone 963 41 82 78.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida Tres Forques 27, 46018 Valencia

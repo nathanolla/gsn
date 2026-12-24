@@ -23,6 +23,10 @@ observations:
   method: website
   fact: Re-verified live. State-rep roster still published with representatives across US
     and Canada. Copyright 1970-2026.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: website
+  fact: The staff and representatives page is live. It has sections for US and Canadian representatives,
+    and the footer runs to 2026. https://www.mgnoc.com/staff_and_reps.html
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

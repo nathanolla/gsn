@@ -2,16 +2,20 @@ id: armakolas-moto-ike-palaio-faliro
 name: Αρμακολας Μοτο Ικε
 city: Παλαιο Φαληρο
 country: GR
-lat: 37.93176
-lon: 23.70348
+lat: 37.9256855
+lon: 23.7046865
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 - service
+- parts
 phone: +30-2109707198
 observations:
 - date: '2026-09-10'
@@ -19,6 +23,20 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''ΑΡΜΑΚΟΛΑΣ ΜΟΤΟ ΙΚΕ'', ΛΕΩΦΟΡΟΣ ΑΜΦΙΘΕΑΣ 151, Παλαιο Φαληρο
     17563; active:true; type=dealers,services; phone 2109707198.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: On the Moto Guzzi dealer list for Greece today (code GR1057, type dealers,services),
+    with the same telephone number as our entry. https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores
+- date: 2026-12-24
+  method: website
+  fact: The shop's own site offers Moto Guzzi, Aprilia, Piaggio and Vespa, and has news about
+    2027 models. It names its own Piaggio Group workshop, spare parts and accessories. https://www.armakolasmoto.gr/
+- date: 2026-12-24
+  method: website
+  fact: The contact page puts the showroom at Amfitheas 151 (210 9707198) and the workshop
+    at Amfitheas 44 (210 9401260). https://www.armakolasmoto.gr/information/contact
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+url: https://www.armakolasmoto.gr/
+address: Λεωφ. Αμφιθέας 151, 17563 Παλαιό Φάληρο

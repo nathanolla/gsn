@@ -28,6 +28,14 @@ observations:
     2026-08-31 (2027 Moto Guzzi Friends Meeting), 2026-09-02 — active this week. NOTE (claude
     cross-check 2026-09-10): Sweden has ZERO dealers on the official jhgateway locator API
     — the national club is Sweden''s Guzzi support backbone.'
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: website
+  fact: 'The club site is live and says: founded 1970, about 500 members, 13 districts, 2
+    official meetings a year. Its newest posts are the spring meeting of 29-31 May 2026 and
+    the annual meeting of 30 May 2026. https://www.wp.guzziclub.nu/'
+- date: 2026-12-24
+  method: website
+  fact: 'The club forum is in use: the newest post on its index is of 2026-12-16. http://www.guzziclubforum.nu/Forum/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

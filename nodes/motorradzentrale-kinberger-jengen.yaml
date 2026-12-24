@@ -1,0 +1,25 @@
+id: motorradzentrale-kinberger-jengen
+name: Motorradzentrale Kinberger
+city: Jengen
+state: ''
+country: DE
+lat: 48.000136
+lon: 10.720421
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +49 8241 2381
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Marktanger 2, 86860 Jengen

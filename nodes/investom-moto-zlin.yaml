@@ -1,0 +1,38 @@
+id: investom-moto-zlin
+name: Investom Moto
+city: Zlín
+state: ''
+country: CZ
+lat: 49.24757409999999
+lon: 17.689609
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.investom-moto.cz/
+phone: +420 725 300 591
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Czechia, for sales and service, with Moto Guzzi (code
+    DEALER-CZ-26).
+- date: 2026-12-24
+  method: website
+  fact: The home page says that the shop sells and services Moto Guzzi, Aprilia, Piaggio and
+    Vespa. The range names the V7, V85, V100 and Stelvio (https://www.investom-moto.cz/).
+    The contact page gives the same address and telephone as the maker (https://www.investom-moto.cz/kontakt).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fryštácká 653, 763 14 Zlín
+eras:
+- small-block
+- v85
+- v100-pads

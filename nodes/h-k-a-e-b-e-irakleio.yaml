@@ -17,6 +17,18 @@ observations:
   fact: 'Official Moto Guzzi dealer-locator API (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores,
     fetched 2026-09-10 by claude): ''H-K A.E.B.E.'', Λ.ΙΚΑΡΟΥ & ΑΓΙΟΥ ΦΑΝΟΥΡΙΟΥ, Ηρακλειο
     71307; active:true; type=dealers; phone n/a.'
-last_verified: '2026-09-10'
-verified_by: claude
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s Moto Guzzi dealer list for Greece today as GR1174: Ikarou and Agiou
+    Fanouriou, Heraklion 71307, sales only, no telephone (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/GR/motoguzzi/stores).'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page lists Moto Guzzi among its brands and sends Guzzi customers to the
+    showroom at Ikarou 44, telephone 2810-240900 (https://h-k.gr/). The firm's workshop is
+    at Miltiadi Karatzi 72, Nea Alikarnassos (https://h-k.gr/epikoinwnia/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Λεωφόρος Ικάρου 44, Ηράκλειο 71306
+phone: +30-2810-240900
+url: https://h-k.gr/

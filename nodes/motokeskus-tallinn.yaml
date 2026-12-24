@@ -7,7 +7,7 @@ lat: 59.4193109
 lon: 24.744525
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 - harley-davidson
@@ -22,12 +22,26 @@ phone: +372 656 7252
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'OÜ Motokeskus MC, Pärnu mnt 154, Tallinn (tel +372 656 7252, GSM +372 501
-    3902) maintains a Moto Guzzi brand page with a price list ("Hinnakiri — hinnad
-    sisaldavad käibemaksu... Moto Guzzi garantii 2 aastat" — prices incl. VAT, 2-year
-    Moto Guzzi warranty, implying authorized sales). Multi-brand dealer (also Harley-Davidson,
-    Royal Enfield, URAL) with service/parts departments. Source: https://www.motokeskus.ee/et/motoguzzi
-    and https://www.motokeskus.ee/et/motoguzzi/hinnad (fetched 2026-08-22).'
-last_verified: 2026-08-22
-verified_by: claude-lane-cee
+  fact: 'OÜ Motokeskus MC, Pärnu mnt 154, Tallinn (tel +372 656 7252, GSM +372 501 3902) maintains
+    a Moto Guzzi brand page with a price list ("Hinnakiri — hinnad sisaldavad käibemaksu...
+    Moto Guzzi garantii 2 aastat" — prices incl. VAT, 2-year Moto Guzzi warranty, implying
+    authorized sales). Multi-brand dealer (also Harley-Davidson, Royal Enfield, URAL) with
+    service/parts departments. Source: https://www.motokeskus.ee/et/motoguzzi and https://www.motokeskus.ee/et/motoguzzi/hinnad
+    (fetched 2026-08-22).'
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi page is still up but shows no models, and its price list has no prices,
+    only the note on a 2-year warranty. The site menu names Harley-Davidson, Royal Enfield
+    and Ural, not Moto Guzzi. https://www.motokeskus.ee/et/motoguzzi/hinnad
+- date: 2026-12-24
+  method: website
+  fact: The contact page gives Pärnu mnt 154, 11317 Tallinn, open Monday to Friday 10-17,
+    and the site offers repair, maintenance and parts. https://www.motokeskus.ee/et/kontakt
+- date: 2026-12-24
+  method: website
+  fact: Velt Motocenter, which says it is the official importer since 2021, names only its
+    own 2 shops as official Moto Guzzi points of sale in Estonia. https://www.veltmotocenter.ee/motohooldus-hoiatus-ap-motost-ostes-aprilia--vespa--moto-guzzi
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: Pärnu mnt 154, 11317 Tallinn

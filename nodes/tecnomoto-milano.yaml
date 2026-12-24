@@ -17,13 +17,25 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2024-04-11: ledzep ''problemi di salute, età della
-    pensione, figli che fanno altro, lo storico concessionario milanese Tecnomoto
-    ha chiuso... il 31 dicembre avevano chiuso'' (closed 2023-12-31); gis ''era una
-    miniera di ricambi e consigli soprattutto per le moto vecchie'' — https://forum.animaguzzista.com/viewtopic.php?t=60387;
-    kept per doctrine as defunct heritage reference for Milano; lat/lon 0.0 (no street
-    in sources)'
-last_verified: 2026-08-22
-verified_by: italy-community-lane
+  fact: 'Anima Guzzista thread 2024-04-11: ledzep ''problemi di salute, età della pensione,
+    figli che fanno altro, lo storico concessionario milanese Tecnomoto ha chiuso... il 31
+    dicembre avevano chiuso'' (closed 2023-12-31); gis ''era una miniera di ricambi e consigli
+    soprattutto per le moto vecchie'' — https://forum.animaguzzista.com/viewtopic.php?t=60387;
+    kept per doctrine as defunct heritage reference for Milano; lat/lon 0.0 (no street in
+    sources)'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, post of 2024-04-11: the historic Milan dealer Tecnomoto has
+    closed: https://forum.animaguzzista.com/viewtopic.php?t=60387'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Same thread, page 2, posts of April 2024: another rider says that Tecnomoto in Viale
+    Cassala ended in December 2023: https://forum.animaguzzista.com/viewtopic.php?t=60387&start=20'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the maker's dealer list for Italy, fetched 2026-12-24 (https://www.motoguzzi.com/
+    dealer locator).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: defunct
 geocode: city-centroid

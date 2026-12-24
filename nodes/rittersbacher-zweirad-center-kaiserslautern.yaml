@@ -1,0 +1,33 @@
+id: rittersbacher-zweirad-center-kaiserslautern
+name: Rittersbacher Zweirad-Center
+city: Kaiserslautern
+state: ''
+country: DE
+lat: 49.44485735
+lon: 7.7933732
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://www.rittersbacher.de/Zweiradcenter_Kaiserslautern
+phone: +49 631 55079000
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The page of the two-wheeler centre names Vespa, Piaggio, Aprilia and Moto Guzzi, with
+    all 4 marques at Mannheimer Straße 147 (https://www.rittersbacher.de/Zweiradcenter_Kaiserslautern).
+    The locations page confirms address and telephone (https://www.rittersbacher.de/Standorte).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Mannheimer Straße 147, 67657 Kaiserslautern

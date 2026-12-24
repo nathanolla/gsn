@@ -1,0 +1,31 @@
+id: ulster-guzzi-rally
+name: Moto Guzzi Ulster Rally (6th)
+city: Draperstown
+state: ''
+country: GB
+lat: 54.75283
+lon: -6.88253
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+- camping
+url: https://belfastguzzi.com/
+event_start: 2027-05-28
+event_end: 2027-05-31
+address: The Shepherd's Rest, 220 Sixtowns Road, Draperstown, BT45 7BH
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page, NI Guzzis (https://belfastguzzi.com/): Ulster Rally 6, 28 to 31
+    May 2027, at The Shepherd''s Rest campsite and pub, 220 Sixtowns Road, Draperstown BT45
+    7BH. Booking is not open yet. Coords: postcode.'
+- date: 2026-12-24
+  method: website
+  fact: The event list of the Moto Guzzi Club GB has the same dates and place (https://www.motoguzziclub.co.uk/events).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

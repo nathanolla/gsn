@@ -18,6 +18,10 @@ observations:
     bringing V7 riders together around safe riding, events, technical knowledge and road stories;
     site announces upcoming group rides. Knowledge layer — no coordinates required. Website-only
     evidence, status capped unverified.'
+- date: 2026-12-24
+  method: website
+  fact: 'The site answers, but shows only a browser check that needs JavaScript (2 tries),
+    so the content could not be read: https://v7clubturkiye.com/'
 last_verified: 2026-09-10
 verified_by: claude-zai
 status: unverified

@@ -33,6 +33,16 @@ observations:
   method: website
   fact: 'Re-verification: site returns HTTP 403 on both attempts (including browser User-Agent).
     Consistent bot-protection block since 2026-08-22. Status remains unverified.'
-last_verified: 2026-07-26
-verified_by: claude-mimo
-status: unverified
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The maker''s list for the US has Razee Motorcycle Center, Inc. (US0263), 730 Tower
+    Hill Rd., N. Kingstown, RI, tel. (401) 294-7746, for sales and service of Moto Guzzi:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page answered 403 with a bot check, 2 tries. This is not a sign of closing:
+    https://www.razeemotorcycle.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 730 Tower Hill Rd, North Kingstown, RI 02852

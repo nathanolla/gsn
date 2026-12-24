@@ -21,12 +21,22 @@ phone: '38890312'
 observations:
 - date: 2026-08-22
   method: website
-  fact: 123mc dealer profile lists Fa. Moto-Sport, Degnemose Allé 4-6, 2700 Brønshøj,
-    as 'Autoriseret forhandler af Aprilia, Moto Guzzi, Piaggio, QJ Motor, Vespa',
-    https://www.123mc.dk/find-mc-forhandler/fa-moto-sport/1275, verified 2026-08-22.
-    Own site (https://famoto-sport.dk/) confirms same address and phone (+45) 38 89
-    03 12.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: 123mc dealer profile lists Fa. Moto-Sport, Degnemose Allé 4-6, 2700 Brønshøj, as 'Autoriseret
+    forhandler af Aprilia, Moto Guzzi, Piaggio, QJ Motor, Vespa', https://www.123mc.dk/find-mc-forhandler/fa-moto-sport/1275,
+    verified 2026-08-22. Own site (https://famoto-sport.dk/) confirms same address and phone
+    (+45) 38 89 03 12.
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s list of today, code DK2800, for sales and service: Degnemose Alle
+    4-6, 2700 Brønshøj, telephone +45 38 89 03 12.'
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered 454 with a bot check, so nothing could be read there (https://famoto-sport.dk/).
+- date: 2026-12-24
+  method: website
+  fact: The shop's profile on 123mc names it an authorised Moto Guzzi dealer with its own
+    workshop for Moto Guzzi and Aprilia, at the same address and telephone (https://www.123mc.dk/find-mc-forhandler/fa-moto-sport/1275).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Degnemose Alle 4-6, 2700 Brønshøj

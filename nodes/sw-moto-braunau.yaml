@@ -1,0 +1,25 @@
+id: sw-moto-braunau
+name: SW Moto
+city: Braunau am Inn
+state: ''
+country: AT
+lat: 48.249558
+lon: 13.064571
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: ''
+phone: +43 7722 64875
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Austria, for sales and service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Industriezeile 13a, 5280 Braunau am Inn

@@ -1,0 +1,29 @@
+id: schnock-anroechte
+name: Schnock Motorrad u. Freizeit GmbH
+city: Anröchte
+state: ''
+country: DE
+lat: 51.5697541
+lon: 8.3125896
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+functions:
+- sales
+- service
+url: https://www.motorrad-schnock.de/de
+phone: 02947 9774455
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: https://www.motorrad-schnock.de/de answers with a bot check (HTTP 403), so its content
+    could not be read. This is no sign of closing.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Boschstraße 29, 59609 Anröchte

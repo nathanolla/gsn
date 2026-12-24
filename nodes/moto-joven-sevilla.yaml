@@ -1,0 +1,35 @@
+id: moto-joven-sevilla
+name: Moto Joven Andalucía
+city: Sevilla
+state: ''
+country: ES
+lat: 37.39308
+lon: -5.98115
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+- parts
+url: https://motojovensevilla.es/
+phone: +34 954 42 24 06
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for sales at Calle José Laguillo 16; a second
+    entry (ESDBCE) has the service at Calle Recaredo 32, telephone 954 41 50 17.
+- date: 2026-12-24
+  method: website
+  fact: 'Own page (https://motojovensevilla.es/) says it is an official dealer for Moto Guzzi,
+    Aprilia, Piaggio and Vespa in Sevilla, with a workshop and original parts. Address and
+    telephone match the maker''s entry. Workshop bookings: https://motojovensevilla.es/solicitud-cita-taller/.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avenida José Laguillo 16, 41003 Sevilla

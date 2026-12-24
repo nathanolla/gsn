@@ -1,0 +1,35 @@
+id: paradise-motos-jaen
+name: Paradise Motos
+city: Jaén
+state: ''
+country: ES
+lat: 37.797687
+lon: -3.782671
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- piaggio
+- vespa
+- royal-enfield
+- voge
+- zontes
+- sym
+functions:
+- service
+url: https://paradisemotos.es/
+phone: 953 58 97 60
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (dealer code ESS402).
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://paradisemotos.es/) shows a motorcycle dealer with a workshop
+    at this address. Its shop filter has Piaggio and Vespa. The 4 pages read do not name Moto
+    Guzzi.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: C. Villatorres 16, 23009 Jaén

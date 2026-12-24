@@ -1,0 +1,38 @@
+id: bmtc-bad-freienwalde
+name: BMTC Motorrad-TechnikCentrum GmbH
+city: Bad Freienwalde
+state: ''
+country: DE
+lat: 52.79117
+lon: 14.02984
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- benelli
+- voge
+- keeway
+functions:
+- sales
+- service
+- parts
+- restoration
+url: https://www.bmtc-gmbh.de/
+phone: +49 3344 150413
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Its page says that it became a Moto Guzzi contract dealer 2 years after its start
+    in 2000, and that its workshop takes all makes, does maintenance, warranty work, accident
+    repair and restoration (https://www.bmtc-gmbh.de/service-und-zubehoer/). New Moto Guzzi
+    Stelvio, V100 and V7 are on offer (https://www.bmtc-gmbh.de/fahrzeuge/motorraeder/). It
+    rents out a Stelvio and a V85 TT.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Schamottering 5, 16259 Bad Freienwalde

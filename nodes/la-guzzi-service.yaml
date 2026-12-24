@@ -1,5 +1,5 @@
 id: la-guzzi-service
-name: La Guzzi Service (Gianni Gallinelli)
+name: La Guzzi Service
 city: Roma
 state: ''
 country: IT
@@ -17,18 +17,29 @@ phone: 06 85 41 324
 observations:
 - date: 2026-08-22
   method: community-endorsement
-  fact: 'Anima Guzzista thread 2025-11-23: GuzziTopo ''fa (o faceva) scopa Via Savoia
-    e La Guzzi Service, di Gianni Gallinelli. prova a vedere se riconosci l''officina
-    da qui http://www.laguzziservice.com/ Quell''officina purtroppo non esiste più.
-    Non so se Gianni è ancora in attività'' — https://forum.animaguzzista.com/viewtopic.php?t=60928;
+  fact: 'Anima Guzzista thread 2025-11-23: GuzziTopo ''fa (o faceva) scopa Via Savoia e La
+    Guzzi Service, di Gianni Gallinelli. prova a vedere se riconosci l''officina da qui http://www.laguzziservice.com/
+    Quell''officina purtroppo non esiste più. Non so se Gianni è ancora in attività'' — https://forum.animaguzzista.com/viewtopic.php?t=60928;
     kept as defunct; lat/lon 0.0'
 - date: 2026-08-22
   method: website
-  fact: laguzziservice.com is live as of 2026-08-22, showing address Via Savoia 60-62,
-    00198 Roma and phone 06 85 41 324, but community reports from 2025-11-23 indicate
-    the workshop may no longer be operating.
-last_verified: 2026-08-22
-verified_by: italy-community-lane
-status: defunct
+  fact: laguzziservice.com is live as of 2026-08-22, showing address Via Savoia 60-62, 00198
+    Roma and phone 06 85 41 324, but community reports from 2025-11-23 indicate the workshop
+    may no longer be operating.
+- date: 2026-12-24
+  method: website
+  fact: 'The old home page still answers and shows a Guzzi workshop at Via Savoia 60-62, Roma,
+    with telephone 06 85 41 324. It has no date, and its only inner link (directions) gives
+    a 404: https://www.laguzziservice.com/'
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Anima Guzzista forum, 2025-11-23: a member who knows the shop says that the workshop
+    no longer exists: https://forum.animaguzzista.com/viewtopic.php?t=60928'
+- date: 2026-12-24
+  method: official-locator
+  fact: Not on the Moto Guzzi (Piaggio) public dealer list, Italy, read 2026-12-24.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: unverified
 geocode: city-centroid
 address: Via Savoia 60-62, 00198 Roma

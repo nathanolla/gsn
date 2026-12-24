@@ -1,0 +1,27 @@
+id: natorampe-lampertheim-meet
+name: Boxing Day Meet at the Natorampe, Lampertheim
+city: Lampertheim
+state: ''
+country: DE
+lat: 49.59786
+lon: 8.4725
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- meet
+url: https://www.guzzisti.de/forum/topic/20524-mannheim-lampertheim-natorampe-zweiter-weihnachtsfeiertag-high-noon-2
+event_start: 2026-12-26
+event_end: 2026-12-26
+observations:
+- date: 2026-12-24
+  method: community-endorsement
+  fact: 'Meetings board of guzzisti.de (https://www.guzzisti.de/forum/forum/9-veranstaltungen-und-treffen/):
+    topic of 17 Dec 2026, its title calls to a meet at the Natorampe near Lampertheim (Mannheim)
+    on 26 December at noon. Only the title was read. An informal meet of forum members. Coords
+    city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

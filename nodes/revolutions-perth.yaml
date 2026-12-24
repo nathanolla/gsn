@@ -18,13 +18,21 @@ phone: 01738 44 4004
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Revolutions''
-    (Perth), type=dealers,services, dealer code GB5469S1, address Arran Road  - Bute
-    House, PH1 3DZ Perth; source: https://www.motoguzzi.com/gb_EN/dealer-locator/perth/revolutions/
-    (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
+  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Revolutions'' (Perth),
+    type=dealers,services, dealer code GB5469S1, address Arran Road  - Bute House, PH1 3DZ
+    Perth; source: https://www.motoguzzi.com/gb_EN/dealer-locator/perth/revolutions/ (data:
+    https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: 'Moto Guzzi''s official GB dealer list, read today, has Revolutions (code GB5469S1),
+    Bute House, Arran Road, Perth, for sales and service: https://www.motoguzzi.com/gb_EN/dealer-locator/'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s Moto Guzzi page says that it is an official dealer with new and used
+    sales, test rides and servicing. Address and telephone equal ours: https://www.revolutions.uk.com/moto-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 address: Bute House, Arran Road, Perth, PH1 3DZ

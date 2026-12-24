@@ -16,20 +16,33 @@ functions:
 - service
 - restoration
 url: http://easterncycle.net/
-phone: 978-922-3707
+phone: 978-922-3383
 observations:
 - date: 2026-07-26
   method: website
-  fact: Founded 1971; sold its Ducati/Guzzi/MV franchises in 2011 and now operates
-    as a restoration and cafe-custom shop with a Moto Guzzi/BMW-certified technician;
-    Yelp listing updated Nov 2025 shows it open.
+  fact: Founded 1971; sold its Ducati/Guzzi/MV franchises in 2011 and now operates as a restoration
+    and cafe-custom shop with a Moto Guzzi/BMW-certified technician; Yelp listing updated
+    Nov 2025 shows it open.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: homepage live but stale (copyright 2019); business operating through
-    its own eBay storefront (easterncycle) with 32 active Moto Guzzi NOS/OEM parts
-    listings plus Ducati/Honda/Benelli vintage stock — heritage parts capability confirmed
-    via the live channel.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: homepage live but stale (copyright 2019); business operating through its
+    own eBay storefront (easterncycle) with 32 active Moto Guzzi NOS/OEM parts listings plus
+    Ducati/Honda/Benelli vintage stock — heritage parts capability confirmed via the live
+    channel.'
+- date: 2026-12-24
+  method: website
+  fact: http://easterncycle.net/ is live but old (copyright 2019). It gives 87 Park St, Beverly,
+    telephone 978-922-3383, open Tuesday to Saturday, and a parts catalog that is mostly Ducati.
+- date: 2026-12-24
+  method: website
+  fact: http://easterncycle.net/under-construction/about-us/ says that the franchises, Moto
+    Guzzi among them, were sold in 2011 and that the shop now does restorations, custom builds
+    and engine work.
+- date: 2026-12-24
+  method: website
+  fact: The shop's eBay store, https://www.ebay.com/str/easterncycle, answered with an error
+    page (HTTP 403, 1 try). Its Guzzi parts could not be checked today.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 87 Park St, Beverly, MA 01915

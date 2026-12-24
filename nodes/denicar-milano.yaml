@@ -1,0 +1,35 @@
+id: denicar-milano
+name: Denicar Moto
+city: Milano
+state: ''
+country: IT
+lat: 45.4485167
+lon: 9.1183302
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+functions:
+- sales
+- service
+url: https://moto.denicar.it/
+phone: 02 483381
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://moto.denicar.it/moto/) has new Moto Guzzi motorcycles in stock in
+    Milano, with Aprilia, Piaggio and Vespa. It has a workshop for motorcycles and scooters
+    (https://moto.denicar.it/vendita-officina-milano/). It gives the address Via Kuliscioff
+    2, 20152 Milano (https://moto.denicar.it/sedi/). The telephone matches the maker's entry;
+    the address does not.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via Kuliscioff 2, 20152 Milano (MI)

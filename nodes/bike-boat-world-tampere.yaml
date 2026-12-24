@@ -3,11 +3,11 @@ name: Bike & Boat World
 city: Tampere
 state: ''
 country: FI
-lat: 60.49618
-lon: 22.25149
+lat: 61.459337
+lon: 23.736136
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - piaggio
@@ -16,7 +16,7 @@ brands:
 functions:
 - sales
 - service
-url: null
+url: https://www.bikeworld.fi/myymalat/bike-boat-world-tampere/merkkikohtainen-huolto
 phone: +358-20-7757-360
 observations:
 - date: '2026-09-10'
@@ -32,7 +32,20 @@ observations:
   method: website
   fact: bikeworld.fi today has zero Moto Guzzi mentions (site search '?s=guzzi' 0 hits; /moottoripyorat/moto-guzzi
     404) — graded satellite on locator evidence only; own-site Guzzi evidence absent or stale.
-last_verified: '2026-09-10'
-verified_by: claude-kimi
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's FI dealer list fetched 2026-12-24 as 'Bike & Boat World', code DEALER-FI-3,
+    Keskuojankatu 14, 33900 Tampere, type dealers and services (https://www.motoguzzi.com/
+    dealer locator).
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own list of serviced brands names Moto Guzzi motorcycles, also Aprilia,
+    Piaggio and Vespa: https://www.bikeworld.fi/myymalat/bike-boat-world-tampere/merkkikohtainen-huolto'
+- date: 2026-12-24
+  method: website
+  fact: 'The chain''s page gives the Tampere shop as Keskuojankatu 14, 33900 Tampere, telephone
+    0207 757 360: https://www.bikeworld.fi/myymalat/bike-boat-world-tampere/merkkikohtainen-huolto'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
-address: Keskuojankatu 14, Tampere
+address: Keskuojankatu 14, 33900 Tampere

@@ -1,0 +1,34 @@
+id: zweirad-voss-erfurt
+name: Zweirad Voss
+city: Erfurt
+state: ''
+country: DE
+lat: 50.9481066
+lon: 11.083059
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- ktm
+- husqvarna
+functions:
+- sales
+- service
+url: https://ktm-erfurt.de/
+phone: +49 361 413714
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page (https://ktm-erfurt.de/) has its own Moto Guzzi section with current
+    models and offers. Its workshop page offers maintenance, repair and engine overhaul for
+    motorcycles in general (https://ktm-erfurt.de/index.php/voss/werkstatt). Address and telephone
+    are the same as the maker's.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Im Steingraben 14, 99097 Erfurt

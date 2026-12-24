@@ -53,6 +53,15 @@ observations:
     is alive and refusing robots; the 2026-07-26 official-locator listing stands. Policy (methodology
     ''Bot-walls''): active on standing locator evidence <24mo, with the 403 recorded. Applied
     uniformly across both 2026-09-10 reverify chunks.'
-last_verified: 2026-07-26
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0469, sales and service, at
+    17646 NE 65th Street, Redmond, WA 98052, with the same telephone as ours.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page answered HTTP 403 with a bot check, 2 tries. That is not a sign of
+    closing. https://opmotorsports.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
+address: 17646 NE 65th Street, Redmond, WA 98052

@@ -1,0 +1,32 @@
+id: motorcycle-service-inaguma-anjo
+name: Motorcycle Service Inaguma
+city: Anjo
+state: ''
+country: JP
+lat: 34.9937422
+lon: 137.1140028
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- qjmotor
+functions:
+- sales
+- service
+url: https://www.mcs-inaguma.com/
+phone: 0566-98-1788
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: 'https://www.mcs-inaguma.com/profile.html says that it is an authorised Moto Guzzi
+    dealer that sells, repairs and customises motorcycles. The menu has inspection, maintenance,
+    repair and overhaul. The work log (https://www.mcs-inaguma.com/cont8/main.html) has an
+    entry for an oil leak at the final drive of a Moto Guzzi V7. Newest notice: 2026-12-23.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 38-3 Ittoyama, Satomachi, Anjo, Aichi 446-0001

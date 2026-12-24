@@ -9,24 +9,38 @@ capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 - honda
+- bmw
 functions:
 - sales
 - service
-url: https://www.k2moto.cz/
-phone: +420 733 640 412
+url: https://www.k2moto.cz/prodejny/liberec-piaggio
+phone: +420 778 528 682
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: Listed on the official Moto Guzzi dealer locator as "K2 MOTO, prodej asistence
-    Piaggio v Liberec". Archived snapshot from 2025-12-11 at https://web.archive.org/web/20251211190159/https://www.motoguzzi.com/cz_CS/dealer-locator/liberec/k2-moto/
+  fact: Listed on the official Moto Guzzi dealer locator as "K2 MOTO, prodej asistence Piaggio
+    v Liberec". Archived snapshot from 2025-12-11 at https://web.archive.org/web/20251211190159/https://www.motoguzzi.com/cz_CS/dealer-locator/liberec/k2-moto/
     (live motoguzzi.com returned 503 on 2026-08-22).
 - date: 2026-08-22
   method: website
-  fact: Own site k2moto.cz is live. Liberec branch at České Mládeže 750/118, Liberec
-    460 08; phone +420 733 640 412. Multi-brand dealer with locations in Prague and
-    Liberec for Honda, BMW, Piaggio, Horwin, and others.
-last_verified: 2026-08-22
-verified_by: gsn-scandi-balkans-lane
+  fact: Own site k2moto.cz is live. Liberec branch at České Mládeže 750/118, Liberec 460 08;
+    phone +420 733 640 412. Multi-brand dealer with locations in Prague and Liberec for Honda,
+    BMW, Piaggio, Horwin, and others.
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list of 2026-12-24 as K2 MOTO (DEALER-CZ-41), sales and service,
+    at Ceske mladeze 118, 460 08 Liberec, the same place as our entry.
+- date: 2026-12-24
+  method: website
+  fact: https://www.k2moto.cz/prodejny/liberec-piaggio is the branch page for Moto Guzzi,
+    Aprilia, Piaggio and Vespa, telephone +420 778 528 682. https://www.k2moto.cz/prodejny/liberec-servis
+    names an authorised Moto Guzzi workshop in Liberec. Closed for stocktaking from 2026-12-24
+    to 2027-01-03.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: České Mládeže 750/118, 460 08 Liberec

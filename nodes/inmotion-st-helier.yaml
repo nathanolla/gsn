@@ -1,0 +1,37 @@
+id: inmotion-st-helier
+name: Inmotion
+city: St Helier
+state: ''
+country: JE
+lat: 49.1872164
+lon: -2.1044574
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- honda
+- indian
+- piaggio
+- suzuki
+- vespa
+- yamaha
+functions:
+- sales
+- service
+url: https://www.inmotion.je/
+phone: 01534 722819
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain (Jersey), for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: The Moto Guzzi page (https://www.inmotion.je/moto-guzzi/) says the shop has offered
+    the marque on the island since 2006, shows new Guzzis and says it has factory-trained
+    mechanics. The shop announced a Moto Guzzi ride-out for 19 July 2026.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 4 Grove Street, St Helier, Jersey, JE2 4TU

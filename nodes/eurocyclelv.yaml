@@ -24,7 +24,7 @@ functions:
 - parts
 - mail-order
 url: https://rideeurocycle.com/
-phone: (702) 430-3500
+phone: (702) 454-6269
 observations:
 - date: 2026-07-26
   method: website
@@ -41,7 +41,18 @@ observations:
   method: website
   fact: 'Re-check 2026-09-10: rideeurocycle.com is live (HTTP 200); page content confirms
     Moto Guzzi, Aprilia, Vespa dealer; still operational'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0322): sales and service,
+    6175 W. Sahara Ave, telephone (702) 459-6269.'
+- date: 2026-12-24
+  method: website
+  fact: Contact page gives (702) 454-6269 for Las Vegas and the address 6175 W Sahara Ave
+    Ste B. Our old number (702) 430-3500 is not on the page. https://rideeurocycle.com/contact/
+- date: 2026-12-24
+  method: website
+  fact: Home page names Moto Guzzi among the brands it sells. https://rideeurocycle.com/
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 6175 W Sahara Ave Ste B, Las Vegas, NV 89146

@@ -3,8 +3,8 @@ name: Virginia Moto Guzzi Campout (44th Annual)
 city: Meadows of Dan
 state: VA
 country: US
-lat: 36.734
-lon: -80.404
+lat: 36.7335
+lon: -80.427
 layer: event
 capability:
 - event
@@ -19,11 +19,22 @@ url: https://www.mgnoc.com/rally_calendar.html
 observations:
 - date: 2026-09-10
   method: website
-  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html,
-    checked 2026-09-10): 44th Annual Virginia Moto Guzzi Campout, September
-    25-27 2026, Willville Motorcycle Campground, 1510 Jeb Stuart Highway,
-    Meadows of Dan VA. Coords venue-approximate. On the Blue Ridge Parkway.'
-last_verified: 2026-09-10
-verified_by: claude
+  fact: 'Listed on the MGNOC rally calendar (mgnoc.com/rally_calendar.html, checked 2026-09-10):
+    44th Annual Virginia Moto Guzzi Campout, September 25-27 2026, Willville Motorcycle Campground,
+    1510 Jeb Stuart Highway, Meadows of Dan VA. Coords venue-approximate. On the Blue Ridge
+    Parkway.'
+- date: 2026-12-24
+  method: website
+  fact: 'The club''s rally calendar still lists the 44th edition: September 25-27 2026, Willville
+    Motorcycle Campground, 1510 Jeb Stuart Highway, Meadows of Dan. No rally fee, bring your
+    own food, camping paid to the campground. The calendar holds no 2027 date for any rally
+    yet: https://www.mgnoc.com/rally_calendar.html'
+- date: 2026-12-24
+  method: website
+  fact: 'The campground''s page is live (http only, https was refused). It gives the same
+    address, a season from April through October, and its own GPS position N36 44.012 W080
+    25.619. Its event list is old and names no 2026 or 2027 Guzzi event: http://www.willvillebikecamp.com/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Willville Motorcycle Campground, 1510 Jeb Stuart Highway, Meadows of Dan, VA

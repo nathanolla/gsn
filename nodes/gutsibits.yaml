@@ -3,8 +3,8 @@ name: Gutsibits
 city: Slaithwaite
 region: West Yorkshire
 country: GB
-lat: 53.6242
-lon: -1.8806
+lat: 53.620557
+lon: -1.886017
 layer: independent
 capability:
 - depot
@@ -12,24 +12,46 @@ brands:
 - moto-guzzi
 functions:
 - parts
+- used-parts
 - mail-order
 url: https://www.gutsibits.co.uk/
 phone: +44 1484 841395
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'gutsibits.co.uk live: Moto-Guzzi-only spares specialist (new/used/reconditioned
-    parts for post-1968 models), worldwide mail order; address Unit 30 Upper Mills,
-    Canalside, Slaithwaite, Huddersfield HD7 5HA per site terms page; lat/lon placeholders
-    (0.0) — not geocoded'
+  fact: 'gutsibits.co.uk live: Moto-Guzzi-only spares specialist (new/used/reconditioned parts
+    for post-1968 models), worldwide mail order; address Unit 30 Upper Mills, Canalside, Slaithwaite,
+    Huddersfield HD7 5HA per site terms page; lat/lon placeholders (0.0) — not geocoded'
 - date: 2026-08-22
   method: community-endorsement
-  fact: recommended by members on guzziriders.org ('Gutsibits' threads, incl. Useful
-    Links board topic 11771, http://www.guzziriders.org/gutsibits_topic11771.html)
-    and thanked for support by Moto Guzzi Club GB Scottish Branch (https://www.mgcgbscottishbranch.co.uk/scottish-rally)
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+  fact: recommended by members on guzziriders.org ('Gutsibits' threads, incl. Useful Links
+    board topic 11771, http://www.guzziriders.org/gutsibits_topic11771.html) and thanked for
+    support by Moto Guzzi Club GB Scottish Branch (https://www.mgcgbscottishbranch.co.uk/scottish-rally)
+- date: 2026-12-24
+  method: website
+  fact: 'The home page is live and still a Moto Guzzi parts specialist. A notice announces
+    a warehouse move and a Christmas break: telephone closed from 17 December, orders resume
+    on Monday 4 January, and the telephone lines are being switched: https://www.gutsibits.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The contact page still gives Unit 30 Upper Mills, Canalside, Slaithwaite, HD7 5HA
+    and 01484 841395, with a sales counter open Mon-Fri 9:30-18:00. No new address is named:
+    https://www.gutsibits.co.uk/pr/Help/contactus.php'
+- date: 2026-12-24
+  method: website
+  fact: 'The about page says it supplies new, used and reconditioned parts for all Guzzis
+    after 1968, up to the V85TT and V100, with worldwide delivery: https://www.gutsibits.co.uk/pr/AboutUs/index.php'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
 geocode: city-centroid
-address: Unit 30 Uppermills, Huddersfield, HD7 5HA
+address: Unit 30 Upper Mills, Canalside, Slaithwaite, Huddersfield HD7 5HA
+eras:
+- loop-frame
+- tonti
+- small-block
+- spine-frame
+- carc
+- v85
+- v100-pads

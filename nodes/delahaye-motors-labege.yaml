@@ -13,24 +13,60 @@ brands:
 - piaggio
 - vespa
 - aprilia
+- ducati
+- ktm
+- cf-moto
 functions:
 - sales
 - service
-url: https://piaggiotoulouse.fr/
+url: https://delahayemotors.fr/
 phone: 05 61 00 20 20
 observations:
+- date: 2025-01-25
+  method: official-locator
+  fact: 'Official Moto Guzzi dealer-locator page for ''delahaye-motors'', Labège (snapshot
+    2025-01-25, accessed 2026-08-22 via Internet Archive): https://web.archive.org/web/20250125025003/https://www.motoguzzi.com/fr_FR/dealer-locator/labege/delahaye-motors/'
 - date: 2026-08-22
   method: website
-  fact: 'piaggiotoulouse.fr live; title « DELAHAYE MOTORS votre concessionnaire PIAGGIO,
-    VESPA, APRILIA à LABEGE (31) ». Address: 3605 La Lauragaise route De Baziège,
-    31670 Labège. Moto Guzzi listed as a brand. Sister site at Albi (230 Chemin Des
-    2 Voies, 81380 Lescure-d''Albigeois, 05 31 511 115).'
+  fact: 'piaggiotoulouse.fr live; title « DELAHAYE MOTORS votre concessionnaire PIAGGIO, VESPA,
+    APRILIA à LABEGE (31) ». Address: 3605 La Lauragaise route De Baziège, 31670 Labège. Moto
+    Guzzi listed as a brand. Sister site at Albi (230 Chemin Des 2 Voies, 81380 Lescure-d''Albigeois,
+    05 31 511 115).'
 - date: 2026-08-22
   method: official-locator
-  fact: 'Official Moto Guzzi FR locator (API fr/G): DELAHAYE MOTORS, 3605 Route de
-    Baziège - La Laugara, 31670 Labège, type=dealers,services, dealerCd FR7U19; dealers-only
-    sister at Lescure-d''Albigeois (81, FR7U19S2).'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'Official Moto Guzzi FR locator (API fr/G): DELAHAYE MOTORS, 3605 Route de Baziège
+    - La Laugara, 31670 Labège, type=dealers,services, dealerCd FR7U19; dealers-only sister
+    at Lescure-d''Albigeois (81, FR7U19S2).'
+- date: 2026-08-22
+  method: website
+  fact: 'delahayemotors.fr live: « Concessionnaire Ducati, KTM, CF Moto, Aprilia, Moto Guzzi,
+    Piaggio et Vespa à Labège et Albi ». Address: 3605 La Lauragaise, 31670 Labège. Second
+    site at 230 Chemin des 2 voies, 81380 Lescure-d''Albigeois. Socials: instagram.com/delahayemotors
+    and facebook.com/DelahayeMotors.'
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's list as FR7U19, sales and service, 3605 Route de Baziège, 31670 Labège,
+    with the same telephone as ours (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fr/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The dealer''s Piaggio-group site is live with the same address and telephone. It
+    shows Piaggio, Vespa and Aprilia beside Labège, and Aprilia and Moto Guzzi beside its
+    Albi shop: https://piaggiotoulouse.fr/'
+- date: 2026-12-24
+  method: website
+  fact: 'The group site says that it sells and services Moto Guzzi, but its Moto Guzzi card
+    names only Albi, 230 chemin des Deux Voies, Lescure-d''Albigeois, 05 31 51 11 15: https://www.delahayemotors.fr/'
+- date: 2026-12-24
+  method: official-locator
+  fact: The maker has 1 dealer in Labège, FR7U19 Delahaye Motors, at the address and telephone
+    of this entry (https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/fr/G/stores,
+    fetched 2026-12-24).
+- date: 2026-12-24
+  method: website
+  fact: 'The group site is live and gives 1 shop in Labège, at 3605 La Lauragaise, telephone
+    05 61 00 20 20: https://www.delahayemotors.fr/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 3605 La Lauragaise route De Baziège, 31670 Labège

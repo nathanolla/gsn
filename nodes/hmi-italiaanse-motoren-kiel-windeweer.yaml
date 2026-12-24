@@ -1,0 +1,41 @@
+id: hmi-italiaanse-motoren-kiel-windeweer
+name: HMI Italiaanse Motoren
+city: Kiel-Windeweer
+state: ''
+country: NL
+lat: 53.097842
+lon: 6.789309
+layer: franchise
+capability:
+- full-service
+- heritage
+brands:
+- moto-guzzi
+- aprilia
+- ducati
+- laverda
+- voxan
+- moto-morini
+functions:
+- sales
+- service
+- parts
+- repair
+- restoration
+url: https://hmimoto.nl/
+phone: 0598-623316
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for the Netherlands, for service only.
+- date: 2026-12-24
+  method: website
+  fact: Own pages (https://hmimoto.nl/ and https://hmimoto.nl/over-ons/) call the shop an
+    official Moto Guzzi and Aprilia service dealer. It has a showroom with new and classic
+    Italian motorcycles, its own workshop, repair and restoration of Moto Guzzi, and a large
+    stock of new and used Moto Guzzi parts from the V7 to today. Address and telephone match
+    the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dorpsstraat 280, 9605 PH Kiel-Windeweer

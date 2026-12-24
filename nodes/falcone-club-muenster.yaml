@@ -17,14 +17,18 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Club site live: ''Falcone-Club e.V. – der Club für Moto Guzzi Einzylinderfahrer
-    – von Airone bis Zigolo'' (https://falcone-club.de/) — single-cylinder Moto Guzzi
-    heritage club. No coordinates per knowledge-node doctrine.'
+  fact: 'Club site live: ''Falcone-Club e.V. – der Club für Moto Guzzi Einzylinderfahrer –
+    von Airone bis Zigolo'' (https://falcone-club.de/) — single-cylinder Moto Guzzi heritage
+    club. No coordinates per knowledge-node doctrine.'
 - date: 2026-08-22
   method: website
   fact: Listed in guzzisti.de clubs directory as 'Falcone-Club, 48159 Münster, Deutschland'
     (https://www.guzzisti.de/clubs/).
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+- date: 2026-12-24
+  method: website
+  fact: The club page is live. It presents a club for Moto Guzzi single-cylinder riders, founded
+    in 1976, and reports on its summer meeting 2026 and 50 years of the club (https://falcone-club.de/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

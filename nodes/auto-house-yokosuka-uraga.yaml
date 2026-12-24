@@ -1,0 +1,44 @@
+id: auto-house-yokosuka-uraga
+name: Auto House Yokosuka Uraga
+city: Yokosuka
+state: ''
+country: JP
+lat: 35.2558266
+lon: 139.7095168
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- vespa
+- bsa
+- morbidelli
+- benda
+- honda
+- yamaha
+- suzuki
+functions:
+- sales
+- service
+url: http://autohouse1980.com/
+phone: 046-844-3717
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Japan, for sales and service (code DEALER-JP-115).
+- date: 2026-12-24
+  method: website
+  fact: 'The home page says that the shop is an authorised dealer and links to the maker''s
+    Moto Guzzi, Aprilia and Vespa pages; news up to October 2026: http://autohouse1980.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page says that both branches have certified motorcycle mechanics, and
+    gives inspection prices for imported motorcycles: http://autohouse1980.com/2026/07/28/post-176/'
+- date: 2026-12-24
+  method: website
+  fact: 'The branch page gives the same address and telephone as the maker: http://autohouse1980.com/2023/05/30/post-165/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 1-12-17 Uraga, Yokosuka, Kanagawa 239-0822

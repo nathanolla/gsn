@@ -1,0 +1,41 @@
+id: punto-motor-aviles
+name: Punto Motor Principado
+city: Avilés
+state: ''
+country: ES
+lat: 43.5681019
+lon: -5.9252815
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- benelli
+- keeway
+- benda
+- morbidelli
+- kymco
+- leonart
+- fb-mondial
+- lambretta
+- honda
+functions:
+- service
+url: https://puntomotorprincipado.es/
+phone: 984 110 110
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS378), at Travesia
+    de la Industria 16, 33401 Aviles.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page shows the Moto Guzzi logo among its marques and describes its own
+    workshop for motorcycles of all makes: https://puntomotorprincipado.es/7-marcas and https://puntomotorprincipado.es/8-taller'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Avda. de la Industria 16, 33401 Avilés

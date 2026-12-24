@@ -7,7 +7,7 @@ lat: 45.7708
 lon: 4.8327
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
 functions:
@@ -17,14 +17,23 @@ phone: 09 82 43 34 70
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'croixroussemoto.fr live; title « Croix Rousse Moto – Garage Moto Lyon ».
-    Address on site: 16 rue des Tables Claudiennes, 69001 Lyon.'
+  fact: 'croixroussemoto.fr live; title « Croix Rousse Moto – Garage Moto Lyon ». Address
+    on site: 16 rue des Tables Claudiennes, 69001 Lyon.'
 - date: 2026-07-16
   method: community-endorsement
-  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour
-    16/07/2026), dept 69: CROIX ROUSSE MOTO, 16 Rue des Tables Claudiennes 69004 Lyon
-    (note: website shows 69001, not 69004); lat/lon geocoded from stated address (Nominatim)'
-last_verified: 2026-08-22
-verified_by: claude-zai-fr-be-lane
+  fact: 'forumGUZZI.fr independent-mechanics list (viewtopic.php?t=508, mise à jour 16/07/2026),
+    dept 69: CROIX ROUSSE MOTO, 16 Rue des Tables Claudiennes 69004 Lyon (note: website shows
+    69001, not 69004); lat/lon geocoded from stated address (Nominatim)'
+- date: 2026-12-24
+  method: website
+  fact: 'The garage''s page is up, with 16 rue des Tables Claudiennes, 69001 Lyon and 09 82
+    43 34 70. It says it maintains and repairs motorcycles of any make, size and age; the
+    2 pages read do not name Moto Guzzi: https://croixroussemoto.fr/ and https://croixroussemoto.fr/entretien-moto-lyon/'
+- date: 2026-10-16
+  method: community-endorsement
+  fact: 'forumGUZZI.fr list of mechanics outside the Moto Guzzi network, version of 16 October
+    2026 (read 2026-12-24), has it under Rhône (69): https://www.forumguzzi.fr/viewtopic.php?t=508'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 16 rue des Tables Claudiennes, 69001 Lyon

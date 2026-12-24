@@ -1,0 +1,36 @@
+id: motopark-olomouc
+name: Motopark Olomouc
+city: Olomouc
+state: ''
+country: CZ
+lat: 49.6021429
+lon: 17.244766
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- yamaha
+functions:
+- sales
+- service
+url: https://www.motopark.cz/prodejna-olomouc/
+phone: +420 724 204 880
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Czechia, for sales and service, with Moto Guzzi (code
+    DEALER-CZ-38).
+- date: 2026-12-24
+  method: website
+  fact: The branch page gives the same address and telephone as the maker, and a workshop
+    with its own number (https://www.motopark.cz/prodejna-olomouc/). The home page names Olomouc
+    as a branch with Moto Guzzi, Aprilia, Piaggio, Vespa and Yamaha, and the firm as authorised
+    sales and service for them (https://www.motopark.cz/).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Dolní Hejčínská 350/31, 779 00 Olomouc

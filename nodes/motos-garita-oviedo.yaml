@@ -1,0 +1,37 @@
+id: motos-garita-oviedo
+name: Motos Garita
+city: Oviedo
+state: ''
+country: ES
+lat: 43.36496
+lon: -5.86608
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- yadea
+- kymco
+- benelli
+- keeway
+- zontes
+- fb-mondial
+- lambretta
+functions:
+- service
+url: https://www.motosgarita.com/
+phone: 985 23 16 60
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Spain, for service only (code ESS412), at FRATERNIDAD
+    3 BAJO, 33013 Oviedo.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page confirms the workshop at this address and the telephone. Its list
+    of official marques does not have Moto Guzzi; the name occurs only as a category for luggage
+    and stand fittings in the web shop: https://www.motosgarita.com/contactenos'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Fraternidad 3, bajo, 33013 Oviedo

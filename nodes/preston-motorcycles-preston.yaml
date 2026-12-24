@@ -1,0 +1,41 @@
+id: preston-motorcycles-preston
+name: Preston Motorcycles
+city: Preston
+state: ''
+country: GB
+lat: 53.76761
+lon: -2.726454
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+- aprilia
+- benelli
+- hero
+- kawasaki
+- keeway
+- lambretta
+- moto-morini
+- qjmotor
+- sym
+- voge
+functions:
+- sales
+- service
+url: https://prestonmotorcycles.co.uk/
+phone: +44 1772 727213
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Great Britain, for sales only.
+- date: 2026-12-24
+  method: website
+  fact: The home page (https://prestonmotorcycles.co.uk/) lists Moto Guzzi among its new marques.
+    The about page (https://prestonmotorcycles.co.uk/p/about-us) says a workshop team does
+    warranty work, service and MOT tests, without naming Moto Guzzi there. Address and telephone
+    match the maker's list.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: 42-48 Waterloo Road, Ashton-on-Ribble, Preston, PR2 1BQ

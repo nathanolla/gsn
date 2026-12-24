@@ -7,9 +7,12 @@ lat: 44.30165214
 lon: 8.4695867
 layer: independent
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - service
 url: https://www.motoguzzi.com/it_it/store-locator/savona/esse-elle-s-r-l/
@@ -18,9 +21,14 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "ESSE ELLE S.R.L.";
-    address: VIA BARTOLI 28, 17100 SAVONA (SV); type=services; dealerCd=IT831D; verified
-    via official Piaggio Group dealerlocator API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    address: VIA BARTOLI 28, 17100 SAVONA (SV); type=services; dealerCd=IT831D; verified via
+    official Piaggio Group dealerlocator API 2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: ESSE ELLE S.R.L.,
+    VIA BARTOLI 28, 17100 SAVONA, code IT831D, listed for service only, same telephone as
+    ours (https://www.motoguzzi.com/ dealer locator).'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Via Bartoli 28, 17100 Savona

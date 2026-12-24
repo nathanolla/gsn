@@ -1,0 +1,24 @@
+id: witten-und-weber-bad-berleburg
+name: Witten und Weber
+city: Bad Berleburg
+state: ''
+country: DE
+lat: 51.06257
+lon: 8.40058
+layer: franchise
+capability:
+- satellite
+brands:
+- moto-guzzi
+functions:
+- service
+url: ''
+phone: 02751 6609
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Germany, for service.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Herrenwiese 10, 57319 Bad Berleburg

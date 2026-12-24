@@ -1,0 +1,26 @@
+id: v50-nato-treffen
+name: Moto Guzzi V50 NATO Meet (14th)
+city: Enter
+state: ''
+country: NL
+lat: 52.29417
+lon: 6.57778
+layer: event
+capability:
+- event
+brands:
+- moto-guzzi
+functions:
+- rally
+url: https://www.motoguzziv50nato.nl/v50-nato-treffen-2026/
+event_start: 2027-09-10
+event_end: 2027-09-12
+observations:
+- date: 2026-12-24
+  method: website
+  fact: 'Organizer''s page (https://www.motoguzziv50nato.nl/v50-nato-treffen-2026/, the title
+    says 2027): 14th meet for the V50 NATO model, 10 to 12 September 2027, Enter, Twente.
+    Owners and fans can come, but only by registration and invitation. Coords city-level.'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active

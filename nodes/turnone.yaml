@@ -31,7 +31,16 @@ observations:
   method: official-locator
   fact: Listed on the official Moto Guzzi US dealer locator as "Turn One Powersports" (Whitehouse,
     TX); type=dealers,services; verified 2026-07-26.
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's US dealer list (fetched 2026-12-24) as US0487, sales and service, with
+    the same address and telephone as ours.
+- date: 2026-12-24
+  method: website
+  fact: The shop's page is live with the same address and telephone and has a service department,
+    but its brand tiles (KTM, Husqvarna, Stark, Piaggio, Vespa, Aprilia) do not show Moto
+    Guzzi, and its Moto Guzzi model page says no models are available. https://www.turnonepowersports.com/Brands/Manufacturer-Models/Model-List?Vendor=Moto%20Guzzi
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 14186 Hwy 110 South, Whitehouse, TX 75791

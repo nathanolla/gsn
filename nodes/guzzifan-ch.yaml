@@ -17,11 +17,18 @@ phone: ''
 observations:
 - date: 2026-08-22
   method: website
-  fact: 'Portal live (https://www.guzzifan.ch/): maintained Swiss/German Moto Guzzi
-    dealer and club directory (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr),
-    V85/V100 service-interval pages, parts and classic-restoration listings. Online
-    portal, no physical location — no coordinates per knowledge-node doctrine.'
-last_verified: 2026-08-22
-verified_by: claude-zai-dach
+  fact: 'Portal live (https://www.guzzifan.ch/): maintained Swiss/German Moto Guzzi dealer
+    and club directory (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr), V85/V100 service-interval
+    pages, parts and classic-restoration listings. Online portal, no physical location — no
+    coordinates per knowledge-node doctrine.'
+- date: 2026-12-24
+  method: website
+  fact: The portal is live, with a copyright line to 2026 and sections on dealers, clubs,
+    parts, manuals and service intervals (https://www.guzzifan.ch/).
+- date: 2026-12-24
+  method: website
+  fact: The directory of Swiss Guzzi dealers and clubs is still there (https://www.guzzifan.ch/guzzi-h%C3%A4ndler-clubs-mehr).
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 geocode: city-centroid

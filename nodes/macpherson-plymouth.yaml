@@ -3,27 +3,49 @@ name: Macpherson Motorcycles
 city: Plymouth
 region: Devon
 country: GB
-lat: 50.365886
-lon: -4.126005
+lat: 50.385787
+lon: -4.020334
 layer: franchise
 capability:
 - full-service
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
+- mv-agusta
+- norton
+- royal-enfield
+- cfmoto
+- zxmoto
 functions:
 - sales
 - service
+- parts
 url: https://www.macphersonmotorcycles.co.uk/
 phone: 01752 710177
 observations:
 - date: 2026-08-22
   method: official-locator
-  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Macpherson
-    Motorcycles Ltd'' (Plymouth), type=dealers,services, dealer code GB5467S1, address
-    Eagle Road 1, PL7 5JY Plymouth; source: https://www.motoguzzi.com/gb_EN/dealer-locator/plymouth/macpherson-motorcycles-ltd-1/
+  fact: 'listed on the official Moto Guzzi dealer locator (GB feed) as ''Macpherson Motorcycles
+    Ltd'' (Plymouth), type=dealers,services, dealer code GB5467S1, address Eagle Road 1, PL7
+    5JY Plymouth; source: https://www.motoguzzi.com/gb_EN/dealer-locator/plymouth/macpherson-motorcycles-ltd-1/
     (data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/gb/G/stores);
     verified 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-es-pt-nl-uk-locator
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's GB list fetched today as Macpherson Motorcycles Ltd, code GB5467S1,
+    dealers and services, Eagle Road 1, PL7 5JY, 01752 710177.
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s page is live, names itself main dealer for Moto Guzzi and gives 1 Eagle
+    Road, Plympton, PL7 5JY, the same telephone, and hours Tue-Sat 9:00-17:00: https://www.macphersonmotorcycles.co.uk/'
+- date: 2026-12-24
+  method: website
+  fact: 'The workshop page says it does manufacturer-approved Moto Guzzi servicing with factory-trained
+    technicians: https://www.macphersonmotorcycles.co.uk/workshop-repairs'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 state: ''
+address: 1 Eagle Road, Plympton, Plymouth PL7 5JY

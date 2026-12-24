@@ -7,9 +7,12 @@ lat: 37.0727603
 lon: 15.2872803
 layer: franchise
 capability:
-- full-service
+- satellite
 brands:
 - moto-guzzi
+- aprilia
+- piaggio
+- vespa
 functions:
 - sales
 url: https://www.motorsud.it/
@@ -19,9 +22,19 @@ observations:
   method: official-locator
   fact: 'Listed on official Moto Guzzi (Piaggio) IT dealer locator as "Motor Sud S.r.l.";
     address: Viale Luigi Cadorna, 88, 96100 Siracusa (SR); type=dealers; dealerCd=ITA424;
-    website: https://www.motorsud.it/; verified via official Piaggio Group dealerlocator
-    API 2026-08-22'
-last_verified: 2026-08-22
-verified_by: claude-it-locator
+    website: https://www.motorsud.it/; verified via official Piaggio Group dealerlocator API
+    2026-08-22'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s public dealer list for Italy, fetched 2026-12-24: MOTOR SUD S.R.L.,
+    VIALE LUIGI CADORNA, 88, 96100 SIRACUSA, code ITA424, listed for sales, same telephone
+    as ours (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop''s own page is live, with a notice of an extra opening on Saturday 19 December,
+    and the same telephone as ours. It offers new Moto Guzzi Stelvio, V85 TT, V100 and V7,
+    and has a web shop with some Piaggio parts: https://www.motorsud.it/ and https://www.motorsud.it/moto-guzzi/'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: Viale Luigi Cadorna, 88, 96100 Siracusa (SR)

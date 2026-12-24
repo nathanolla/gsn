@@ -19,14 +19,37 @@ observations:
 - date: 2026-08-22
   method: official-locator
   fact: Listed on official Moto Guzzi México dealer locator (https://motoguzzimx.com/distribuidores/)
-    as "Motoplex Durango", address "Blvd Felipe pescador 253 pte, Durango, Durango".
-    Also on https://piaggio.com.mx/distribuidores/.
+    as "Motoplex Durango", address "Blvd Felipe pescador 253 pte, Durango, Durango". Also
+    on https://piaggio.com.mx/distribuidores/.
 - date: 2026-08-22
   method: website
-  fact: 'Google Maps business listing "MOTOPLEX Durango" (category Motorcycle dealer):
-    "Blvd. Felipe Pescador 255, Zona Centro, 34000 Durango, Dgo." (house number 255
-    vs locator''s 253 pte — minor discrepancy), phone +52 618 315 0195. Lat/lon geocoded
-    from the stated address (Nominatim); service capability not individually verified.'
+  fact: 'Google Maps business listing "MOTOPLEX Durango" (category Motorcycle dealer): "Blvd.
+    Felipe Pescador 255, Zona Centro, 34000 Durango, Dgo." (house number 255 vs locator''s
+    253 pte — minor discrepancy), phone +52 618 315 0195. Lat/lon geocoded from the stated
+    address (Nominatim); service capability not individually verified.'
+- date: 2026-12-24
+  method: website
+  fact: 'The Mexican importer''s dealer page that listed this shop in August (https://motoguzzimx.com/distribuidores/)
+    is gone: the domain now redirects to an unrelated gambling page. https://piaggio.com.mx/distribuidores/
+    answers 404.'
+- date: 2026-12-24
+  method: website
+  fact: The importer's company site (https://motocontinental.com.mx/) is up; its home page
+    links only Royal Enfield as a brand and does not name Moto Guzzi or Piaggio.
+- date: 2026-12-24
+  method: website
+  fact: The Google Maps link of this entry returned only a script shell, so the listing could
+    not be read today.
+- date: 2026-12-24
+  method: website
+  fact: Moto Continental was named exclusive importer of Piaggio, Vespa, Aprilia and Moto
+    Guzzi for Mexico in March 2024 (https://expansion.mx/tendencias/2024/03/28/motoplex-polanco-marca-un-hito-en-la-expansion-de-grupo-piaggio).
+    Its company site today has only Royal Enfield in the brand menu (https://motocontinental.com.mx/).
+- date: 2026-12-24
+  method: website
+  fact: The importer's former brand domains for Moto Guzzi, Vespa and Aprilia in Mexico (motoguzzimx.com,
+    vespamx.com, apriliamx.com) lead to gambling content on their dealer pages, so no dealer
+    list of the importer can be read.
 last_verified: 2026-08-22
 verified_by: claude-zai-mx-lane
-status: active
+status: unverified

@@ -1,0 +1,34 @@
+id: zambianchi-moto-piacenza
+name: Zambianchi Moto
+city: Piacenza
+state: ''
+country: IT
+lat: 45.05306928
+lon: 9.6598635
+layer: franchise
+capability:
+- full-service
+brands:
+- moto-guzzi
+- aprilia
+- ktm
+- kymco
+- kove
+functions:
+- sales
+- service
+url: https://www.zambianchimoto.it/
+phone: 0523 481995
+observations:
+- date: 2026-12-24
+  method: official-locator
+  fact: On the maker's dealer list for Italy, for sales and service.
+- date: 2026-12-24
+  method: website
+  fact: Own page (https://www.zambianchimoto.it/) says it is a Moto Guzzi dealer since 2018,
+    also for KTM, Aprilia, Kymco and Kove. It has its own workshop for servicing and repair
+    (https://www.zambianchimoto.it/officina/). Address and telephone match the maker's entry.
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
+status: active
+address: Via I Maggio 11, 29121 Piacenza (PC)

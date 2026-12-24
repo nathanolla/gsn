@@ -14,6 +14,7 @@ brands:
 - Vespa
 functions:
 - sales
+- service
 - parts
 url: https://motoguzzi.co.id/dealer
 phone: (061) 42578899
@@ -25,6 +26,15 @@ observations:
     Simpang Asoka, Medan Selayang, phone (061) 42578899, type "dealers,services", brand AGPV,
     dealer code DEALER-ID-54. Same listing (Jln Gagak Hitam 35BCD, Medan 20133) on https://motoguzzi.co.id/dealer.
     Service depth unverified.
-last_verified: 2026-09-10
-verified_by: claude-qoder
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list for Indonesia, fetched 2026-12-24: GARDA DEPAN INDONESIA,
+    code DEALER-ID-54, JL. GAGAK HITAM NO. 35-BCD, RINGROAD, SIMPANG ASOKA, MEDAN SELAYANG,
+    type dealers and services (https://www.motoguzzi.com/ dealer locator).'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'The importer''s Moto Guzzi dealer page lists it at Jln. Gagak Hitam 35BCD, Medan
+    20133, with the same landline: https://motoguzzi.co.id/dealer'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active

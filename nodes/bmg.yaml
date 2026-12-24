@@ -3,11 +3,11 @@ name: BMG Powersports
 city: Goshen
 state: NY
 country: US
-lat: 41.4021
-lon: -74.3243
+lat: 41.3972339
+lon: -74.3734695
 layer: franchise
 capability:
-- satellite
+- full-service
 brands:
 - moto-guzzi
 - aprilia
@@ -40,7 +40,18 @@ observations:
   fact: 'Re-check: site live (HTTP 200); title "BMG Triumph Goshen, NY"; showroom links for
     Aprilia, Moto Guzzi, Arctic Cat, Triumph, Piaggio with brand logos; phone 845-294-2453
     matches node (official-locator absence noted 2026-07-26 still unexplained).'
-last_verified: 2026-09-10
-verified_by: claude-mimo
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s US dealer list fetched 2026-12-24 (code US0318): as Moto Guzzi Goshen,
+    sales and service, same address and telephone as ours.'
+- date: 2026-12-24
+  method: website
+  fact: The new-model showroom lists 2025 to 2027 Moto Guzzi models; address and telephone
+    match. https://www.bmgpowersports.com/Showroom/Showroom-Grid/Model-Results/Moto-Guzzi?Category=All
+- date: 2026-12-24
+  method: website
+  fact: It has a service department with appointment requests. https://www.bmgpowersports.com/Dealer-Services/Service-Department
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 2677 Route 17M, Goshen, NY 10924

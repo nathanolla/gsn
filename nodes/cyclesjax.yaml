@@ -3,12 +3,13 @@ name: Cycles of Jacksonville
 city: Jacksonville
 state: FL
 country: US
-lat: 30.3322
-lon: -81.6557
+lat: 30.3140529
+lon: -81.571175
 layer: franchise
 capability:
 - full-service
 eras:
+- small-block
 - v85
 - v100-pads
 brands:
@@ -17,6 +18,8 @@ brands:
 - vespa
 - triumph
 - honda
+- arctic-cat
+- segway
 functions:
 - sales
 - service
@@ -26,17 +29,33 @@ phone: 904-721-2453
 observations:
 - date: 2026-07-26
   method: website
-  fact: Own site shows current Moto Guzzi inventory incl. new 2026 V7 Sport, 2025
-    Stelvio and 2025 V85 TT; 8209 Atlantic Blvd.
+  fact: Own site shows current Moto Guzzi inventory incl. new 2026 V7 Sport, 2025 Stelvio
+    and 2025 V85 TT; 8209 Atlantic Blvd.
 - date: 2026-07-26
   method: official-locator
-  fact: Listed on the official Moto Guzzi US dealer locator as "Vespa Jacksonville"
-    (Jacksonville, FL); type=dealers,services; verified 2026-07-26.
+  fact: Listed on the official Moto Guzzi US dealer locator as "Vespa Jacksonville" (Jacksonville,
+    FL); type=dealers,services; verified 2026-07-26.
 - date: 2026-08-18
   method: website
-  fact: 'Re-check: site live; Guzzi among brands with current inventory references
-    incl. 2027 model-year; phone matches node.'
-last_verified: 2026-08-18
-verified_by: claude-glm
+  fact: 'Re-check: site live; Guzzi among brands with current inventory references incl. 2027
+    model-year; phone matches node.'
+- date: 2026-12-24
+  method: official-locator
+  fact: 'On the maker''s dealer list (US, fetched 2026-12-24) as "Vespa Jacksonville", code
+    US0206, dealer and service: 8141 Atlantic Blvd., Jacksonville, FL 32211, (904) 721-2453.
+    Data: https://jhgateway.piaggiogroup.com/services/pgbusinesspt/api/dealerlocator/v2/us/G/stores'
+- date: 2026-12-24
+  method: website
+  fact: 'The stock page shows 8 Moto Guzzis, new 2027 models among them: https://www.cyclesofjacksonville.com/--inventory?make=moto%20guzzi'
+- date: 2026-12-24
+  method: website
+  fact: 'The shop calls itself an authorized dealer for Honda, Triumph, Aprilia, Moto Guzzi,
+    Vespa, Arctic Cat and Segway: https://www.cyclesofjacksonville.com/'
+- date: 2026-12-24
+  method: website
+  fact: 'The service page shows its own workshop at 8209 Atlantic Blvd, Jacksonville, FL 32211,
+    904.721.2453: https://www.cyclesofjacksonville.com/we-repair-your-motorcycle-atv-utv-or-scooter-jacksonville-st-augustine-fl--service'
+last_verified: 2026-12-24
+verified_by: gsn-refresh-2026-12
 status: active
 address: 8209 Atlantic Blvd, Jacksonville, FL 32211
