@@ -15,6 +15,11 @@
     <desc>full-service | Rüegsauschachen,  | +41 34 461 42 20 | https://www.2-rad-gerber.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="51.180809" lon="4.238773">
+    <name>344cc</name>
+    <desc>heritage | Haasdonk,  | +32 469 13 95 39 | https://www.344cc.be/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="34.7233891" lon="137.4371813">
     <name>8stroke</name>
     <desc>full-service | Toyohashi,  | 0532-74-8819 | https://8stroke.com/ | verified 2026-12-24</desc>
@@ -105,6 +110,11 @@
     <desc>full-service+depot+heritage | Mandello del Lario,  | +39-0341-735448 | https://agostinimandello.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="42.641197" lon="-72.499342">
+    <name>AJ Cycle</name>
+    <desc>full-service | Gill, MA | 413-863-9543 | https://www.ajcycle.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="44.8153" lon="20.4457">
     <name>AK Kompresor – MotorLand</name>
     <desc>full-service | Beograd, None | 011/7155-619 | https://www.akkompresor.rs/motorland | verified 2026-12-24</desc>
@@ -122,7 +132,7 @@
   </wpt>
   <wpt lat="44.040205" lon="10.143637">
     <name>ALDOVARDI MOTO S.R.L.</name>
-    <desc>full-service | Massa,  | 0585 488544 | https://www.aldovardimoto.com/ | verified 2026-12-24</desc>
+    <desc>full-service+heritage | Massa,  | 0585 488544 | https://www.aldovardimoto.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="25.36817" lon="51.55138">
@@ -138,6 +148,11 @@
   <wpt lat="45.170947" lon="9.145053">
     <name>Altauto srl</name>
     <desc>full-service | Pavia,  | 0382 569600 | https://www.altauto.it/altauto/moto/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="51.431238" lon="6.545243">
+    <name>Altzschner GmbH</name>
+    <desc>satellite | Neukirchen-Vluyn,  | +49 2845 794016 | https://www.altzschner.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="37.51805612" lon="15.09657396">
@@ -270,6 +285,11 @@
     <desc>full-service | Παλαιο Φαληρο, None | +30-2109707198 | https://www.armakolasmoto.gr/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="50.790635" lon="-2.005271">
+    <name>Armour Motor Products</name>
+    <desc>depot | Bournemouth,  | +44 1202 519409 | https://armourmotorproducts.co.uk/manufacturers/moto-guzzi | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="35.78547" lon="-78.6427">
     <name>ArtMoto Garage</name>
     <desc>full-service | Raleigh, NC | (919) 833-5575 | https://artmotogarage.com/ | verified 2026-12-24</desc>
@@ -285,9 +305,19 @@
     <desc>full-service | Askim, None | +47 69 88 48 28 | https://www.askimmc.no/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="43.419092" lon="6.074364">
+    <name>L&#x27;Atelier Patrick Zammit</name>
+    <desc>heritage+satellite | Brignoles,  | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="47.377801903774" lon="-1.93750394083">
     <name>Atlantic Motos</name>
     <desc>full-service | Campbon,  | 02 40 56 93 84 | https://aprilia.atlanticmotos.fr/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="48.194835" lon="5.969083">
+    <name>Aubry Motos (AMR)</name>
+    <desc>satellite | Vittel,  | 03 29 08 45 32 | https://aubrymotos.fr/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="32.8326446" lon="129.8443625">
@@ -338,6 +368,11 @@
   <wpt lat="44.1043311" lon="15.2631589">
     <name>Autohrvatska Zadar</name>
     <desc>full-service | Zadar,  | 023 493 060 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="58.49099" lon="15.494629">
+    <name>Automästarna i Östergötland AB</name>
+    <desc>satellite | Ljungsbro,  | 013-105040 | https://automastarna.se/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="45.46674" lon="11.919807">
@@ -408,6 +443,11 @@
   <wpt lat="51.6943" lon="5.2091">
     <name>BCI Motorbikes</name>
     <desc>full-service+heritage | Vlijmen,  | +31 73 511 6900 | https://bci.nl/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="47.616694" lon="-3.001133">
+    <name>BCO Vintage Spirit</name>
+    <desc>heritage | Crac&#x27;h,  | 06 63 74 16 53 | https://bcovintagespirit.wixsite.com/home | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="45.0075803" lon="7.6575397">
@@ -490,6 +530,11 @@
     <desc>full-service | Red Lion, PA | (717) 501-0028 | https://www.billetmotorsportsinc.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="57.9789" lon="12.64906">
+    <name>Biscaya Motor Racing AB</name>
+    <desc>full-service+performance | Alingsås,  | +46 322 630 124 | https://biscayamotor.se/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="50.80768005" lon="12.87705315">
     <name>BKM Bikes Handels GmbH</name>
     <desc>full-service | Chemnitz,  | +49 371 6461770 | https://www.bkm-bikes.de/ | verified 2026-12-24</desc>
@@ -565,6 +610,11 @@
     <desc>heritage | Brooklyn, NY | (917) 589-4754 | https://motoborgotaro.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="49.927695" lon="8.029488">
+    <name>Boxup</name>
+    <desc>depot | Appenheim,  | +49 6725 309448 | https://boxup.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="50.835805" lon="-0.125597">
     <name>Brighton Moto</name>
     <desc>full-service | Brighton,  | +44 1273 680900 | https://www.brightonmoto.co.uk/ | verified 2026-12-24</desc>
@@ -600,6 +650,11 @@
     <desc>heritage | Torino,  | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="50.996433" lon="6.821742">
+    <name>Bus &amp; Bikes</name>
+    <desc>full-service+heritage | Pulheim,  | +49 2238 4617620 | https://www.bus-and-bikes.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="52.44473" lon="-1.70639">
     <name>Cabin Fever Meet at the National Motorcycle Museum</name>
     <desc>event | Solihull,  | https://www.ukbuellgroup.co.uk/cabin-fever-meets | verified 2026-12-24</desc>
@@ -633,6 +688,11 @@
   <wpt lat="37.30133718" lon="-89.55097154">
     <name>Cape Powersports</name>
     <desc>full-service | Cape Girardeau, MO | (573) 334-7300 | https://www.capesuzukicfmoto.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.202421" lon="0.946545">
+    <name>Carl Harrison Motorcycle Services</name>
+    <desc>full-service+heritage | Harleston,  | 01379 852020 | http://www.carlharrisonmotorcycles.co.uk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="39.5693507" lon="2.6618928">
@@ -735,6 +795,11 @@
     <desc>full-service | LIMBIATE,  | 02 99055533 | https://chimoto.it/contatti/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="43.293049" lon="5.392171">
+    <name>Christophe Service</name>
+    <desc>satellite | Marseille,  | 06 09 52 24 50 | https://www.christophe-service.fr/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="38.34524" lon="-0.51607">
     <name>Ciao Moto Alicante</name>
     <desc>full-service | Alicante,  | 966 188 992 | https://www.ciaomoto.es/concesionarios/ciao-moto-alicante/ | verified 2026-12-24</desc>
@@ -773,6 +838,11 @@
   <wpt lat="54.28361" lon="9.15863">
     <name>Claus Carstens GmbH</name>
     <desc>satellite | Hennstedt,  | +49 4836 1550 | https://www.claus-carstens.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="34.421666" lon="-117.303597">
+    <name>Clauss Studios</name>
+    <desc>depot | Hesperia, CA | https://www.claussstudios.com/store/c29/Moto_Guzzi.html | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="41.4506337" lon="-81.8119176">
@@ -855,6 +925,11 @@
     <desc>full-service | Büren,  | 061 911 02 00 | https://www.crmotos.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="38.103539" lon="15.639756">
+    <name>Crea Vincenzo (Guzzimoto)</name>
+    <desc>heritage+satellite | Reggio Calabria,  | +39 0965 892822 | https://www.guzzimoto.it/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="37.22098" lon="-3.629221">
     <name>Crestanevada Riders</name>
     <desc>full-service | Peligros,  | 676 085 038 | https://motos.crestanevada.es/motos-piaggio | verified 2026-12-24</desc>
@@ -868,6 +943,11 @@
   <wpt lat="45.7708" lon="4.8327">
     <name>Croix Rousse Moto</name>
     <desc>satellite | Lyon,  | 09 82 43 34 70 | https://croixroussemoto.fr/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="44.9773" lon="-93.265469">
+    <name>Crusty Cycle</name>
+    <desc>depot | Minneapolis, MN | (763) 250-8610 | https://www.crustycycle.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="43.068485" lon="141.492111">
@@ -920,6 +1000,11 @@
     <desc>full-service | Jacksonville, FL | 904-721-2453 | https://www.cyclesofjacksonville.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="53.442693" lon="0.14817">
+    <name>The Cylinder Head Shop</name>
+    <desc>performance | North Somercotes (Louth),  | +44 1507 357194 | https://cylinderheadshop.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="49.284855" lon="16.568179">
     <name>D MOTO</name>
     <desc>full-service | Lelekovice,  | +420 603 877 089 | https://www.dmoto.cz/ | verified 2026-12-24</desc>
@@ -943,6 +1028,11 @@
   <wpt lat="49.1629917" lon="10.5589566">
     <name>Auto und Zweirad Däschlein</name>
     <desc>full-service | Bechhofen,  | +49 9822 7556 | https://www.daeschlein.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.057478" lon="7.642542">
+    <name>Dalmühle Motorradteile</name>
+    <desc>full-service+heritage+depot | Gimbte (Greven),  | +49 2571 9578010 | https://www.dalmuehle.net/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.343736" lon="8.698399">
@@ -985,6 +1075,11 @@
     <desc>full-service | Milano,  | 02 483381 | https://moto.denicar.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="47.225817" lon="-122.537132">
+    <name>DenizenMoto</name>
+    <desc>satellite | University Place, WA | https://www.denizenmoto.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="51.84815074" lon="11.71650345">
     <name>Der Motorradladen</name>
     <desc>full-service | Nienburg (Saale),  | +49 34721 301919 | https://dermotorradladen.de/ | verified 2026-12-24</desc>
@@ -993,6 +1088,16 @@
   <wpt lat="36.7636" lon="34.55234">
     <name>Derya Drc Motor</name>
     <desc>satellite | Mersin, None | 0324 359 30 44 | https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="46.983732" lon="0.681178">
+    <name>Descartes Bike</name>
+    <desc>satellite | Descartes,  | 02 47 92 14 50 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="37.765199" lon="-122.397001">
+    <name>Desmoto Sport</name>
+    <desc>satellite | San Francisco, CA | (415) 552-7729 | https://www.desmotosport.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="42.6507392" lon="-83.4890032">
@@ -1045,6 +1150,11 @@
     <desc>satellite | Rzeszów,  | +48 604 180 437 | https://www.dobekracing.pl/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="53.510368" lon="10.501395">
+    <name>Doc Jensen Motorrad</name>
+    <desc>full-service+performance+heritage | Schwarzenbek,  | +49 4151 8979677 | https://doc-jensen.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="36.43171" lon="35.91993">
     <name>Doğan Motor</name>
     <desc>satellite | Hatay, None | 0542 415 55 59 | https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html | verified 2026-12-24</desc>
@@ -1095,6 +1205,11 @@
     <desc>satellite | Ljubljana, None | 030/720 555 | https://dr-moto.tech | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="-36.397669" lon="174.665849">
+    <name>Dreamcycles</name>
+    <desc>heritage | Warkworth, Auckland | https://www.dreamcycles.co.nz/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="41.46032" lon="2.25624">
     <name>Drivim</name>
     <desc>full-service | Badalona,  | 930500267 | https://www.drivim.com/ | verified 2026-12-24</desc>
@@ -1103,6 +1218,11 @@
   <wpt lat="37.99513" lon="23.345">
     <name>Δρουλιας Στ.Παναγιωτης</name>
     <desc>satellite | Μεγαρα, None | +30-22960-89266 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="51.014875" lon="7.173256">
+    <name>D.S.MOTO</name>
+    <desc>full-service+heritage | Odenthal,  | +49 172 6769206 | https://www.schmeink.net/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="52.51024156" lon="13.53578732">
@@ -1235,6 +1355,11 @@
     <desc>satellite | Reno, NV | (775) 358-3500 | https://rideeurocycle.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="39.739236" lon="-104.984862">
+    <name>Euro MotoElectrics</name>
+    <desc>depot | Denver, CO | +1 303-526-0901 | https://www.euromotoelectrics.com/category-s/1606.htm | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="50.2603" lon="18.984">
     <name>Euro Rider (Eurorider Sikora Katowice)</name>
     <desc>full-service | Katowice, None | +48 789 341 539 | https://eurorider.pl/ | verified 2026-12-24</desc>
@@ -1293,6 +1418,11 @@
   <wpt lat="26.70768" lon="-80.10426">
     <name>Exclusive Cycles of West Palm</name>
     <desc>full-service | West Palm Beach, FL | 561-660-7694 | https://www.exclusivecycleswp.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="45.694495" lon="9.669873">
+    <name>F1 Corse</name>
+    <desc>performance+depot | Bergamo, BG | +39 0363 326424 | https://www.f1corse.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="48.1925483" lon="16.2788304">
@@ -1375,6 +1505,16 @@
     <desc>full-service | Genova,  | 010 7961330 | http://www.farmotor.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="45.398873" lon="10.198302">
+    <name>MotoRicambi Fassoli</name>
+    <desc>depot+heritage | Leno, BS | +39 335 6146877 | http://motoguzzi.fassoli.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="43.769271" lon="11.240429">
+    <name>FBA MotoItaliane (Bicilindrica)</name>
+    <desc>knowledge | Firenze, FI | https://www.motoitaliane.it/categoria-prodotto/libri-e-riviste-moto-guzzi/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="45.545362" lon="10.22191">
     <name>Filippini &amp; Figli</name>
     <desc>full-service | Brescia,  | +39 030 392637 | https://www.filippinibike.it/ | verified 2026-12-24</desc>
@@ -1393,6 +1533,11 @@
   <wpt lat="44.155625" lon="12.242746">
     <name>F.LLI MAGNANI SRL</name>
     <desc>full-service | Cesena,  | 0547-631720 | https://fllimagnani.it/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="38.607982" lon="-90.303069">
+    <name>Flying Tiger Motorcycles</name>
+    <desc>satellite | St. Louis, MO | 314-645-7425 | https://flyingtigermotorcycles.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="46.6034" lon="1.8883">
@@ -1450,6 +1595,11 @@
     <desc>full-service | Houston, TX | (877) 551-9538 | https://www.fullthrottlehouston.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="-26.266989" lon="28.122055">
+    <name>Fusion Motorcycles</name>
+    <desc>satellite | Alberton, Gauteng | +27 81 611 6279 | https://fusionmotorcycles.co.za/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="45.7350178" lon="11.7601707">
     <name>Gabrielli Moto Rosà</name>
     <desc>full-service | Rosà,  | 0424 582497 | https://www.gabriellimoto.com/ | verified 2026-12-24</desc>
@@ -1468,6 +1618,11 @@
   <wpt lat="47.2121576" lon="7.7398128">
     <name>Gall Superbikes AG</name>
     <desc>full-service | Bützberg,  | +41 62 958 50 20 | https://www.rgs-team.ch/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="45.694601" lon="8.70113">
+    <name>Galvanone Moto</name>
+    <desc>full-service+heritage | Somma Lombardo,  | 0331 256167 | https://www.motogalvanone.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="41.94155549" lon="12.55350914">
@@ -1607,7 +1762,7 @@
   </wpt>
   <wpt lat="44.8103" lon="10.3581">
     <name>Guareschi Moto</name>
-    <desc>full-service+performance | Parma,  | 0521-774149 | https://www.guareschimoto.it/ | verified 2026-12-24</desc>
+    <desc>full-service+performance+heritage | Parma,  | 0521-774149 | https://www.guareschimoto.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="40.88103" lon="29.22959">
@@ -1630,6 +1785,11 @@
     <desc>knowledge | Egna,  | https://www.guzziclubdolomitico.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="47.19176" lon="9.27895">
+    <name>Guzzi-Doktor (Zweirad-Sport Bollhalder)</name>
+    <desc>full-service+heritage | Alt St. Johann, St. Gallen | +41 71 999 35 54 | https://www.motoguzzi-doktor.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="51.81436" lon="9.40346">
     <name>Moto Guzzi Freunde Treffen at the Tonenburg</name>
     <desc>event | Höxter,  | https://www.tonenburg.de/biker-termine | verified 2026-12-24</desc>
@@ -1647,12 +1807,17 @@
   </wpt>
   <wpt lat="40.8204" lon="0.5034">
     <name>Guzzi Motobox (GMB99)</name>
-    <desc>heritage+full-service | Roquetes,  | +34 977 445 663 | https://www.guzzimotobox.com/ | verified 2026-12-24</desc>
+    <desc>heritage+full-service+performance | Roquetes,  | +34 977 445 663 | https://www.guzzimotobox.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="51.96188" lon="4.94489">
     <name>Guzzi Rumble - International Moto Guzzi Rally (MGCN)</name>
     <desc>event | Tienhoven aan de Lek,  | https://www.mgcnonline.nl/agenda | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="51.947592" lon="7.006013">
+    <name>Guzzi Stephan</name>
+    <desc>full-service+heritage+depot | Gescher,  | +49 2542 953299 | https://guzzi-stephan.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="50.93039" lon="4.50446">
@@ -1672,7 +1837,7 @@
   </wpt>
   <wpt lat="49.1893" lon="8.5542">
     <name>GuzziEpiu</name>
-    <desc>performance+depot | Hambrücken,  | +49 7255 397449 | https://gpiu.de/ | verified 2026-12-24</desc>
+    <desc>performance+depot+heritage | Hambrücken,  | +49 7255 397449 | https://gpiu.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="46.7986" lon="8.232">
@@ -1730,6 +1895,11 @@
     <desc>full-service | Bethel, CT | (203) 942-2232 | http://hamlincycles.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="45.011167" lon="7.530409">
+    <name>Hard-Motors</name>
+    <desc>heritage | Orbassano,  | https://www.hard-motors.it/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="47.382246" lon="8.797606">
     <name>Haro Garagen GmbH (Haro Klassik Werkstatt)</name>
     <desc>full-service | Pfäffikon,  | +41 44 950 07 90 | https://harogaragen.ch/ | verified 2026-12-24</desc>
@@ -1768,6 +1938,11 @@
   <wpt lat="39.1936426" lon="-119.77483674">
     <name>High Sierra Power Sports</name>
     <desc>full-service | Carson City, NV | (775) 900-8383 | https://www.highsierrapowersports.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="49.668327" lon="10.912603">
+    <name>HMB-Moto (formerly HMB-Guzzi)</name>
+    <desc>depot | Röttenbach,  | +49 9172 669918 | https://hmb-moto.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="53.097842" lon="6.789309">
@@ -1920,6 +2095,11 @@
     <desc>full-service+heritage | Oberrohrdorf,  | +41 56 496 52 75 | https://www.islermotorraeder.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="48.17962" lon="16.33244">
+    <name>ITAL-JAP Die Motorradwerkstätte</name>
+    <desc>satellite | Wien, Wien | +43 1 545 43 95 | https://www.ital-jap.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="42.625163" lon="23.355459">
     <name>Italia Motors Ltd.</name>
     <desc>full-service | Sofia, None | +359 2 892 13 37 | https://italiamotors.bg/ | verified 2026-12-24</desc>
@@ -1943,6 +2123,11 @@
   <wpt lat="48.846056395462" lon="2.42255555066">
     <name>Italian Bike Saint-Mandé</name>
     <desc>full-service | Saint-Mandé,  | 01 80 91 25 90 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="48.15512" lon="14.2449">
+    <name>Italienische Motorräder Wolfgang Huber</name>
+    <desc>satellite | St. Marien, Oberösterreich | +43 7227 5807 | https://italmotohuber.sta.io/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="59.32783" lon="8.4157">
@@ -1977,7 +2162,7 @@
   </wpt>
   <wpt lat="51.71541782" lon="7.01261452">
     <name>ItaloMotos GmbH (Hertrampf Racing)</name>
-    <desc>full-service+performance | Dorsten,  | +49 2369 21842 | https://www.italomotos.de/ | verified 2026-12-24</desc>
+    <desc>full-service+performance+heritage | Dorsten,  | +49 2369 21842 | https://www.italomotos.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="53.1587" lon="23.1539">
@@ -2005,9 +2190,19 @@
     <desc>full-service | Falkirk,  | 01324 620111 | https://www.jim-allan.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="46.400334" lon="-0.666458">
+    <name>JMB Concept Moto</name>
+    <desc>satellite | Rives-d&#x27;Autise (Oulmes),  | 02 51 50 49 49 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="13.041235" lon="80.21563">
     <name>J M B Motors</name>
     <desc>satellite | Chennai,  | +91-9941420002 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="56.202083" lon="12.57786">
+    <name>JohAnnas Mc-mek</name>
+    <desc>satellite | Höganäs,  | 0431-75515 | https://johannasmc-mek.se/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="57.78303671" lon="11.99502961">
@@ -2083,6 +2278,11 @@
   <wpt lat="47.5244444" lon="8.243611099999999">
     <name>Keller Motos</name>
     <desc>full-service | Siggenthal Station,  | +41 56 281 13 13 | https://keller-motos.ch/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="35.975796" lon="139.752019">
+    <name>Kenny&#x27;s Select Motorcycles</name>
+    <desc>satellite+heritage | Kasukabe,  | 048-796-7236 | https://kennys-smc.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="49.018336" lon="8.749458">
@@ -2195,6 +2395,11 @@
     <desc>satellite | Kuşadası, None | 0530 068 19 66 | https://www.motoguzzi.com.tr/tr/yetkili-saticilar.html | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="52.310583" lon="9.366631">
+    <name>Kradmeile Motorradtechnik</name>
+    <desc>full-service+heritage | Rodenberg,  | +49 5723 9083618 | https://www.kradmeile.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="47.4675362" lon="11.9896747">
     <name>Auto Kruckenhauser</name>
     <desc>full-service | Kundl,  | +43 5338 86110 | https://www.auto-kruckenhauser.at/index.php/motorrad/moto-guzzi | verified 2026-12-24</desc>
@@ -2305,6 +2510,11 @@
     <desc>full-service | Hainburg,  | 06182 66635 | https://zweirad-loeber.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="50.282271" lon="6.9275">
+    <name>Löhr&#x27;s Motorradladen</name>
+    <desc>satellite | Kelberg,  | +49 2692 930443 | https://www.loehrs-motorradladen.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="42.4734852" lon="-2.4095195">
     <name>LogroMoto</name>
     <desc>full-service | Logroño,  | 941221584 | https://www.logromoto.es/ | verified 2026-12-24</desc>
@@ -2323,6 +2533,11 @@
   <wpt lat="42.238738" lon="-8.719426">
     <name>Lolamoto Vigo</name>
     <desc>full-service | Vigo,  | +34-986-43-74-11 | https://piaggio.lolamoto.com/tiendas | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="4.685594" lon="-74.105618">
+    <name>Lolana Motos</name>
+    <desc>full-service | Bogotá,  | +57 317 667 4554 | https://www.lolanamotos.com/moto-guzzi | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="51.599341" lon="0.020399">
@@ -2368,6 +2583,11 @@
   <wpt lat="26.5951774" lon="-81.8640776">
     <name>Lucky U Cycles Fort Myers</name>
     <desc>full-service | Fort Myers, FL | (239) 415-3271 | https://www.luckyuftmyers.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="46.99535" lon="7.65799">
+    <name>Lüdi Motos AG</name>
+    <desc>full-service+heritage | Schafhausen im Emmental, Bern | +41 34 461 14 10 | https://www.luedimotos.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="43.2909" lon="5.492">
@@ -2445,6 +2665,11 @@
     <desc>full-service | Biéville-Beuville,  | 02 31 83 83 00 | https://www.mary-moto.fr/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="38.035221" lon="13.451404">
+    <name>Mass Moto</name>
+    <desc>depot | Misilmeri, PA | +39 091 8883066 | https://www.massmoto.it/categoria-prodotto/moto-guzzi | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="48.105262" lon="-1.740127">
     <name>Maxi Motos 35</name>
     <desc>full-service | Vezin-le-Coquet,  | 02 99 31 07 08 | https://www.maximotos35.fr/ | verified 2026-12-24</desc>
@@ -2463,6 +2688,11 @@
   <wpt lat="40.356183" lon="18.153024">
     <name>MC Motors S.r.l.</name>
     <desc>full-service | Lecce,  | 0832 332351 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="59.198799" lon="18.120815">
+    <name>Stockholms Mc Service Center</name>
+    <desc>satellite | Skogås,  | +46 8 515 105 20 | https://mcservicecenter.se/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="41.890002" lon="-87.967791">
@@ -2503,6 +2733,11 @@
   <wpt lat="51.0962" lon="6.892">
     <name>Moto-Guzzi-Ersatzteile.de (RWN Online GmbH)</name>
     <desc>depot | Monheim am Rhein,  | +49 2173 2027646 | https://www.moto-guzzi-ersatzteile.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="50.942861" lon="3.078349">
+    <name>MGB Moto</name>
+    <desc>full-service+heritage+performance | Oostnieuwkerke,  | +32 51 22 99 46 | https://mgbmoto.be/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="48.64797" lon="9.61322">
@@ -2615,6 +2850,11 @@
     <desc>full-service+performance | Alzate Brianza,  | +39-031-5621234 | https://millepercento.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="45.925403" lon="9.317754">
+    <name>Mistral Special Parts</name>
+    <desc>depot | Mandello del Lario, LC | +39 0341 504482 | https://www.mistralspecialparts.it/en/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="48.73223563" lon="9.32055849">
     <name>MK Cycle Shop</name>
     <desc>full-service | Esslingen am Neckar,  | +49 711 2739500 | https://mk-cycle-shop.de/de | verified 2026-12-24</desc>
@@ -2643,6 +2883,11 @@
   <wpt lat="-8.5907676" lon="116.1464597">
     <name>Mobilitas Total Tujuan (Lombok)</name>
     <desc>satellite | Mataram, None | (0877) 77019777 | https://motoguzzi.co.id/dealer | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="-34.134221" lon="18.396545">
+    <name>MOC Racing</name>
+    <desc>satellite | Cape Town, Western Cape | +27 79 952 6234 | https://www.mocracing.co.za/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="39.56499" lon="3.2191">
@@ -2703,6 +2948,11 @@
   <wpt lat="46.020187" lon="13.280047">
     <name>Moto Dagri</name>
     <desc>full-service | Pradamano,  | 0432 671190 | https://www.motodagri.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="53.565869" lon="9.910941">
+    <name>Moto Differenza</name>
+    <desc>full-service+performance | Hamburg,  | +49 40 6521036 | https://www.moto-differenza.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="38.04524" lon="23.547207">
@@ -2850,6 +3100,16 @@
     <desc>full-service | Ragusa,  | 0932 641808 | https://www.motoperformance.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="53.803516" lon="11.603799">
+    <name>Moto Renzo (BUMA Motorsport UG)</name>
+    <desc>depot | Jesendorf,  | +49 177 4866685 | https://www.moto-renzo.biz/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="34.137922" lon="-118.214245">
+    <name>Moto Republic</name>
+    <desc>satellite | Los Angeles, CA | (323) 999-7828 | https://motorepublic.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="50.2841244" lon="7.6312452">
     <name>Moto Rickert GmbH</name>
     <desc>full-service | Braubach,  | 02627 960490 | https://www.moto-rickert.de/ | verified 2026-12-24</desc>
@@ -2868,6 +3128,11 @@
   <wpt lat="47.673832" lon="8.750172">
     <name>Moto Rumble GmbH</name>
     <desc>full-service | Basadingen,  | 052 657 23 97 | https://motorumble.ch/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="51.121412" lon="6.102324">
+    <name>Moto Schmitz</name>
+    <desc>full-service+heritage+performance+depot | Wassenberg,  | +49 2432 20179 | https://www.motoschmitz.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="46.95090279999999" lon="7.4352827">
@@ -2900,9 +3165,19 @@
     <desc>full-service | Flémalle,  | 04 253 68 37 | https://www.motostoreliege.be/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="44.918534" lon="10.804211">
+    <name>Moto Storiche Italiane</name>
+    <desc>depot+heritage | Reggiolo,  | +39 328 2169179 | https://www.motostoricheitaliane.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="52.56145" lon="5.88754">
     <name>Moto Tricolore</name>
     <desc>full-service | Kampen,  | 085 1248460 | https://www.mototricolore.nl | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="50.201682" lon="14.683095">
+    <name>Moto Ulrich</name>
+    <desc>full-service | Brandýs nad Labem-Stará Boleslav,  | +420 326 911 703 | https://www.moto-ulrich.cz/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="37.985227" lon="23.764562">
@@ -2918,6 +3193,11 @@
   <wpt lat="41.58376589" lon="12.63799535">
     <name>Moto World SMR</name>
     <desc>satellite | Aprilia,  | +39-06-92850003 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="46.89004" lon="7.32328">
+    <name>Moto X GmbH</name>
+    <desc>satellite | Flamatt, Fribourg | +41 31 742 00 42 | https://motoxgmbh.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="50.5096" lon="5.1634">
@@ -3000,6 +3280,11 @@
     <desc>full-service | Los Angeles, CA | (310) 882-5684 | https://motoclubla.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="44.888419" lon="-97.108889">
+    <name>The MotoCycle Shop</name>
+    <desc>satellite+heritage | Watertown, SD | (605) 882-2930 | https://themotocycleshop.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="41.661170937888" lon="-4.76677560686">
     <name>Motocyl</name>
     <desc>full-service | Zaratán,  | +34 983 02 90 50 | https://www.motocyl.es/ | verified 2026-12-24</desc>
@@ -3043,6 +3328,11 @@
   <wpt lat="45.9174" lon="9.3213">
     <name>Motofornitura Valassi</name>
     <desc>depot | Mandello del Lario,  | +39 0341 731223 | https://www.motofornituravalassi.it/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="49.192244" lon="16.611338">
+    <name>Motoforza</name>
+    <desc>depot | Brno,  | +420 603 156 777 | https://www.motoforza.de/moto-guzzi/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="48.1475065" lon="17.1810024">
@@ -3435,6 +3725,11 @@
     <desc>full-service | Nördlingen,  | +49 9081 8050181 | https://www.motorrad-duerr.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="51.025252" lon="7.108328">
+    <name>Motorrad Gerfer</name>
+    <desc>full-service+heritage | Odenthal,  | +49 2202 97204 | https://www.motorrad-gerfer.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="48.89907165" lon="12.58319666">
     <name>Motorrad Hagn</name>
     <desc>full-service | Straubing,  | +49 9421 22972 | https://www.motorrad-hagn.de/ | verified 2026-12-24</desc>
@@ -3448,6 +3743,11 @@
   <wpt lat="50.19991175" lon="8.25795135">
     <name>Motorrad Schenk Idstein GbR</name>
     <desc>satellite | Idstein,  | 06126 91988 | https://www.motorrad-schenk.de/de | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="53.558944" lon="9.916059">
+    <name>Motorrad Service Altona</name>
+    <desc>satellite | Hamburg,  | +49 40 8508927 | https://www.msaltona.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="49.97632" lon="8.42535">
@@ -3470,6 +3770,11 @@
     <desc>full-service | Eimeldingen,  | +49 7621 64650 | https://www.motorradhaus-renner.de/de | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="47.684524" lon="9.136984">
+    <name>Motorradtechnik Latscha</name>
+    <desc>full-service+heritage+performance | Konstanz,  | +49 7531 27661 | https://www.motorradtechnik-latscha.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="48.233438" lon="10.316695">
     <name>Motorradtechnik Laure</name>
     <desc>full-service | Breitenthal,  | +49 8282 826564 | https://www.motorradtechnik-laure.de/ | verified 2026-12-24</desc>
@@ -3483,6 +3788,11 @@
   <wpt lat="48.191836" lon="11.250166">
     <name>Motorradzentrum FFB</name>
     <desc>full-service | Fürstenfeldbruck,  | +49 8141 5359292 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="47.727649" lon="-3.265271">
+    <name>Motor&#x27;s Garage 56</name>
+    <desc>satellite | Merlevenez,  | 02 22 21 47 62 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="50.854097" lon="5.495617">
@@ -3523,6 +3833,11 @@
   <wpt lat="41.3619095" lon="2.1064066">
     <name>Motos Balart L&#x27;Hospitalet</name>
     <desc>full-service | L&#x27;Hospitalet de Llobregat,  | +34 933 37 26 00 | https://www.motosbalart.com/concesionarios/motos-balart-lhospitalet/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="41.662297" lon="-0.898868">
+    <name>Motos Cortés</name>
+    <desc>full-service | Zaragoza,  | +34 976 06 96 29 | https://www.motoscortes.es/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="43.53403" lon="-5.69156">
@@ -3715,14 +4030,29 @@
     <desc>full-service | Emmen,  | 041 269 89 89 | https://www.mueller-2rad.ch/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="37.766264" lon="-122.422423">
+    <name>Munroe Motors</name>
+    <desc>satellite | San Francisco, CA | (415) 626-3496 | https://www.munroemotors.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="44.844" lon="11.8473">
     <name>Murri Factory di Marcello Muraro</name>
-    <desc>full-service+heritage | Tresignana (loc. Formignana),  | +39 340 7079819 | https://www.murrifactory.com/ | verified 2026-12-24</desc>
+    <desc>full-service+heritage+performance | Tresignana (loc. Formignana),  | +39 340 7079819 | https://www.murrifactory.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.806316" lon="-2.116382">
+    <name>Muzzi Moto</name>
+    <desc>depot | Stafford,  | +44 1785 224444 | http://www.motoguzzisales.co.uk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.822042" lon="16.219939">
     <name>MVS Zweiradshop</name>
     <desc>full-service | Wiener Neustadt,  | +43 2622 28306 | https://zweiradshop-wienerneustadt.at/de | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.310078" lon="6.734563">
+    <name>MW-Motoren</name>
+    <desc>heritage+depot | Borne,  | +31 74 785 8725 | https://www.motoguzziv50nato.nl/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="32.656574" lon="-16.914929">
@@ -3733,6 +4063,11 @@
   <wpt lat="36.3122927" lon="138.8553639">
     <name>Nakamura Motors</name>
     <desc>full-service | Annaka,  | 027-385-8460 | https://nakamura-motors.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="36.140199" lon="-86.742076">
+    <name>Nashville Motorcycle Repair</name>
+    <desc>heritage+satellite | Nashville, TN | 615-601-2453 | https://www.nashvillemotorcyclerepair.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="49.59786" lon="8.4725">
@@ -3747,7 +4082,7 @@
   </wpt>
   <wpt lat="52.8196" lon="-2.0286">
     <name>NBS Motorcycle Servicing</name>
-    <desc>satellite | Ingestre (near Stafford),  | 01889 271818 | http://www.motorcycleservicing.co.uk/ | verified 2026-12-24</desc>
+    <desc>satellite+full-service+heritage | Ingestre (near Stafford),  | 01889 271818 | http://www.motorcycleservicing.co.uk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="48.91612" lon="2.33891">
@@ -3760,6 +4095,11 @@
     <desc>full-service | Chambourcy,  | 01 82 03 00 90 | https://www.neubauer-piaggiogroup.fr/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="51.738832" lon="0.473963">
+    <name>Newcombe Brothers Motorcycles</name>
+    <desc>satellite | Chelmsford,  | 01245 352635 | https://www.newcombes.co.uk/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="27.9524" lon="-82.3744">
     <name>Next Ride</name>
     <desc>full-service | Tampa, FL | 813-443-5399 | https://www.nextride.com/ | verified 2026-12-24</desc>
@@ -3768,6 +4108,11 @@
   <wpt lat="43.432808" lon="6.731426">
     <name>Nikita Bike</name>
     <desc>full-service | Fréjus,  | 04 94 53 52 89 | https://nikitabike.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="50.845204" lon="-0.710691">
+    <name>Nik&#x27;s Euro Bits</name>
+    <desc>depot+satellite | Tangmere, Chichester,  | 07980 639289 | https://www.ebay.com/str/nikseurobits | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="52.69907" lon="5.146064">
@@ -3858,6 +4203,11 @@
   <wpt lat="43.9401" lon="10.2222">
     <name>Officine 08</name>
     <desc>depot | Pietrasanta,  | https://www.officine08.it/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="42.4611598" lon="14.219218">
+    <name>Officine Rossopuro</name>
+    <desc>performance | Pescara,  | +39 085 295146 | https://www.officinerossopuro.it/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.4483542" lon="8.2109579">
@@ -4055,6 +4405,11 @@
     <desc>full-service | Warrendale, PA | (724) 779-1901 | https://www.pittcycles.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="53.219103" lon="5.939799">
+    <name>PK Motoren</name>
+    <desc>full-service+heritage | Hurdegaryp,  | +31 6 39179184 | https://www.pkmotoren.nl/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="48.287599" lon="-0.612989">
     <name>Planet Bike</name>
     <desc>full-service | Mayenne,  | 02 43 30 28 55 | https://planet-bike.fr/ | verified 2026-12-24</desc>
@@ -4210,6 +4565,11 @@
     <desc>full-service | Beek en Donk,  | 0492-450390 | https://www.raswa.com | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="51.492157" lon="0.007024">
+    <name>Ray Petty Meccanica</name>
+    <desc>full-service+heritage | London,  | 020 8853 8002 | https://raypettymeccanica.com/moto-guzzi-specialist-london/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="41.5554" lon="-71.4662">
     <name>Razee Motorcycle Center</name>
     <desc>full-service | North Kingstown, RI | 401-295-8837 | https://www.razeemotorcycle.com/ | verified 2026-12-24</desc>
@@ -4235,6 +4595,16 @@
     <desc>full-service+performance | Chandler, AZ | (480) 284-8433 | https://www.repartoveloce.com | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="45.900045" lon="9.334056">
+    <name>Retrò Moto Guzzi</name>
+    <desc>depot+heritage | Abbadia Lariana,  | +39 0341 735394 | https://guzziretro.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="47.258523" lon="-2.126456">
+    <name>Retzmoto</name>
+    <desc>depot | Corsept,  | 07 67 82 86 40 | https://www.retzmoto.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="56.417084" lon="-3.457517">
     <name>Revolutions</name>
     <desc>full-service | Perth,  | 01738 44 4004 | https://www.revolutions.uk.com/ | verified 2026-12-24</desc>
@@ -4255,6 +4625,21 @@
     <desc>full-service | Ormond Beach, FL | (386) 257-2269 | https://ridermarketdaytona.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="49.024284" lon="-123.076224">
+    <name>Rising Sun Motorcycles</name>
+    <desc>satellite | Tsawwassen, BC | (604) 340-7055 | https://risingsunmotorcycles.ca/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="33.557182" lon="130.196231">
+    <name>Ritmo Albero</name>
+    <desc>full-service+heritage | Itoshima,  | 092-332-7746 | https://www.ritmo-albero.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="35.726137" lon="139.538035">
+    <name>Ritmo Sereno</name>
+    <desc>full-service+heritage | Nishitokyo,  | 042-451-9951 | https://www.ritmo-sereno.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="49.44485735" lon="7.7933732">
     <name>Rittersbacher Zweirad-Center</name>
     <desc>full-service | Kaiserslautern,  | +49 631 55079000 | https://www.rittersbacher.de/Zweiradcenter_Kaiserslautern | verified 2026-12-24</desc>
@@ -4262,12 +4647,17 @@
   </wpt>
   <wpt lat="48.5101" lon="9.2287">
     <name>RN Motor-Technik (René Nesselhauf)</name>
-    <desc>performance | Reutlingen,  | +49 7121 161825 | https://www.rn-motor-technik.de/ | verified 2026-12-24</desc>
+    <desc>performance+heritage | Reutlingen,  | +49 7121 161825 | https://www.rn-motor-technik.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.962285" lon="0.213972">
     <name>RoadParc 72</name>
     <desc>full-service | Le Mans,  | +33 2 52 38 00 38 | https://www.roadparc72.fr/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.208089" lon="6.802496">
+    <name>J.R.E. Robers Motoren</name>
+    <desc>full-service+heritage+depot | Boekelo,  | +31 53 428 1671 | http://motoguzzispecialist.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="51.293084" lon="1.092448">
@@ -4405,6 +4795,11 @@
     <desc>full-service | Anröchte,  | 02947 9774455 | https://www.motorrad-schnock.de/de | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="49.451008" lon="12.48706">
+    <name>Schwendner &amp; Schnagl Motorräder GbR</name>
+    <desc>satellite | Winklarn (Schneeberg),  | +49 9676 1698 | https://www.schwendner-schnagl.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="38.136462" lon="15.522479">
     <name>Sciotto Automobili</name>
     <desc>full-service | Messina (Tremestieri),  | 090 9384278 | verified 2026-12-24</desc>
@@ -4485,6 +4880,11 @@
     <desc>full-service | Gleisdorf, Steiermark | +43 664 1214158 | http://www.siegisgarage.at/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="51.540735" lon="7.675379">
+    <name>Silent Hektik</name>
+    <desc>depot+performance | Unna,  | +49 2303 5582046 | https://www.silent-hektik.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="21.143117" lon="72.791751">
     <name>Silicon Motobike</name>
     <desc>satellite | Surat,  | +91-9825544444 | verified 2026-12-24</desc>
@@ -4525,9 +4925,19 @@
     <desc>full-service | Exeter,  | 01392 479400 | https://www.spmotorcycles.co.uk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="49.511186" lon="8.63427">
+    <name>Späth Veteranen Technik</name>
+    <desc>depot+heritage | Heddesheim,  | +49 6203 43810 | https://www.kleinanzeigen.de/pro/spaeth-veteranen-technik | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="37.3191898" lon="-121.9133095">
     <name>Spirit Motorcycles San Jose</name>
     <desc>full-service | San Jose, CA | (408) 571-6000 | https://www.spiritmotorcycles.com | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="45.205536" lon="5.682718">
+    <name>Sport Auto Moto</name>
+    <desc>heritage+satellite | Sassenage,  | 04 76 53 15 54 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="43.126648" lon="5.93606">
@@ -4548,6 +4958,11 @@
   <wpt lat="51.319369" lon="4.425079">
     <name>Staar &amp; Co</name>
     <desc>full-service | Kapellen,  | 03 664 91 87 | https://staarenco.be/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="47.934347" lon="11.883878">
+    <name>Stacheter Meccanica</name>
+    <desc>full-service+heritage | Großhöhenrain (Feldkirchen-Westerham),  | +49 8063 7880 | https://www.stacheter-meccanica.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="47.4209941" lon="9.3570061">
@@ -4585,6 +5000,11 @@
     <desc>full-service | Marquette-lez-Lille,  | 0320811180 | https://stradalemoto.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="52.20865" lon="-2.224255">
+    <name>Streffords Motorcycles</name>
+    <desc>satellite | Worcester,  | 01905 25333 | https://www.streffords.net/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="43.66531" lon="-79.46681">
     <name>Studio Cycle</name>
     <desc>full-service+depot | Toronto, None | 416-766-5300 | https://studiocycle.ca/collections/moto-guzzi-parts | verified 2026-12-24</desc>
@@ -4618,6 +5038,11 @@
   <wpt lat="-0.4966372" lon="117.1555818">
     <name>Sukses Vista Motor (Samarinda)</name>
     <desc>satellite | Samarinda, None | (0813) 99996334 | https://motoguzzi.co.id/dealer | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="28.186137" lon="-82.59182">
+    <name>Sun Coast Cycle Sports</name>
+    <desc>depot | Odessa, FL | 813-774-8844 | https://suncoastcyclesports.com/moto-guzzi/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="49.60603" lon="6.20151">
@@ -4807,7 +5232,7 @@
   </wpt>
   <wpt lat="51.84087" lon="5.8085">
     <name>TLM</name>
-    <desc>full-service+depot | Nijmegen,  | +31 24 371 1111 | https://tlm.nl/ | verified 2026-12-24</desc>
+    <desc>full-service+depot+heritage | Nijmegen,  | +31 24 371 1111 | https://tlm.nl/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="33.4152" lon="-111.8315">
@@ -4860,6 +5285,11 @@
     <desc>full-service | Sendai,  | 022-727-6737 | https://ts-sendai.co.jp/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="52.711002" lon="10.625388">
+    <name>TT-Motorräder</name>
+    <desc>full-service | Hankensbüttel,  | +49 5832 99055 | https://tt-motorraeder.de/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="37.04133" lon="27.43842">
     <name>Turcan Motor</name>
     <desc>satellite | Muğla, None | 0532 409 59 55 | https://www.turcanmotor.com/ | verified 2026-12-24</desc>
@@ -4873,6 +5303,11 @@
   <wpt lat="47.4711" lon="19.087">
     <name>Tutto Moto Kft.</name>
     <desc>full-service | Budapest, None | +36-20-222-77-44 | https://www.tuttomoto.hu/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="52.772386" lon="-1.207798">
+    <name>Twiggers Motorcycles</name>
+    <desc>full-service | Loughborough,  | 01509 263967 | https://www.twiggersmotorcycles.co.uk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="43.59346" lon="-80.30675">
@@ -4923,6 +5358,11 @@
   <wpt lat="50.844101" lon="3.293493">
     <name>United Motorcycles</name>
     <desc>full-service | Harelbeke,  | +32 56 71 35 38 | https://www.unitedmotorcycles.be/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="55.397762" lon="11.88839">
+    <name>V2 Parts</name>
+    <desc>depot+satellite+performance | Ringsted,  | +45 50 53 39 75 | https://www.v2parts.dk/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="52.29417" lon="6.57778">
@@ -5130,6 +5570,11 @@
     <desc>satellite | Bad Berleburg,  | 02751 6609 | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="40.726499" lon="-73.955235">
+    <name>Works Engineering</name>
+    <desc>heritage | Brooklyn, NY | (718) 599-1936 | https://www.worksengineering.com/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="33.9653" lon="-84.5315">
     <name>WOW Motorcycles</name>
     <desc>performance | Marietta, GA | (770) 424-8804 | https://www.wowmotorcycles.com/ | verified 2026-12-24</desc>
@@ -5215,6 +5660,11 @@
     <desc>full-service | Ocaña,  | +34 925 12 12 34 | https://zamoranoracing.com/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
+  <wpt lat="38.908417" lon="-123.692658">
+    <name>The Zen House</name>
+    <desc>satellite+heritage | Point Arena, CA | (707) 882-2281 | https://www.thezenhouse.net/ | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
   <wpt lat="41.86664187" lon="12.5304975">
     <name>ZEROCENTO MOTO SRL</name>
     <desc>full-service | Roma,  | 06-66412306 | https://www.zerocentomoto.it/ | verified 2026-12-24</desc>
@@ -5243,6 +5693,11 @@
   <wpt lat="48.60738652" lon="9.84285157">
     <name>Zweirad Nägele</name>
     <desc>satellite | Geislingen an der Steige,  | +49 7331 66393 | verified 2026-12-24</desc>
+    <sym>Motorcycle Shop</sym>
+  </wpt>
+  <wpt lat="48.865523" lon="9.253732">
+    <name>Zweirad Service Remseck</name>
+    <desc>satellite | Remseck,  | +49 7146 7425 | https://www.zweiradserviceremseck.de/ | verified 2026-12-24</desc>
     <sym>Motorcycle Shop</sym>
   </wpt>
   <wpt lat="50.9481066" lon="11.083059">
